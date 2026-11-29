@@ -1,0 +1,112 @@
+{
+  "companies": [
+    {
+      "name": "Navitas Petroleum",
+      "official_name": "Navitas Petroleum, Limited Partnership",
+      "hebrew_name": "נאוויטס פטרוליום",
+      "official_hebrew_name": "נאוויטס פטרוליום, שותפות מוגבלת",
+      "sector": "Oil and gas",
+      "listed_on": ["TASE"],
+      "symbols": {"TASE": "NVPT"},
+      "tase_id": "1141969",
+      "isin": "IL0011419699",
+      "search_terms": ["Navitas Petroleum", "נאוויטס"]
+    },
+    {
+      "name": "Shufersal",
+      "official_name": "Shufersal Ltd.",
+      "hebrew_name": "שופרסל",
+      "official_hebrew_name": "שופרסל בע״מ",
+      "sector": "Retail",
+      "listed_on": ["TASE"],
+      "symbols": {"TASE": "SAE"},
+      "tase_id": "777037",
+      "isin": "IL0007770378",
+      "search_terms": ["Shufersal", "שופרסל"]
+    },
+    {
+      "name": "Nova",
+      "official_name": "Nova Ltd.",
+      "hebrew_name": "נובה",
+      "official_hebrew_name": "נובה בע״מ",
+      "sector": "Semiconductors",
+      "listed_on": ["NASDAQ", "TASE"],
+      "symbols": {"NASDAQ": "NVMI", "TASE": "NVMI"},
+      "tase_id": "1084557",
+      "isin": "IL0010845571",
+      "search_terms": ["Nova Ltd", "NVMI", "נובה"]
+    },
+    {
+      "name": "Camtek",
+      "official_name": "Camtek Ltd.",
+      "hebrew_name": "קמטק",
+      "official_hebrew_name": "קמטק בע״מ",
+      "sector": "Semiconductors",
+      "listed_on": ["NASDAQ", "TASE"],
+      "symbols": {"NASDAQ": "CAMT", "TASE": "CAMT"},
+      "tase_id": "1095264",
+      "isin": "IL0010952641",
+      "search_terms": ["Camtek", "CAMT", "קמטק"]
+    },
+    {
+      "name": "TSMC",
+      "official_name": "Taiwan Semiconductor Manufacturing Company Limited",
+      "hebrew_name": "TSMC",
+      "official_hebrew_name": "TSMC",
+      "sector": "Semiconductors",
+      "listed_on": ["TWSE", "NYSE"],
+      "symbols": {"TWSE": "2330", "NYSE": "TSM"},
+      "tase_id": null,
+      "isin": null,
+      "search_terms": ["TSMC", "Taiwan Semiconductor"]
+    },
+    {
+      "name": "Menif Financial Services",
+      "official_name": "Menif - Financial Services Ltd.",
+      "hebrew_name": "מניף",
+      "official_hebrew_name": "מניף - שרותים פיננסיים בע״מ",
+      "sector": "Financial services",
+      "listed_on": ["TASE"],
+      "symbols": {"TASE": "MNIF"},
+      "tase_id": "1170893",
+      "isin": "IL0011708935",
+      "search_terms": ["Menif", "מניף"]
+    },
+    {
+      "name": "Bank Leumi",
+      "official_name": "Bank Leumi le-Israel B.M.",
+      "hebrew_name": "בנק לאומי",
+      "official_hebrew_name": "בנק לאומי לישראל בע״מ",
+      "sector": "Banking",
+      "listed_on": ["TASE"],
+      "symbols": {"TASE": "LUMI"},
+      "tase_id": "604611",
+      "isin": "IL0006046119",
+      "search_terms": ["Bank Leumi", "בנק לאומי"]
+    },
+    {
+      "name": "Bank Hapoalim",
+      "official_name": "Bank Hapoalim B.M.",
+      "hebrew_name": "בנק הפועלים",
+      "official_hebrew_name": "בנק הפועלים בע״מ",
+      "sector": "Banking",
+      "listed_on": ["TASE"],
+      "symbols": {"TASE": "POLI"},
+      "tase_id": "662577",
+      "isin": "IL0006625771",
+      "search_terms": ["Bank Hapoalim", "בנק הפועלים"]
+    },
+    {
+      "name": "Enlight Renewable Energy",
+      "official_name": "Enlight Renewable Energy Ltd.",
+      "hebrew_name": "אנלייט",
+      "official_hebrew_name": "אנלייט אנרגיה מתחדשת בע״מ",
+      "sector": "Renewable energy",
+      "listed_on": ["NASDAQ", "TASE"],
+      "symbols": {"NASDAQ": "ENLT", "TASE": "ENLT"},
+      "tase_id": "720011",
+      "isin": "IL0007200111",
+      "search_terms": ["Enlight Renewable Energy", "ENLT", "אנלייט"]
+    }
+  ]
+}
