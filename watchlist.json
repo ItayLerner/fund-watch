@@ -10,7 +10,9 @@
       "symbols": {"TASE": "NVPT"},
       "tase_id": "1141969",
       "isin": "IL0011419699",
-      "search_terms": ["Navitas Petroleum", "נאוויטס"]
+      "search_terms": ["Navitas Petroleum", "נאוויטס"],
+      "thesis": "Production growth from Shenandoah (Gulf of Mexico) plus development of Sea Lion (Falklands)",
+      "watch_for": ["production rates", "Sea Lion financing, costs and legal challenges", "oil price, including supply shocks from wars or shipping disruptions (Strait of Hormuz, Red Sea)", "debt and refinancing", "Gulf of Mexico hurricanes and production outages"]
     },
     {
       "name": "Shufersal",
@@ -22,7 +24,9 @@
       "symbols": {"TASE": "SAE"},
       "tase_id": "777037",
       "isin": "IL0007770378",
-      "search_terms": ["Shufersal", "שופרסל"]
+      "search_terms": ["Shufersal", "שופרסל"],
+      "thesis": "Israel's largest supermarket chain; the case rests on margins and online growth",
+      "watch_for": ["profit margins", "online sales", "management changes", "competition and price regulation", "controlling shareholder changes", "food price inflation, import costs and consumer spending", "Israel's credit rating and the security situation"]
     },
     {
       "name": "Nova",
@@ -34,7 +38,9 @@
       "symbols": {"NASDAQ": "NVMI", "TASE": "NVMI"},
       "tase_id": "1084557",
       "isin": "IL0010845571",
-      "search_terms": ["Nova Ltd", "NVMI", "נובה"]
+      "search_terms": ["Nova Ltd", "NVMI", "נובה"],
+      "thesis": "AI-driven demand for semiconductor process-control equipment",
+      "watch_for": ["guidance", "big-customer orders", "export restrictions and China exposure", "competition"]
     },
     {
       "name": "Camtek",
@@ -46,7 +52,9 @@
       "symbols": {"NASDAQ": "CAMT", "TASE": "CAMT"},
       "tase_id": "1095264",
       "isin": "IL0010952641",
-      "search_terms": ["Camtek", "CAMT", "קמטק"]
+      "search_terms": ["Camtek", "CAMT", "קמטק"],
+      "thesis": "AI-driven demand for semiconductor inspection equipment, especially advanced packaging",
+      "watch_for": ["guidance", "big-customer orders", "export restrictions and China exposure", "competition"]
     },
     {
       "name": "TSMC",
@@ -58,7 +66,9 @@
       "symbols": {"TWSE": "2330", "NYSE": "TSM"},
       "tase_id": null,
       "isin": null,
-      "search_terms": ["TSMC", "Taiwan Semiconductor"]
+      "search_terms": ["TSMC", "Taiwan Semiconductor"],
+      "thesis": "The leading manufacturer of advanced chips for AI",
+      "watch_for": ["monthly revenue", "capex plans", "advanced-node and packaging demand", "Taiwan geopolitics", "US tariffs", "China-Taiwan tensions, export limits, Chinese customers"]
     },
     {
       "name": "Menif Financial Services",
@@ -70,7 +80,9 @@
       "symbols": {"TASE": "MNIF"},
       "tase_id": "1170893",
       "isin": "IL0011708935",
-      "search_terms": ["Menif", "מניף"]
+      "search_terms": ["Menif", "מניף"],
+      "thesis": "Growth of a non-bank lender",
+      "watch_for": ["loan book growth", "credit losses", "funding costs", "capital raises", "Israel's credit rating and the security situation"]
     },
     {
       "name": "Bank Leumi",
@@ -82,7 +94,9 @@
       "symbols": {"TASE": "LUMI"},
       "tase_id": "604611",
       "isin": "IL0006046119",
-      "search_terms": ["Bank Leumi", "בנק לאומי"]
+      "search_terms": ["Bank Leumi", "בנק לאומי"],
+      "thesis": "Strong profitability and capital return at a leading Israeli bank",
+      "watch_for": ["interest rate decisions", "credit losses", "dividends and buybacks", "regulation and bank taxes", "Israel's credit rating and the security situation"]
     },
     {
       "name": "Bank Hapoalim",
@@ -94,7 +108,9 @@
       "symbols": {"TASE": "POLI"},
       "tase_id": "662577",
       "isin": "IL0006625771",
-      "search_terms": ["Bank Hapoalim", "בנק הפועלים"]
+      "search_terms": ["Bank Hapoalim", "בנק הפועלים"],
+      "thesis": "Strong profitability and capital return at a leading Israeli bank",
+      "watch_for": ["interest rate decisions", "credit losses", "dividends and buybacks", "regulation and bank taxes", "Israel's credit rating and the security situation"]
     },
     {
       "name": "Enlight Renewable Energy",
@@ -106,7 +122,9 @@
       "symbols": {"NASDAQ": "ENLT", "TASE": "ENLT"},
       "tase_id": "720011",
       "isin": "IL0007200111",
-      "search_terms": ["Enlight Renewable Energy", "ENLT", "אנלייט"]
+      "search_terms": ["Enlight Renewable Energy", "ENLT", "אנלייט"],
+      "thesis": "Growth from a pipeline of renewable projects in Israel, Europe and the US",
+      "watch_for": ["projects reaching operation", "project financing", "US energy tax-credit policy", "guidance", "renewable energy policy and subsidies in Israel, Europe and the US", "interest rates", "Israel's credit rating and the security situation"]
     }
   ]
 }
