@@ -31,14 +31,14 @@
     {
       "name": "Nova",
       "official_name": "Nova Ltd.",
-      "hebrew_name": "נובה","מניית נובה"
+      "hebrew_name": "נובה",
       "official_hebrew_name": "נובה בע״מ",
       "sector": "Semiconductors",
       "listed_on": ["NASDAQ", "TASE"],
       "symbols": {"NASDAQ": "NVMI", "TASE": "NVMI"},
       "tase_id": "1084557",
       "isin": "IL0010845571",
-      "search_terms": ["Nova Ltd", "NVMI", "נובה"],
+      "search_terms": ["Nova Ltd", "NVMI", "נובה", "מניית נובה"],
       "thesis": "AI-driven demand for semiconductor process-control equipment",
       "watch_for": ["guidance", "big-customer orders", "export restrictions and China exposure", "competition"]
     },
@@ -73,7 +73,7 @@
     {
       "name": "Menif Financial Services",
       "official_name": "Menif - Financial Services Ltd.",
-      "hebrew_name": "מניף","מניף שירותים פיננסיים", "מניית מניף"
+      "hebrew_name": "מניף",
       "official_hebrew_name": "מניף - שרותים פיננסיים בע״מ",
       "sector": "Financial services",
       "listed_on": ["TASE"],
