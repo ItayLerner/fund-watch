@@ -31,7 +31,7 @@
     {
       "name": "Nova",
       "official_name": "Nova Ltd.",
-      "hebrew_name": "נובה",
+      "hebrew_name": "נובה","מניית נובה"
       "official_hebrew_name": "נובה בע״מ",
       "sector": "Semiconductors",
       "listed_on": ["NASDAQ", "TASE"],
@@ -73,14 +73,14 @@
     {
       "name": "Menif Financial Services",
       "official_name": "Menif - Financial Services Ltd.",
-      "hebrew_name": "מניף",
+      "hebrew_name": "מניף","מניף שירותים פיננסיים", "מניית מניף"
       "official_hebrew_name": "מניף - שרותים פיננסיים בע״מ",
       "sector": "Financial services",
       "listed_on": ["TASE"],
       "symbols": {"TASE": "MNIF"},
       "tase_id": "1170893",
       "isin": "IL0011708935",
-      "search_terms": ["Menif", "מניף"],
+      "search_terms": ["Menif", "מניף","מניף שירותים פיננסיים", "מניית מניף" ],
       "thesis": "Growth of a non-bank lender",
       "watch_for": ["loan book growth", "credit losses", "funding costs", "capital raises", "Israel's credit rating and the security situation"]
     },

@@ -50,7 +50,9 @@ RUBRIC = """Materiality tiers:
   news, analyst rating changes, macro that hits the sector.
 - noise: nothing an investor should act on. Examples: daily price-move stories, market wraps, repeated
   stories, conference attendance, routine meeting notices, PR fluff, items not really about this company.
-
+- Specific rules: an affirmed, unchanged credit rating is worth_a_look, not material. A routine dividend
+  payment notice is noise unless the dividend amount or policy changes.
+  
 The fund (Noked Capital) holds concentrated, long-term positions in quality companies. Judge each item by
 whether it affects the company's competitive advantage, management quality and capital decisions, balance
 sheet and leverage, or long-term earnings power. A short-term price move on its own is noise. Flag any sign

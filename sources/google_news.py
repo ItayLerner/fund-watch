@@ -6,7 +6,7 @@ FEEDS = {
     "en": "https://news.google.com/rss/search?q={query}&hl=en-US&gl=US&ceid=US:en",
     "he": "https://news.google.com/rss/search?q={query}&hl=he&gl=IL&ceid=IL:he",
 }
-MAX_PER_SEARCH = 10   # newest items only, so one busy company can't flood the digest
+MAX_PER_SEARCH = 20   # newest items only, so one busy company can't flood the digest
 
 
 def is_hebrew(text):
