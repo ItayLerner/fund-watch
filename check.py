@@ -45,6 +45,15 @@ def numbers_in(text):
     found = re.findall(r"\d[\d,]*(?:\.\d+)?", text)
     return {n.replace(",", "").rstrip(".") for n in found if len(n.replace(",", "")) >= 2}
 
+def matches_rounded(n, source_numbers):
+    """True if n is a source number written in other units and rounded: '3.83' matches '3825600'."""
+    decimals = len(n.split(".")[1]) if "." in n else 0
+    tolerance = 0.5 * 10 ** -decimals + 1e-9
+    for s in source_numbers:
+        for power in (-9, -6, -3, 0, 3, 6, 9):      # billions, millions, thousands and back
+            if abs(float(s) * 10 ** power - float(n)) <= tolerance:
+                return True
+    return False
 
 def code_checks(brief, extraction, source_text, published):
     """Return a list of problems the code can find on its own."""
@@ -53,8 +62,10 @@ def code_checks(brief, extraction, source_text, published):
         if not fact["verified"]:
             problems.append(f"Agent A quote not found in source: {fact['quote'][:80]}")
     a_text = " ".join([brief["headline"], brief["summary"]] + [f["claim"] for f in brief["key_facts"]])
-    for n in sorted(numbers_in(a_text) - numbers_in(source_text + " " + published)):
-        problems.append(f"Number in brief not found in source: {n}")
+    source_numbers = numbers_in(source_text + " " + published)
+    for n in sorted(numbers_in(a_text) - source_numbers):
+        if not matches_rounded(n, source_numbers):
+            problems.append(f"Number in brief not found in source: {n}")
     for fact in extraction.key_facts:
         if not quote_found(fact.quote, source_text):
             problems.append(f"Agent B quote not found in source: {fact.quote[:80]}")

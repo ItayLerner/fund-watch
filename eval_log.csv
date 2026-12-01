@@ -82,3 +82,101 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-01T19:24:48+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,worth_a_look,1,True,material,True
 2026-12-01T19:25:09+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,material,3,True,material,True
 2026-12-01T19:25:24+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,material,3,True,material,True
+2026-12-01T21:09:31+00:00,Navitas Petroleum,Google News,Argentina’s bid to stop UK oil activity near Falklands rejected by international court - KELO-AM,material,worth_a_look,1,True,material,True
+2026-12-01T21:09:40+00:00,Navitas Petroleum,Google News,Falklands oil project still on track as UN Maritime Tribunal rejects Argentina’s bid for restriction,material,worth_a_look,1,True,material,True
+2026-12-01T21:09:42+00:00,Navitas Petroleum,Google News,🇦🇷🇬🇧 Argentina's attempt to temporarily block a major oil drilling project near the disputed Falklan,material,material,0,False,material,True
+2026-12-01T21:09:44+00:00,Navitas Petroleum,Google News,Israel-Argentina ties face challenge over Falklands oil project - The Jerusalem Post,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:09:46+00:00,Navitas Petroleum,Google News,Navitas given green light for Falkland Islands oil project - Globes - Israel Business News,material,material,0,False,material,True
+2026-12-01T21:09:59+00:00,Navitas Petroleum,Google News,Argentina fails to block major oil project near UK-controlled Falkland Islands - The New Voice of Uk,material,worth_a_look,1,True,material,True
+2026-12-01T21:10:14+00:00,Navitas Petroleum,Google News,Buenos Aires to expand sanctions list to five companies over Malvinas oil production · EIA - eia.med,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T21:10:28+00:00,Navitas Petroleum,Google News,"מנכ""ל נאוויטס: הקידוח בפוקלנד ייצא לדרך, גם אם יידחה בחודשיים - גלובס",material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T21:10:39+00:00,Navitas Petroleum,Maya,מצגת לשוק ההון - רבעון שלישי 2026,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T21:10:49+00:00,Navitas Petroleum,Maya,"החלטת בית הדין הבינלאומי לדיני הים בבקשה לסעדים זמניים בק""ע פרויקט סי-ליון",material,worth_a_look,1,True,material,True
+2026-12-01T21:10:51+00:00,Navitas Petroleum,Maya,שינוי החזקות בעלי עניין/נושאי משרה-שורק נדב,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:10:53+00:00,Navitas Petroleum,Maya,אישור מנכל הבורסה לרישום ניירות ערך למסחר מיום 24.11.26- הקצאה פרטית,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:11:04+00:00,Navitas Petroleum,Maya,"שינוי החזקות בעלי עניין/נושאי משרה-תדמור גדעון, יעקב כץ",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T21:11:12+00:00,Navitas Petroleum,Maya,"מצבת התחייבות החברה ליום 30.9.26, לפי מועדי פרעון",noise,worth_a_look,2,True,noise,True
+2026-12-01T21:11:23+00:00,Shufersal,Google News,"הרווח של שופרסל ירד, מחיה את הרשת הוותיקה ""היפר נטו"" - וואלה כסף",material,worth_a_look,1,True,material,True
+2026-12-01T21:11:25+00:00,Shufersal,Google News,"זרוע הנדל""ן של שופרסל מקדמת מגדל מגורים ומסחר על שטח חניון בכפר סבא - מגדילים",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:11:27+00:00,Shufersal,Google News,"שופרסל בעוד רבעון חלש: המכירות ירדו, הרווח הנקי צנח ב-22% - שוק ההון - TheMarker - TheMarker",material,material,0,False,material,True
+2026-12-01T21:11:30+00:00,Shufersal,Google News,"LARO נדל""ן מקבוצת שופרסל מרחיבה את פעילותה בתחום הנדל""ן - פאנדר",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:11:43+00:00,Shufersal,Google News,ירידה של עשרות מיליוני שקלים: נתוני קבוצת שופרסל נחשפים - מעריב,material,worth_a_look,1,True,material,True
+2026-12-01T21:11:45+00:00,Shufersal,Google News,"שופרסל מרחיבה את פעילות הנדל""ן שלה ומתכננת מגדל של עד 30 קומות בכפר סבא - ביזפורטל",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:11:48+00:00,Shufersal,Google News,"לא רק סופרמרקט: תוכנית נדל""ן חדשה של שופרסל - מגדל של 30 קומות - מעריב",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:11:50+00:00,Shufersal,Google News,אחרי יוניברס – היפר נטו: שופרסל ממשיכה להחיות מותגים ותיקים - מעריב,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:11:52+00:00,Shufersal,Google News,שופרסל במהלך שמטלטל את אושר עד ורמי לוי: הרשת שכולם קברו קמה לתחייה - מעריב,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:12:01+00:00,Shufersal,Maya,מצגת לשוק ההון - רבעון שלישי לשנת 2026,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T21:12:13+00:00,Shufersal,Maya,דוח רבעון 3 לשנת 2026,material,worth_a_look,1,True,material,False
+2026-12-01T21:12:22+00:00,Shufersal,Maya,"מצבת התחייבות החברה ליום 30.9.26, לפי מועדי פרעון",noise,worth_a_look,2,True,noise,True
+2026-12-01T21:12:24+00:00,Shufersal,Maya,"חדל להיות בעל ענין- הראל השקעות בביטוח ושירותים פיננסים בע""מ",material,material,0,False,material,True
+2026-12-01T21:12:37+00:00,Shufersal,Maya,"חדל להיות בעל ענין- מגדל אחזקות ביטוח ופיננסים בע""מ",material,worth_a_look,1,True,material,True
+2026-12-01T21:12:48+00:00,Shufersal,Maya,"החל להיות בעל ענין- מנורה מבטחים החזקות בע""מ",material,worth_a_look,1,True,material,True
+2026-12-01T21:12:51+00:00,Shufersal,Maya,"בית המשפט דחה בקשת האישור כתובענה ייצוגית בק""ע טענה לשליחת דברי פרסומת שלא כדין",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:13:00+00:00,Shufersal,Maya,"בת התקשרה עם תדהר בהסכם לביצוע עסקת קומבינציה במקרקעין בשכונת תלפיות בירושלים, צפוי רווח לפני מס של ",material,worth_a_look,1,True,material,True
+2026-12-01T21:13:11+00:00,Shufersal,Maya,"החל להיות בעל ענין- מגדל אחזקות ביטוח ופיננסים בע""מ",material,worth_a_look,1,True,material,True
+2026-12-01T21:13:13+00:00,Nova,Maya,"שינוי החזקות ב""ע/נ.משרה-13G-הפניקס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:13:16+00:00,Nova,Maya,"הפניה לדיווח FORM 4 שפורסם ע""י  Raanan Cohen",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:13:18+00:00,Nova,Maya,חדל להיות בעל עניין,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:13:20+00:00,Nova,Maya,"הפניה לדיווח 13G שפורסם ע""י FMR LLC",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:13:31+00:00,Nova,Maya,"FORM 6-K- תוצאות רבעון 3 לשנת 2026
+",material,worth_a_look,1,True,material,True
+2026-12-01T21:13:33+00:00,Nova,Maya,"הפניה לדיווח 13G שפורסם ע""י BlackRock",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:13:35+00:00,Nova,Maya,"מועד פרסום דוחות כספיים לרבעון 3 לשנת 2026 ושיחת ועידה ביום 5.11.26, שעת השיחה: 8:30am EST",noise,noise,0,False,noise,True
+2026-12-01T21:13:44+00:00,Camtek,Google News,Camtek stock: Priortech lifts stake after November purchases - ad-hoc-news.de,material,worth_a_look,1,True,material,True
+2026-12-01T21:13:53+00:00,Camtek,Maya,6K: תוצאות רבעון 3 לשנת 2026,material,worth_a_look,1,True,material,True
+2026-12-01T21:13:55+00:00,Camtek,Maya,התאמת החזקות בעלי ענין,noise,noise,0,False,noise,True
+2026-12-01T21:13:57+00:00,Camtek,Maya,6K- מצגת משקיעים,noise,noise,0,False,noise,True
+2026-12-01T21:14:05+00:00,Camtek,Maya,תחזית הכנסות לרבעון 3ו-4 2026 ולשנת 2027,material,worth_a_look,1,True,material,True
+2026-12-01T21:14:07+00:00,Camtek,Maya,התאמת החזקות בעלי ענין,noise,noise,0,False,noise,True
+2026-12-01T21:14:17+00:00,Camtek,Maya,תוצאות רבעון 2 לשנת 2026,material,worth_a_look,1,True,material,True
+2026-12-01T21:14:19+00:00,TSMC,Google News,TSMC’s $22.6 billion Texas plan wouldn’t make 2nm-or-better chips until 2031 - Tom's Hardware,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:21+00:00,TSMC,Google News,President Trump will head to Phoenix for groundbreaking of new TSMC chip-making plant - 12News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:24+00:00,TSMC,Google News,President Trump to attend opening of TSMC plant expansion in Phoenix - FOX 10 Phoenix,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:26+00:00,TSMC,Google News,Donald Trump returning to Arizona to headline TSMC event in Phoenix - azcentral.com and The Arizona ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:28+00:00,TSMC,Google News,Apple A20 Pro: Inside the iPhone 18 Pro’s TSMC 2nm Processor - TechInsights,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:41+00:00,TSMC,Google News,"Trump to visit Arizona manufacturer of semiconductor chips, including Nvidia's - CBS News",worth_a_look,noise,1,True,noise,True
+2026-12-01T21:14:43+00:00,TSMC,Google News,"Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - Ne",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:45+00:00,TSMC,Google News,TSMC (TSM) Is Building a Semiconductor Moat That Rivals May Struggle to Cross - Yahoo Finance,noise,noise,0,False,noise,True
+2026-12-01T21:14:47+00:00,TSMC,Google News,TSMC gives a sneap peak at AI Design Kit: Agentic AI with foundry expertise - Tom's Hardware,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:49+00:00,TSMC,Google News,TSMC’s plant could reshape Brazos County’s economy and utilities - KBTX News 3,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:14:57+00:00,TSMC,Google News,Brazos County to host Town Hall meeting on proposed TSMC facility - KBTX News 3,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T21:14:59+00:00,TSMC,Google News,Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories - PBS,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:15:01+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:15:03+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) May Make Its $22.6 Billion Texas Plant Conditional - Yahoo ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:15:05+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:07+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:09+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:11+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:13+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:15+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:17+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:19+00:00,Menif Financial Services,Maya,הארכת תוקף תשקיף מדף מיום 27.11.24 עד ליום 27.11.27,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:15:20+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:31+00:00,Bank Leumi,Google News,"תלונות הציבור על הבנקים: מי ""מככב"" - ואיך נעלמו 11.5 מיליון שקל ל-1,550 לקוחות - כלכליסט",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T21:15:40+00:00,Bank Leumi,Maya,"עדכון סכום הדיבידנד ל-81.42328אג' למניה, קובע: 2.12.26, תשלום 4.1.27",noise,worth_a_look,2,True,noise,True
+2026-12-01T21:15:42+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:45+00:00,Bank Leumi,Maya,"Fitch Ratings מאשרת את דירוג אגרות החוב המכוסות של הבנק בדירוג -AA, עם אופק דירוג Stable.",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:15:47+00:00,Bank Leumi,Maya,"השלמת בחינה תקופתית של דירוג על ידי חברת הדירוג Moody's, ללא שינוי בדירוג או בתחזית הבנק",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:15:49+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:15:51+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:16:04+00:00,Bank Leumi,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-פידיון מוקדם מנדטורי חלקי של לאומי אג""ח 2, 3, 4 ו-5",noise,material,1,True,noise,True
+2026-12-01T21:16:07+00:00,Bank Leumi,Maya,שינוי החזקות בעלי עניין/נושאי משרה-ארגוב חגית,noise,noise,0,False,noise,True
+2026-12-01T21:16:09+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:16:11+00:00,Bank Hapoalim,Google News,בנק הפועלים: בקשה לאישור תובענה ייצוגית בעניין תקלות במערכת המסחר בניירות ערך מאת Investing.com - In,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:16:13+00:00,Bank Hapoalim,Maya,"בקשה לאישור תובענה ייצוגית נגד הבנק בעניין עמלת ""און-טיים""",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:16:15+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:16:18+00:00,Bank Hapoalim,Maya,שינוי החזקות בעלי עניין/נושאי משרה-שמוליק ארבל,noise,noise,0,False,noise,True
+2026-12-01T21:16:20+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:16:22+00:00,Bank Hapoalim,Maya,"בקשה לאישור תובענה ייצוגית נגד הבנק בעניין תקלות במערכת המסחר בני""ע של הבנק",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T21:16:24+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-01T21:16:33+00:00,Enlight Renewable Energy,Maya,"שינוי החזקות ב""ע/נ.משרה-FORM 4-Amit Paz
+",noise,worth_a_look,1,True,noise,True
+2026-12-01T21:16:35+00:00,Enlight Renewable Energy,Maya,התאמת החזקות בעלי ענין,noise,noise,0,False,noise,True
+2026-12-01T21:16:37+00:00,Enlight Renewable Energy,Maya,תוכנית ATM - הסכם עם  Barclays Capital Inc כסוכן מכירות,material,material,0,False,material,True
+2026-12-01T21:16:40+00:00,Enlight Renewable Energy,Maya,תוספת לתשקיף מיום 23.6.26 Rule 424(b)(5),material,material,0,False,material,True
+2026-12-01T21:16:49+00:00,Enlight Renewable Energy,Maya,מצגת למשקיעים בQ3 2026 בעברית,worth_a_look,noise,1,True,noise,True
+2026-12-01T21:17:00+00:00,Enlight Renewable Energy,Maya,מצגת דוח רבעון 3 לשנת 2026,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T21:17:12+00:00,Enlight Renewable Energy,Maya,תוצאות רבעון 3 לשנת 2026 בעברית,material,worth_a_look,1,True,material,True
+2026-12-01T21:17:21+00:00,Enlight Renewable Energy,Maya,תוצאות רבעון 3 לשנת 2026,material,worth_a_look,1,True,material,True
+2026-12-01T21:17:31+00:00,Enlight Renewable Energy,Maya,"FORM 3 - שינוי החזקות ב""ע/נ.משרה - Mentser Lior",noise,worth_a_look,1,True,noise,True
+2026-12-01T21:17:33+00:00,Enlight Renewable Energy,Maya,"Form 4-שינוי החזקות ב""ע/נ.משרה- Osnat Yanushevsky Yacoby",noise,noise,0,False,noise,True

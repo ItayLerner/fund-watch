@@ -33,6 +33,7 @@ class Brief(BaseModel):
     headline: str
     summary: str
     why_it_matters: str
+    tier: Literal["material", "worth_a_look", "noise"]   # the final call, made by the stronger model
     verdict: Literal["positive", "negative", "neutral", "mixed"]
     key_facts: list[Fact]
     questions_for_management: list[str]
@@ -116,7 +117,7 @@ def write_brief(item, company, text, headline_only):
 
 Rules: use only facts from the source. Never invent a number. For every key fact, copy the exact supporting
 sentence or phrase from the source, word for word, into "quote". {limits}
-Write the brief in English. Keep every quote in the source's original language, exactly as written.
+Write the brief in English. Set tier to your own final rating under the rubric. It must match what you say in why_it_matters. Keep every quote in the source's original language, exactly as written.
 
 Item from {item['source']}, {item['published']}:
 <source>
@@ -155,6 +156,8 @@ def main(limit):
             if t.tier != "noise":
                 b = write_brief(item, company, text, headline_only)
                 result["brief"] = b.model_dump()
+                result["triage_tier"] = t.tier      # keep Haiku's first guess, for comparison
+                result["tier"] = b.tier             # Opus makes the final call
                 for fact in result["brief"]["key_facts"]:
                     fact["verified"] = quote_found(fact["quote"], text)
         except Exception as error:          # one bad item shouldn't stop the run
@@ -162,7 +165,7 @@ def main(limit):
             continue
         results[item["id"]] = result
         save_json(OUTPUT_FILE, results)                  # save as we go, so nothing is lost
-        print(f"  [{n}] {t.tier:12} {item['company']}: {item['title'][:70]}")
+        print(f"  [{n}] {result['tier']:12} {item['company']}: {item['title'][:70]}")
 
     tiers = [r["tier"] for r in results.values()]
     print(f"\nDone. material {tiers.count('material')}, worth a look {tiers.count('worth_a_look')}, "
