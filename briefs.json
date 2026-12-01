@@ -33,6 +33,20 @@
         "What are current net debt and leverage, and what are the plans for upcoming maturities or refinancing?",
         "How sensitive is cash flow to oil price moves, and what hedging is in place?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Agent A's tier of worth_a_look is too high. The source only says the earnings call is live and gives no results, guidance or commentary. Agent A itself calls it 'closer to a routine notice than news'.",
+        "The why_it_matters section and the management questions bring in topics the source never mentions: Shenandoah production rates, Sea Lion financing, hurricane outages, and debt and refinancing. They are framed as follow-ups, not as facts, but the source gives no basis for them."
+      ],
+      "explanation": "The source is a single TradingView headline saying the Q3 2026 earnings call is live, with no figures, guidance or management comments. A notice that a call is happening is a routine event notice, so it is noise. The results themselves may be material, but they should be judged from the actual results release or transcript, not from this item. Agent A's brief is faithful: it states the one fact correctly, says plainly that it has no figures, and does not invent any numbers. Its only fault is the tier, which is too high."
     }
   },
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXUzT2tia1NGTXZ3WUdKQWt0QTM0cEd2T0tZZUp6RUZBcXFwZXZ2Z1I0UnNxRm1fRjlSQkNfR3JkTW9jR1BldDMxU0M4X0I4THFSOUJTTUV2UnFJOEFoSUREbWRmVzljVkZZclpEbkJRRUpkQTZYaEFTOUdhVjFLdnUtSl9zOEZ5clZDUTRVLUl2ZUdNaEJuc3ZBYUJreHhKb3ctQkRIazluTVR5bmIxS2VvRDVZQdIBuwFBVV95cUxQWktoRlpoWGpDU0ZtUC1jXzhEcnpzWE1iZ2pWR1VnMEkwbmE3WkpRcnFtZTI5SnJsOFJ6TXlxMzR4aWlyWnVBTjNJcW9BaXJyUWt0bm83bjM2TGVmM0pUeVplby1QdU9Td0gwOTZfaGVwYzJ2WUIyR0NCVlYwTVkwVDdQTE1JS2cwenJSQkxHYWJ3eFVsWE1LWVFaYlBFMDdGZ0EzSWlSWllJZ2NIUklDc1RVOFJwUkViSjh3?oc=5": {
@@ -66,6 +80,19 @@
         "Does the renewed tension affect the timeline, terms or lender appetite for Sea Lion project financing?",
         "What legal or political risk mitigants, such as insurance, UK government support or contract protections, are in place for Sea Lion?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Minor: the 'why it matters' section adds background not in the source (Argentine opposition as a long-standing risk to financing, contractors, logistics and legal standing) and infers from the word 'boom' that Falklands development is progressing. These are framed as context or inference, not as facts from the source, so they are not material errors."
+      ],
+      "explanation": "The source is only a headline. It says a Falklands oil boom is reigniting UK–Argentina tensions. Falklands oil development is effectively Sea Lion, one of the two pillars of the thesis. Renewed geopolitical tension is relevant political-risk context for the project's financing and execution, so it is not noise. However, the headline reports no concrete measure, ruling, sanction or company-specific event, so it does not reach material. Agent A's worth_a_look tier fits. Its brief says plainly that only the headline was available, makes no unsupported factual claims, quotes the headline accurately, and sets a sensible trigger for upgrading to material."
     }
   },
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZHJwMTNGSTRIX0dPa0ZLTG1IaUJnY3pPVkM1MV9FX0Q5bGdFZnZDYm54SG43b0c4NG5fRElYS2xVM3FEWXVMWGF3clQwczE1ckxiY2dpY3cxM1diUVE1cEYta2ZnNnpkc096MkRCVk5hcjY0NzlYY3NaQmM3Y1FzS0VzemVPOWEzcl9MTk9hbUpQTkxiUlpLVA?oc=5": {
@@ -115,6 +142,20 @@
         "Does this outcome change the timing or terms of Sea Lion financing discussions with lenders?",
         "Has Argentina threatened sanctions or other measures against companies working in Falklands waters, and could these affect Navitas's other operations or partners?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor: the brief calls the outcome a 'ruling' and a removed 'legal obstacle', but the headline only says Argentina 'loses bid'. It does not say this was a court or legal proceeding, although the brief does admit the forum is unknown.",
+        "Minor: the brief says 'legal challenges are on the watch list' and discusses lender financing. Neither comes from the source; both are framed as context or speculation."
+      ],
+      "explanation": "The source is a headline only: Argentina lost a bid to halt oil drilling off the Falkland Islands. Navitas's Sea Lion is the main Falklands oil development and half of the fund's thesis. A failed sovereign attempt to stop Falklands drilling is therefore a regulatory or legal outcome that very likely bears directly on the project. That fits the 'regulatory or court rulings' and 'directly affects the company' tests for material. Agent B's worth_a_look undervalues how directly this touches the core thesis asset. Agent A's brief is faithful. It correctly says only the headline was available and does not overclaim that Navitas or Sea Lion is named. It flags the uncertainty about forum, scope and appeal. The extra framing is a small overreach ('ruling'/'legal obstacle'; financing implications), but it is hedged and does not misstate any fact in the source."
     }
   },
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ER0ZScDBwLXRWZFYwXzdFQ3BlUHBRX2RWSGRLSkZXZ3oxdTVyN2JkQUZpNGpzcjI3WnA3emh3bDV5NTdicHFMSGoyR3NkV0Z1bUJ4NXFXU1c?oc=5": {
@@ -164,6 +205,17 @@
         "Does new interest in the basin create any competition for rigs, FPSO capacity or services that could affect Sea Lion costs or schedule?",
         "Is there any update on Sea Lion financing close and the development timeline?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a MercoPress headline saying there is growing interest in areas next to Navitas' Sea Lion project in the Falklands. Sea Lion is one of the two pillars of the thesis, so news about activity in the surrounding basin is relevant context. It could mean the basin is being validated, shared infrastructure, or more competition for services. That rules out noise: this is not a price-move story, a market wrap or PR fluff, and it is about this company's core asset area. It is not material either. The headline names no counterparty, no deal and no role for Navitas, and gives no figures, so it cannot change the case by itself. Agent A's brief is faithful. It says clearly that only the headline was available. Its one key fact matches the source wording. Its implications are stated as possibilities to monitor, not as claims. It invents no numbers or parties."
     }
   },
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXFxTEVyVUVhdG9aR3IxTEsybGVtMTltUXJYQlRPZ1hqM1NKMlFPNEpzYk96Y2FjOEliMk1sZ19Ndjg2RUx1MjQtdTNkM1BqMTJIX2Zja1EtZjVtUHdnczl1eFQ5S3MxLW9pQjFuQlNUM1pMUkNFYm5KOEE1empjaTZoTG53dFQ5YjhrRkFZUQ?oc=5": {
@@ -202,6 +254,15 @@
         "What is the scope and cost of the planned Falklands exploration push, and how will it be funded without raising leverage before Sea Lion reaches first oil?",
         "Have any Sea Lion lenders, partners or service providers raised concerns or changed terms because of Argentine actions?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPazRlUXRJUlpkem9PbTR3YjJZQmpHZDR0Ml92SklYNlFIZkVZYTBweGMyQ1ZUSjhRYk92bnFXWC1tR0l2cVZ0ZXBFcjVNODlPcE0wR0NDRnB0aTBvdUhncnlKVkgxRzR0VDFXTlJHR3NTUVZ2LXhwclFjQ0E2bzQ0SkJzaE5rN0VzeFhQaWdTLWdWSEwydVVpbmdXYS1KM3M0?oc=5": {
@@ -251,6 +312,17 @@
         "Has the ruling affected talks with lenders or partners on Sea Lion financing, including timing or terms?",
         "Do you expect Argentina to appeal, or to pursue other legal or political measures, after this decision?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: Eco Oil and Gas says ITLOS rejected an Argentine challenge concerning the Falklands. It does not name Navitas or Sea Lion, and it does not say what the challenge covered. Still, Argentine opposition to Falklands offshore activity bears directly on Sea Lion, a core part of the thesis. That makes this relevant context rather than noise, so Agent B's noise call undersells it. It is not material on its own, though. The ruling's scope, whether it binds anything relevant to Sea Lion's licence or financing, and any direct effect on Navitas cannot be confirmed from a headline issued by a third party. Agent A's brief is faithful. It says plainly that only the headline was read. Its one key fact matches the source quote. It does not invent details: the background on Argentine risk is given as context in why_it_matters, and Agent A explicitly says the ruling's scope cannot be judged. The 'positive' verdict is hedged and reasonable."
     }
   },
   "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmdyc1JmSmhSckoyM3UzNkJUUElRTWlTRm1JUmZndE9YNVd2NFd2RjZrUWpGZDNPdXI0dHFpNG54ckF6X1FDM19wOWIxX2Y3QVFrcTFkaU82eXlQeUU2TmVCWnAwOENlWTR6aFZJTFZ4akM5ZnBIaDlrM0x1cndHNEd1M1lqd1NLTFJXa0pfU3B4UQ?oc=5": {
@@ -284,6 +356,21 @@
         "Did Argentina's legal challenge delay or affect Sea Lion financing talks, and does this ruling change lender appetite or terms?",
         "What other legal or diplomatic steps could Argentina take against Falklands drilling, and how are they reflected in the Sea Lion timeline and cost estimates?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Agent A's headline adds 'removing a legal threat to Sea Lion'. The source does not mention Sea Lion or Navitas, so this link is an inference. The summary does say this correctly, but the headline states it as fact.",
+        "'Legal challenges are on our watch list' is not supported by the source or the stated thesis.",
+        "The points about lender and financing relief are speculation, not facts from the source, though they are hedged with 'may'."
+      ],
+      "explanation": "The source is a headline only: a UN-backed sea court rejected Argentina's bid to pause oil drilling in the Falklands. Navitas is developing Sea Lion, the Falklands oil project, and Sea Lion is half the thesis. A court ruling on whether Falklands drilling can go ahead directly affects that project. The tier rules list court rulings that directly affect the company as material, so material is correct. Agent B's worth_a_look probably reflects that the company is not named, but the effect on Sea Lion is direct, not just sector context. Agent A's brief is faithful overall. It says plainly that it read only the headline and that Navitas and Sea Lion are not named, and it flags that the ruling may only deny interim measures. The problems listed are small unsupported additions, not misstatements of the source."
     }
   },
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GOEpQakxLWlV4OWZuVmhSbjROZ2laSkx4SHMwUklNSml1VlV3UWY0clliTGV5VDk4QjRLVTVmUWdmVHZyNVdyYVNkMTAxQm9hbkZ3U0tTRGxSdnBGRUFCTWxBcFlRM00?oc=5": {
@@ -333,6 +420,15 @@
         "How does this outcome affect discussions with lenders and partners on Sea Lion financing?",
         "What other legal, diplomatic or sanctions-related actions could Argentina still take against Navitas, its contractors or its financiers, and what legal costs have been incurred so far?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GdTVHZU01RWkwdGdTTVcwNXB0UTIxa0VFdmc4Nnh3VEJuMGxwUGdDR1BERnZjRmMwMlN2bUgtd3VFdjZTMnNqQ0NzSHkzZw?oc=5": {
@@ -372,6 +468,15 @@
         "Does this ruling affect lender or partner conditions for Sea Lion financing, or the expected development timeline?",
         "Are any other legal or political challenges to Sea Lion still pending, and what costs could they add?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EMGVRcldESnB2Q19leThTaS0wNlBNMUd2SXRwQTNOX0tQa3dKTWF0Y0U0YTFMZjFqMHZZS3hIcmcyTVJvLUNMSmZUREJQTVNTNEo5SUxBSllLTVB3VTY2Ym9fbw?oc=5": {
@@ -406,6 +511,15 @@
         "Does this ruling affect the timing or terms of Sea Lion financing, and have lenders or partners made legal clearance a condition?",
         "Does the ruling change the Sea Lion development schedule or cost estimates?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pUmQ4eG9SLWZUQTVwR19GcUVtYjVmUGxzNTBOV0FKRU1EVFpTUS1Rd3d1VU40eGEyNmpRRktfZGoxcVdvNkttdjFBOVdvWHhXZmdaVlVaZVpBN25ucmpONGhpQ25GZw?oc=5": {
@@ -445,6 +559,15 @@
         "How does this ruling affect the timing and terms of Sea Lion project financing and the final investment decision?",
         "Have any lenders or partners made legal clarity on Argentina's claims a condition of financing, and is that condition now met?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNeUJ0MjBnTGNWQWZrWmxuSlcyMXpDbmEyT3FEcDNuNGpMY2hWUXdkRnhUN0tfeVl2ek1oT1BqRGJrNjZaT2JSRm9oQzBoVkNMbkxvY0NSaVN3SVRhaUtFVVBZNE9fVk5pbVBMaVpFSQ?oc=5": {
@@ -508,6 +631,15 @@
         "Does the ruling affect the timeline or terms of Sea Lion financing, or lenders' and partners' willingness to commit?",
         "Are there other pending legal or political challenges from Argentina against Sea Lion, and what are the estimated costs of defending them?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE94Nmp4SXoyOWlHMTFHMzJZVGNGVEtZbjZ0T3ZoNXZENVNUaHhMbUxMNzlWYUM2cHRBbDYycWVfQVphWjJRcnV5eEhSdVd2dVJWWnNnellVRG5PWWRUNkZERm84VlRpMU16aXFuQV9HXzA?oc=5": {
@@ -548,6 +680,20 @@
         "What legal or sanctions actions has Argentina taken or threatened against Navitas, its partners or its suppliers, and how are you mitigating them?",
         "When do you expect to sign the replacement contracts?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor: the source headline gives only the surname 'Tadmor'. It does not name Navitas, the CEO title or the first name 'Gadi'. These are reasonable outside context but are not in the source.",
+        "Minor: the source does not name Sea Lion. The brief correctly flags this as an inference."
+      ],
+      "explanation": "The source is a single Bizportal headline. It quotes Tadmor saying Argentine pressure will continue, and so will the project's development. It also says he revealed advanced talks to replace contractors who abandoned the project. In context this is Sea Lion, which is half of Noked's thesis. Contractors walking away from a pre-first-oil development, together with ongoing Argentine pressure, is direct execution, schedule, cost and financing risk for the project. That is milestone-level information that could change the investment case, not sector context. Agent A's 'material' tier is correct. Agent B's 'worth_a_look' understates the importance. Agent A's brief accurately reflects the headline. It clearly says it is based on the headline only and that cost, timing and contractor identities are unknown. Its key-fact quotes match the source exactly. The only additions are context not in the source (the CEO title, the first name, Navitas and Sea Lion), and the Sea Lion link is explicitly hedged."
     }
   },
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TWmF5MmNEM3MycWc2MFVJTVhpaTVhVkdzS3RhdXZBdDJTQm82TUx5Z3lDVmNCWEdCdEFiaVZlRjczM3VlM1VjUGFXZGFJQTRqeEJfNnJtb3NEam9OU3d0QlJR?oc=5": {
@@ -586,6 +732,15 @@
         "Are any other Argentine legal or diplomatic actions against Sea Lion still pending?",
         "Does this ruling affect the timing or terms of Sea Lion financing, including lender or partner conditions tied to legal risk?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRWJwbkFOOXJIREFVUS1ZUjNHdzBmQUNRdExtU05rWVhYZmhrVHZ2eTY2UkhwUUJhckliUEZKajdleGpWblFMNEZ4cFgzSmd4a2VRU01UMTd5WjVrazFhOWNYanRHc0s3ZTgzbldNaWhjS19yb3hjS1ptazhGSTRSd09EbW00b0Q1SmJ2c1NHWFdiTVI5WlE?oc=5": {
@@ -627,6 +782,17 @@
         "How did online sales perform this period, and does the new chain fit the online strategy?",
         "Is the decline a one-off or a trend, and has guidance changed?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a Globes headline, but it reports two things that bear directly on the thesis. First, a fall in profit, which goes to the margin pillar. Second, a decision to launch a new chain, which is a significant capital-allocation move with possible cannibalisation and competitive implications. Under the rubric, earnings developments and major strategic or capital decisions are material, so A's tier is correct and B's worth_a_look understates it. A's brief says clearly that it is based on the headline only. Its two key facts are directly supported by the quote. Its points about a discount format, competitive pressure and funding are framed as conditional possibilities or as questions, not as stated facts. No figures are invented. The brief is faithful."
     }
   },
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MREZZR0Z3MVYtenY5cUJqU3U0VzhnTEl6WjR6clg3YkNHYzU3bEZPc3ZUdHlSM091X0ZHWGFtbm5yc21uNHhTNGw1MmhrXzYxMUhNVXJGUllqZw?oc=5": {
@@ -667,6 +833,20 @@
         "How much capital and capex will the new chain require, and will it be funded from cash flow or debt?",
         "Does the discount strategy change priorities or investment in online sales growth?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Agent A assigns 'material' even though the source never names Shufersal. Its own brief admits the company is unconfirmed, so the material tier rests on an assumption, not on the source.",
+        "The claim that 'either reading is negative for the margin thesis' is analyst speculation. It is not supported by any content in the source, which is a headline only."
+      ],
+      "explanation": "The source is a single headline: an unnamed 'supermarket giant' is launching a new discount chain as profits decline. It gives no company name, figures, timing or detail. If the company were confirmed as Shufersal, this would be material: a profit decline plus a strategic shift into a low-margin format bears directly on the margin thesis. Since it is unconfirmed, the item is best treated as worth_a_look. It is a possible signal of profit pressure at Shufersal, or of rising discount competition from a rival, and should be followed up to identify the company before the case is reassessed. Agent A's brief accurately reflects the headline. It clearly flags that the company is unidentified and that only the headline was read, and both key facts are correctly quoted. It is therefore faithful, but its tier overstates what the source supports."
     }
   },
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWVk1NmduWHk2cUkzcEVrSHJIYUxZczBzSkdwVmpoSXNGdFhObXhwZS1kd25YejhWWU5qcjdxZmtkSHZuUnRrMElhcHE4MEM0VEZYODNrcVA2UVNEOFhSRjhlUHYya3ZqLXVOZ3JvYndZb0FHVFNURlZhRjdoSXlyWDlRdUJoRDJjcXlBSDU2bXA4cUx5S3FVdDktUVA2N1VNakFYLWttVVJNb1d5VG1pLW13?oc=5": {
@@ -715,6 +895,15 @@
         "How is Carrefour Israel's online offering affecting Shufersal's online sales growth and share?",
         "Does the postponed listing point to any shift in sector valuations or financing conditions that affects Shufersal's own capital plans?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVEY4Y3dwczdxcGlFeUlieG5qXzd5NVVXWkpKcGktQXhDNENKcjVKNjVLekdXc3B2NzRieXVEREpUWUwwY19IbEpMY2ktOGpVQ3QzdXhXcjAweEs4ZTdiRWxxRkhkd3ZKV3dDVTNydS1ZcmRTUnFOQTUzY2tCQUNwdjh6ZmhmNTNEdVAtb0VsN00?oc=5": {
@@ -768,6 +957,20 @@
         "Who is behind the Hyper Neto chain, and does it compete directly with Shufersal's discount or online offering?",
         "How do you plan to defend margins and market share if a new hard-discount competitor enters?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Agent A's tier of material is not supported by the source. The source is a single aggregator headline with no figures and no named owner or format for Hyper Neto, and it does not say whether the profit decline is a reported result or an expectation. Agent A's own brief admits all of this, yet it still assigns material.",
+        "Agent A's question to management about a 'new hard-discount competitor' assumes something the source never says. Hyper Neto could just as well be Shufersal's own new format. This appears only as a hedged question, not as a stated fact, so it is not a factual error."
+      ],
+      "explanation": "The only source is the headline 'Shufersal stock faces profit decline as Hyper Neto chain is announced' from an aggregator. It touches the margin thesis and could point to new competition. However, it gives no size, no time period, no indication of whether the decline was reported or forecast, and no owner for the new chain. That is not enough to call it material on this source alone. It deserves a check against Shufersal's filings and Israeli press, so worth_a_look is the right tier. Agent A's brief is faithful: both key facts quote the headline accurately, and it openly flags that the details are unknown. Its only flaw is that its tier is higher than the evidence supports."
     }
   },
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0pPU1dLMGVKQmQ4cDVTQTZuWWFwRmFDY2pYb0MtRzBtbTNBNUxha2wtdlJZRk1aVzZPMHVVelFSak5YOGNUcGxQWC1peXB1SHBNanM4ekxUVlVxX2tjV1k2dV9pR0NYYkZQRm9id2RmQVRuZS1NOE8yRUN6RzU0b2ZrSXZYS1ZCZEpDQzJublVqelBIZFJsT0pLRGs1ZmFHbUVN?oc=5": {
@@ -804,6 +1007,15 @@
         "Does management plan to cut prices or step up promotions, and what would that mean for margin targets?",
         "Is there any related regulatory scrutiny of food pricing that could affect Shufersal?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hUDN3MlhVdHhjTS13SkN2WmlhNVNWNTVNckpLSVFoaF9majE2T0ZGM0dCaFNOaHdqVnR2dWtYOXVIc05rMWMtVVlOV3J4cS0zWm4xTHlqeXJLVVRlQ1d4YkpIV29tc0JS?oc=5": {
@@ -844,6 +1056,15 @@
         "Will the new chain cannibalize existing Shufersal stores or the online business?",
         "How did online sales and online margins perform in the quarter?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41VFY1TTlYQk1uTDNzLUM4Nmw3Z3UzMjg1YnRDYVEya0MwRThEQ0hKakx6RWwtWUpac0ozcEdMSXNvdlVIRTBndklDUlRsaDNBWDZRQkFwcFNtYUJxODFvQnVDTQ?oc=5": {
@@ -884,6 +1105,15 @@
         "What is the new format, is it a response to discount competitors, and what capex and margin impact do you expect from converting 20 branches?",
         "Has outlook or guidance for margins and dividends changed after this quarter?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HRElZR25VdnBTT08zRi1uT0xhWko1V2xGWHJSYkNHN2huaGJiNVY0Tnl2aHA3ekhOU3pOZnpBbE83ZW05UDBESXlkd1RfSkJEaENLU0pxSUFHTWowWmVN?oc=5": {
@@ -930,6 +1160,15 @@
         "How did online sales and online profitability perform in the period, and does the store expansion change the priority given to online growth?",
         "How are food price inflation, import costs, and price regulation affecting margins?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1McEZFWUZ5Yi1DRkZ1OUtrYXowclcwWmIxOHJ2cW5wZTJYeFhlYzJ3dXpzRjdVTnIyTElVb3lpa0pMR2dHOVd5X0xWRk5LYU9ZZllWcUJZdVV1V2poeDhqNmktZjNwaFNOb3VPag?oc=5": {
@@ -965,6 +1204,15 @@
         "Are any CEO, CFO or board changes expected as a result?",
         "Will dividend policy or capital allocation change under the new influence?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TLUJ5YXZMdGlyamN0R2VhenVkNFJLZnd2aF9yZUlCTjY5VUVzaUEzUEg1TkJvN2JUVFM2M1pLV1FLdzN2NjJXY1E3b0RPeElKYXR6b3ZmVjZuQmViTURsMmRiSkpiQkpP?oc=5": {
@@ -1009,6 +1257,17 @@
         "Are you responding to the competition with price investment, and what does that mean for gross and operating margins?",
         "Is the online channel gaining or losing share as competition for the consumer intensifies?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 1990"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a Kan 11 headline: 'Shufersal's troubles – and the surprising comeback from the 90s: \"There is a war over the consumer\"'. Agent A translates this accurately and says plainly that only the headline was available. It does not invent what the troubles are, who is coming back, or any figures, and it hedges the comeback as a 'player or format'. The flagged number '1990' comes from rendering 'שנות ה-90' as '1990s'. That is an equivalent wording of the source, not an error. Both agents chose worth_a_look, and that tier is right. The headline points to pressure on Shufersal and stronger competition for shoppers, which bears on the margin thesis and should be followed up. But it is broadcast feature coverage with no disclosed event, figures or named rival, so on its own it cannot be called material."
     }
   },
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80c2lteTBOVHllSXNaTHcyak5JSnBBOUVDa25pVUpJWjZGN3B5cE5XS0M3Wlc4Rk9fNEx3V3BfTXhMNmFwUnlwQzBSaVdydURN?oc=5": {
@@ -1049,6 +1308,15 @@
         "Is the launch a response to competitive pressure from discount rivals or to price regulation?",
         "What is the current management structure, including the co-CEO roles and responsibilities, and has anything changed recently?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zeURUMmtDQTFxdHFINDZBWmlYVmszVzNlSTdIRDVCZVZkV3dudkc4THpkemhRX0JtNm5JZWNRUkk0cGFacFp2aVI0LTVKZFJ3bzJwcWVwTUcyYkhaUDE0aXhVTjZPRV9DUnRac00xZXA?oc=5": {
@@ -1089,6 +1357,15 @@
         "How did online sales and online profitability develop in the period?",
         "Is there any change to guidance or capital allocation, such as dividends or capex for logistics and online fulfillment?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5vbWFvSGtVLWx1b1Jud3NwczFpMmg3LW12bXRKRTByMDZneG1xSERuUG1lUnA0S0c2RWVKbVdQVEpiSmtyUVlZanEwZHVJQQ?oc=5": {
@@ -1124,6 +1401,15 @@
         "What capital spending is required, and how will it be funded without raising leverage?",
         "Will Hyper Neto be part of the online platform, and how does it fit the online growth strategy?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3cUV3ZjlzYlBOZExsM2c4MnNvV0RaLU16RklEQWRCakJ4VTZfcWJKbG5EamV4YU16clprc09ucnFyZko4X2NtMlBILUpjYkcyNWlGQnRFdHJjWFl0Z3RLQVZPbw?oc=5": {
@@ -1159,6 +1445,15 @@
         "What is the intended use of the tower (retail, offices, residential) and the expected timeline and returns?",
         "Which management team will oversee the project, and how will you keep it from distracting from margin improvement in the core supermarket business?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zR3Y4T1ZyeDJ5YkpyOW9XTXZJWDVpRXhHM3g0bXhpcDg0bEtGWFpONUMwMHNWaE4tVm8td3FnYzZnMk1oZ1pONW9YQ2g2bzlWM2c?oc=5": {
@@ -1527,6 +1822,17 @@
         "Has Nova received any communication from US or Israeli authorities about new export-licensing requirements for its metrology tools?",
         "How would Nova's product roadmap and customer mix adapt if US controls were extended to non-US process-control suppliers?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a Bizportal headline: 'The Netherlands is fighting for ASML – are Tower, Nova and Camtek also in the Americans' sights?' It names Nova directly and links it to possible US export-control pressure on the semiconductor equipment sector. That is a known risk to Nova's China revenue and its AI-driven growth thesis. However, the headline is a question. It reports no actual US measure, rule or demand naming Nova, so it does not meet the material bar of a new or changed regulation that names the company. It is still more than noise: it is sector and regulatory context tied to a close peer (ASML) and explicitly raises Nova. That fits worth_a_look. Agent A's brief stays faithful to the source. It says clearly that only the headline was available and that the question framing is speculative. It marks the US-pressure-on-ASML interpretation as inferred and unconfirmed, and it does not invent numbers or claim any regulatory action. Both quotes match the source."
     }
   },
   "https://news.google.com/rss/articles/CBMickFVX3lxTFA5Yjdueko5aXVoSy1GekVjYU9SWTl5SmFDLXpYVVpycy1CVEROdmg4RXM2enEzaGJsNk1SQTdPekk0dWRMbXRSMk1CZTVFTWw1ek5mOEt5UEZNYWxyZm80S0FQRmFRUVVnbG5ORWJvMFByZw?oc=5": {
@@ -1714,6 +2020,19 @@
         "What is the plan for capital allocation, including buyback cadence, M&A, and settlement of the convertible notes?",
         "Does the 'enhanced visibility' extend beyond Q4? Can you characterize backlog or order trends for 1H 2027?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 138.1",
+        "Number in brief not found in source: 38.5",
+        "Number in brief not found in source: 734.6"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "This is a record quarter with Q4 guidance above Q3 levels, and it bears directly on the AI and HBM process-control thesis, so it is material. Both agents agree on that. The three code-check flags are only unit conversions of numbers in the source tables, which are in thousands: 138,082 is $138.1M operating cash flow, 38,461 is $38.5M of buybacks, and 734,559 is $734.6M of convertible notes. Equivalent wording is not an error. All other figures check out against the source: revenue, EPS, the 57.7% gross margin, the 36% non-GAAP operating margin, guidance, receivables (197,938 vs 151,929), and liquidity well above the notes. Two points in the brief are mild interpretation rather than errors. 'Pricing power' is not stated in the source. Attributing the higher diluted share count to the convertibles and equity dilution is inferred, though the counts themselves are correct."
     }
   },
   "0001178913-26-004951": {
@@ -1809,6 +2128,15 @@
         "Does the authorization signal confidence in near-term order visibility from large AI-related logic and memory customers? How is China exposure trending under current export restrictions?",
         "Would you consider adding leverage to fund a large acquisition, and what balance-sheet floor do you intend to maintain?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001178913-26-004024": {
@@ -1936,6 +2264,23 @@
         "Where specifically are you gaining market share, and against which competitors?",
         "Does the decline in deferred revenues signal any change in backlog or order timing?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 151.9",
+        "Number in brief not found in source: 210.3",
+        "Number in brief not found in source: 40.9",
+        "Number in brief not found in source: 45.7",
+        "Number in brief not found in source: 45.9",
+        "Number in brief not found in source: 67.2",
+        "Number in brief not found in source: 733.6"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "This is a quarterly earnings release with record revenue and earnings, Q3 guidance above Q2, and a reclassification of $733.6M of convertible notes into current liabilities. That is material under the rubric (earnings and guidance, plus debt and possible dilution), and both agents agreed. The automated check flagged seven numbers as missing from the source, but each is a correct rounding of the source's thousands-denominated figures: 151,929→$151.9M, 210,279→$210.3M, 40,918→$40.9M, 45,661→$45.7M, 45,945→$45.9M, 67,163→$67.2M and 733,588→$733.6M. These are equivalent wordings, not errors. Agent A's other claims also match the source: the gross margin sequence, operating expenses, the Q3 guidance range, the GAA and advanced-packaging records, the CEO's share-gain comments, the receivables build, lower operating cash flow, the deferred-revenue decline, the higher diluted share count and the risk-factor references to China and export controls. Calling GAAP EPS a 'record' is slightly loose, since the release labels net income as the record, but it is consistent with the reported figures and not a material misstatement. The brief does omit the drop in cash and cash equivalents to $124.8M, though it correctly notes the large deposit and securities balances."
     }
   },
   "0001178913-26-003411": {
@@ -2017,6 +2362,21 @@
         "How much of WMC demand comes from HBM and memory customers versus foundry, and what share of WMC demand or deployments is tied to China or exposed to export restrictions?",
         "Are WMC gross margins in line with, above, or below the corporate average?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Agent A's tier is inconsistent with its own brief. It is labelled 'material', but the why_it_matters text says 'We rate it worth_a_look rather than material' because nothing is quantified.",
+        "The key fact calls advanced packaging and HBM 'AI-driven applications'. That is the analyst's reading; the source never mentions AI.",
+        "Calling WMC 'a new growth product beyond Nova's core metrology lines' is a slight mischaracterization. WMC is itself a metrology and process-control platform, and the CEO describes it as expanding adoption of Nova's existing portfolio."
+      ],
+      "explanation": "The source is a promotional 6-K press release. It says an unnamed leading foundry chose Nova WMC as tool-of-record for advanced-packaging metrology after a competitive evaluation. It also notes wider WMC adoption across memory and foundry customers. The release fits the thesis: it is evidence of competitive strength in AI-adjacent markets (advanced packaging, HBM). However, it gives no order value, unit count, revenue timing, guidance change or customer name. Nova regularly issues selection and tool-of-record releases like this, so on its own it is unlikely to change the long-term earnings case. That makes it relevant context, not a material event. Agent A's own reasoning reaches the same conclusion, which contradicts its 'material' label. Agent A's quoted facts are accurate and match the source, and its statements about missing financials and boilerplate risk factors are correct. Apart from the tier mislabel and some light interpretive framing, the brief is faithful."
     }
   },
   "0001178913-26-003271": {
@@ -2126,6 +2486,15 @@
         "What prompted Priortech to buy now, and does it plan further purchases?",
         "Does Priortech's larger stake change board composition, capital allocation policy or related-party arrangements?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQbGM3WExET29oenBYS2VmTjNjd1g4bXdxWDM1LW9QNWZ6ZUVOZXF1OEhYVjZoLW5GTm1lWkNaWFN5TzhzLUVpREcwZDlzakFORmdma0V5MEdPX2tLcmF0d1hYRG5rYTVFcUNnd1lMMlQ1Mnp6cW1kWXFBNXFDYnNJWndyeW1KN25mYlcxdUdjbHBEUHJCZjVkVDNuakRXdw?oc=5": {
@@ -2159,6 +2528,17 @@
         "Does the filing disclose any change in the holder's intentions, such as selling, pledging shares, board representation or a change of control?",
         "Could this filing lead to a secondary offering, a block sale or an overhang on the float?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: a Form 13D/A for Camtek dated 26 November, with no filer, stake size or direction given. A 13D/A is an amendment by a holder of more than 5% of the shares. It is required when there is a material change, such as buying or selling 1% or more of the shares or changing plans or intentions. Under our framework, a 5%+ holder changing its position is material. For Camtek, a large holder's moves can also bear on control and float overhang, which go to capital decisions and governance. So material is the right tier, even though the direction is unknown and the filing itself must be read. Agent B's worth_a_look understates the category of event. Agent A's brief is faithful. Its only fact matches the source quote. It says clearly that it read only the headline and does not name the filer, direction or size. Its explanation of what a 13D/A is is accurate general context, not an invented fact. The neutral verdict pending review is appropriate. No numerical or factual errors."
     }
   },
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmhrZExBbElzMW5Zb2Zwcm42WmNPeVgyT3laQ2JTWm9Sc2JPbmpxUFR5NU1iYjNDSmRQTkI5WHJ0WHFNUG5ybXNGcWlpLWJJQV80WkdLbC1UNTVVTGw5bDdnNTNVSEhRU2lXN3B5VkJwMF9zckI1ZVZBTVRiRldtVlRVXzA5SV9NbUYxTVBvNlpzRDJpTXZUdThkRkJoWVdiRVU2dThsdGhZaHhuczFMR3BmR3RwWTJXcVdrRg?oc=5": {
@@ -2197,6 +2577,15 @@
         "Does Priortech intend to keep raising its stake, and does this change governance, board representation or capital-allocation priorities?",
         "How does Priortech fund these purchases? Is there any related leverage or share pledging at the holder level?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMGFFWXpjZk05d3lEMjhHU2ZTbXVmSXFDOFNQOW9GalE2TTFXY2JhazVWcmd5SnVIVU9WdC1iRUtMTTkyeGROQzZ4Si1Sc19ic3pnZFlsRzFFQ0tRVEVUSzg1b05OdWtBYVN4NGxBQ1ZJN2V6RkxUeXYzbmZsU1lGbkJGdjFWT1J2allLMi02cXhlMmtwWHd0WHBiTjk4MUtnb3EzanZwUTRHd0ZON0dsZXZDN1hiQmY0MXRZT0VMTlg2ejVsQjJqNFh0enBkY1Vjc3Rzc3J0SUR1M2lsQ3ZNeFFUTGtxNHpLS25td05IR2hiS2VGMTJudVA0ejdoZ2JLQWdJ?oc=5": {
@@ -2356,6 +2745,15 @@
         "What drove the recent share-price decline? Was it related to guidance, big-customer orders, China or export restrictions, or competition?",
         "Does the purchase reflect any change in Priortech's view of Camtek's advanced-packaging and AI demand outlook?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZYzVPT2kyVW5PZUktVnhNMC12OFpnMGwtX25oVGhOTFlSQXdSY1Qtbm84ZEtUMDg3b0NHbm1vNmNSbzVIR0dXZTRubVBuaWNCY2dtTUJJUW83eGFFc1VpekY2c3NBUVND?oc=5": {
@@ -2570,6 +2968,25 @@
         "Are you seeing any change in competitive intensity or pricing in advanced-packaging inspection as AI-driven demand attracts larger competitors?",
         "Has the Middle East conflict or Strait of Hormuz disruption affected Israeli manufacturing, shipments or lead times?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 112.7",
+        "Number in brief not found in source: 166.2",
+        "Number in brief not found in source: 489.2",
+        "Number in brief not found in source: 519.8",
+        "Number in brief not found in source: 74.3",
+        "Number in brief not found in source: 90.8"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Key fact says non-GAAP EPS 'rose 23%' to $0.99 from $0.82. In the source, the 23% increase refers to non-GAAP net income ($50.3M vs $40.9M). EPS rose about 21% ($0.99 vs $0.82). This is a minor misattribution.",
+        "'Receivables have nearly doubled' is slightly generous: $166.2M vs $90.8M is up about 83%. The claim is directionally correct."
+      ],
+      "explanation": "Both agents rate this material, and that is right. It is a quarterly earnings release with record revenue of $161.3M (+28% YoY), Q4 guidance of about $180M and a 2027 outlook above $800M, all directly tied to the AI and advanced-packaging thesis. The code-check flags (112.7, 166.2, 489.2, 519.8, 74.3, 90.8) are false positives. They are equivalent conversions of balance-sheet figures reported in thousands: 112,737; 166,239; 489,184; 519,833; 74,345; 90,829. Agent A's other claims check out against the source: margins flat to slightly down, Q3 R&D (+33%) and SG&A (+29%) growing faster than revenue (+28%), lower convertible notes, cash of $877.1M, goodwill up alongside M&A expenses, the facilities restructuring charge, guidance reiterated rather than raised, and the generic export-control and Middle East risk language. The only inaccuracy is applying the 23% non-GAAP net income growth figure to EPS. The brief is faithful overall."
     }
   },
   "0001178913-26-004769": {
@@ -2682,6 +3099,15 @@
         "What capex is needed for the manufacturing capacity expansion supporting the $1.2B target, and how will it affect free cash flow?",
         "Is the 10th-generation bump metrology sensor on track for its 2027 launch, and how defensible is the bump metrology position as hybrid bonding gains share?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001178913-26-004767": {
@@ -2759,6 +3185,15 @@
         "Is current manufacturing capacity in Israel and Germany enough to deliver over $800 million in 2027? What capex or working-capital build is needed?",
         "How are the war situation in Israel and disruption around the Strait of Hormuz affecting shipments, lead times or costs?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001178913-26-003975": {
@@ -2863,6 +3298,27 @@
         "Are you seeing competitive pressure or pricing changes in Advanced Packaging inspection as the market expands?",
         "How are Middle East hostilities and Strait of Hormuz disruptions affecting manufacturing, supply chain or delivery schedules?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 11.5",
+        "Number in brief not found in source: 112.7",
+        "Number in brief not found in source: 153.9",
+        "Number in brief not found in source: 16.7",
+        "Number in brief not found in source: 488.5",
+        "Number in brief not found in source: 519.8",
+        "Number in brief not found in source: 7.7",
+        "Number in brief not found in source: 74.3",
+        "Number in brief not found in source: 90.8"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor inference, not a numeric error: the brief implies the drop in convertible notes and the rise in issued shares come from conversions ('as convertibles move through the capital structure'). The source shows both balance changes but never says why."
+      ],
+      "explanation": "The source is Camtek's Q2 2026 earnings release. It reports record revenue of $133.2M and Q3 guidance of $158–160M, a 20% sequential jump. It also guides H2-26 more than 30% above H1-26, reports more than $600M of year-to-date orders, expects Advanced Packaging revenue to grow about 70% from Q1 to Q4, and announces the completed Visual Layer acquisition. This is a guidance surprise that directly bears on the advanced packaging thesis, so the item is clearly material, and both agents agree. The flagged numbers (11.5, 16.7, 112.7, 74.3, 153.9, 90.8, 488.5, 519.8, 7.7) are just millions-rounded versions of figures in the source's thousands tables, for example 11,474, 16,684, 112,737, 74,345, 153,921, 90,829, 488,497, 519,833 and 7,700. These are equivalent wordings, not errors. Agent A's other claims check out against the source. Gross margin was 50.1% versus 50.8%. GAAP operating income fell 15%, and net income fell 31% with a $7.7M one-time tax expense. Operating cash flow was $12.2M, and cash fell from $849.7M to $815.8M from March 31 to June 30. Opex grew about 29% against 8% revenue growth. Issued shares rose from 47.92M to 48.76M, and diluted share count rose. The brief is faithful; its only stretch is the interpretive link between note reduction and conversions."
     }
   },
   "0001178913-26-003681": {
@@ -2943,6 +3399,15 @@
         "Does Chroma ATE's position as both a shareholder and a semiconductor equipment company create any commercial or competitive overlap with Camtek's inspection business?",
         "Who bears the costs of registrations demanded under the agreement?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001178913-26-003033": {
@@ -3015,6 +3480,15 @@
         "What competitive alternatives did these customers evaluate, and how does Hawk differ on HBM inspection requirements?",
         "Has the Israel security situation or Strait of Hormuz disruption affected production, shipping or delivery schedules?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001178913-26-002569": {
@@ -3117,6 +3591,24 @@
         "Are you seeing increased competitive pressure from other inspection and metrology vendors in advanced packaging, and how is pricing holding up?",
         "Is there any supply-chain capacity constraint, including Israel-based manufacturing and Middle East disruption, that could limit delivery of the second-half ramp?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 10.4",
+        "Number in brief not found in source: 131.7",
+        "Number in brief not found in source: 14.3",
+        "Number in brief not found in source: 487.8",
+        "Number in brief not found in source: 49.3",
+        "Number in brief not found in source: 51.5",
+        "Number in brief not found in source: 519.8",
+        "Number in brief not found in source: 90.8"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The flagged numbers are not errors. Each is a faithful conversion of a table figure reported in thousands: R&D 14,323/10,362 becomes $14.3M/$10.4M; receivables 131,743/90,829 become $131.7M/$90.8M; convertible notes 487,811/519,833 become $487.8M/$519.8M; diluted shares 51,471/49,286 become 51.5M/49.3M. These are equivalent wordings.\n\nAgent A's other figures also match the source:\n- Q1 revenue was $121.7M, up 2.5% YoY.\n- Q2 guidance is $129-131M, with 2H26 expected to grow 25%+ over 1H26.\n- Non-GAAP gross margin fell to 51.0% from 52.1%.\n- Non-GAAP operating income fell 17% to $31.1M, with margin down to 25.5% from 31.5%.\n- Operating cash flow was $3.1M.\n- Cash, deposits and marketable securities were $849.7M versus $851.1M at year-end.\n- APIC rose (231.9M to 267.7M) while convertible notes fell.\n- The Visual Layer acquisition has closed.\n- HBM, Chiplet and AI are mentioned in the risk factors.\n\nAgent A links the APIC rise to the convertible-note decline only as a juxtaposition and frames the cause as a question for management, which is appropriate. Calling revenue 'flat' is a fair gloss on the source's 'slight year-over-year increase'.\n\nThe tier is material. This is a quarterly earnings release with forward guidance pointing to a sharp second-half ramp on unprecedented order intake. That bears directly on the AI and advanced-packaging inspection thesis and on long-term earnings power. Margin compression and weak cash conversion are relevant offsets."
     }
   },
   "0001178913-26-002105": {
@@ -3199,6 +3691,20 @@
         "Does Visual Layer have other semiconductor customers or partnerships, including with Camtek competitors, and what happens to those contracts?",
         "How does this AI capability compare with what larger inspection competitors are building or buying?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Agent A assigned worth_a_look, yet its own why_it_matters says the deal is 'material by our rules'. The tier and the brief contradict each other, and the tier is wrong under the M&A rule.",
+        "Minor: 'against larger rivals' and the HBM-specific benefit are A's own inference, not source claims. They are framed as analysis and are acceptable, but neither is stated in the release."
+      ],
+      "explanation": "The source is a definitive agreement by Camtek, a holding, to acquire Visual Layer. Our rules put M&A involving the company in the material tier, regardless of whether the deal looks small or the terms are undisclosed.\n\nThe deal also goes straight to the thesis and competitive advantage. The Executive Chairman says AI-driven inspection 'will increasingly define the competitive landscape,' and management expects near-term gains in throughput and a possible recurring software revenue stream. Price, cash-versus-stock consideration and dilution are still unknown until the May Q1 report, which leaves an open capital-allocation question. That adds to the case for material.\n\nAgent A's brief matches the source on every fact, and all quotes check out: signed definitive agreement, terms not disclosed, closing within weeks, year-plus partnership, VC backing, and the listed risks including the entity list and the Strait of Hormuz. The only real flaw is the tier, which conflicts with A's own reasoning."
     }
   },
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZGhGRUlVZHA1MXVNbkVDQUZjN3U0aDR4NHRYNlR3cG1ValF0OUNQbU5wWjNrMnBMOWFVN195eUVNaVhiNy14b3YtSVdFWHpRYl9ZQTNmOFE2ZUdjaEtDRUNva1UxeHJFSVJfSWhHU2hJUHFrNUNWekRGSzBqbU1kRFVxQk52bDVGRUVEUGEtR0MyMDRGM0dacjdmNDNEMEFDaGNTMTVlU2JfUEVrTGVCYkJkb0otSVpyd2c?oc=5": {
@@ -3238,6 +3744,21 @@
         "How much does US manufacturing cost compared with Taiwan, and how much would the tax limit offset that gap or margin dilution?",
         "How much of this expansion is a response to US tariff or policy pressure, rather than customer demand?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Agent A's brief contradicts its own tier: the why_it_matters section ends with 'Rating: worth_a_look' while Agent A assigned 'material'.",
+        "'Beyond TSMC's existing US footprint' relies on outside knowledge; the headline does not mention existing US sites. It is a reasonable inference, not a misstatement.",
+        "The points on tariffs, Taiwan geopolitical risk and margin pressure are the analyst's own reasoning, not facts from the source. They are presented as analysis, which is acceptable."
+      ],
+      "explanation": "The source is a single Reuters headline: a TSMC unit is seeking a Texas property tax limit for a proposed $22.6 billion chip facility. Applying for a tax abatement is an early, non-binding step for a project still described as proposed. For a company spending tens of billions a year on capex and already committed to large US investments, this does not by itself change long-term earnings power, competitive position or leverage. It is a useful signal on capex direction and US expansion, so it belongs in worth_a_look rather than material. Agent A's facts match the source: $22.6 billion, proposed, Texas, property tax limit. A openly notes it read the headline only and frames the project correctly as early-stage. The main flaw is that A's own text says worth_a_look while its tier says material. The brief is faithful."
     }
   },
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWpJcC04RVo4dVBad0lUZnU1djZFWnNfWGxuU3hZWnNXVktRZjlDU0o2d3lZYVl3VXBHejRfcGc4NWU2Z3JYbVRxUHhNd3RaVFh2SXU0bkJMTGM4YWhidDZZQlR6VnZSZ0RzRlpnNjNvcFZZRy1vS3FuMXZnV3hsV29mVThzVDNHZjBzYWFFQWlrbXpxaXN2Q0JB?oc=5": {
@@ -3272,6 +3793,15 @@
         "What process nodes or advanced packaging capacity would a Texas site carry, and which customers' demand would it serve?",
         "How do US tariff policy and subsidies factor into decisions on more US sites, and what is the expected margin dilution from US capacity?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlV4Y1Y5RGVPYXE1NFpfTkRZSlFjamhzVlpXN1VOUnM5aHA4RXhhRVE5d0lDeDJnNE1uODk4T2pJeERUcVZHUktQaldKLTk5NWVZUExyX2N6d18zMW5zZXFjS0dDbFg3MGJxMjZ4WE9GQ3BzSnBwR21lZlNQako4X1JLbmx1MHJVMVpCd0NXczV3MVl5NDlUMENaLTVHTEsza1hKTmNNZVlOcHJf?oc=5": {
@@ -3306,6 +3836,15 @@
         "How much of the cost would be offset by US subsidies or tax credits, and what is the expected margin dilution from US production?",
         "Is this proposal tied to tariff relief or other commitments with the US government?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUdjZHEtamo1cF80S3dpX1JYaWdORUJDSXhaTzlfRWJNam1CZ3pXdGVtTGJNSGR1TzJBLU5NdVlXR05za21LYWw3WGF2Z2xFTDZBc0xnUWxlZlotRWl3MVdwdUdYWmFHa1JzUEpIcVgwZWswWkU3MzBmM3phOUFYXzN0b2_SAYoBQVVfeXFMTm53MkdRcUtTRHFSVUFocWo0U2JzanlSdjFQNk1qNExfVTdlOERCSm1HU3lLdkZtb0hYM3dRNGVKWlNnSDE4X19UUnJQVUptRzlYWFF2c3lqUHQzOWpsSk4wdWgxY2ZqLW9XdmIwT2FtNUxxaGJBakI1bDhMVU9CNzR6TU1nbl92YnFR?oc=5": {
@@ -3340,6 +3879,17 @@
         "How do returns and margins at US sites compare with Taiwan, and how much dilution to gross margin is expected as US capacity ramps?",
         "If the groundbreaking is for another Nvidia supplier, does TSMC see any risk of share loss in advanced packaging or other AI supply chain steps?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: Trump will visit a groundbreaking for an unnamed semiconductor manufacturer that supplies Nvidia. It does not name TSMC, so it cannot be treated as material company news. Every plausible reading still gives investor-relevant context, though. If it is TSMC, it is a US capacity milestone with political backing. If it is another Nvidia supplier, such as a memory, packaging or foundry player, it is US-backed AI supply-chain capacity that could add competition. That is sector or competitor news, which fits worth_a_look rather than noise. Agent A's brief matches the source. It says the company is unnamed, says it saw only the headline, and frames its implications as conditional. It adds no facts that are not in the source."
     }
   },
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc2hiZVdfcU1OcmswdVZHRy1XRDVnQ2laWmEwUXBNWHlJUDhHTW5CcThNSkp3SnA2YzJXSEduTkdOZGVsLXlUeV9UYXctYzc0MnlYZEVXWmpBMEVpT1VBdlhwLTVaRXdENVVkRzJjdHZGTGl0b3ZnQWxBZUM3ejBjbVBnekc0NWdlZVdDdkZSRlJBS2hvOXV4amRtLWt1OWtyU3l4T0lraGdtaW9zQVVSeG5lSUJjU1ZWYmVXazBHNkdVdUd5WUtaUTM1S1FLTUhi?oc=5": {
@@ -3380,6 +3930,15 @@
         "What are the timeline and the remaining approval steps before a final investment decision?",
         "How does this expansion relate to US tariff exposure and Taiwan concentration risk?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRW5tNnkxcDdKT2RQY0NLSktVd1JERFBCR0NlQV9EWXpJSDE4Q01DOXBkR1FlcVpUanlCeC1aT2N1Zmh0QUlyV2lPSTUwZmpyUTQtd0tDSVBfeWNjb3ZNN1RqTm9JSG42Y2swN0pkdGU2UzM4OGhzdkJ3Q0haOVBNbzlNdmp4dERFcVBjQlpnVFdGcXJYM1dWb3pSMWI0V2dUTjRnb3Jub9IBuwFBVV95cUxPWW1UVkpYQ1p6a3p1UkNnYlphVG8xRVVSV0k1N1VhaTc4ZGROTlpuT08yNENvWDRjTmNnVkpyME5qeVdURU9NMWExYUMzMXdVS0pfRnE3YVVCejUyNXRIeVV4Vm1DRDVsV0FSNUhaZS15eFVOUGhDLU9VSUNYSEhrUzhvaDFSVkU1dHJLQl8xUVlOU09CMWc0U0hQSFdYSnBvSnJqVllGQVZZN2pJcVZCWW1PZmlVcmh4XzZv?oc=5": {
@@ -3413,6 +3972,15 @@
         "Does this expansion change total capex guidance or the long-term margin outlook given higher US operating costs?",
         "Are any tariff exemptions or US government commitments tied to the expanded Arizona investment?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbDNXQmZYQ3VSX1plNFl4Y1pPbVR5elFiNUprUGx6aDRTdkxSS3V3d1NETjM0eEtVZFRaeDU4TnNyME1lY0ViYTk2MmVUWWxvOTg5elk4ajRtTDljczR5TGlNT1otaXVWYzJtR3hWaXhBVFRFVnJCRGVJQXRHN0xpVVVGMzF5eGVUYVZjTl9zb0V1RnA5UEZyaEJlUVZzMWRNaWotTHN6Z2ZGa2xEaVh0YmV0N1phQQ?oc=5": {
@@ -3453,6 +4021,15 @@
         "Does this commitment secure any tariff exemptions or other concessions from the US government?",
         "How does the Nvidia development referenced in the report affect TSMC's demand outlook or customer relationship?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkhDMWNla21sdDk4cHB4QnR4MUY3NHhPRUJzaFBxLWswOUdHbnFOX2lSWGZjaFdGeWxoWkw1LUtGeHIyV0pzT2FJeEVWTmpYOC1TeldLOVB6Q3pzeDVKcmxteF9FdGI3d3EyX1Y3VUFWQy1UcU43WGtLb1MyN0JRRnRpU3J4aGp3N3Fwb0tmNC16VEhkNGhBRXQ3eTc5SmtCRkppUGJvMzdRMFItR0VnWWVNcjZncE51VHlWZtIBwgFBVV95cUxOWE5MVGYtUS02Qmg5U0lvaExPV3E2Z1lpOWh0cDlPUDRxQ0c2MGlqSDlGY0p0N0c0eXNScXlLVXNHd05JOFgzenY1ZHZ1bm81bnhWdDA2ZUcyT250RzAwd045S3lUaHhQTGZYR2NGZURMbjNQMkc5THNIVkZHSDVSenBHbFV0UHBPaWp1N09pcnVBVmV4cnlpNHR2NnRMcmFaSlFHTmVGbmpzbFYyTEZnWGg4UGN5NUdpSFF1cHp3M3Rldw?oc=5": {
@@ -3492,6 +4069,20 @@
         "Is the expansion linked to tariff relief or other commitments with the US administration?",
         "What margin dilution from overseas fabs should be expected, and how will it be offset through pricing or customer cost-sharing?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Agent A's tier (material) contradicts its own brief, which says the item is 'worth a look rather than material until the company and scope are confirmed.'",
+        "Minor: 'Presidential involvement suggests the project is policy-driven' is inference, not stated in the source. The point about US fabs being lower-margin is outside context, not from the source."
+      ],
+      "explanation": "The source is only a headline. It says Trump will break ground on a large Arizona chip plant expansion expected to support 21,000 jobs. It does not name TSMC, and other chipmakers such as Intel also have Arizona fabs, so we cannot tell whether this is TSMC's expansion. It gives no capex amount, node or timeline. A capacity expansion confirmed as TSMC's could be material because it would bear on capex and leverage. If the plant is a competitor's, it would be competition context. With the company unconfirmed, worth_a_look is the right tier. Agent A's key facts quote the headline accurately, and the brief clearly flags that it is uncertain whether this is TSMC, so it is faithful to the source. Its main flaw is assigning 'material' when its own reasoning argues for worth_a_look."
     }
   },
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE92TkVUSlNHYU1SY3BsX3E1MWN3elI4c2hqQ0NONE5DOU5FVWl2cTZEVk1tb282dTE0TEJGU1RhRndzTTZhOU5rbXEyVVlRQzd2ckxua1dORnktSjljNG1KNnlrSVQtZEE2YUFxbDFoY0JRdXFRdnZ1UERn?oc=5": {
@@ -3547,6 +4138,17 @@
         "Will A14 production be located only in Taiwan, or also at overseas fabs, given tariff and geopolitical risks?",
         "How does A14's timing and performance compare with competing 14A/1.4nm-class offerings from Intel and Samsung?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline. It says TSMC's A14 1.4nm-class node is ready for chip design. It also says Boost Cells promise a 14% performance uplift or a 23% power cut over N2P. Design-readiness of the next leading-edge node is a project milestone, which the guidelines list as material. It bears directly on the thesis that TSMC is the leading manufacturer of advanced AI chips, because it supports TSMC's technology lead and its future pricing power. Agent A's brief reports both numbers correctly and says plainly that only the headline was available. It hedges its forward-looking points with conditionals and keeps its questions for management separate from factual claims. It adds no claims that the source does not contain."
     }
   },
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qcmkzWDFJem9aNjFJODBRVml5UUxNcWk5eXQ1bU41bUFiUG9LMFVHYWpnVi00Q0ZHSUZnTlpSTUdSVTMxUXpQcFUyMHVmLVVCMG96NldrdkU0bExZMW1RWlpyVU80Y2R0N29KejlpNWIweUVVRUxGUUtR?oc=5": {
@@ -3595,6 +4197,15 @@
         "What share of revenue, especially from Chinese customers, is exposed to these curbs?",
         "Will the curbs change capex plans or advanced-node and packaging capacity allocation?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDJHVU5wRW5MVlM3U2M1eXNuSWZ2aVpqdmxEYWtodEp4VnNtUTNTeGlVWXJNZXQ0RUVlaHBrX09jV3Y3bGh3RjNRZllEd3VvV1JDOWJ4bW1OV0xTNlRZb1FpOE1wY2pHNUpmc1pfbVNxSldHbWdYRnJpRU1ieWxPbUVHZmxfcjFleW5EQ2hjeUdaZEdnZUE?oc=5": {
@@ -3794,6 +4405,22 @@
         "Were the SVP share increases open-market purchases or employee compensation grants?",
         "How is the overseas fab build-out being funded given no new bond issuance this month, and what is the outlook for future debt issuance?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 17000"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "The flagged '17000' is not a real error: 'about 17,000 shares' is a fair rounding of the 17,130 and 17,495 share increases stated in the source.",
+        "The key fact 'issued no unsecured bonds in the month, so there was no new debt' and the summary line 'so leverage did not rise' go beyond the source. It reports only that no unsecured bonds were issued and says nothing about bank loans, secured borrowing or other debt.",
+        "The brief contradicts itself: it is filed as worth_a_look, but the summary says 'Materiality: noise, a routine filing that does not change the thesis.'",
+        "'no sign of a pullback' is an inference. One month's buildings and facilities figure, with no comparison period in the source, cannot show this."
+      ],
+      "explanation": "The source is TSMC's standard monthly 6-K for October 2026. It shows: two SVPs each added about 17,000 shares, with related parties included and no method disclosed; no pledge changes; NT$38.8bn of buildings and facilities acquired; no board capital appropriations; no unsecured bonds; and no share cancellations. Nothing here touches competitive position, management, capital policy or earnings power. There is no revenue, guidance, contract, rating or regulatory content, and the insider changes are immaterial in size. A recurring disclosure like this is noise, which Agent A's own summary also concludes. Agent A's brief is largely accurate on all figures. Its 'about 17,000' rounding is fine. Its only overstatements are inferring 'no new debt' and 'leverage did not rise' from the absence of unsecured bond issuance alone."
     }
   },
   "0001046179-26-000801": {
@@ -3843,6 +4470,20 @@
         "How much of the nine-month capex went to advanced nodes and advanced packaging, and is the full-year capex plan unchanged?",
         "Do the statements disclose any change in revenue concentration by customer or geography, especially China, that relates to export limits?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Agent A assigned the tier 'material', but its own brief says the item is 'noise for the investment case'. The tier contradicts the analysis, and nothing in the source supports 'material'.",
+        "The statement that the reviewed statements 'usually follow results the company has already released' is outside context, not something in the source. It is hedged appropriately, but the filing itself never mentions prior Q3 releases."
+      ],
+      "explanation": "The source is only the cover page and exhibit index of a routine Form 6-K. It furnishes reviewed nine-month Taiwan-IFRS financial statements and contains no figures, guidance, restatement, management change or capital decision. Under the rubric, a routine filing notice with no new information is noise. It does not touch TSMC's competitive advantage, leverage or earnings power. The CFO's signature shows only continuity. Agent B's 'worth_a_look' overstates it slightly, and Agent A's 'material' is clearly wrong and contradicts its own brief. Agent A's facts and quotes match the source, and its summary correctly says no figures are present, so the brief is faithful apart from the mismatched tier label."
     }
   },
   "0001046179-26-000800": {
@@ -3904,6 +4545,15 @@
         "What changes to third-party and cloud vendor security controls will follow, and have any customers raised concerns?",
         "Is there potential regulatory, legal or financial liability under Taiwan's personal data protection rules, and can costs be recovered from the vendor?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001046179-26-000797": {
@@ -3979,6 +4629,22 @@
         "Does this appropriation imply an upward revision to 2027 capex guidance, and how do you expect it to affect free cash flow and dividend growth?",
         "Are any of the new capacity plans being reshaped by US tariffs, export limits, or exposure to Chinese customers?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 1.5",
+        "Number in brief not found in source: 10052.9",
+        "Number in brief not found in source: 2042.9",
+        "Number in brief not found in source: 3009.7",
+        "Number in brief not found in source: 3898.7",
+        "Number in brief not found in source: 40.9"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "Both agents rate this material, and the source supports that. The board approved a capital appropriation of about US$40.9B for advanced-node, advanced-packaging, mature/specialty and fab capacity. That is a major capital decision tied directly to TSMC's AI-chip leadership. The board also approved a new capital-allocation step: up to US$500M each for a strategic investment company, Anthropic IPO shares and OpenAI preferred stock. That raises customer-neutrality and circularity questions. The filing also reports Q3 results and the NT$9.0 dividend.\n\nThe code check flagged six numbers, but all are correct conversions or derived totals, not errors:\n- US$40.9B equals US$40,926.70M.\n- US$1.5B is the sum of the three US$500M approvals.\n- NT$3,898.7B equals 3,898,726,974 thousand (nine-month net sales).\n- NT$2,042.9B equals 2,042,923,054 thousand (nine-month net income).\n- NT$10,052.9B equals 10,052,887,514 thousand (total assets).\n- NT$3,009.7B equals 3,009,660,084 thousand (total liabilities).\n\nThe other figures (Q3 revenue, net income and EPS; the dividend and its payment date; the capex purposes) match the source. The brief correctly says the source gives no prior dividend for comparison. Its phrase 'widening lead' is interpretive commentary rather than a stated fact, but it does not misstate the source."
     }
   },
   "0001046179-26-000796": {
@@ -4050,6 +4716,15 @@
         "Is the advanced-packaging capacity expansion keeping pace with demand, or is packaging still a constraint on AI-related revenue?",
         "What is driving the cumulative realized FX hedging losses, and has the hedging policy changed given NT$ volatility?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001046179-26-000728": {
@@ -4122,6 +4797,20 @@
         "How much are overseas fabs (US, Japan, Europe) diluting gross margin, and how will that change over time?",
         "Has Taiwan geopolitical risk changed any customer behaviour, such as dual-sourcing requests or competitor qualification?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Agent A rated the item material, but the source is only a 6-K cover and signature page. It has no revenue, margin, guidance, capex or demand figures, so nothing in this item can change the investment case by itself.",
+        "why_it_matters calls the filing 'a material event for the thesis'. That overstates what this item shows. It only signals that the Q3 2026 exhibits exist and need separate review."
+      ],
+      "explanation": "The source is a procedural Form 6-K cover page. It is dated October 15, 2026, signed by CFO Wendell Huang, and lists two exhibits: a press release (99.1) and the Q3 2026 earnings conference presentation (99.2). Agent A's facts are all accurate and properly hedged. It calls the exhibit 'presumably the earnings release' and treats CFO continuity as an inference, and the brief itself says no conclusions can be drawn. So the brief is faithful. The tier is a different matter. Earnings content would be material, but none of it appears in this source. Judged only on what the source contains, this is a pointer to material results, not the results. It deserves a look because the Q3 release and presentation must be reviewed, but it does not meet the material threshold on its own. Agent B's worth_a_look is the correct tier."
     }
   },
   "0001046179-26-000680": {
@@ -4188,6 +4877,23 @@
         "Do any pending US tariff or export-control changes affect the revenue run-rate or the US expansion plans?",
         "What drove the NT$5.7 billion cumulative realized loss on forward contracts, and how is the FX hedging policy set up?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 3.83",
+        "Number in brief not found in source: 330.98",
+        "Number in brief not found in source: 514.81"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The summary calls the NT$3.83 billion loan to TSMC Washington 'parent-level support'. The source says the lender is TSMC Development, a subsidiary, not the TSMC parent. The key_facts entry gets this right.",
+        "Minor overreach in why_it_matters: saying the US build-out 'is being funded from the parent balance sheet' goes beyond the source. The source shows guarantees and an intra-group loan, not direct parent funding of capex.",
+        "The flagged numbers (3.83, 330.98, 514.81) are not errors. They are rounded forms of the source figures 3,825,600 thousand, 330,980 million and 514,806 million."
+      ],
+      "explanation": "This is a routine monthly revenue 6-K. September 2026 revenue was NT$511.86bn, up 54.6% year on year and down 0.6% month on month. Year-to-date revenue was NT$3,898.73bn, up 41.1%. Agent A reports every figure correctly. The three code-check flags are equivalent roundings of numbers in the source, not errors. The only factual slip is calling the TSMC Washington loan 'parent-level' when the lender is TSMC Development. The strong year-on-year growth supports the AI-demand thesis, but this is a scheduled monthly disclosure with no guidance or consensus comparison. It does not by itself show an earnings surprise or a change to the investment case. The intra-group guarantees and the derivative positions are not third-party leverage. Both agents agree on worth_a_look, and that is the right tier."
     }
   },
   "0001046179-26-000660": {
@@ -4258,6 +4964,22 @@
         "Do these appropriations change full-year capex guidance, and how are they being funded given no new unsecured bonds this month?",
         "How much of the new advanced-node capacity is backed by committed AI customer demand, and how are US tariffs and export limits factored into placement decisions?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 16.0",
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Headline calls it the 'August 2026 6-K'; the filing is the 6-K for the month of September 2026 (dated Sept 24, 2026) reporting August 2026 data. The summary states this correctly, so the mismatch is minor.",
+        "The brief calls the VP share changes 'purchases'. The source only reports changes in holdings, which include related-party shares, and does not say how the shares were acquired.",
+        "The flagged '16.0' is not an error. US$16.0B is an equivalent rounding of US$16,035 million."
+      ],
+      "explanation": "The source is TSMC's routine monthly 6-K. Its only substantive item is the board's capital appropriations: US$16,035M for advanced technology capacity, US$4,791M for advanced packaging/mature/specialty, and US$8,616M for real estate and leased assets. Every other section is either 'None' or trivial VP holding changes. Board appropriations are a regular quarterly process and carry no guidance change. The filing gives no prior-period comparison, so it cannot show a capex step-up from the source alone. There are no new bonds and no sign of rising leverage. The item supports the AI capacity thesis without changing it, so worth_a_look fits better than material. Agent A's numbers and quotes all match the source; the only issues are the minor headline wording and the inferred 'purchases'."
     }
   },
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSnd2YlJTTTdFano0bW5PQW8xN05TY0tGU2pKeDFNR01DMXRQZzUybk9fLU95RGMzWEMzd2toTHptNHZHNkg1dmN2enVLM0ZKdlJYZDdvSS1BXzdKNG5Bd3hPWHNsd3hXRWZIbEtNaUhZMzlhX2xGU2tNanR6eWF4eVhILWtPX0hWSHd5NC1Xb3JISUFQWXNNS0NnQmJ2c3ZwMGhaLUY1cHpQZlR1ZzFjZWhn?oc=5": {
@@ -4416,6 +5138,20 @@
         "How would a sharp tech-sector correction affect your credit-loss provisions and stress-test outcomes?",
         "Does a tech downturn scenario change your capital return plans for dividends and buybacks?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": false,
+      "problems": [
+        "The why_it_matters section states as fact that 'Leumi has meaningful exposure to the tech and high-tech sectors.' This is not in the source, which is a headline only and does not mention Leumi or any bank exposures.",
+        "It links the story to Israel's credit rating and to an internal 'watch list' for Leumi. Neither appears in the source; these are the analyst's inferences, not reported facts."
+      ],
+      "explanation": "The source is a single CTech headline. It says Israel's economic growth increasingly depends on Nvidia and that a market crash could expose that risk. It does not name Bank Leumi, but Leumi is a leading domestic bank, so its loan growth, credit quality and earnings power depend on the Israeli economy. A concentrated growth driver that is vulnerable to a tech correction is therefore relevant macro context for the sector. The rubric places 'macro that hits the sector' at worth_a_look. The item is not material: it contains no Leumi-specific facts, numbers, regulation or capital actions. It is not noise either, because it flags a real sector-level risk rather than a price move or a market wrap. Agent A's tier and its headline summary are accurate, and both quotes match the source. However, Agent A presents Leumi's tech-sector exposure as fact even though the source does not support it, so the brief is not fully faithful."
     }
   },
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPQ19paDFkdC1ZSWJNZmNvakx0aG1FOEpjd1p2NEFMcnFhNjB6cVlJaEdFSmpPdENDUmIwckljX1c2TEhNZDF2VzJsbC1LV3dYZjZFWU1XeDI?oc=5": {
@@ -4510,6 +5246,17 @@
         "Does Leumi expect the shekel's weakness to change the Bank of Israel's rate path, and how would that affect net interest margin and the capital-return plans?",
         "Is there any effect on FX trading income or on the credit quality of borrowers exposed to the dollar?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: a dollar shortage at Israeli banks has pushed the USD to a 14-month high. It does not name Bank Leumi. Leumi is one of the largest Israeli banks, though, so a sector-wide foreign-currency funding squeeze touches its liquidity, FX funding and possibly the rate outlook. That is macro and sector news hitting the company's industry, which fits worth_a_look. It is not noise: this is more than a daily price-move story, because it describes funding conditions at the banks themselves. It is not material either, because nothing is Leumi-specific and the source gives no scale, cause or duration. Agent A's brief is faithful. It quotes the headline accurately and says plainly that Leumi is not named and that the cause and duration are not given. Its implications (rate path, margins, possible capital outflows) are framed as conditional context and questions, not as facts from the source. No concrete errors were found."
     }
   },
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcUkzNGZ2cWUyamJUYU9IYk5EUWJST0pIekVpWjM1WFdTVUVoREtvdU1zdndSRDZNMlB2S1JWeWtDbzRIcnV0RjM4NVdoemNkbWRMRDlZMUlrb3RoenB0d0hkVXhQT2t6dGlGTThkUmZVY2REN1lpQVJYZEdLRUNDaDhJak9JQnPSAYwBQVVfeXFMTWtLZkllbmM1cjA2TmVWMVJfWVk0WFU2VEZ1VUZPSUs4a2V0S2R4UTBYNlJEVVhvbWNKMkdxUnJtVUd5LWIzVGhJMU91ZEhRbDl6VVl1Wk43NzZGNERBMUxVUEdrM2JUT1NnWGd1V3hUMlVTN01jZHdLa3VubW1iS1VXbVUwM2hUQnYxM00?oc=5": {
@@ -4578,6 +5325,19 @@
         "Did Moody's raise any concerns about asset quality or credit losses, capital levels, or the sustainability of dividends and buybacks?",
         "Does the stable outlook change your plans for capital return or funding costs?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Agent A assigned the tier 'material', which contradicts its own brief. The brief correctly says an affirmed rating with a stable outlook 'is not a material event', and the fund's rules classify an affirmed, unchanged credit rating as worth_a_look."
+      ],
+      "explanation": "The source is only a headline: Bank Leumi keeps its credit rating and Moody's leaves the outlook stable. Under the specific rule, an affirmed, unchanged credit rating is worth_a_look, not material. Agent A's brief matches the source. Both quotes appear verbatim, and the brief correctly notes that only the headline was available and that it gives no rating level or rationale. The only error is the tier label 'material', which conflicts with the brief's own reasoning."
     }
   },
   "https://news.google.com/rss/articles/CBMiQEFVX3lxTE41bjR2N2p1dU0zTERRU3VocTR4QkVzQVFFbkF2NDVqY2xUbXVMaG1jZTVJS3Zjemh6S012MF9YQ0c?oc=5": {
@@ -4616,6 +5376,17 @@
         "Does management see a renewed risk of a windfall or excess-profit bank tax, or of regulatory pressure on fees and deposit rates, given public attention to record sector profits?",
         "How sustainable are current earnings if the Bank of Israel cuts rates, and what is the outlook for credit losses?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a single Hebrew headline from Zo HaDerech: Israeli banks earned more than NIS 8 billion in the last quarter, and it asks where the banks' record profits are going. It does not name Leumi and gives no bank-level figures, payout details or policy action. That makes it sector context, not a material Leumi event. Leumi is a leading Israeli bank, though, and 'record profits' coverage feeds directly into the political-scrutiny risk to capital return, such as an excess-profit tax or fee pressure. That bears on the thesis, so worth_a_look fits better than noise. Agent A's brief matches the source. It reports the >NIS 8bn figure and the 'record profits' framing accurately, says plainly that only the headline was available and that Leumi is not named, and labels the policy-risk angle as something to monitor, not reported fact. Agent B's facts are also accurate; the agents differ only on tier."
     }
   },
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xbVk1MjNyUjhHaEhnbXFJM3pHMXFSUFR3ck1DTUJZQ2hzdDVXMll6X04xV3BIZWh3NkU2TmxaOUppOWJNcWNBRURkV3RUQ2hXMzZaWHE4T0xSZ0R5ZEd4a0R3dkE4WE53U3lWUmlWWFZ1UENrdGc?oc=5": {
@@ -4678,6 +5449,15 @@
         "Is Leumi subject to any similar Banking Supervision review of customer charges or practices, and has it set aside provisions for possible refunds?",
         "How much of Leumi's fee income comes from practices that could draw similar supervisory action?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Na05lWGZXdTl6eXp0Q0ZnWHZrQzduQzZTbGlPZE9OM0Uya0ZrUHE5NG11dGY0b2Q3bHhhNUdoc2RZQnFtMjJkQkhlNl84cG9UNzZaalAyR0REb1lNVTMxSWZzWQ?oc=5": {
@@ -4712,6 +5492,15 @@
         "How does this deal affect Leumi's exposure to real estate and construction, and are there sector concentration limits?",
         "Is co-lending with institutional investors like Migdal becoming standard in large deals, and is that competition compressing bank margins in project finance?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE40amNiVzJNUjROTDNvQzQyOF9rRnA1QjB0R1pYbm42bkREbF9IRFhPUElDTEZoSUFRUmlmS1NlSmljbXEyeWxGVTkyQkxiQ01HbmM2ZlBpYnAwYkVPTDdmLXVUWTdTYU5YMnVpSEtXX29veVk?oc=5": {
@@ -4751,6 +5540,19 @@
         "Is a buyback running alongside the dividend, and how does total capital return compare with prior quarters?",
         "How do current capital ratios and expected credit losses support sustaining this payout level given rate and security conditions?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Agent A rates the item material only because dividends are central to the thesis. The source is a headline-only routine dividend notice with no previous amount, no total payout and no sign of a policy change. A routine dividend payment notice is noise unless the amount or policy changes, and the source shows neither."
+      ],
+      "explanation": "The source is a single Investing.com headline. It says Bank Leumi's dividend was 'updated' to 81.42328 agorot per share, payable 4 January 2027. The five-decimal figure suggests a mechanical recalculation, for example after a share-count change, rather than a new capital-return decision. Agent A says the same, while correctly marking it as an inference. The source gives no previous amount, total distribution, payout ratio or policy change, so it reads as a routine dividend payment notice, which is noise under the rules. Agent A's facts match the source exactly (81.42328 agorot, payment 4 January 2027). Its brief openly says it covers the headline only and labels its inferences, so it is faithful. Its only error is the materiality tier. Agent B's noise tier is correct."
     }
   },
   "https://news.google.com/rss/articles/CBMickFVX3lxTFBJMVh3WC1raU0zckRMSThXSDNHRERnNUNtaWVTVDd3c1JoN2EzSnJFVXdBbEo5NzhqX29wNy05cUw1SG1GV2d1X2ZZZWVFMFdCSVR4NklIX1BPa0llY0ZjNkVpT1IwckJUSXV6RWs4Z2N4UQ?oc=5": {
@@ -4815,6 +5617,15 @@
         "Have you held discussions with the government or the Bank of Israel about the review, and what outcomes do you expect?",
         "Could a change here affect Israel's international standing or credit rating in ways that matter for the bank's funding or capital return plans?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFJ4d3RjMUpsakFSM3RWSEVFVExUZlJuYzNOeDZNZl9mb1V4dVVnLVk5ZlJsNlZseVJoS2tLbm5aQ0lMREdKaGFPVTJqZkVHeFk0dm56MlVDaDhqZklxSHY1TWFKb3lCeWg1UXJEZmpVVUx0NWM1eFdkR3otWkpTTG1DX3F5eVVfOEJObDJWVHRrQWNMVkZodUZ6MHRfbDZwMlJxUi1Ud3lURUI5eFB5YmhQWU1INE9GeEs0T2hGRzVZUQ?oc=5": {
@@ -4894,6 +5705,15 @@
         "Has Hapoalim seen deposit or customer migration to digital banks so far, and what is the plan to defend margins?",
         "Does Hapoalim have any remaining commercial ties to Isracard that this deal could affect?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMTZhSGRuYjlnRFgzX25YVWVUSUx4QnFGSkk3Yk5LVVZqbzEyUUtqVHdlaTFoV2hqNU1memQyU3l4NExtTHpBdExRWGE5eWs2ZnpiMUNRelpFRDJGWTNvZWJTTVZlcmhoT0R4M0RSTUJVdFpUckhTN1BhY0gtYjBPcEZpU0ZqQQ?oc=5": {
@@ -5024,6 +5844,15 @@
         "Has the Bank of Israel Supervisor of Banks opened any inquiry related to the error?",
         "What remediation and control improvements have been made to prevent a repeat?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZMFZ2XzdrbnJ1eUNxVDlvS01vLTRIQW1adW91dVlfbzJXd1FjNFhNaXFMTm5sZTlZWmdmUXJ3eEhlX1prY0o3Q0lxSUMxMGQ2WGZ1S200T1hvUVZpT2hMbWdR0gFqQVVfeXFMT0ZKTlNqZWpQdEtoZm9nYnNBcU5kdnBMU0lIaEJfRVZ0UTlVN0hlRzBCdGJqRDRHVEk5ZTcwUF9uZGpqeDRqRlBlcGdSNlBlLXFPVTBCeEdjRVpMMEhHdFIyMnUzN3N2QVgzQQ?oc=5": {
@@ -5073,6 +5902,20 @@
         "Is the Bank of Israel Banking Supervision Department pursuing any further enforcement, fines or new conduct rules related to these issues?",
         "Does the bank expect any more remediation costs or provisions linked to these or similar issues?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Tier is overstated: the source is a bare headline with no figures, period or Hapoalim-specific finding, and Agent A itself calls it a likely routine sector-wide consumer-conduct story. That fits noise better than worth_a_look.",
+        "The why_it_matters section discusses possible fines, tighter supervision and political support for bank taxes. None of this is in the source. It is clearly framed as speculation rather than fact, so it is a minor issue."
+      ],
+      "explanation": "The source is only a Maariv headline: 'From Hapoalim to Discount: how much the large banks compensated for deficiencies.' It gives no amounts, period, ranking or regulatory action. It looks like a routine sector-wide consumer-compensation story, probably drawn from periodic supervisory complaint data. Such compensation is typically immaterial to a large bank's earnings or capital. Nothing here points to new regulation, enforcement against Hapoalim, rising competition or rising leverage, so there is nothing an investor should act on. Agent A's brief is faithful: it accurately renders the headline, says plainly that the article was not read, and hedges its inferences. It overrates the tier, and its regulatory and tax discussion is speculative context rather than anything in the source."
     }
   },
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWlqYlN5NVpOMW00RFpVMHNqSTV1Mk44bVVTek5ZbTg4dHdQbURhU2VPMFNIM19lX1lHMERONk9IdjBYMnN4RU92Wml4QVg5ZEJTeGpzNDU5bmcwOFVVcjA5VERiT0FXbTdDZmxWSU13RThaWW1QTDJlNDc3LS14dnE0Yjk0cTNfTlphVFhvY04xWUh6QWFvMjJ3?oc=5": {
@@ -5156,6 +5999,17 @@
         "Is Italy, or Italian-style capacity-backed storage tenders, part of Enlight's European pipeline plans?",
         "How do tender returns like MACSE compare with Enlight's target returns on its European storage projects, and are you seeing more competition for these awards?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a headline only: Italy awarded 16 GWh of storage capacity to seven companies in its second MACSE auction. Enlight is not named, so nothing here directly affects its projects, financing or guidance, and it is not material. It is still relevant European storage sector news. Enlight is building storage alongside renewables in its European pipeline, and large government-backed storage tenders signal both opportunity and rising competition for capacity and returns. That fits 'sector news' and the instruction to flag signs of rising competition, so worth_a_look is a better fit than noise. Agent A's brief reflects the source accurately. It says plainly that only the headline was available and that the winners are not identified, its numbers (16 GWh, seven companies, second auction) match, and it makes no unsupported claims about Enlight's participation."
     }
   },
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUFNCWjdwc0w5VzJrTFNVZU5kbHJLMnpEZzZYV2J5ZHJrNWcwS01mV0ZEd1dBQzUtd3RSYUdxeTE4MVdJNk1NTmtGMGtqOExGbWVOSFRYcW5rY2dSWHNNX1V6YURBWmpHUk41YXkwMi1lcXNObWI2VlNqVjdibTNRbFBoelF1aWdUY0pIQkJpTDM2Nm9tSFhlVXFJZTlGQUF1RUhFSV9CQUVZZ1JxcUIzN1ZXWUJLeFZ2M2pFS3lxT3U0ZjUyTGFJTENqQ2x0QQ?oc=5": {
@@ -5194,6 +6048,15 @@
         "How are falling storage auction prices in Europe affecting expected returns on Enlight's European storage pipeline?",
         "Is Enlight seeing more competition in European storage tenders, and how does it keep its cost or financing advantage?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMTM3X2thSjkwYlQtSGRkSThMWFYyNjRUWnRQS3ZqQmRpV2h1TjBSM1l0NFczQlVZYUFhRTgyZHF5clhseGVjUDNrcDBJeS05Ukkwd1FLcmN6blZsWDRDYTU4V1N0b0J4MGZyQWpCWHF4bHVya01zY3pVdUk0cm5aMA?oc=5": {
@@ -5227,6 +6090,20 @@
         "How does Enlight view Italy's MACSE storage auctions as a source of future European pipeline growth, and does it plan to take part in later rounds?",
         "Are auction-based storage contracts in Europe becoming more competitive, and is that putting pressure on returns for Enlight's European storage projects?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The description of MACSE as an Italian government-run auction is background knowledge, not something the headline states. It is minor and broadly accurate.",
+        "The claim that the auction 'shows competition for storage contracts in Europe' is an inference the headline does not support."
+      ],
+      "explanation": "The source is only a headline saying Italy awarded 16 GWh in its second MACSE storage auction. It does not name Enlight, so there is no evidence of a contract win and the item cannot be material. It is still sector and policy news about storage procurement in a European market. That bears on Enlight's European pipeline thesis and on the competitive landscape for storage, which fits the worth_a_look examples (sector news, competitor moves) rather than noise. Agent A's brief correctly states that only the headline was read. It reports the 16 GWh figure accurately and avoids claiming Enlight was involved. It does add some background context and a speculative point about competition that the source does not support, but these do not misstate any facts."
     }
   },
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85WUI4N0duZTRSWXpLdjEyYXh5Q3lhZnZ1RHNTN1lYWHVVajgwZWxJLTFoZGItVFVhSW13aWY5elRzTzBmRzNtb0RoX2pVV1Q5aW92ZGJtdW8?oc=5": {
@@ -5337,6 +6214,17 @@
         "How do you weigh dilution from ATM sales against the expected returns on the projects being funded?",
         "Does setting up the ATM now reflect any change in expected US tax-credit monetization, interest rates or debt-market access?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 400"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a 6-K announcing a $400,000,000 at-the-market equity sales program with Barclays and Wells Fargo. That is a potential capital raise and dilution, so it falls under the material tier. The code check flagged '400' as missing from the source, but the source states '$400,000,000', which is the same figure written differently, so this is not an error. Every fact in Agent A's brief matches the source, and each key-fact quote is verbatim: the date, the agents, the $400M cap, the 2% maximum commission, no obligation to sell, the liquidity rationale, block trades and principal sales, and issuance under the F-3ASR. The brief is also right that the filing gives no use of proceeds beyond liquidity, no timing and no share count. Its points about pipeline funding and leverage are clearly framed as possibilities and questions, not as claims from the source. Agent B agrees on the tier and the facts."
     }
   },
   "0001178913-26-004975": {
@@ -5388,6 +6276,15 @@
         "Did the security situation in Israel or interest-rate moves affect Q3 results, construction schedules or financing costs?",
         "Is there any intention to use the F-3 shelf registration for an equity raise, and how does that fit with the funding plan for the pipeline?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001178913-26-004861": {
@@ -5467,6 +6364,15 @@
         "What target or ceiling on corporate leverage guides decisions about issuing under the shelf?",
         "How do Israeli interest rates and Israel's sovereign credit rating affect your choice between raising capital in Israel and raising it in the US or Europe?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
     }
   },
   "0001178913-26-003779": {
@@ -5513,6 +6419,17 @@
         "Has the Israeli security situation or Israel's credit rating affected operations, construction timelines or financing costs?",
         "Are there plans to use the Form F-3 shelf for equity or debt issuance to fund pipeline growth?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is the 6-K cover for Enlight's Q2 2026 results. It furnishes the earnings press release (Ex. 99.1, with six-month appendices and operational updates) and the earnings presentation (Ex. 99.2). It is not a routine meeting notice. It is the formal release of quarterly results, which is a core material event for a pipeline-growth thesis: guidance, commercial-operation milestones, financing and leverage would all appear there. The cover text itself has no figures, so no surprise can be judged from it. Even so, the item flags a results release the PM must review, so material is the right tier rather than worth_a_look. Agent A's brief is accurate. All three key facts are directly supported by verbatim quotes. It correctly states that the cover contains no revenue, EBITDA, guidance or financing figures. It correctly describes the S-8/F-3 incorporation by reference. Mentions of tax-credit policy, Israeli security and F-3 shelf use appear only as watch-list items or questions for management, not as claims attributed to the source, so they are not errors."
     }
   },
   "0001178913-26-003432": {
@@ -5640,6 +6557,21 @@
         "How is the equity portion of the complex being funded at the corporate level? Is it related to the Notes offering referenced in the forward-looking statements?",
         "What are the timeline and remaining hurdles for CO Bar 3-5 to meet debt-draw conditions, and for CO Bar 4-5 to qualify for the Domestic Content bonus?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 2.6",
+        "Number in brief not found in source: 26",
+        "Number in brief not found in source: 28"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor: the brief calls SRP and APS 'investment-grade Arizona utilities', but the source says nothing about their credit ratings. This is an unsupported characterization, not a misstatement of a source fact."
+      ],
+      "explanation": "The source is a 6-K announcing financial close on $2,622m of construction financing from seven banks for Enlight's 1.2 GW / 4.0 GWh CO Bar complex in Arizona. It also gives guided investment of $2.9-3.0bn, a 5.9% all-in rate, mini-perm term loans, a parent guarantee, 20-year PPAs and ESAs with SRP and APS, and projected first-full-year EBITDA of $200-210m. This is a major project financing milestone on one of the company's largest US projects. It is central to the US pipeline thesis and adds meaningful project-level leverage with some parent recourse, so it is material. Both agents agree on that tier. The code check's flagged numbers are not errors. '$2.6bn' is an equivalent rounding of $2,622 million. '26' and '28' come from the brief's '2H26' and '1H28' shorthand for 'second half of 2026' and 'first half of 2028'. Agent A's other figures match the source: the seven-bank count, the 5.9% rate, the investment, debt and tax-equity ranges, revenue and EBITDA, the $140m remaining PTC, and the COD timing. Its 2032-2033 refinancing window is a reasonable derivation of COD plus five years. Its 'roughly half' description of tax equity is consistent with the figures. The only unsupported item is the 'investment-grade' label for the offtakers, which is minor and does not undermine the brief's faithfulness."
     }
   },
   "0001178913-26-002776": {
@@ -5721,6 +6653,19 @@
         "Did the tender attract demand beyond the issued amount, given every institutional investor was allocated 100% of its order?",
         "Should investors expect further corporate bond or equity raises this year to fund the pipeline?"
       ]
+    },
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 1.0",
+        "Number in brief not found in source: 348.9",
+        "Number in brief not found in source: 349"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "Both agents agree this is material. Enlight raised about NIS 1.0bn (about $349m) of unsecured corporate debt by expanding its Series G notes. That is a significant capital-structure event: it adds parent-level leverage and funds pipeline growth and refinancing. The flagged numbers (1.0bn, 348.9m, 349m) are rounded forms of the source figures NIS 1,015,223,040 and $348,873,897, so they are equivalent wording, not errors. The source's 'million' labels are an obvious drafting error, and Agent A notes this correctly. The 'premium to par' claim holds: 976,176,000 par × 1.04 gives the NIS 1,015,223,040 total, consistent with the NIS 1,040 price per 1,000 par. The rest is accurately quoted or clearly framed as inference: the weighted discount rate, the 100% allocation, use of proceeds, the 2033 maturity, the undisclosed coupon, and the leverage and currency-mismatch concerns. The reference to the security situation is supported by the source's risk-factor mention of the ongoing war in Israel."
     }
   }
 }

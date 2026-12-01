@@ -1,0 +1,84 @@
+checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,faithful
+2026-12-01T19:08:18+00:00,Navitas Petroleum,Google News,Navitas Petroleum Q3 2026 Earnings Call Is Live - TradingView,worth_a_look,noise,1,True,noise,True
+2026-12-01T19:08:25+00:00,Navitas Petroleum,Google News,Falklands Oil Boom Reignites Tensions Between Britain and Argentina - Crude Oil Prices Today | OilPr,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:08:38+00:00,Navitas Petroleum,Google News,Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - FOX4KC.com,material,worth_a_look,1,True,material,True
+2026-12-01T19:08:47+00:00,Navitas Petroleum,Google News,"Falklands, growing interest in adjacent areas to Navitas Sea Lion - MercoPress",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:08:49+00:00,Navitas Petroleum,Google News,Navitas eyes Falklands exploration push amid Argentine pressure - Splash247,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:15:04+00:00,Navitas Petroleum,Google News,Eco Oil and Gas Ltd Announces ITLOS Rejects Argentina's Falklands Challenge - Investing News Network,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:15:16+00:00,Navitas Petroleum,Google News,UN-backed Sea Court Rejects Argentina Bid to Pause Falklands Oil Drilling - Briefs Finance,material,worth_a_look,1,True,material,True
+2026-12-01T19:15:18+00:00,Navitas Petroleum,Google News,בית הדין למשפט ימי דחה את בקשת ארגנטינה לעצור את קידוחיה של נאוויטס - TheMarker,material,material,0,False,material,True
+2026-12-01T19:15:21+00:00,Navitas Petroleum,Google News,מניית נאוויטס פטרוליום מזנקת לאחר דחיית בקשת ארגנטינה לעצירת פרויקט הנפט באיי פוקלנד - אמס,material,material,0,False,material,True
+2026-12-01T19:15:23+00:00,Navitas Petroleum,Google News,הישג לנאוויטס: נדחתה בקשת ארגנטינה להקפיא את פרויקט הנפט באיי פוקלנד - כלכליסט,material,material,0,False,material,True
+2026-12-01T19:15:25+00:00,Navitas Petroleum,Google News,הקלה לנאוויטס: בית הדין הבינלאומי דחה טענות ארגנטינה נגד פרויקט Sea Lion - ספונסר,material,material,0,False,material,True
+2026-12-01T19:15:28+00:00,Navitas Petroleum,Google News,חדשות טובות לנאוויטס: בית הדין בהמבורג דחה את בקשת ארגנטינה לעצור את סי ליון של השותפות - ביזפורטל,material,material,0,False,material,True
+2026-12-01T19:15:39+00:00,Navitas Petroleum,Google News,"תדמור: ""הלחץ מצד ארגנטינה יימשך, אבל גם פיתוח הפרויקט"" וחושף: מו""מ מתקדם להחלפת הקבלנים שנטשו - ביזפ",material,worth_a_look,1,True,material,True
+2026-12-01T19:15:41+00:00,Navitas Petroleum,Google News,נאוויטס מזנקת ב-12% - נדחתה בקשת ארגנטינה לעצור את פרויקט סי ליון - News1 מחלקה ראשונה,material,material,0,False,material,True
+2026-12-01T19:15:50+00:00,Shufersal,Google News,Shufersal to launch new chain as profit falls - Globes - Israel Business News,material,worth_a_look,1,True,material,True
+2026-12-01T19:15:59+00:00,Shufersal,Google News,Supermarket giant launches new discount chain as profits decline - Israel National News,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:16:02+00:00,Shufersal,Google News,Carrefour Israel’s TASE IPO postponed - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:16:13+00:00,Shufersal,Google News,Shufersal stock faces profit decline as Hyper Neto chain is announced - ad-hoc-news.de,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:16:15+00:00,Shufersal,Google News,"המחירים זינקו, המכירות ירדו: המרד השקט נגד שופרסל - שוק ההון - TheMarker - TheMarker",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:16:17+00:00,Shufersal,Google News,שופרסל מקימה רשת חדשה; הרווח הנקי נחתך ברבעון - גלובס,material,material,0,False,material,True
+2026-12-01T19:16:19+00:00,Shufersal,Google News,הרווח של שופרסל ירד ב-21% ברבעון השלישי ל-132 מיליון שקל; תשיק פורמט חדש ב-20 סניפים - כלכליסט,material,material,0,False,material,True
+2026-12-01T19:16:21+00:00,Shufersal,Google News,שופרסל רשמה ירידה ברווחים: מחזירה את המותג היפר נטו ותפתח 20 סניפים - YNET,material,material,0,False,material,True
+2026-12-01T19:16:23+00:00,Shufersal,Google News,האתגר החדש של האחים אמיר: להמציא את שופרסל מחדש - מעריב,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:16:32+00:00,Shufersal,Google News,הצרות של שופרסל - והקאמבק המפתיע משנות ה-90: ״יש מלחמה על הצרכן״ - כאן 11,worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:16:35+00:00,Shufersal,Google News,"שלומי אמיר, מנכ""ל משותף בשופרסל: ""משיקים את ׳היפר נטו׳ ומשדרגים את שופרסל Online"" - פאנדר",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:16:37+00:00,Shufersal,Google News,"שופרסל שיפרה את הרווחיות הגולמית, אבל הרווח הנקי נשחק ב-21% - ביזפורטל",material,material,0,False,material,True
+2026-12-01T19:16:40+00:00,Shufersal,Google News,שופרסל מחזירה את המותג המיתולוגי: 20 סניפי היפר נטו ייפתחו - C14,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:16:42+00:00,Shufersal,Google News,"שופרסל מסתערת על הנדל""ן בישראל: תקים מגדל בן 30 קומות - ice (אייס)",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:16:51+00:00,Nova,Google News,הולנד נלחמת על ASML - האם טאואר נובה וקמטק גם על הכוונת של האמריקאים? - ביזפורטל,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:17:10+00:00,Nova,SEC EDGAR,6-K,material,material,3,True,material,True
+2026-12-01T19:17:17+00:00,Nova,SEC EDGAR,6-K,material,material,0,False,material,True
+2026-12-01T19:17:37+00:00,Nova,SEC EDGAR,6-K,material,material,7,True,material,True
+2026-12-01T19:17:53+00:00,Nova,SEC EDGAR,6-K,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:17:55+00:00,Camtek,Google News,Camtek's controlling holder Priortech buys about $16 million of shares - MLQ.ai,material,material,0,False,material,True
+2026-12-01T19:18:09+00:00,Camtek,Google News,Form 13D/A CAMTEK LTD For: 26 November By Investing.com - Investing.com UK,material,worth_a_look,1,True,material,True
+2026-12-01T19:18:11+00:00,Camtek,Google News,"After five open-market buys from Nov. 18 to 24, Priortech reported its stake in Camtek (CAMT). - Sto",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:18:13+00:00,Camtek,Google News,פריורטק קונה בירידות: מניות קמטק ב-16 מיליון דולר בחמישה ימים - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:18:32+00:00,Camtek,SEC EDGAR,6-K,material,material,6,True,material,True
+2026-12-01T19:18:41+00:00,Camtek,SEC EDGAR,6-K,material,material,0,False,material,True
+2026-12-01T19:18:48+00:00,Camtek,SEC EDGAR,6-K,material,material,0,False,material,True
+2026-12-01T19:19:10+00:00,Camtek,SEC EDGAR,6-K,material,material,9,True,material,True
+2026-12-01T19:19:15+00:00,Camtek,SEC EDGAR,6-K,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:19:20+00:00,Camtek,SEC EDGAR,6-K,material,material,0,False,material,True
+2026-12-01T19:19:40+00:00,Camtek,SEC EDGAR,6-K,material,material,8,True,material,True
+2026-12-01T19:19:58+00:00,Camtek,SEC EDGAR,6-K,worth_a_look,material,1,True,material,True
+2026-12-01T19:20:10+00:00,TSMC,Google News,TSMC unit seeks Texas property tax limit for proposed $22.6 billion chip making facility - Reuters,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:20:13+00:00,TSMC,Google News,Proposed TSMC chip plant in Brazos County could be first of several - KBTX News 3,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:20:15+00:00,TSMC,Google News,TSMC proposes $22.6B advanced wafer facility in Texas - Manufacturing Dive,material,material,0,False,material,True
+2026-12-01T19:20:25+00:00,TSMC,Google News,Trump to visit groundbreaking for semiconductor manufacturer that supplies Nvidia - The Hill,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:20:26+00:00,TSMC,Google News,TSMC files application for proposed $22.6 billion chip plant in Brazos County - kcentv.com,material,material,0,False,material,True
+2026-12-01T19:20:29+00:00,TSMC,Google News,President Trump to attend latest TSMC groundbreaking in Phoenix next week - AZ Family,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:20:31+00:00,TSMC,Google News,Trump to Lead TSMC Groundbreaking in Arizona After Nvidia Gambit - Bloomberg.com,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:20:40+00:00,TSMC,Google News,"Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs - Fox ",material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:20:49+00:00,TSMC,Google News,TSMC's A14 1.4nm-class node is ready for chip design — Boost Cells promise 14% performance uplift or,material,worth_a_look,1,True,material,True
+2026-12-01T19:20:51+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (NYSE:TSM) Stock May Be Reasonable After New Export Curbs - Yahoo,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:21:06+00:00,TSMC,SEC EDGAR,6-K,worth_a_look,worth_a_look,1,True,noise,True
+2026-12-01T19:21:19+00:00,TSMC,SEC EDGAR,6-K,material,worth_a_look,1,True,noise,True
+2026-12-01T19:21:25+00:00,TSMC,SEC EDGAR,6-K,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:21:41+00:00,TSMC,SEC EDGAR,6-K,material,material,6,True,material,True
+2026-12-01T19:21:46+00:00,TSMC,SEC EDGAR,6-K,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:22:00+00:00,TSMC,SEC EDGAR,6-K,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:22:16+00:00,TSMC,SEC EDGAR,6-K,worth_a_look,worth_a_look,3,True,worth_a_look,True
+2026-12-01T19:22:35+00:00,TSMC,SEC EDGAR,6-K,worth_a_look,material,2,True,worth_a_look,True
+2026-12-01T19:22:47+00:00,Bank Leumi,Google News,"Israel’s growth increasingly depends on Nvidia, and a market crash could expose the risk - CTech",worth_a_look,noise,1,True,worth_a_look,False
+2026-12-01T19:22:56+00:00,Bank Leumi,Google News,Dollar shortage at Israeli banks pushes US currency to 14-month high - The Jerusalem Post,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:23:02+00:00,Bank Leumi,Google News,בנק לאומי שומר על דירוג האשראי: מודי'ס מותירה תחזית יציבה - PassportNews,material,worth_a_look,1,True,worth_a_look,True
+2026-12-01T19:23:15+00:00,Bank Leumi,Google News,יותר מ-8 מיליארד שקל ברבעון האחרון: לאן הולכים רווחי השיא של הבנקים - זו הדרך,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:23:18+00:00,Bank Leumi,Google News,בנק הפועלים השיב ללקוחות 21 מיליון שקל אחרי התערבות הפיקוח על הבנקים - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:23:20+00:00,Bank Leumi,Google News,מיליארד שקל בדרך לירושלים: בנק לאומי ומגדל במימון ענק - ice (אייס),worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:23:31+00:00,Bank Leumi,Google News,בנק לאומי: הדיבידנד עודכן ל-81.42328 אגורות למניה; תשלום ב-4 בינואר 2027 מאת Investing.com - Investi,material,noise,1,True,noise,True
+2026-12-01T19:23:34+00:00,Bank Hapoalim,Google News,Israel reconsiders a decade-old plan to keep Palestinian banks connected to its financial system - C,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:23:36+00:00,Bank Hapoalim,Google News,Isracard In Talks To Acquire Israel's One Zero Digital Bank - Crowdfund Insider,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:23:39+00:00,Bank Hapoalim,Google News,תביעה של 600 מיליון שקל נגד בנק הפועלים: טעות ענק במערכת - C14,material,material,0,False,material,True
+2026-12-01T19:23:50+00:00,Bank Hapoalim,Google News,מהפועלים ועד דיסקונט: כמה פיצו הבנקים הגדולים על ליקויים - מעריב,worth_a_look,noise,1,True,noise,True
+2026-12-01T19:23:58+00:00,Enlight Renewable Energy,Google News,Italy awards 16 GWh of storage to seven companies in its second MACSE auction - Energía Estratégica,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:24:00+00:00,Enlight Renewable Energy,Google News,Italy awards 16 GWh of storage in its second MACSE auction as the average price falls 12% - Review E,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:24:10+00:00,Enlight Renewable Energy,Google News,Italy Awards 16 GWh in Second MACSE Storage Auction - TaiyangNews,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-01T19:24:23+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,material,1,True,material,True
+2026-12-01T19:24:28+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,material,0,False,material,True
+2026-12-01T19:24:33+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-01T19:24:48+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,worth_a_look,1,True,material,True
+2026-12-01T19:25:09+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,material,3,True,material,True
+2026-12-01T19:25:24+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,material,3,True,material,True
