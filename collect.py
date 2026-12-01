@@ -4,13 +4,13 @@ import os
 from dotenv import load_dotenv
 
 from watchlist import load_watchlist
-from sources import google_news, sec_edgar
+from sources import google_news, sec_edgar, maya
 
 load_dotenv()
 
 # Each source is a plug-in with the same shape: fetch(company) -> list of items.
 # Adding a source later (Maya, a paid news feed) means writing one file and adding it here.
-SOURCES = [google_news, sec_edgar]
+SOURCES = [google_news, sec_edgar, maya]
 SEEN_FILE = "seen.json"
 OUTPUT_FILE = "new_items.json"
 
