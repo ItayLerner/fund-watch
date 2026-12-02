@@ -15191,5 +15191,967 @@
     "tier": "noise",
     "reason": "This headline concerns AlbionArc Capital's £55m financing for a London hospitality redevelopment, which is not about Bank Hapoalim, so it has no bearing on the thesis around profitability, capital return, or Israeli credit and security risks.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkeDFZcDdvWTlmSlJINEZtMWhJMFpSa0w1T0RzZWZuclRpMjJyRUtIQ2FWQjZtS201OVlTT2ZoMmVsdzBvM1E5dE9yaUJvcHFsOEY1WnRibmtHUXBTUnRVU0tOUF9qbTJi?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkeDFZcDdvWTlmSlJINEZtMWhJMFpSa0w1T0RzZWZuclRpMjJyRUtIQ2FWQjZtS201OVlTT2ZoMmVsdzBvM1E5dE9yaUJvcHFsOEY1WnRibmtHUXBTUnRVU0tOUF9qbTJi?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "מנכ\"ל בנק הפועלים: \"הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם\" - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkeDFZcDdvWTlmSlJINEZtMWhJMFpSa0w1T0RzZWZuclRpMjJyRUtIQ2FWQjZtS201OVlTT2ZoMmVsdzBvM1E5dE9yaUJvcHFsOEY1WnRibmtHUXBTUnRVU0tOUF9qbTJi?oc=5",
+      "published": "Tue, 01 Dec 2026 11:11:16 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Hapoalim's CEO warning that sanctions could economically isolate Israel bears on the thesis's watch items of Israel's security situation and sector-wide macro risk, but it is a verbal warning rather than a concrete regulation, credit action, or company-specific event that would change the capital return or earnings case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim CEO warns sanctions could economically isolate Israel",
+      "summary": "According to a Globes headline, Bank Hapoalim's CEO warned that \"sanctions could close Israel economically to the world.\" Only the headline was available and the full article was not read, so we do not know which sanctions he meant, what context he gave, or whether he addressed any effect on the bank itself.",
+      "why_it_matters": "This is worth_a_look, not material. It is CEO commentary on a macro and geopolitical risk, not a company event, and it does not change earnings, capital, dividends or guidance. Still, it bears directly on the 'security situation' and 'Israel's credit rating' items on our watch list. Sanctions that cut Israel off economically could hurt credit quality, foreign funding and correspondent banking, and they could raise sovereign rating pressure. That would weigh on the thesis of strong profitability and capital return. It is notable that the head of the leading bank is voicing this concern publicly. We should monitor this, but there is no action on the headline alone.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Bank Hapoalim's CEO publicly warned that sanctions could close Israel economically to the world.",
+          "quote": "מנכ\"ל בנק הפועלים: \"הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם\"",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which specific sanctions or international measures are you concerned about, and how likely do you see them?",
+        "What direct exposure does the bank have to sanctions risk through correspondent banking, foreign funding, trade finance or international clients?",
+        "Would a sanctions scenario change your outlook for credit losses, capital targets, or dividend and buyback plans?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmhZNS1Fa01jMkwtbmhQZG5DbkRiRTkwOWNNYVJzSnhxSEMwQjdsOWN5dTVuTVFDaDd0MWtBVjlmNkotTmVoTjFjcXpCVE5rWVRKVnFNcWNqdG8yaFBweV90Z01FcXB6RGdXLVJrTFg0MDROR2JiWm94dFJKblV4NExnZVU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmhZNS1Fa01jMkwtbmhQZG5DbkRiRTkwOWNNYVJzSnhxSEMwQjdsOWN5dTVuTVFDaDd0MWtBVjlmNkotTmVoTjFjcXpCVE5rWVRKVnFNcWNqdG8yaFBweV90Z01FcXB6RGdXLVJrTFg0MDROR2JiWm94dFJKblV4NExnZVU?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כיכר השבת",
+      "title": "בנק הפועלים יטעין 100 ש\"ח במתנה לכרטיסי הילדים של לקוחות פועלים ג'וניור - כיכר השבת",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmhZNS1Fa01jMkwtbmhQZG5DbkRiRTkwOWNNYVJzSnhxSEMwQjdsOWN5dTVuTVFDaDd0MWtBVjlmNkotTmVoTjFjcXpCVE5rWVRKVnFNcWNqdG8yaFBweV90Z01FcXB6RGdXLVJrTFg0MDROR2JiWm94dFJKblV4NExnZVU?oc=5",
+      "published": "Tue, 01 Dec 2026 07:10:23 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline describes a promotional 100 shekel top-up gift for children's cards for Hapoalim Junior customers, which is PR-style customer marketing with no bearing on the bank's profitability, capital return, credit losses, or balance sheet, so it does not affect the Strong profitability and capital return thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE14ZzNYUm51VFFZM094TklLRFNJZkhidUNmbDFFTWh0Q0hHZ0ZYWmN6UkNYdllzUzRYbC0tekpRQTlPWjFfa05vTmtJS2ctSG43MktjTVBRcWlJWnVBVkRmN1dZNk00OXdwMW1B?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14ZzNYUm51VFFZM094TklLRFNJZkhidUNmbDFFTWh0Q0hHZ0ZYWmN6UkNYdllzUzRYbC0tekpRQTlPWjFfa05vTmtJS2ctSG43MktjTVBRcWlJWnVBVkRmN1dZNk00OXdwMW1B?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14ZzNYUm51VFFZM094TklLRFNJZkhidUNmbDFFTWh0Q0hHZ0ZYWmN6UkNYdllzUzRYbC0tekpRQTlPWjFfa05vTmtJS2ctSG43MktjTVBRcWlJWnVBVkRmN1dZNk00OXdwMW1B?oc=5",
+      "published": "Wed, 02 Dec 2026 14:22:14 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A senior executive with 30 years at Hapoalim who runs the Bit payments unit is leaving, which bears on management continuity and the bank's digital payments competitiveness, but it is below CEO/CFO level and unlikely to change the investment case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Head of Hapoalim's Bit payments app, Zeev Hogi, to leave after 30 years at the bank",
+      "summary": "According to the headline only (the full article was not read), Zeev Hogi, manager of Bit, Bank Hapoalim's payments app, is leaving after 30 years at the bank. The headline gives no reason for the departure, no successor and no timing.",
+      "why_it_matters": "Bit is a key part of Hapoalim's retail and digital franchise in a payments market where competition is rising. The departure of its long-time head is a senior management change. It is not a CEO or CFO change, and the headline gives no sign that it affects profitability, capital return or the balance sheet. Worth a look for leadership continuity and Bit's competitive position. It does not change the thesis on its own.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Zeev Hogi, the manager of Bit, is leaving Bank Hapoalim after 30 years at the bank.",
+          "quote": "אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Who will succeed Zeev Hogi at Bit, and when?",
+        "Does the leadership change signal any shift in Bit's strategy, ownership structure or monetization plans?",
+        "How is Bit positioned against rising competition in Israeli digital payments?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vRHd3Q2hlMzZ1ZFlOMmNWV2lfeHhvNEhQektDbDBxaFViT1hqdzlfMUZXaWQ4eHZDU2hZVW0wT3VucS1DMkk0YUlKWEw2bTBOV2ROeVZ6dG9rOGI5cUVOR3BUbUpJT2Vp?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vRHd3Q2hlMzZ1ZFlOMmNWV2lfeHhvNEhQektDbDBxaFViT1hqdzlfMUZXaWQ4eHZDU2hZVW0wT3VucS1DMkk0YUlKWEw2bTBOV2ROeVZ6dG9rOGI5cUVOR3BUbUpJT2Vp?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "פייבוקס נגד בנק הפועלים: מעכב חיבור לביט בניגוד לחוק - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vRHd3Q2hlMzZ1ZFlOMmNWV2lfeHhvNEhQektDbDBxaFViT1hqdzlfMUZXaWQ4eHZDU2hZVW0wT3VucS1DMkk0YUlKWEw2bTBOV2ROeVZ6dG9rOGI5cUVOR3BUbUpJT2Vp?oc=5",
+      "published": "Wed, 02 Dec 2026 04:20:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says Paybox is suing Bank Hapoalim, alleging it blocks Bit connectivity contrary to law; this is a payments-competition and regulatory issue touching Hapoalim's digital franchise, but the paywalled headline alone does not show material financial impact on the thesis of strong profitability and capital return.",
+    "headline_only": true,
+    "brief": {
+      "headline": "PayBox accuses Bank Hapoalim of illegally delaying its connection to Bit",
+      "summary": "Based on the headline only (the full article was not read), Calcalist reports that PayBox claims Bank Hapoalim is delaying PayBox's connection to Bit, Hapoalim's payment app, in violation of the law. The headline gives no details on the legal provision, any regulator involvement, timelines or penalties.",
+      "why_it_matters": "This is an allegation from a competitor, not a ruling or regulatory action, so it is worth a look rather than material. It touches two things the fund watches. First, regulation: a claim that Hapoalim is breaking the law could invite regulatory scrutiny. Second, competition: a required link between Bit and a rival app would weaken Bit's network advantage. Bit is not central to the thesis, which rests on Hapoalim's core banking profitability and capital return. It becomes material if a regulator or court acts against the bank or orders the connection.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "PayBox alleges that Bank Hapoalim is delaying a connection to Bit, contrary to the law.",
+          "quote": "פייבוקס נגד בנק הפועלים: מעכב חיבור לביט בניגוד לחוק",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the status of connecting Bit to PayBox, and what timeline does the bank expect?",
+        "Has any regulator contacted the bank or opened a proceeding over the alleged delay?",
+        "How much would required interoperability affect Bit's user base, fee income or strategic value?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95YUlKbmxSMmFraXZUVzlJQ0VORFdnc1lGV1N5bFhQYUJpSWo5UTYySlRHTDVTdnk3a1A1cTFtLW1Va1ZqV0ZPalM1ZXBNQjdYTi15UFJNZEI0cG1hVDl2M2I2VQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95YUlKbmxSMmFraXZUVzlJQ0VORFdnc1lGV1N5bFhQYUJpSWo5UTYySlRHTDVTdnk3a1A1cTFtLW1Va1ZqV0ZPalM1ZXBNQjdYTi15UFJNZEI0cG1hVDl2M2I2VQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95YUlKbmxSMmFraXZUVzlJQ0VORFdnc1lGV1N5bFhQYUJpSWo5UTYySlRHTDVTdnk3a1A1cTFtLW1Va1ZqV0ZPalM1ZXBNQjdYTi15UFJNZEI0cG1hVDl2M2I2VQ?oc=5",
+      "published": "Wed, 02 Dec 2026 14:22:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says Bit manager Zeev Hogi, after 30 years at Hapoalim, is leaving; a senior management departure at the bank bears on management quality, though Bit is a subsidiary unit and the headline gives no detail on successor or impact.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Head of Hapoalim's Bit payment app, Ze'ev Hogi, is leaving after 30 years at the bank",
+      "summary": "According to a Calcalist headline, Ze'ev Hogi, the manager of Bit, is leaving after 30 years at Bank Hapoalim (\"Poalim\"). Only the headline was available and the full article was not read. Timing, reasons and any successor are unknown.",
+      "why_it_matters": "Bit is Hapoalim's payments and digital-wallet platform. That makes it relevant to the bank's retail franchise and its competitive position in payments. Still, the departure of a unit head is not a CEO or CFO change. On its own it is unlikely to alter the thesis on profitability and capital return, so this is worth_a_look, not material. It is worth checking whether the exit signals a strategy shift for Bit or pressure from rising payment competition.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The manager of Bit, Ze'ev Hogi, is leaving Bank Hapoalim.",
+          "quote": "מנהל ביט זאב חוגי עוזב",
+          "verified": true
+        },
+        {
+          "claim": "Hogi had been at Hapoalim for 30 years.",
+          "quote": "אחרי 30 שנה בפועלים",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Why is the head of Bit leaving, and who will succeed him?",
+        "Does the leadership change signal any change in strategy, investment or monetization plans for Bit?",
+        "How is Bit's competitive position against rival payment apps and digital wallets evolving?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02TkJXTzhWMGs3N3F2UkZxbUpoWWtpbFI0VENoYWZOS0s4eVdKeElFZWtfczQ2NGJDc2YxT3RPM1RYZ01hTmpONXJfckFzZjZVMzZ0c0U5VHkxeVctaTQtekhZVlB1Mm9x?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02TkJXTzhWMGs3N3F2UkZxbUpoWWtpbFI0VENoYWZOS0s4eVdKeElFZWtfczQ2NGJDc2YxT3RPM1RYZ01hTmpONXJfckFzZjZVMzZ0c0U5VHkxeVctaTQtekhZVlB1Mm9x?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "\"דנית הבנקאית טיפלה ביותר ממיליון שיחות בשנה האחרונה\" - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02TkJXTzhWMGs3N3F2UkZxbUpoWWtpbFI0VENoYWZOS0s4eVdKeElFZWtfczQ2NGJDc2YxT3RPM1RYZ01hTmpONXJfckFzZjZVMzZ0c0U5VHkxeVctaTQtekhZVlB1Mm9x?oc=5",
+      "published": "Tue, 01 Dec 2026 13:09:27 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about 'Dana', a banking chatbot/customer-service bot handling over a million calls, which is PR-style product news with no bearing on Bank Hapoalim's profitability, capital returns, credit losses, or leverage, and it does not clearly concern Hapoalim itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zd3M4ZHd4ek1OSExPZURtNHNid3BhcDR2Z1BWRGdYRlhHTlIyYWs1bXUtQkh4YWZidHBGX296Skl3S0tpaHBIcHA5Q0xlWDEwZk9WRGZtWW04dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zd3M4ZHd4ek1OSExPZURtNHNid3BhcDR2Z1BWRGdYRlhHTlIyYWs1bXUtQkh4YWZidHBGX296Skl3S0tpaHBIcHA5Q0xlWDEwZk9WRGZtWW04dw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "כמה משכנתא אפשר לקבל לפי ההכנסה החודשית - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zd3M4ZHd4ek1OSExPZURtNHNid3BhcDR2Z1BWRGdYRlhHTlIyYWs1bXUtQkh4YWZidHBGX296Skl3S0tpaHBIcHA5Q0xlWDEwZk9WRGZtWW04dw?oc=5",
+      "published": "Wed, 02 Dec 2026 09:59:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Generic Hebrew consumer explainer on how much mortgage one can get based on monthly income; it is not about Bank Hapoalim specifically and does not touch its profitability, capital return, credit losses, or regulation in a way the thesis needs.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NVzd4alFZWUNjbXhwclZqd1RaUFQyN1k4bFVDT3k5blBLdGh6WVpHbWdMdnE1RU5OM3Rmc1hpNDlicVNxWVF4WURnZVRxdWxpU3h3ODA5ZzI5eVJMdkRYQ21wUTY2OS1r?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NVzd4alFZWUNjbXhwclZqd1RaUFQyN1k4bFVDT3k5blBLdGh6WVpHbWdMdnE1RU5OM3Rmc1hpNDlicVNxWVF4WURnZVRxdWxpU3h3ODA5ZzI5eVJMdkRYQ21wUTY2OS1r?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "מנכ\"ל בנק הפועלים: \"הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם\" - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NVzd4alFZWUNjbXhwclZqd1RaUFQyN1k4bFVDT3k5blBLdGh6WVpHbWdMdnE1RU5OM3Rmc1hpNDlicVNxWVF4WURnZVRxdWxpU3h3ODA5ZzI5eVJMdkRYQ21wUTY2OS1r?oc=5",
+      "published": "Tue, 01 Dec 2026 09:27:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Bank Hapoalim CEO warns that sanctions could economically isolate Israel, a macro and security-linked risk to the bank's long-term earnings power and Israel's credit profile, but it is a comment rather than a concrete regulatory action, rating change, or company-specific financial event, so it is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim CEO warns sanctions could economically isolate Israel",
+      "summary": "According to a Globes headline, Bank Hapoalim's CEO said that sanctions could close Israel off economically from the world. Only the headline was available. The full article was not read, so the context, the type of sanctions meant and any bank-specific detail are unknown.",
+      "why_it_matters": "This is CEO commentary on macro and geopolitical risk, not a company event. It touches the watch items on Israel's security situation and credit rating. International sanctions would hit Israeli banks through credit quality, foreign funding and correspondent banking, and could pressure capital return. On its own it does not change earnings, capital or policy at Hapoalim, so it is worth_a_look. The value is as a signal that management sees rising external risk.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Bank Hapoalim's CEO warned that sanctions could close Israel economically to the world.",
+          "quote": "מנכ\"ל בנק הפועלים: \"הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם\"",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which sanctions scenarios is the CEO referring to, and how likely does management see them?",
+        "What would sanctions mean for the bank's foreign correspondent relationships, foreign-currency funding and international clients?",
+        "Has the bank stress-tested credit losses and capital ratios under a sanctions scenario, and would that affect the dividend and buyback plans?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40MVZUSGRHUFVfd2p2aW9sNlpOczVfNHdON2s2UGtrcU9FQ0N2RkloSF81eExlZVhRaktfRllvZVRwSlFmbHdKWkdoMDFjQjhoUEVNRF9UNkZ4Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40MVZUSGRHUFVfd2p2aW9sNlpOczVfNHdON2s2UGtrcU9FQ0N2RkloSF81eExlZVhRaktfRllvZVRwSlFmbHdKWkdoMDFjQjhoUEVNRF9UNkZ4Zw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "השקעה ראשונה בלי ניסיון - איך בוחרים את האפיק המתאים - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40MVZUSGRHUFVfd2p2aW9sNlpOczVfNHdON2s2UGtrcU9FQ0N2RkloSF81eExlZVhRaktfRllvZVRwSlFmbHdKWkdoMDFjQjhoUEVNRF9UNkZ4Zw?oc=5",
+      "published": "Wed, 02 Dec 2026 09:28:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Generic personal-investing how-to headline ('first investment without experience, how to choose a track') that is not about Bank Hapoalim and does not touch its profitability, capital returns, credit losses, or regulation in the fund's thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQWk3eGZ6UGhlU0k0QnZSZ2V4cFhXelZOTGNOMzJBOWZRbjN5Y3FDN3Y0S2NxM0wyc1Q2OGtmVVJ0NDRVbDl6UjVaUGRFZE1UUlEwNFV0a2JKWXdBaDg0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQWk3eGZ6UGhlU0k0QnZSZ2V4cFhXelZOTGNOMzJBOWZRbjN5Y3FDN3Y0S2NxM0wyc1Q2OGtmVVJ0NDRVbDl6UjVaUGRFZE1UUlEwNFV0a2JKWXdBaDg0?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "ice (אייס)",
+      "title": "פייבוקס ובנק הפועלים בעימות: זו הסיבה שאתם עדיין משלמים עמלות - ice (אייס)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHQWk3eGZ6UGhlU0k0QnZSZ2V4cFhXelZOTGNOMzJBOWZRbjN5Y3FDN3Y0S2NxM0wyc1Q2OGtmVVJ0NDRVbDl6UjVaUGRFZE1UUlEwNFV0a2JKWXdBaDg0?oc=5",
+      "published": "Wed, 02 Dec 2026 07:39:19 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a consumer-facing piece about Payoneer-style fees and a dispute with Bank Hapoalim, with no clear signal on earnings, capital return, credit losses, or regulation affecting the bank's thesis; it reads as PR-style consumer commentary rather than a material development.",
+    "headline_only": true
+  },
+  "maya-1786318": {
+    "item": {
+      "id": "maya-1786318",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "שינוי במרשם בעלי מניות",
+      "url": "https://maya.tase.co.il/he/reports/1786318",
+      "published": "2026-12-02",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE notice of a change in the shareholder register with no company named, so it may not concern Bank Hapoalim; if it does, a 5%+ holder change would matter to the capital-decisions part of the thesis, so it needs checking against the filing.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim: routine TASE filing on a change in the shareholder register",
+      "summary": "Bank Hapoalim published a TASE filing on Maya titled \"שינוי במרשם בעלי מניות\" (change in the shareholder register). Only the headline was available, and the full filing was not read. The headline does not give the number of shares, the holder or the reason for the change.",
+      "why_it_matters": "Filings with this title are usually routine updates to the register, such as small share issuances from employee equity plans or movements through the nominee company. On their own they rarely affect profitability, capital return or leverage. Nothing in the headline points to a dilutive capital raise, a 5%+ holder trade or a change of control, so this is rated noise. It would need a second look only if the full filing shows a large issuance or a major holder change.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Bank Hapoalim filed a notice on TASE about a change in its shareholder register.",
+          "quote": "שינוי במרשם בעלי מניות",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What caused the change in the shareholder register (employee options or equity plans, a share issuance, or a nominee transfer), and how many shares were involved?",
+        "Does the change have any dilution effect or affect the share count assumed in the buyback program?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1786122": {
+    "item": {
+      "id": "maya-1786122",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1786122",
+      "published": "2026-12-02",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE notice of a change in share count, which could reflect buyback cancellations or dilution relevant to the capital-return thesis, but it doesn't name Bank Hapoalim and the headline alone doesn't show whether the change is material, so it needs a check against the filing.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim: TASE notice on change in number of dormant shares",
+      "summary": "TASE published a notice titled 'מניות רדומות-שינוי במספר המניות' ('Dormant shares – change in number of shares') for Bank Hapoalim. Only the headline was available and the full article was not read. The notice gives no figures, no cause and no direction of the change.",
+      "why_it_matters": "This looks like a routine, mechanical exchange filing on dormant (treasury) shares. A change in dormant shares can sometimes reflect buyback execution, which is part of the capital-return thesis. Nothing in the headline shows a new buyback, a change to the buyback programme or any other capital decision. On its own it does not affect profitability, capital strength or the long-term case. Rated noise. It is worth checking the underlying figure only if we are tracking the pace of buyback execution.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of Bank Hapoalim's dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות (published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does this change in dormant shares reflect repurchases under the current buyback programme, and how much of the programme has been executed to date?",
+        "Are repurchased shares held as dormant shares or cancelled, and is any change to that policy planned?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1785912": {
+    "item": {
+      "id": "maya-1785912",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "הודעת Moody's בנוגע להשלמת הערכה תקופתית של דירוגי הבנק",
+      "url": "https://maya.tase.co.il/he/reports/1785912",
+      "published": "2026-12-01",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Moody's completed a periodic review of Hapoalim's ratings, and the headline gives no sign of a change, so it is an affirmed-rating style update relevant to the watch item on credit ratings but unlikely to alter the thesis of strong profitability and capital return by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Moody's completes periodic review of Bank Hapoalim's ratings",
+      "summary": "Bank Hapoalim filed a notice on Maya (via TASE) saying Moody's has completed a periodic review of the bank's ratings. Only the headline was available and the full article was not read. The headline does not say whether any rating or outlook changed.",
+      "why_it_matters": "Credit ratings affect Hapoalim's funding costs and sit alongside Israel's sovereign rating, which is on our watch list. A Moody's periodic review is usually routine and is not itself a rating action, so this most likely leaves the existing ratings in place. Under our rubric an unchanged rating is worth_a_look, not material. If the full filing shows a downgrade, upgrade or outlook change, the tier should move to material.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Moody's has completed a periodic review of the bank's ratings, and the bank disclosed this via TASE.",
+          "quote": "הודעת Moody's בנוגע להשלמת הערכה תקופתית של דירוגי הבנק",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Did Moody's change any of the bank's ratings or outlooks in this periodic review, or were all ratings left unchanged?",
+        "Does Moody's commentary flag any pressure on the bank's ratings from Israel's sovereign rating or the security situation?",
+        "Did the review raise any concerns about asset quality, credit losses or capital that could limit dividends and buybacks?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1785739": {
+    "item": {
+      "id": "maya-1785739",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1785739",
+      "published": "2026-12-01",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE notice of a change in share count with no company named, so it may not concern Bank Hapoalim at all; if it does, a share-count change could reflect buyback cancellation or issuance bearing on the thesis's capital return, so it's worth verifying the filer.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim: TASE notice of a change in the number of dormant shares",
+      "summary": "TASE published a notice titled 'מניות רדומות-שינוי במספר המניות' (dormant shares – change in the number of shares) for Bank Hapoalim. Only the headline was available; the full article was not read. The notice gives no size, direction or reason for the change.",
+      "why_it_matters": "In Israel, dormant shares are usually treasury shares, often from buybacks. This notice may reflect routine execution of an existing buyback rather than a new program or a change in capital return policy. Nothing in the headline points to a change in profitability, capital or the thesis, so it is rated noise. If the full filing shows a new or enlarged buyback, it would be worth revisiting.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of Bank Hapoalim's dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות (published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the change in dormant shares reflect purchases under the current buyback program, and how much of the authorized program remains?",
+        "Is any change planned to the buyback or dividend payout policy?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1JEU3dhamRwa2ZHMXFmMzQ3OXNvTWQzaHVEZHZ2cjdVTlMzeFJYRDV0QS1VT2VpN1FVZTJaYkR3MjBrTnJJbXZrdXR4ZHROZUNzcGI0aG9idkVLWE1OZXRWZk1VczVzSWtHX0UxUkg2SVUwVHhoUzY1c3RCbWJYdVgyX0I2cHJQS0NMNEFrV1UxbzJPbkY3RjRFbURxbTk2SWU1UWZ2R01xVlll?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1JEU3dhamRwa2ZHMXFmMzQ3OXNvTWQzaHVEZHZ2cjdVTlMzeFJYRDV0QS1VT2VpN1FVZTJaYkR3MjBrTnJJbXZrdXR4ZHROZUNzcGI0aG9idkVLWE1OZXRWZk1VczVzSWtHX0UxUkg2SVUwVHhoUzY1c3RCbWJYdVgyX0I2cHJQS0NMNEFrV1UxbzJPbkY3RjRFbURxbTk2SWU1UWZ2R01xVlll?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "Enlight Renewable Energy: Growth Delivered, Now Downgrading To A Hold (NASDAQ:ENLT) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1JEU3dhamRwa2ZHMXFmMzQ3OXNvTWQzaHVEZHZ2cjdVTlMzeFJYRDV0QS1VT2VpN1FVZTJaYkR3MjBrTnJJbXZrdXR4ZHROZUNzcGI0aG9idkVLWE1OZXRWZk1VczVzSWtHX0UxUkg2SVUwVHhoUzY1c3RCbWJYdVgyX0I2cHJQS0NMNEFrV1UxbzJPbkY3RjRFbURxbTk2SWU1UWZ2R01xVlll?oc=5",
+      "published": "Wed, 02 Dec 2026 13:09:04 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A Seeking Alpha analyst rating downgrade to Hold is an analyst rating change, which the screening rules class as worth_a_look rather than material; it reflects valuation views on the growth pipeline thesis but does not itself alter projects, financing, or leverage.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Seeking Alpha piece says Enlight has 'delivered' growth but downgrades the stock to Hold",
+      "summary": "A Seeking Alpha article, titled 'Enlight Renewable Energy: Growth Delivered, Now Downgrading To A Hold', moves its rating on Enlight (NASDAQ:ENLT) to Hold. Only the headline was available. The full article was not read, so the author's reasons are unknown. Possible reasons such as valuation, guidance or policy risk cannot be confirmed.",
+      "why_it_matters": "This is an analyst rating change, and Seeking Alpha contributors are typically not sell-side analysts. It is worth_a_look, not material. The headline says growth was delivered, which fits the thesis that the project pipeline is turning into operating assets. The downgrade suggests the author sees less upside from here, possibly because of valuation, but that is a guess without the full text. On its own it does not change Enlight's competitive position, balance sheet or long-term earnings power. It would only matter if the article raises new concerns about leverage, project financing, US tax-credit policy or Israel risk, so it is worth reading for that.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "A Seeking Alpha article states that Enlight has delivered growth and downgrades the stock to Hold.",
+          "quote": "Enlight Renewable Energy: Growth Delivered, Now Downgrading To A Hold (NASDAQ:ENLT) - Seeking Alpha",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is 2026 operating and financing progress on the Israel, Europe and US pipeline tracking the current guidance?",
+        "How are rising leverage and refinancing needs being managed as more projects reach operation?",
+        "How exposed is the US pipeline to changes in energy tax-credit policy, and what share of those projects already has safe-harbor or secured credits?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWdyQUc1RnZ0ZldTQXladklmdUc2TEdseWpGSVJHVjd5T3Rpb0Z2YWoxOHZuVzRDZHJRaGdjaXREbGNDT3FmZDFQTFVwX3ZQU09Rc2VTQzl6Q010Zks0NnlGMEpCUEtKbEFWUE5CSkpaMzRJeW8tbVVWNU9xTFUwQWtVbHA2Sll1N2JFVHNNMUlTdV9QdklDV0VtTWsySWpBdDBpT1FRbzhSRTFhOENqa243THRnZnhTNzNJX3lzalZCNUxqUy12eU5QNnBOdXVPZGRRM0xUWkRDUWs?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWdyQUc1RnZ0ZldTQXladklmdUc2TEdseWpGSVJHVjd5T3Rpb0Z2YWoxOHZuVzRDZHJRaGdjaXREbGNDT3FmZDFQTFVwX3ZQU09Rc2VTQzl6Q010Zks0NnlGMEpCUEtKbEFWUE5CSkpaMzRJeW8tbVVWNU9xTFUwQWtVbHA2Sll1N2JFVHNNMUlTdV9QdklDV0VtTWsySWpBdDBpT1FRbzhSRTFhOENqa243THRnZnhTNzNJX3lzalZCNUxqUy12eU5QNnBOdXVPZGRRM0xUWkRDUWs?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "UBS maintains Enlight Renewable Energy at Buy, lowers price target to $105 from $115 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWdyQUc1RnZ0ZldTQXladklmdUc2TEdseWpGSVJHVjd5T3Rpb0Z2YWoxOHZuVzRDZHJRaGdjaXREbGNDT3FmZDFQTFVwX3ZQU09Rc2VTQzl6Q010Zks0NnlGMEpCUEtKbEFWUE5CSkpaMzRJeW8tbVVWNU9xTFUwQWtVbHA2Sll1N2JFVHNNMUlTdV9QdklDV0VtTWsySWpBdDBpT1FRbzhSRTFhOENqa243THRnZnhTNzNJX3lzalZCNUxqUy12eU5QNnBOdXVPZGRRM0xUWkRDUWs?oc=5",
+      "published": "Wed, 02 Dec 2026 15:38:27 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst maintaining Buy but cutting its price target from $115 to $105 is an analyst rating/target change, which the screening rules class as relevant context rather than a change to the thesis itself; it does not reflect new guidance, project milestones, or financing news for Enlight's Israel, Europe and US pipeline.",
+    "headline_only": true,
+    "brief": {
+      "headline": "UBS keeps Buy on Enlight Renewable Energy, cuts price target to $105 from $115",
+      "summary": "Per the headline only (full article not read), UBS maintains its Buy rating on Enlight Renewable Energy and lowers its price target to $105 from $115. No reason for the cut is given in the headline.",
+      "why_it_matters": "This is an analyst rating action, so it is worth_a_look rather than material. The Buy rating is unchanged, but a roughly 9% target cut may reflect revised assumptions. Possible drivers include project timing, financing costs, interest rates, US tax-credit policy or Israel risk. On its own it does not change the pipeline-growth thesis. It is worth checking what drove the reduction.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "UBS maintains a Buy rating on Enlight Renewable Energy.",
+          "quote": "UBS maintains Enlight Renewable Energy at Buy",
+          "verified": true
+        },
+        {
+          "claim": "UBS lowered its price target to $105 from $115.",
+          "quote": "lowers price target to $105 from $115",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Has there been any change to project commissioning timelines or to guidance that could explain revised analyst valuations?",
+        "How are higher-for-longer interest rates and project financing costs affecting expected returns on the US and European pipeline?",
+        "What is the current exposure to changes in US energy tax-credit policy across the US project portfolio?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhvcnEtNGlka1hyWEliU2FIeHUwS0pLS05xd2g5SW85d0hsOWJzWjZwcXFjcUtJZ1FVWFotTVMyVVM0bzdqNGFQUUlLbk1DUWVmeHl0ajBLQXk0VF93eUZaQUM5dUYyd2RzaW4wR1RiNDJJQkRfY1FpRmFFUTBjTnc3M20xSDNEQVFUamc2UjVPeTJLOF9nS1p4TkRMTV9kY1R2NnJlT3Y3M0dWX1BMblBYRXRxNi1oSEFR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhvcnEtNGlka1hyWEliU2FIeHUwS0pLS05xd2g5SW85d0hsOWJzWjZwcXFjcUtJZ1FVWFotTVMyVVM0bzdqNGFQUUlLbk1DUWVmeHl0ajBLQXk0VF93eUZaQUM5dUYyd2RzaW4wR1RiNDJJQkRfY1FpRmFFUTBjTnc3M20xSDNEQVFUamc2UjVPeTJLOF9nS1p4TkRMTV9kY1R2NnJlT3Y3M0dWX1BMblBYRXRxNi1oSEFR?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Enlight Renewable Energy (NASDAQ:ENLT) Shares Up 6.4% - Here's Why - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWUhvcnEtNGlka1hyWEliU2FIeHUwS0pLS05xd2g5SW85d0hsOWJzWjZwcXFjcUtJZ1FVWFotTVMyVVM0bzdqNGFQUUlLbk1DUWVmeHl0ajBLQXk0VF93eUZaQUM5dUYyd2RzaW4wR1RiNDJJQkRfY1FpRmFFUTBjTnc3M20xSDNEQVFUamc2UjVPeTJLOF9nS1p4TkRMTV9kY1R2NnJlT3Y3M0dWX1BMblBYRXRxNi1oSEFR?oc=5",
+      "published": "Wed, 02 Dec 2026 18:04:17 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily share-price move story from MarketBeat with no stated cause, so it signals nothing about the renewable project pipeline, project financing, leverage, or guidance that the thesis depends on.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmI3VHF6U21LNDhJbnZDS1F3S3hQTGNJRk5BN2dPVUNEZVZvRGJZS2dIcFFWaHZZdklnZEg2NFhhcUlKbE04VV9nZGZJLXlQY0tNR3BQZkJ5VUpVRG1Ia2hqdmJ5TEJyZjdWT01OZTdLVU4tTS1zTENYbGdUak1zRjJxMV9LTHdNX3lZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmI3VHF6U21LNDhJbnZDS1F3S3hQTGNJRk5BN2dPVUNEZVZvRGJZS2dIcFFWaHZZdklnZEg2NFhhcUlKbE04VV9nZGZJLXlQY0tNR3BQZkJ5VUpVRG1Ia2hqdmJ5TEJyZjdWT01OZTdLVU4tTS1zTENYbGdUak1zRjJxMV9LTHdNX3lZ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "TradingKey",
+      "title": "Enlight Renewable Energy Ltd Stock (ENLT) Moved Up by 7.98% on Dec 2: Facts Behind the Movement - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVmI3VHF6U21LNDhJbnZDS1F3S3hQTGNJRk5BN2dPVUNEZVZvRGJZS2dIcFFWaHZZdklnZEg2NFhhcUlKbE04VV9nZGZJLXlQY0tNR3BQZkJ5VUpVRG1Ia2hqdmJ5TEJyZjdWT01OZTdLVU4tTS1zTENYbGdUak1zRjJxMV9LTHdNX3lZ?oc=5",
+      "published": "Wed, 02 Dec 2026 18:15:19 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move story (ENLT up 7.98%) with no disclosed fundamental driver in the headline, so it does not change the thesis around the Israel, Europe and US project pipeline or the balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnpaaVh6UUEya19UY0lZMzIwemQ0UnpjUUlaRnA1Mks4WElfSExZUnYzV1RFVFVJNE9IaFpnR2pyNDA4VktIeF9RT204Tk54U25YR09NT0VYLTlEdGpBMEtMRzJmR3FGZzN6R3FvdGNJZENyY08xZGt0SEQ2Vy16VlFtYXl6WmlrWmNNNzhsWjRyTFA3X1pSNWlGVWRlZEdXMWo1Wklad3lWTVZZOVltdm5sZmRGTUZaZmc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnpaaVh6UUEya19UY0lZMzIwemQ0UnpjUUlaRnA1Mks4WElfSExZUnYzV1RFVFVJNE9IaFpnR2pyNDA4VktIeF9RT204Tk54U25YR09NT0VYLTlEdGpBMEtMRzJmR3FGZzN6R3FvdGNJZENyY08xZGt0SEQ2Vy16VlFtYXl6WmlrWmNNNzhsWjRyTFA3X1pSNWlGVWRlZEdXMWo1Wklad3lWTVZZOVltdm5sZmRGTUZaZmc?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "scanx.trade",
+      "title": "Enlight Renewable Energy raises FY26 sales guidance to $810M-$830M - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnpaaVh6UUEya19UY0lZMzIwemQ0UnpjUUlaRnA1Mks4WElfSExZUnYzV1RFVFVJNE9IaFpnR2pyNDA4VktIeF9RT204Tk54U25YR09NT0VYLTlEdGpBMEtMRzJmR3FGZzN6R3FvdGNJZENyY08xZGt0SEQ2Vy16VlFtYXl6WmlrWmNNNzhsWjRyTFA3X1pSNWlGVWRlZEdXMWo1Wklad3lWTVZZOVltdm5sZmRGTUZaZmc?oc=5",
+      "published": "Mon, 30 Nov 2026 20:43:39 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Raised FY26 sales guidance to $810M-$830M is a guidance change that directly affects long-term earnings power and the growth thesis from the renewable project pipeline.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Enlight raises FY26 sales guidance to $810M-$830M",
+      "summary": "Per a scanx.trade headline, Enlight Renewable Energy has raised its FY26 sales guidance to $810M-$830M. Only the headline was available; the full article was not read, so the prior guidance range, the drivers of the raise and any change to profit guidance are unknown.",
+      "why_it_matters": "A guidance raise is a material event under our rubric. It bears directly on the thesis that the project pipeline is turning into revenue growth. A raise suggests projects are reaching operation and generating revenue at or ahead of plan, which supports long-term earnings power. The size of the raise and whether it comes from operations or from one-offs such as FX or asset sales need checking against the full release.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Enlight raised its FY26 sales guidance to a range of $810M-$830M.",
+          "quote": "Enlight Renewable Energy raises FY26 sales guidance to $810M-$830M",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What was the prior FY26 revenue guidance, and which projects or regions drove the increase?",
+        "Was EBITDA or profit guidance raised as well, or only revenue?",
+        "How much of the raise comes from new US projects reaching commercial operation versus electricity prices, FX or one-off items?",
+        "Does the higher guidance change your project financing needs or leverage targets for the rest of the pipeline?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDZuU0JUckJDc1BmOXZubElRZWUxUF9NVXhKWTNyQTFpMF9abjRvbU5IN3MxRXI1OWVrcVdPWm1FQ3JJZ0J1Tjh0Zk1iNWdkUFVPUzJDSFRhanFnOXFtZGxkWEFiNlpLdHlOcklDNDlCUDR1SVRIVjZSYWMzRE9lNW5Qa1g0eWtVN205Z19CcmlDWEV3S1VnOWNZQkxrMGpsQ0JhVVBrbmFpUlRmRmd6ekNkZV82MklrdURVcXZR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDZuU0JUckJDc1BmOXZubElRZWUxUF9NVXhKWTNyQTFpMF9abjRvbU5IN3MxRXI1OWVrcVdPWm1FQ3JJZ0J1Tjh0Zk1iNWdkUFVPUzJDSFRhanFnOXFtZGxkWEFiNlpLdHlOcklDNDlCUDR1SVRIVjZSYWMzRE9lNW5Qa1g0eWtVN205Z19CcmlDWEV3S1VnOWNZQkxrMGpsQ0JhVVBrbmFpUlRmRmd6ekNkZV82MklrdURVcXZR?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Enlight Renewable Energy (NASDAQ:ENLT) Shares Gap Up - What's Next? - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdDZuU0JUckJDc1BmOXZubElRZWUxUF9NVXhKWTNyQTFpMF9abjRvbU5IN3MxRXI1OWVrcVdPWm1FQ3JJZ0J1Tjh0Zk1iNWdkUFVPUzJDSFRhanFnOXFtZGxkWEFiNlpLdHlOcklDNDlCUDR1SVRIVjZSYWMzRE9lNW5Qa1g0eWtVN205Z19CcmlDWEV3S1VnOWNZQkxrMGpsQ0JhVVBrbmFpUlRmRmd6ekNkZV82MklrdURVcXZR?oc=5",
+      "published": "Tue, 01 Dec 2026 16:29:40 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a MarketBeat daily price-move story (shares gapping up) with no new fundamental information on Enlight's project pipeline, financing, guidance, or policy exposure, so it does not affect the thesis of growth from Israeli, European and US renewable projects.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObGhXTmplWkNEblYweTlkOF9nRUNvelo5RE00eTJPNkxpSWIxaVpDVUg1VFVTVUZhdkFuck5wX0Q2Uko0QTA4ZnE0NXl3T2FDTXBzVW5MSHpjdERuUGk3b2MyYjdPYWpzRWtKSl9XdkIxTXIxUmNrTHJvdERtd1Z1alJ0M1UySDNLU1c5c21ybmU2c2gteW5xeU9DdVAweUNKa1NiNy11S0hQblZfNDZlWWlTUDJMNFBwTUVES1JwSjJwc05RM3hUeHJ4M1ZCdXQxcWlBVFpWcnUzSWhkQVZFME5IenI2ZFk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObGhXTmplWkNEblYweTlkOF9nRUNvelo5RE00eTJPNkxpSWIxaVpDVUg1VFVTVUZhdkFuck5wX0Q2Uko0QTA4ZnE0NXl3T2FDTXBzVW5MSHpjdERuUGk3b2MyYjdPYWpzRWtKSl9XdkIxTXIxUmNrTHJvdERtd1Z1alJ0M1UySDNLU1c5c21ybmU2c2gteW5xeU9DdVAweUNKa1NiNy11S0hQblZfNDZlWWlTUDJMNFBwTUVES1JwSjJwc05RM3hUeHJ4M1ZCdXQxcWlBVFpWcnUzSWhkQVZFME5IenI2ZFk?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "UBS Group Issues Pessimistic Forecast for Enlight Renewable Energy (NASDAQ:ENLT) Stock Price - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObGhXTmplWkNEblYweTlkOF9nRUNvelo5RE00eTJPNkxpSWIxaVpDVUg1VFVTVUZhdkFuck5wX0Q2Uko0QTA4ZnE0NXl3T2FDTXBzVW5MSHpjdERuUGk3b2MyYjdPYWpzRWtKSl9XdkIxTXIxUmNrTHJvdERtd1Z1alJ0M1UySDNLU1c5c21ybmU2c2gteW5xeU9DdVAweUNKa1NiNy11S0hQblZfNDZlWWlTUDJMNFBwTUVES1JwSjJwc05RM3hUeHJ4M1ZCdXQxcWlBVFpWcnUzSWhkQVZFME5IenI2ZFk?oc=5",
+      "published": "Wed, 02 Dec 2026 16:07:26 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst rating or price target change from UBS is a sector-level sentiment signal that does not itself alter Enlight's project pipeline, financing, or leverage, so it is relevant context but unlikely to change the growth thesis on its own.",
+    "headline_only": true,
+    "brief": {
+      "headline": "UBS issues pessimistic forecast for Enlight (ENLT) stock price",
+      "summary": "Based only on the headline (the full article was not read), UBS Group has issued a pessimistic forecast for Enlight Renewable Energy's stock price. The headline does not say whether this is a price target cut, a rating downgrade or both, and gives no figures or reasons.",
+      "why_it_matters": "This is an analyst view change, which is context rather than a change to the thesis by itself, so it is worth_a_look. It matters only if UBS's reasoning points to pressure on the thesis drivers: project delays, tougher project financing, US tax-credit policy, interest rates or Israel risk. The headline gives no fundamental news such as guidance, project or financing changes.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "UBS Group has issued a pessimistic forecast for Enlight's stock price.",
+          "quote": "UBS Group Issues Pessimistic Forecast for Enlight Renewable Energy (NASDAQ:ENLT) Stock Price",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is there any change to guidance or project timelines that could explain a more cautious sell-side view?",
+        "How exposed is the US pipeline to changes in energy tax-credit policy, and how much of it is already safe-harbored?",
+        "How are higher interest rates and financing costs affecting project returns and the pace of new project financing?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUVJX3ZzQ2NkeHczRWtYNzRnX3Ryb28ySkRBT0hUUWtrekd6dzBoclU2WnBuR2psQjl2RERJbUExcDEyZGJuNDkweXcydEpFSUt0MkNQQ0d0dFgyWUk5SUpGbWktdE1RZ1BoUHFZN3p3VjZaYmVNY0d2QUhBanRRNjk4ZUdkWmo4cGRjYXJNQzl4UjFGdlFJMFVCaTJMcWF5M042REh3RXptYmZScWtPTGlXNjZMaVpYbENRckRuejJTNklJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUVJX3ZzQ2NkeHczRWtYNzRnX3Ryb28ySkRBT0hUUWtrekd6dzBoclU2WnBuR2psQjl2RERJbUExcDEyZGJuNDkweXcydEpFSUt0MkNQQ0d0dFgyWUk5SUpGbWktdE1RZ1BoUHFZN3p3VjZaYmVNY0d2QUhBanRRNjk4ZUdkWmo4cGRjYXJNQzl4UjFGdlFJMFVCaTJMcWF5M042REh3RXptYmZScWtPTGlXNjZMaVpYbENRckRuejJTNklJ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "Is Enlight Renewable Energy Ltd (ENLT) Overvalued After 6.0% Rally? GF Value Says Overvalued - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMUVJX3ZzQ2NkeHczRWtYNzRnX3Ryb28ySkRBT0hUUWtrekd6dzBoclU2WnBuR2psQjl2RERJbUExcDEyZGJuNDkweXcydEpFSUt0MkNQQ0d0dFgyWUk5SUpGbWktdE1RZ1BoUHFZN3p3VjZaYmVNY0d2QUhBanRRNjk4ZUdkWmo4cGRjYXJNQzl4UjFGdlFJMFVCaTJMcWF5M042REh3RXptYmZScWtPTGlXNjZMaVpYbENRckRuejJTNklJ?oc=5",
+      "published": "Wed, 02 Dec 2026 00:07:47 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a GuruFocus valuation-commentary piece about a 6.0% share price rally with no new company fact (no project milestone, financing, guidance, or policy change), so it does not bear on the pipeline-driven thesis and is only a short-term price-move story.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE01MkE5eXVmejJ1am5TSHV1QjBsX2JVdGdueGotSkNDRlFjOER1WktHc2VLdXRpUi1wbU1hdmxIOUlBMjlabnFPSlF1UDRCaGNoYVZ1ZnFGNjU3V2Etb1VkbVZ1RnkzMEtRQXJVeUVBT05VUDd2TkxWeXk1SVM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01MkE5eXVmejJ1am5TSHV1QjBsX2JVdGdueGotSkNDRlFjOER1WktHc2VLdXRpUi1wbU1hdmxIOUlBMjlabnFPSlF1UDRCaGNoYVZ1ZnFGNjU3V2Etb1VkbVZ1RnkzMEtRQXJVeUVBT05VUDd2TkxWeXk1SVM?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Wed: TASE dips led by banks - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01MkE5eXVmejJ1am5TSHV1QjBsX2JVdGdueGotSkNDRlFjOER1WktHc2VLdXRpUi1wbU1hdmxIOUlBMjlabnFPSlF1UDRCaGNoYVZ1ZnFGNjU3V2Etb1VkbVZ1RnkzMEtRQXJVeUVBT05VUDd2TkxWeXk1SVM?oc=5",
+      "published": "Wed, 02 Dec 2026 16:41:25 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily Tel Aviv Stock Exchange market wrap about bank-led price dips, not about Enlight Renewable Energy's project pipeline, financing, or guidance, so it does not affect the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2lxbkFPNXJPdnVXN29SbVFYcEZlNlVjLTZvZzBwR3plTHJuY0RqMXBNWjlGZ210UW1KTzhWbnNIQkNPMzQ0QXZ2Q0NTR2tBWEJUMnlzYnpPLWJ4VTdicEFPdGJBanQ1V3d4bjlkZG02NDk4WkJpc000Y3VPcWk1MXBwTHYzd0tzcFdFYTVZYjlaUEZ4X0pUTg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2lxbkFPNXJPdnVXN29SbVFYcEZlNlVjLTZvZzBwR3plTHJuY0RqMXBNWjlGZ210UW1KTzhWbnNIQkNPMzQ0QXZ2Q0NTR2tBWEJUMnlzYnpPLWJ4VTdicEFPdGJBanQ1V3d4bjlkZG02NDk4WkJpc000Y3VPcWk1MXBwTHYzd0tzcFdFYTVZYjlaUEZ4X0pUTg?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "ENLT Price Target Lowered by UBS -- Buy Rating Maintained - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa2lxbkFPNXJPdnVXN29SbVFYcEZlNlVjLTZvZzBwR3plTHJuY0RqMXBNWjlGZ210UW1KTzhWbnNIQkNPMzQ0QXZ2Q0NTR2tBWEJUMnlzYnpPLWJ4VTdicEFPdGJBanQ1V3d4bjlkZG02NDk4WkJpc000Y3VPcWk1MXBwTHYzd0tzcFdFYTVZYjlaUEZ4X0pUTg?oc=5",
+      "published": "Wed, 02 Dec 2026 17:03:44 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst price-target cut by UBS with the Buy rating maintained is an analyst rating/target change that is relevant context for the Enlight growth thesis but unlikely to change the case by itself, since no fundamental project, financing, or guidance change is stated.",
+    "headline_only": true,
+    "brief": {
+      "headline": "UBS lowers Enlight (ENLT) price target, keeps Buy rating",
+      "summary": "Based on the headline only (the full article was not read): UBS has lowered its price target on Enlight Renewable Energy (ENLT) and kept its Buy rating. The headline gives neither the new or old target nor UBS's reasoning.",
+      "why_it_matters": "This is an analyst rating change, which counts as worth_a_look under the rubric and is unlikely to change the thesis by itself. The Buy rating stands, so the broker still supports the case. However, a lower target can reflect changed assumptions on project timing, financing costs, interest rates, US tax-credit policy or Israel risk, all of which are on our watch list. The reason should be checked against the full note.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "UBS lowered its price target on Enlight (ENLT).",
+          "quote": "ENLT Price Target Lowered by UBS",
+          "verified": true
+        },
+        {
+          "claim": "UBS kept its Buy rating on the stock.",
+          "quote": "Buy Rating Maintained",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have there been any changes to expected commercial operation dates or project financing terms for the US, European or Israeli pipeline that analysts may be reflecting?",
+        "How exposed is the US pipeline to changes in energy tax-credit policy, and what share of it is already safe-harbored?",
+        "How sensitive are project returns and guidance to the current interest-rate environment?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ManNxRnMtUUlvNnp3VnJMY1VPS0QwVWJXUHNndlhSdndvQVpBdWl4M3V2WUVNQzBBQ1Z1S0hIOFQ1QkZpSklBN1J4cUFjbUZBTURKb0xiX3p6ZEs0bExtNWRyTXVadHMzbC1Wag?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ManNxRnMtUUlvNnp3VnJMY1VPS0QwVWJXUHNndlhSdndvQVpBdWl4M3V2WUVNQzBBQ1Z1S0hIOFQ1QkZpSklBN1J4cUFjbUZBTURKb0xiX3p6ZEs0bExtNWRyTXVadHMzbC1Wag?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "תפוחי אדמה עם שליחות: המיזם בעוטף שמוקדש לזכרו של יפתח יעבץ ז\"ל - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ManNxRnMtUUlvNnp3VnJMY1VPS0QwVWJXUHNndlhSdndvQVpBdWl4M3V2WUVNQzBBQ1Z1S0hIOFQ1QkZpSklBN1J4cUFjbUZBTURKb0xiX3p6ZEs0bExtNWRyTXVadHMzbC1Wag?oc=5",
+      "published": "Wed, 02 Dec 2026 07:17:19 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (Hebrew, roughly 'Potatoes with a mission: the Gaza-envelope venture dedicated to the memory of Yiftah Yaakov') is about an agricultural initiative and does not concern Enlight Renewable Energy, its renewable project pipeline, financing, or subsidies, so it is not relevant to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lejVGN1E0MFhYcXNLQzB3NU1ZeGU3dndVQ0NtYVJhaWZyb3gzR19HR01aOXZHVEJrcUpDMnVxTmhuUE5KcUdnNzVFUC1QRlFSbnFpcVlXSGZ1RkcyT1NCeUxZMFlmMHJC?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lejVGN1E0MFhYcXNLQzB3NU1ZeGU3dndVQ0NtYVJhaWZyb3gzR19HR01aOXZHVEJrcUpDMnVxTmhuUE5KcUdnNzVFUC1QRlFSbnFpcVlXSGZ1RkcyT1NCeUxZMFlmMHJC?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הבורסה בתל אביב ננעלה בירידות; מדד הבנקים נחלש ביותר מ-2% - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lejVGN1E0MFhYcXNLQzB3NU1ZeGU3dndVQ0NtYVJhaWZyb3gzR19HR01aOXZHVEJrcUpDMnVxTmhuUE5KcUdnNzVFUC1QRlFSbnFpcVlXSGZ1RkcyT1NCeUxZMFlmMHJC?oc=5",
+      "published": "Wed, 02 Dec 2026 06:17:32 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This headline is a Tel Aviv market wrap about the banking index falling over 2%, not specifically about Enlight Renewable Energy, and does not touch its renewable project pipeline, financing, or tax-credit policy.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rWXVoaXhGUkpMb2QxTlJLdzhwb0xodDlidVZJbERUck1kTk1Kc1FJNDlra2JIWllZSE1NSGtJV1R0SHFKMERGWmlDSVFFYjZ6bE5QaW9ZNXBjaE1EUXFiUXpMSmhhUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rWXVoaXhGUkpMb2QxTlJLdzhwb0xodDlidVZJbERUck1kTk1Kc1FJNDlra2JIWllZSE1NSGtJV1R0SHFKMERGWmlDSVFFYjZ6bE5QaW9ZNXBjaE1EUXFiUXpMSmhhUQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "הבורסה נבלמה בהמתנה להקמת ממשלה: מדד ת”א 90 איבד 1.2%, מדד הבנקים ב-2% - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rWXVoaXhGUkpMb2QxTlJLdzhwb0xodDlidVZJbERUck1kTk1Kc1FJNDlra2JIWllZSE1NSGtJV1R0SHFKMERGWmlDSVFFYjZ6bE5QaW9ZNXBjaE1EUXFiUXpMSmhhUQ?oc=5",
+      "published": "Wed, 02 Dec 2026 15:49:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a market wrap about the Tel Aviv exchange falling on index moves (TA-90 down 1.2%, banks index down 2%) pending government formation; it is not specifically about Enlight Renewable Energy and does not touch its project pipeline, financing, or tax-credit policy, so it is a daily price-move story with no action implication.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iSHdOV3UzTG1XLU0zdVd3ZjdBYkN1amg5dzE1UGI3YVRZVWFrR05uN0I0OW9HeEZuTDFmNU1TTlV1TDR4Z29TTmRiSjVjS1lIbHlsRlNqQ2pWbEUtcWRfSHFmUnpQMDQ1?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iSHdOV3UzTG1XLU0zdVd3ZjdBYkN1amg5dzE1UGI3YVRZVWFrR05uN0I0OW9HeEZuTDFmNU1TTlV1TDR4Z29TTmRiSjVjS1lIbHlsRlNqQ2pWbEUtcWRfSHFmUnpQMDQ1?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "מה יעשו המניות הדואליות, והאנליסט האופטימי שחתך את התחזית ל-S&P 500 - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iSHdOV3UzTG1XLU0zdVd3ZjdBYkN1amg5dzE1UGI3YVRZVWFrR05uN0I0OW9HeEZuTDFmNU1TTlV1TDR4Z29TTmRiSjVjS1lIbHlsRlNqQ2pWbEUtcWRfSHFmUnpQMDQ1?oc=5",
+      "published": "Sun, 29 Nov 2026 15:27:28 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general Globes market piece about dual-listed stocks and an analyst cutting his S&P 500 forecast; it does not concern Enlight Renewable Energy's project pipeline, financing, tax-credit policy, or guidance, so it is not about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yUElOSGRiRi1qS0hrNUpSU3NpWE5kM25Vd0hYN0VQMHZDUnBtZ0FQX29UYmdVdEVudE5FN3gtNHN4QW12S0VZOEhvSmN0RkpBU29pTTNaUHl1MzR2OGUzeFRMTTJSV3RO?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yUElOSGRiRi1qS0hrNUpSU3NpWE5kM25Vd0hYN0VQMHZDUnBtZ0FQX29UYmdVdEVudE5FN3gtNHN4QW12S0VZOEhvSmN0RkpBU29pTTNaUHl1MzR2OGUzeFRMTTJSV3RO?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "די לשכפל בניינים: לאן נעלמה המקוריות באדריכלות הישראלית? - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yUElOSGRiRi1qS0hrNUpSU3NpWE5kM25Vd0hYN0VQMHZDUnBtZ0FQX29UYmdVdEVudE5FN3gtNHN4QW12S0VZOEhvSmN0RkpBU29pTTNaUHl1MzR2OGUzeFRMTTJSV3RO?oc=5",
+      "published": "Tue, 01 Dec 2026 12:33:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about originality in Israeli architecture and building design, not Enlight Renewable Energy, its renewable project pipeline, financing, or energy policy, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMixAJBVV95cUxPWEZjWW9LcmN2a2xRd2Z4Mm84bXFuUE45RldoMXJ4eENUamRRZ0pBRElNYWo5aGEyOGRsSVJramhSb3JWdGx2TFZBTWNiODlSb0lqMUhOTHBiUEp1V1doUFdLNjRUU2hyODQyem5IM2F0cEw3RzlkaFpsYnFackthMk02RDR2aXVKTzNaOHhJWGFHbFJ4UHVTTVpwS3pIZUlwUkJ0QUZSZy1NRzVoeWtJRGcyWVJtU3loZzR5Z0tncTk0UWQ5T0hYeTlxeENCTEZKM2RJSEFpNUZYcE50QVdKN29QTGk4Q2Q1QlJjX05wTXZXWk0zb0hJME9pckxRa1ptdkMza3hWeGN2YTN0MlgxT09pTGlNSU9YVFRHdjE5XzBUd0x2SzVLUXF5Ty1GNkR1QzR6eVZkbTFGMHNfNlNXUE9IcDY?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPWEZjWW9LcmN2a2xRd2Z4Mm84bXFuUE45RldoMXJ4eENUamRRZ0pBRElNYWo5aGEyOGRsSVJramhSb3JWdGx2TFZBTWNiODlSb0lqMUhOTHBiUEp1V1doUFdLNjRUU2hyODQyem5IM2F0cEw3RzlkaFpsYnFackthMk02RDR2aXVKTzNaOHhJWGFHbFJ4UHVTTVpwS3pIZUlwUkJ0QUZSZy1NRzVoeWtJRGcyWVJtU3loZzR5Z0tncTk0UWQ5T0hYeTlxeENCTEZKM2RJSEFpNUZYcE50QVdKN29QTGk4Q2Q1QlJjX05wTXZXWk0zb0hJME9pckxRa1ptdkMza3hWeGN2YTN0MlgxT09pTGlNSU9YVFRHdjE5XzBUd0x2SzVLUXF5Ty1GNkR1QzR6eVZkbTFGMHNfNlNXUE9IcDY?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "חדשות אפס שמונה",
+      "title": "מרמת השרון לשדות העוטף: תפוחי אדמה לזכרו של יפתח יעבץ יסייעו לנפגעי טראומה - חדשות אפס שמונה",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPWEZjWW9LcmN2a2xRd2Z4Mm84bXFuUE45RldoMXJ4eENUamRRZ0pBRElNYWo5aGEyOGRsSVJramhSb3JWdGx2TFZBTWNiODlSb0lqMUhOTHBiUEp1V1doUFdLNjRUU2hyODQyem5IM2F0cEw3RzlkaFpsYnFackthMk02RDR2aXVKTzNaOHhJWGFHbFJ4UHVTTVpwS3pIZUlwUkJ0QUZSZy1NRzVoeWtJRGcyWVJtU3loZzR5Z0tncTk0UWQ5T0hYeTlxeENCTEZKM2RJSEFpNUZYcE50QVdKN29QTGk4Q2Q1QlJjX05wTXZXWk0zb0hJME9pckxRa1ptdkMza3hWeGN2YTN0MlgxT09pTGlNSU9YVFRHdjE5XzBUd0x2SzVLUXF5Ty1GNkR1QzR6eVZkbTFGMHNfNlNXUE9IcDY?oc=5",
+      "published": "Wed, 02 Dec 2026 11:26:48 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a potato donation to trauma victims in memory of Yaftach Yaavetz, a local community story with no connection to Enlight Renewable Energy's renewable project pipeline, project financing, or policy watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TSE52bEppWDNueDNCdlh1OXE2YTkyR2FVdFVjQzBqQjlYajFNWWRHS2pwYVkydVlvM3hheTZCNmljTWgxOE5FUFhwbGZtVTA4bU5ENVc2S0c4YU9pTDVHZTNiZnpldw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TSE52bEppWDNueDNCdlh1OXE2YTkyR2FVdFVjQzBqQjlYajFNWWRHS2pwYVkydVlvM3hheTZCNmljTWgxOE5FUFhwbGZtVTA4bU5ENVc2S0c4YU9pTDVHZTNiZnpldw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 220.000 put (NVMI271217P00220000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TSE52bEppWDNueDNCdlh1OXE2YTkyR2FVdFVjQzBqQjlYajFNWWRHS2pwYVkydVlvM3hheTZCNmljTWgxOE5FUFhwbGZtVTA4bU5ENVc2S0c4YU9pTDVHZTNiZnpldw?oc=5",
+      "published": "Wed, 02 Dec 2026 09:57:43 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract (Dec 2027 put), a market-data listing with no news on Nova's AI process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DaVY3V1R0bHo5MDhIbWJUNmhpQnBNZXlBd1VYOHdxVnVLZFRNYk8xZnZ4QnlYTEpSNk93OUQ0cTloczBUeTBOcXcxSXlYdXotaHhjRGI1UnE3NDBKQmEteXFJbGpPNEhPSmVWQzFIN2MwS3VHY2c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DaVY3V1R0bHo5MDhIbWJUNmhpQnBNZXlBd1VYOHdxVnVLZFRNYk8xZnZ4QnlYTEpSNk93OUQ0cTloczBUeTBOcXcxSXlYdXotaHhjRGI1UnE3NDBKQmEteXFJbGpPNEhPSmVWQzFIN2MwS3VHY2c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "NVMI Feb 2027 860.000 put (NVMI270219P00860000) Seasonal returns chart - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DaVY3V1R0bHo5MDhIbWJUNmhpQnBNZXlBd1VYOHdxVnVLZFRNYk8xZnZ4QnlYTEpSNk93OUQ0cTloczBUeTBOcXcxSXlYdXotaHhjRGI1UnE3NDBKQmEteXFJbGpPNEhPSmVWQzFIN2MwS3VHY2c?oc=5",
+      "published": "Mon, 30 Nov 2026 15:26:37 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for an options contract on NVMI, a daily-trading and options-data item with no news about Nova's AI process-control demand, guidance, customers, export rules, or competition, so it doesn't affect the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTNMeTRqa1BBdVlRTjR4dV9oX2JQVmJENXhOZ245VjVNR0ZKa0p3YmJuaDRBOUhzRF9QR0syc3pCRGZHRUZiUkwxY3M1b09Kd1p0ZnBWMHZBWTYwUXJOaUJuTTVKc2N1OEJrNDNGRnJ4YW9OS3VsT3hhOVkwendhWEpaYWRDNkwwem1fM0p5TWUxMHhUSktvZ2V6Q0x2c1NzMXlhZE4wVkVRZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTNMeTRqa1BBdVlRTjR4dV9oX2JQVmJENXhOZ245VjVNR0ZKa0p3YmJuaDRBOUhzRF9QR0syc3pCRGZHRUZiUkwxY3M1b09Kd1p0ZnBWMHZBWTYwUXJOaUJuTTVKc2N1OEJrNDNGRnJ4YW9OS3VsT3hhOVkwendhWEpaYWRDNkwwem1fM0p5TWUxMHhUSktvZ2V6Q0x2c1NzMXlhZE4wVkVRZw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "24/7 Wall St.",
+      "title": "No Threat to TSMC Before 2028: Intel’s Foundry Gap Is Still Huge - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTNMeTRqa1BBdVlRTjR4dV9oX2JQVmJENXhOZ245VjVNR0ZKa0p3YmJuaDRBOUhzRF9QR0syc3pCRGZHRUZiUkwxY3M1b09Kd1p0ZnBWMHZBWTYwUXJOaUJuTTVKc2N1OEJrNDNGRnJ4YW9OS3VsT3hhOVkwendhWEpaYWRDNkwwem1fM0p5TWUxMHhUSktvZ2V6Q0x2c1NzMXlhZE4wVkVRZw?oc=5",
+      "published": "Fri, 27 Nov 2026 15:45:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Analyst commentary that TSMC faces no near-term foundry threat from Intel through 2028 is sector competition context supporting the thesis of TSMC's advanced-chip leadership, but it is an opinion piece unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "24/7 Wall St. opinion: Intel's foundry gap means no threat to TSMC before 2028",
+      "summary": "Headline only; the full article was not read. A 24/7 Wall St. piece argues that Intel's foundry business still trails TSMC by a wide margin and will not threaten TSMC before 2028. No figures, customers or node details are visible from the headline.",
+      "why_it_matters": "This is third-party commentary on competition, which bears on TSMC's moat in advanced manufacturing. It reports no new event. It is worth noting as a competition marker because the stated window runs only to 2028, which implies a possible threat after that. It does not change the thesis by itself. Rated worth_a_look.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "The article argues that Intel poses no threat to TSMC before 2028.",
+          "quote": "No Threat to TSMC Before 2028",
+          "verified": true
+        },
+        {
+          "claim": "The article describes Intel's foundry gap versus TSMC as still large.",
+          "quote": "Intel’s Foundry Gap Is Still Huge",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How does management judge the timeline for Intel Foundry, or other rivals, to reach competitive yields at leading-edge nodes and in advanced packaging?",
+        "Are any major AI customers dual-sourcing or qualifying Intel 18A/14A, and what could that mean for pricing power after 2028?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nNzlKMHZwTmI3VHcydE5Ma0pkbU9JOEpEejhVVUJTTnFqSkY5T1JheXdHSjF5WnRFYXZxV2MySUplc1Q3OEotQWZHXzBLUHdVODZES1VGSXFGSHJhOERJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nNzlKMHZwTmI3VHcydE5Ma0pkbU9JOEpEejhVVUJTTnFqSkY5T1JheXdHSjF5WnRFYXZxV2MySUplc1Q3OEotQWZHXzBLUHdVODZES1VGSXFGSHJhOERJ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "ice (אייס)",
+      "title": "מנכ\"ל בנק הפועלים בקריאה חריגה: \"להביא לייעול הצבא\" - ice (אייס)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nNzlKMHZwTmI3VHcydE5Ma0pkbU9JOEpEejhVVUJTTnFqSkY5T1JheXdHSjF5WnRFYXZxV2MySUplc1Q3OEotQWZHXzBLUHdVODZES1VGSXFGSHJhOERJ?oc=5",
+      "published": "Tue, 01 Dec 2026 11:18:41 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Bank Hapoalim's rival, Bank Hapoalim's CEO is not named here, and the item is a political/social commentary on army efficiency rather than a financial, capital, or regulatory event affecting Hapoalim's profitability, capital return, or balance sheet; it is not about Bank Hapoalim (the headline refers to Bank Hapoalim's competitor Bank Leumi-style context in Hebrew, 'בנק הפועלים' is actually Bank Hapoalim, so the CEO remark is a non-financial statement with no thesis impact).",
+    "headline_only": true
   }
 }

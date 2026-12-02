@@ -228,3 +228,18 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-02T20:58:21+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
 2026-12-02T20:58:23+00:00,Bank Hapoalim,Google News,"As refi deals flow, Gatsby lands $100M for Brickell office building from US branch of Bank Hapoalim ",noise,noise,0,False,noise,True
 2026-12-02T20:58:24+00:00,Bank Hapoalim,Google News,Hapoalim CEO: Sanctions on banks will be catastrophe for Israel - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:05+00:00,Bank Hapoalim,Google News,"מנכ""ל בנק הפועלים: ""הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם"" - גלובס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:07+00:00,Bank Hapoalim,Google News,אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - TradingView,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:09+00:00,Bank Hapoalim,Google News,פייבוקס נגד בנק הפועלים: מעכב חיבור לביט בניגוד לחוק - כלכליסט,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:11+00:00,Bank Hapoalim,Google News,אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - כלכליסט,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:12+00:00,Bank Hapoalim,Google News,"מנכ""ל בנק הפועלים: ""הסנקציות עלולות לסגור את ישראל כלכלית בפני העולם"" - גלובס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:14+00:00,Bank Hapoalim,Maya,שינוי במרשם בעלי מניות,noise,noise,0,False,noise,True
+2026-12-02T21:14:16+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-02T21:14:18+00:00,Bank Hapoalim,Maya,הודעת Moody's בנוגע להשלמת הערכה תקופתית של דירוגי הבנק,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:19+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-02T21:14:21+00:00,Enlight Renewable Energy,Google News,"Enlight Renewable Energy: Growth Delivered, Now Downgrading To A Hold (NASDAQ:ENLT) - Seeking Alpha",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:23+00:00,Enlight Renewable Energy,Google News,"UBS maintains Enlight Renewable Energy at Buy, lowers price target to $105 from $115 - TradingView",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:25+00:00,Enlight Renewable Energy,Google News,Enlight Renewable Energy raises FY26 sales guidance to $810M-$830M - scanx.trade,material,material,0,False,material,True
+2026-12-02T21:14:27+00:00,Enlight Renewable Energy,Google News,UBS Group Issues Pessimistic Forecast for Enlight Renewable Energy (NASDAQ:ENLT) Stock Price - Marke,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:28+00:00,Enlight Renewable Energy,Google News,ENLT Price Target Lowered by UBS -- Buy Rating Maintained - GuruFocus,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T21:14:30+00:00,TSMC,Google News,No Threat to TSMC Before 2028: Intel’s Foundry Gap Is Still Huge - 24/7 Wall St.,worth_a_look,worth_a_look,0,False,worth_a_look,True
