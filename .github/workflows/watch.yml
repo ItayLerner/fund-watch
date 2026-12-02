@@ -1,0 +1,60 @@
+name: Noked Watch
+
+on:
+  schedule:
+    - cron: "0 4,9,13,19 * * 1-5"   # 06:00, 11:00, 15:00, 21:00 Israel time, Mon-Fri (cron is in UTC)
+    - cron: "0 9 * * 0,6"           # once on Saturday and Sunday
+  workflow_dispatch:           # adds a "Run workflow" button, for testing
+
+permissions:
+  contents: write              # lets the run save its results back to the repo
+  pages: write                 # lets it publish the page
+  id-token: write              # needed by the publish step
+
+concurrency:
+  group: noked-watch           # never two runs at once
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install packages
+        run: pip install -r requirements.txt
+
+      - name: Collect, brief, check and build the page
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: |
+          python collect.py
+          python brief.py 100
+          python check.py 100
+          python digest.py
+
+      - name: Save results to the repo
+        run: |
+          git config user.name "noked-watch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add seen.json new_items.json briefs.json eval_log.csv summaries.json docs
+          git diff --cached --quiet || git commit -m "Automatic run"
+          git pull --rebase
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
