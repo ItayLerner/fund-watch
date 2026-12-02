@@ -77,19 +77,26 @@ class CompanySummary(BaseModel):
 
 def summarize_company(company_name, groups, saved):
     """Sum up a company's recent stories in a few sentences. Reuses the saved one if nothing changed."""
-    mains = [sorted(g, key=lambda r: TIER_ORDER[final_tier(r)])[0] for g in groups]
     all_ids = sorted(r["item"]["id"] for g in groups for r in g)
     key = hashlib.sha1(" ".join(all_ids).encode()).hexdigest()     # changes only when the stories change
     if saved.get(company_name, {}).get("key") == key:
         return saved[company_name]["text"]
 
-    stories = "\n".join(f"- [{TIER_LABEL[final_tier(r)]}, {parse_date(r['item']['published']):%d %b}] "
-                        f"{r['brief']['headline']}: {r['brief']['summary']}" for r in mains)
+    lines = []
+    for g in groups:
+        r, *others = sorted(g, key=lambda r: TIER_ORDER[final_tier(r)])
+        line = (f"- [{TIER_LABEL[final_tier(r)]}, {parse_date(r['item']['published']):%d %b}] "
+                f"{r['brief']['headline']}: {r['brief']['summary']}")
+        if others:   # other outlets' headlines on the same event often say what the main one doesn't
+            line += " Other headlines on the same event: " + "; ".join(o["item"]["title"] for o in others[:8])
+        lines.append(line)
+    stories = "\n".join(lines)
     prompt = f"""You write the top-of-page summary for {company_name} in an equity analyst's news digest.
 Below are the recent stories, already briefed. In 2 to 4 sentences of plain English, tell the analyst what
 changed, most important first. Use only what the stories say: no new facts, no numbers that are not in them.
-Where a story is based on a headline only, don't state it more firmly than the story does.
-
+Where a story is based on a headline only, don't state it more firmly than the story does. If other headlines
+on the same event agree on a detail the main story leaves open (for example who won a ruling), you may use it
+and say it comes from several headlines.
 {stories}"""
     try:
         text = ask_model("summarizer", prompt, CompanySummary).summary
