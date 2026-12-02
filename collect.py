@@ -45,9 +45,16 @@ def collect():
         count = sum(1 for it in new_items if it["company"] == company["name"])
         print(f"{company['name']}: {count} new")
 
-    save_json(OUTPUT_FILE, new_items)
+    # Keep items from earlier runs that haven't been briefed yet (for example if a run hit its cap).
+    leftovers = []
+    if os.path.exists(OUTPUT_FILE) and os.path.exists("briefs.json"):
+        with open(OUTPUT_FILE, encoding="utf-8") as f, open("briefs.json", encoding="utf-8") as g:
+            briefed = json.load(g)
+            leftovers = [it for it in json.load(f) if it["id"] not in briefed]
+
+    save_json(OUTPUT_FILE, leftovers + new_items)
     save_json(SEEN_FILE, sorted(seen))
-    print(f"\n{len(new_items)} new items saved to {OUTPUT_FILE}")
+    print(f"\n{len(new_items)} new items, plus {len(leftovers)} waiting from earlier runs, saved to {OUTPUT_FILE}")
 
 
 if __name__ == "__main__":
