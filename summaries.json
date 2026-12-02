@@ -1,0 +1,38 @@
+{
+  "Navitas Petroleum": {
+    "key": "446ab81fec2eaf2629e0a4a628dea603b167b3fa",
+    "text": "Argentine pressure over Navitas's Sea Lion project in the Falklands dominates the news, though every story is headline-only. The headlines say Argentina lost a bid to halt Falklands drilling (forum and Navitas's involvement unconfirmed), plans to widen sanctions to five companies (not named, so Navitas's inclusion is unconfirmed), and faces friction with Israel over the project. The CEO is reported to say pressure will continue but development will proceed, drilling may slip by two months, and advanced talks are under way to replace contractors who walked away; reasons, costs and schedule impact are not given. Lower-priority items: a Q3 2026 capital markets presentation, TASE approval to list securities from a private placement, and holdings-change filings by officers/interested parties, with no details on size or direction; a report of interest in acreage adjacent to Sea Lion and a possible Falklands exploration push are also headline-only."
+  },
+  "Shufersal": {
+    "key": "057185222b3dae67343022befa12e29b0381b7d8",
+    "text": "Per a Globes headline (full article not read), Shufersal reported a fall in profit and plans to launch a new chain; a separate Funder headline says co-CEO Shlomi Amir is launching 'Hyper Neto' and upgrading Shufersal Online, but no figures, timing or investment details are available for either. Other headlines point to pressure on the business, including TheMarker's 'quiet rebellion' over higher prices and falling sales and a Kan 11 piece on 'troubles' and a 'war over the consumer'; none of these give numbers, and Maariv frames reinventing Shufersal as a new challenge for the 'Amir brothers'. Two TASE filings show Migdal (19 Nov) and Harel (22 Nov) ceased to be interested parties, which usually means holdings fell below 5%, though stake sizes and reasons are unknown. Also from headlines only, Shufersal is reported to plan a 30-story tower in a real estate push, and competitor Carrefour Israel postponed its Tel Aviv IPO, with no details on either."
+  },
+  "Nova": {
+    "key": "35a433c3c2f3c95ebde7d5b637171bec893b1a36",
+    "text": "The only recent item is a Bizportal story from 25 Nov, and we have only its headline, not the full article. It says the Netherlands is 'fighting for ASML', which likely refers to US pressure on ASML, plausibly over China export controls, though this is not confirmed. The headline asks whether Tower, Nova and Camtek could also be 'in the Americans' sights'. It is a question only and does not report any new US measure naming Nova."
+  },
+  "Camtek": {
+    "key": "a8724c29b5ec6eb731073b0682e9975d78bed6ea",
+    "text": "Priortech, Camtek's controlling shareholder, has reportedly bought about $16 million of Camtek shares. This rests on a headline only, as the full article was not read, so details are unconfirmed. The headline does not give the price, share count, resulting ownership level, whether the purchase was on the open market or a private deal, or the reason for it."
+  },
+  "TSMC": {
+    "key": "88036bbaff0aee36cf7ad049ed988b99044fa773",
+    "text": "The biggest items are a headline-only report that TSMC has proposed a $22.6B advanced wafer facility in Texas, and a headline-only report that its A14 1.4nm-class node is ready for chip design, with 'Boost Cells' offering a 14% performance gain or 23% power cut versus N2P. Site, timing, funding and US capex fit for the Texas plan are unknown, and local Brazos County coverage (a town hall and an economy-and-utilities story) points to a proposed TSMC facility there, though its status and details are unclear. Smaller items: a headline-only TechInsights analysis identifies Apple's A20 Pro as a TSMC 2nm chip, and TSMC previewed an agentic AI design kit, with no details on availability or pricing. A Trump groundbreaking visit for an unnamed Nvidia supplier cannot be tied to TSMC, and a Yahoo Finance piece says the stock may be reasonable after new export curbs whose details are not given."
+  },
+  "Menif Financial Services": {
+    "key": "6e57f63586e5d411f055a3d38c1050e13781d608",
+    "text": "Menif Financial Services has extended the validity of its shelf prospectus, originally dated 27.11.24, to 27.11.27, according to a TASE filing on Maya. This is the only recent development. The report rests on the headline alone and the full filing was not read, so it is unclear whether any new issuance is planned, or what its size, terms or timing would be."
+  },
+  "Bank Leumi": {
+    "key": "5917e824d6cfc484d107ab32779ea91ff67f67b2",
+    "text": "Credit signals for Bank Leumi were steady: per headlines only, Moody's kept its rating with a stable outlook (29 Nov) and Fitch affirmed the AA- rating on its covered bonds with a Stable outlook (27 Nov), with no sign of a rating change in either. Separately, a headline reports Leumi and Migdal co-financing a deal of roughly NIS 1bn in Jerusalem, but the borrower, project, Leumi's share and terms are unknown. Sector items, none naming Leumi, include a dollar shortage at Israeli banks lifting the USD to a 14-month high against the shekel, headlines on record bank quarterly profits above NIS 8bn and on public complaints, and a Bank Hapoalim NIS 21m customer refund after Banking Supervision intervened; all are headline-only and offer limited direct read-through to Leumi."
+  },
+  "Bank Hapoalim": {
+    "key": "447146fa7555c0d519bd11d931919c3dcfdf7352",
+    "text": "The most significant item is a reported NIS 600 million lawsuit against Bank Hapoalim tied to what C14 calls a \"huge error in the system\"; this is based on the headline only, so the nature of the error, the claimant, whether it is a class action and the case stage are unknown. Separately, the bank reported on Maya that a motion has been filed to approve a class action over its \"On-Time\" fee, though the amount, allegations, plaintiff and the bank's position are not known (headline only). On the sector side, Isracard is reportedly in talks to acquire digital bank One Zero, and Israel is reportedly reconsidering a decade-old plan linking Palestinian banks to its financial system; both are headline-only, Hapoalim is not named in either, and no terms, timing or Hapoalim exposure are given."
+  },
+  "Enlight Renewable Energy": {
+    "key": "818e2c01b5d31bdf92d349d9f08245ba01eda261",
+    "text": "The only item for Enlight is a headline-level report that Italy's second MACSE auction awarded 16 GWh of energy storage capacity to seven companies. The headline does not name the winners, so it is unclear whether Enlight took part or won any capacity. Treat this as unconfirmed for Enlight until the full article or winner list is checked."
+  }
+}
