@@ -180,3 +180,51 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-01T21:17:21+00:00,Enlight Renewable Energy,Maya,תוצאות רבעון 3 לשנת 2026,material,worth_a_look,1,True,material,True
 2026-12-01T21:17:31+00:00,Enlight Renewable Energy,Maya,"FORM 3 - שינוי החזקות ב""ע/נ.משרה - Mentser Lior",noise,worth_a_look,1,True,noise,True
 2026-12-01T21:17:33+00:00,Enlight Renewable Energy,Maya,"Form 4-שינוי החזקות ב""ע/נ.משרה- Osnat Yanushevsky Yacoby",noise,noise,0,False,noise,True
+2026-12-02T20:53:49+00:00,Navitas Petroleum,Google News,Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - WHEC.com,material,worth_a_look,1,True,material,True
+2026-12-02T20:54:02+00:00,Navitas Petroleum,Google News,"NVPT: Record 9M earnings and output, with Sea Lion progress amid geopolitical risks - TradingView",material,worth_a_look,1,True,material,True
+2026-12-02T20:54:17+00:00,Navitas Petroleum,Google News,Falklands Oil Junior Jumps 17% After UN Tribunal Rejects Argentina Bid - The Globe and Mail,material,noise,1,True,worth_a_look,False
+2026-12-02T20:54:26+00:00,Navitas Petroleum,Google News,Court turns down Argentina's bid to block Falklands oil drilling - Baird Maritime,material,worth_a_look,1,True,material,True
+2026-12-02T20:54:28+00:00,Navitas Petroleum,Google News,Argentina Loses Falklands Oil Challenge as Sea Lion Project Clears Major Legal Hurdle - Share Talk,material,material,0,False,material,True
+2026-12-02T20:54:30+00:00,Navitas Petroleum,Google News,Tribunal rejects Argentina’s bid to halt Sea Lion oil project off Falklands - CEO Magazyn,material,material,0,False,material,True
+2026-12-02T20:54:40+00:00,Navitas Petroleum,Google News,Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - Gloucester Daily Time,material,worth_a_look,1,True,material,True
+2026-12-02T20:54:50+00:00,Navitas Petroleum,Google News,UN-backed court rejects Argentine bid to halt Falklands oil project - Free Malaysia Today,material,worth_a_look,1,True,material,True
+2026-12-02T20:55:02+00:00,Navitas Petroleum,Google News,Navitas Petroleum stock gets Sea Lion boost after ITLOS ruling - ad-hoc-news.de,material,worth_a_look,1,True,material,True
+2026-12-02T20:55:15+00:00,Navitas Petroleum,Google News,"מנכ""ל נאוויטס: ""אם הייתי יכול לבחור, הייתי מעדיף שותף אמריקאי"" - מה הלו""ז להחלפת הקבלנים שנטשו? - בי",material,worth_a_look,1,True,material,True
+2026-12-02T20:55:17+00:00,Navitas Petroleum,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:55:25+00:00,Shufersal,Google News,רבעון קשה לשופרסל: ירידה בכלל המדדים - חוץ מבנתון הזה - mako,material,worth_a_look,1,True,material,True
+2026-12-02T20:55:27+00:00,Shufersal,Google News,היפר נטו חוזר: שופרסל מחזירה את הפורמט הנוסטלגי ומבטיחה לשפר את האונליין - פואנטה,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:55:28+00:00,Shufersal,Google News,נדחתה ייצוגית נגד שופרסל על איחורי משלוחים: צרכנים צריכים להכיר את החוק - YNET,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:55:39+00:00,Shufersal,Google News,"נדחתה תביעה ייצוגית נגד שופרסל: ""אין מדיניות של אפס תקלות"" - גלובס",worth_a_look,material,1,True,worth_a_look,True
+2026-12-02T20:55:41+00:00,Shufersal,Google News,"הרווחים של שופרסל וויקטורי נשחקים - בחו""ל כבר הבינו מה הצרכן רוצה | ד""ר חזי גור מזרחי - מעריב",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:55:43+00:00,Shufersal,Google News,"בדרך לרווחיות גבוהה יותר, רשת שופרסל מאבדת מכירות למתחרים - כלכליסט",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:55:45+00:00,Shufersal,Google News,בגלל האיחורים במשלוחים: הלקוח תבע את שופרסל - ולא ציפה להפתעה בבית המשפט - מעריב,noise,noise,0,False,noise,True
+2026-12-02T20:55:51+00:00,Shufersal,Maya,"תוצאות אסיפה כללית מיום 2.12.26, אושר: מינויים מחדש, מינוי דירק'",noise,worth_a_look,1,True,noise,True
+2026-12-02T20:55:53+00:00,Nova,Google News,"Liontrust Investment Partners LLP Acquires 62,718 Shares of Nova Ltd. $NVMI - MarketBeat",noise,noise,0,False,noise,True
+2026-12-02T20:56:06+00:00,Nova,Google News,What Makes Nova Ltd. (NVMI) a New Strong Buy Stock - Yahoo Finance,worth_a_look,noise,1,True,noise,True
+2026-12-02T20:56:19+00:00,Camtek,Google News,Camtek (NASDAQ:CAMT) Reports Third Quarter 2026 Results and Fourth Quarter Outlook: Stock Actively T,material,worth_a_look,1,True,worth_a_look,False
+2026-12-02T20:56:31+00:00,Camtek,Google News,Form 13D/A CAMTEK LTD For: 26 November By Investing.com - Investing.com Australia,material,worth_a_look,1,True,material,True
+2026-12-02T20:56:33+00:00,Camtek,Google News,"ניתוח: הצעת חוק MATCH האמריקנית עלולה לפגוע גם בקמטק, שסין הייתה 49% מהכנסותיה ב־2025 - Chiportal",material,material,0,False,material,True
+2026-12-02T20:56:43+00:00,TSMC,Google News,Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories - AP ,material,worth_a_look,1,True,worth_a_look,True
+2026-12-02T20:56:54+00:00,TSMC,Google News,TSMC considers new $22.6B semiconductor plant close to Musk's Terafab - Austin American-Statesman,worth_a_look,material,1,True,worth_a_look,True
+2026-12-02T20:56:56+00:00,TSMC,Google News,Congressman Hamadeh Welcomes President Trump to Arizona for TSMC’s Historic Groundbreaking - Congres,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:56:58+00:00,TSMC,Google News,TSMC: Starting To Look Like A Buy Again (Rating Upgrade) (NYSE:TSM) - Seeking Alpha,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:57:00+00:00,TSMC,Google News,TSMC asks Texas for tax incentives to build semiconductor manufacturing campus - KJZZ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:57:02+00:00,TSMC,Google News,"Neighbors ask Brazos County for TSMC promises in writing, raise water and land concerns - KBTX News ",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:57:11+00:00,TSMC,Google News,TSMC: Unlocking Margin Upside As 2nm Scales (NYSE:TSM) - Seeking Alpha,worth_a_look,noise,1,True,noise,True
+2026-12-02T20:57:13+00:00,TSMC,Google News,Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant - 24/7 Wall St.,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:57:22+00:00,TSMC,Google News,‘We were shocked’: Neighbors of proposed TSMC site speak out - KBTX News 3,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-02T20:57:24+00:00,TSMC,Google News,Taiwan Semiconductor Will Cross $200B in Annual Revenue Before ASML Reaches $60B—Making Foundry Scal,noise,noise,0,False,noise,True
+2026-12-02T20:57:36+00:00,TSMC,Google News,The New Tariffs Spare Taiwan's Chips. What It Means for Taiwan Semiconductor and Apple Stock - 24/7 ,material,worth_a_look,1,True,worth_a_look,True
+2026-12-02T20:57:46+00:00,TSMC,Google News,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock - Yahoo,material,worth_a_look,1,True,material,True
+2026-12-02T20:57:47+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-02T20:57:49+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-02T20:57:59+00:00,Bank Leumi,Google News,Bank Leumi stock updates Q3 dividend to 0.8142328 NIS per share - ad-hoc-news.de,noise,material,1,True,noise,True
+2026-12-02T20:58:10+00:00,Bank Leumi,Google News,"בנק לאומי ומגדל מעמידים אשראי של 970 מיליון שקל לפרויקט ""מגדלי עתיד"" בירושלים - מגדילים",noise,worth_a_look,1,True,noise,True
+2026-12-02T20:58:12+00:00,Bank Leumi,Google News,המינוי הבכיר החדש בלאומי פרטנרס - גלובס,noise,noise,0,False,noise,True
+2026-12-02T20:58:14+00:00,Bank Leumi,Google News,ירושלים: מסגרת אשראי של 970 מיליון שקל לפרויקט - YNET,noise,noise,0,False,noise,True
+2026-12-02T20:58:15+00:00,Bank Leumi,Google News,בנק לאומי במהלך ענק: דני פלד יוביל יחידת השקעות חדשה בהייטק - ice (אייס),worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-02T20:58:17+00:00,Bank Leumi,Maya,"התאמת מחירי רצפה של כתבי התחייבות נדחים (סדרות 402, 405, 406 ו- 407)",noise,noise,0,False,noise,True
+2026-12-02T20:58:19+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-02T20:58:21+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-02T20:58:23+00:00,Bank Hapoalim,Google News,"As refi deals flow, Gatsby lands $100M for Brickell office building from US branch of Bank Hapoalim ",noise,noise,0,False,noise,True
+2026-12-02T20:58:24+00:00,Bank Hapoalim,Google News,Hapoalim CEO: Sanctions on banks will be catastrophe for Israel - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
