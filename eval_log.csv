@@ -270,3 +270,11 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-03T15:27:46+00:00,Bank Leumi,Maya,S&P Global Ratings הודיעה על הוספת דירוג RXG לדירוג הבנק,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-03T15:27:48+00:00,Enlight Renewable Energy,Google News,"UBS Maintains Enlight Renewable Energy(ENLT.US) With Buy Rating, Cuts Target Price to $105 - Moomoo",worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-03T15:27:50+00:00,Enlight Renewable Energy,Google News,האיחוד האירופי מקדם רפורמה ברשת החשמל - האם זו בשורה גם לחברות הקלינטק הישראליות? - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T21:03:03+00:00,Camtek,Google News,"Goldman Sachs downgrades Camtek to Sell from Neutral, lowers price target to $105 from $125 - Tradin",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T21:03:04+00:00,Camtek,Google News,Priortech Invests $16 Million to Increase Camtek Stake to 20.94% - Spherical Insights,material,material,0,False,material,True
+2026-12-03T21:03:06+00:00,Camtek,Google News,"Camtek Ltd.: Sell by The Goldman Sachs Gr (Dec 3, 2026) - www.sharewise.com",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T21:03:08+00:00,Camtek,Google News,Camtek stock: Morgan Stanley raises target to 167 US dollars - AD HOC NEWS,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T21:03:09+00:00,Camtek,Google News,Camtek stock: Goldman Sachs downgrades shares to Sell - AD HOC NEWS,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T21:03:11+00:00,Camtek,Google News,גולדמן זאקס מוריד את קמטק להמלצת מכירה בגלל החשיפה הגבוהה לסין - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T21:03:13+00:00,TSMC,Google News,Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - WILX,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T21:03:14+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
