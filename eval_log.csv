@@ -249,3 +249,14 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-03T06:22:10+00:00,TSMC,Google News,Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos County Project - The Texa,noise,worth_a_look,1,True,worth_a_look,True
 2026-12-03T06:22:12+00:00,Bank Hapoalim,Google News,אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - TradingView,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-03T06:22:14+00:00,Bank Hapoalim,Google News,הוגשה ייצוגית של 600 מיליון שקל נגד הפועלים על תקלות במערכת המסחר - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T11:23:07+00:00,Navitas Petroleum,Google News,Argentina Loses Bid to Block Offshore Oil Drilling Near Falkland Islands - Offshore Engineer Magazin,material,worth_a_look,1,True,material,True
+2026-12-03T11:23:17+00:00,Shufersal,Google News,התביעה נגד שופרסל נדחתה - זה הסכום שישלם המבקש - היום,worth_a_look,material,1,True,worth_a_look,True
+2026-12-03T11:23:19+00:00,Shufersal,Google News,"שופרסל משביחה מגדל בכפר סבא עם זכויות בנייה נוספות - מרכז הנדל""ן",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T11:23:21+00:00,Shufersal,Google News,נדחתה בקשתו של תובע סדרתי לתבוע את שופרסל בטענה לליקויים במשלוחים - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T11:23:22+00:00,TSMC,Google News,Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines - The Registe,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T11:23:24+00:00,TSMC,Google News,TSMC (TSM) Upgraded to Strong Buy: Here's Why - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T11:23:25+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-03T11:23:27+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-03T11:23:28+00:00,Bank Hapoalim,Google News,מנכ״ל בנק הפועלים קורא לממשלה הבאה לטפל באיום הסנקציות כבר ביומה הראשון - פאנדר,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T11:23:31+00:00,Bank Hapoalim,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-פדיון חלקי - פועלים אג""ח 203 ודיווח מרכז בדבר פקיעת אופציות עובדי",noise,noise,0,False,noise,True
+2026-12-03T11:23:32+00:00,Enlight Renewable Energy,Google News,"Deutsche Bank Adjusts Enlight Renewable Energy PT to $105 From $115, Maintains Buy Rating - www.mark",worth_a_look,worth_a_look,0,False,worth_a_look,True

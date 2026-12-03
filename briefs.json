@@ -16782,5 +16782,735 @@
     "tier": "noise",
     "reason": "The headline concerns Cellcom (Salcom) negotiating an acquisition of Icon, owner of i-Digital, a telecom and digital company; it is not about Enlight Renewable Energy's renewable pipeline, project financing, or Israeli renewable policy, so it has no bearing on the thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmdCX0tHckY3ejZSMmlnel9sODgxT2lsQmljNnVOUjdKemszX0dmaXdFeDY3MjBRZVF5ZGZXODhuWmZpZ1NOVXFwbEVzTnVBRGVqWUFRSTl6TnVuNG5tUTRWZzBHNEUtcEhNeUlZRThGNTBmZk5kUWdQdkRFOWZGM3h5bVdGbXBpSW1FR0hjak0yNWZNTXNycTN5cEI4dnNGR2JBYmtxUVJqMUlQN0FB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmdCX0tHckY3ejZSMmlnel9sODgxT2lsQmljNnVOUjdKemszX0dmaXdFeDY3MjBRZVF5ZGZXODhuWmZpZ1NOVXFwbEVzTnVBRGVqWUFRSTl6TnVuNG5tUTRWZzBHNEUtcEhNeUlZRThGNTBmZk5kUWdQdkRFOWZGM3h5bVdGbXBpSW1FR0hjak0yNWZNTXNycTN5cEI4dnNGR2JBYmtxUVJqMUlQN0FB?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Offshore Engineer Magazine",
+      "title": "Argentina Loses Bid to Block Offshore Oil Drilling Near Falkland Islands - Offshore Engineer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObmdCX0tHckY3ejZSMmlnel9sODgxT2lsQmljNnVOUjdKemszX0dmaXdFeDY3MjBRZVF5ZGZXODhuWmZpZ1NOVXFwbEVzTnVBRGVqWUFRSTl6TnVuNG5tUTRWZzBHNEUtcEhNeUlZRThGNTBmZk5kUWdQdkRFOWZGM3h5bVdGbXBpSW1FR0hjak0yNWZNTXNycTN5cEI4dnNGR2JBYmtxUVJqMUlQN0FB?oc=5",
+      "published": "Tue, 01 Dec 2026 11:22:07 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Court ruling blocking Argentina's challenge to offshore drilling near the Falklands is relevant to the Sea Lion development thesis, but the headline does not name Navitas and the ruling's direct impact on the company's project and legal risk is unclear, so it is context rather than a material change.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina loses bid to block offshore drilling near the Falklands, removing a legal threat to Sea Lion",
+      "summary": "Offshore Engineer Magazine reports that Argentina has lost its bid to block offshore oil drilling near the Falkland Islands. Only the headline was available and the full article was not read. The headline does not name Navitas, Sea Lion, the court or forum, or whether Argentina can appeal. Sea Lion is the main offshore development near the Falklands, so the ruling very likely concerns it.",
+      "why_it_matters": "Legal challenges to Sea Lion are on our watch list, and Sea Lion development is half the thesis. A failed Argentine attempt to block drilling reduces legal and political risk to the project. It may also make it easier to secure Sea Lion financing, since lenders and partners price sovereign-dispute risk. A court or regulatory ruling that directly affects a core project meets the material threshold. The tier is provisional until we confirm from the full article that the ruling covers Sea Lion and whether an appeal is possible.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Argentina's attempt to block offshore oil drilling near the Falkland Islands failed.",
+          "quote": "Argentina Loses Bid to Block Offshore Oil Drilling Near Falkland Islands",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does this ruling directly concern Sea Lion, and in which court or forum was it decided?",
+        "Can Argentina appeal, or pursue other legal or diplomatic routes against Sea Lion?",
+        "Does the ruling change the timing or terms of Sea Lion project financing or partner commitments?",
+        "Are any other legal or regulatory challenges to Sea Lion still pending?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The headline says the ruling is 'removing a legal threat to Sea Lion', which is more definite than the source supports. The source does not name Sea Lion or Navitas, and does not say whether an appeal is possible. The summary and why_it_matters sections do state these caveats correctly."
+      ],
+      "explanation": "The source is only a headline: Argentina lost a bid to block offshore oil drilling near the Falkland Islands. Sea Lion, operated by Navitas, is the offshore development near the Falklands, so a failed legal or regulatory attempt to block drilling there directly affects half of the thesis. Under the fund's rules, a court or regulatory ruling that directly affects a core project is material, even with the caveat that the article was not read in full. Agent B's worth_a_look treats this as sector context, which understates how directly it bears on Sea Lion. Agent A's key fact matches the headline, and the brief openly flags what is unknown (the forum, whether Sea Lion is named, the appeal route), so it is faithful. The only issue is the slightly overconfident wording of its headline."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnUHVjYlI1bHNzWklEelRLeXdxcGwtdkk5Ni1SeEdRZGxOOFN5MW14VmRiOF9LSXlQUnMzNDBtMlZaYU1jU1BselFBZ1pNdnpIbkZ6eVFjZlBIaDBDUTVxczRpaHBHdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnUHVjYlI1bHNzWklEelRLeXdxcGwtdkk5Ni1SeEdRZGxOOFN5MW14VmRiOF9LSXlQUnMzNDBtMlZaYU1jU1BselFBZ1pNdnpIbkZ6eVFjZlBIaDBDUTVxczRpaHBHdw?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "רמי לוי ויוחננוף מול שופרסל: האם יש בשר בחברות המזון אחרי הדוחות? - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnUHVjYlI1bHNzWklEelRLeXdxcGwtdkk5Ni1SeEdRZGxOOFN5MW14VmRiOF9LSXlQUnMzNDBtMlZaYU1jU1BselFBZ1pNdnpIbkZ6eVFjZlBIaDBDUTVxczRpaHBHdw?oc=5",
+      "published": "Wed, 02 Dec 2026 12:14:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a sponsored piece comparing Shufersal with rivals Rami Levy and Yochananof after recent reports, with no new company-specific data on margins, online sales, or competition that would change the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9peGNmbTRpYU9iRjNxTW1MaXYtNGNLR3hYRVcxODRzTzFnY0VKendxVnY1S3hmdHZSV2lVaWF4Nl9zaG9lS1dvZHBvOUU2SlZ4N0MxQUZxWVZZWDB0c3dLQU5vYUZ6Nl9D?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9peGNmbTRpYU9iRjNxTW1MaXYtNGNLR3hYRVcxODRzTzFnY0VKendxVnY1S3hmdHZSV2lVaWF4Nl9zaG9lS1dvZHBvOUU2SlZ4N0MxQUZxWVZZWDB0c3dLQU5vYUZ6Nl9D?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "היום",
+      "title": "התביעה נגד שופרסל נדחתה - זה הסכום שישלם המבקש - היום",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9peGNmbTRpYU9iRjNxTW1MaXYtNGNLR3hYRVcxODRzTzFnY0VKendxVnY1S3hmdHZSV2lVaWF4Nl9zaG9lS1dvZHBvOUU2SlZ4N0MxQUZxWVZZWDB0c3dLQU5vYUZ6Nl9D?oc=5",
+      "published": "Wed, 02 Dec 2026 08:52:31 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A court dismissed a lawsuit against Shufersal, a favorable outcome, but the headline suggests only the plaintiff's costs are at stake, so it is unlikely to change the margin or online-growth thesis.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Lawsuit against Shufersal dismissed, plaintiff ordered to pay an amount (headline only)",
+      "summary": "An Israeli outlet (היום) reports that a lawsuit against Shufersal was dismissed and that the plaintiff will have to pay a sum, presumably costs. Only the headline was available; the full article was not read. The nature of the claim, its size, the court involved, and the amount the plaintiff must pay are not stated in the headline.",
+      "why_it_matters": "A court ruling in Shufersal's favor is mildly positive because it removes a legal contingency. However, the headline gives no claim size or subject matter. Israeli retailers routinely face consumer class actions, and a single dismissal is unlikely to affect margins, online growth, or long-term earnings power. Rated worth_a_look rather than material until the claim's size and subject are known. It would be worth checking whether the case touched pricing or consumer-protection practices, which tie to the price-regulation risk in the thesis.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "A lawsuit against Shufersal was dismissed.",
+          "quote": "התביעה נגד שופרסל נדחתה",
+          "verified": true
+        },
+        {
+          "claim": "The plaintiff (applicant) will pay an amount, as stated in the headline.",
+          "quote": "זה הסכום שישלם המבקש",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What was the dismissed claim about, and what amount was originally sought?",
+        "Was this a class action tied to pricing, labeling or consumer-protection practices, and are similar claims still pending?",
+        "What is the total exposure across outstanding legal proceedings, and how much is provisioned?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The brief refers to 'the price-regulation risk in the thesis', but the stated thesis mentions only margins and online growth, not price regulation. This is a minor framing issue, not a factual error about the source."
+      ],
+      "explanation": "The source is only a headline: a lawsuit (or certification request, given 'המבקש') against Shufersal was dismissed, and the applicant must pay an unspecified sum. It gives no claim size, no subject matter, no court and no amount. A favorable ruling removes a legal contingency. However, without any sign that the claim was large or tied to core pricing or online practices, it does not plausibly change Shufersal's margins, online growth, balance sheet or competitive position. Dismissals of routine consumer claims against large Israeli retailers are common. That makes this worth_a_look, not material. Agent B's 'material' rests only on the generic 'court ruling' category, with no evidence of significance. Agent A's brief accurately says that only the headline was available, hedges 'presumably costs' appropriately, quotes the source correctly, and adds no invented numbers or facts. Its only stretch is attributing a price-regulation risk to the thesis, which is minor."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MYkVaRzZQTkM1R2RGbDhDUlZFR0FycllSYTVGRVMxUlNxNXhDcVZNNEJMQy1MYzgxYWhoSmRDTDNiaEpxNDNUOUlIeTFENTFGVnBmS2t4Yw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MYkVaRzZQTkM1R2RGbDhDUlZFR0FycllSYTVGRVMxUlNxNXhDcVZNNEJMQy1MYzgxYWhoSmRDTDNiaEpxNDNUOUlIeTFENTFGVnBmS2t4Yw?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "מרכז הנדל\"ן",
+      "title": "שופרסל משביחה מגדל בכפר סבא עם זכויות בנייה נוספות - מרכז הנדל\"ן",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MYkVaRzZQTkM1R2RGbDhDUlZFR0FycllSYTVGRVMxUlNxNXhDcVZNNEJMQy1MYzgxYWhoSmRDTDNiaEpxNDNUOUlIeTFENTFGVnBmS2t4Yw?oc=5",
+      "published": "Mon, 30 Nov 2026 08:58:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "This is a real estate side project (additional building rights for a Kfar Saba tower), which is unlikely to move the margin or online-growth thesis by itself, though it is a minor asset-value item worth tracking.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal reportedly adds building rights to a Kfar Saba tower",
+      "summary": "Based only on the headline (the full article was not read), Shufersal is enhancing the value of a tower in Kfar Saba through additional building rights. The headline gives no figures on the size of the rights, the expected value uplift, the capital cost or the timing.",
+      "why_it_matters": "This touches Shufersal's real estate holdings, not its core supermarket margins or online growth. Extra building rights can raise asset value and give management options to monetise property, which is relevant to capital decisions and the balance sheet. A single property upgrade is unlikely to change the investment case on its own. We would only reassess if it signals a larger real estate monetisation or a debt-funded development programme that raises leverage. Rated worth_a_look.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Shufersal is enhancing the value of a tower in Kfar Saba with additional building rights.",
+          "quote": "שופרסל משביחה מגדל בכפר סבא עם זכויות בנייה נוספות",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much additional building area was approved, and what value uplift do you expect for the Kfar Saba tower?",
+        "Do you plan to develop, sell or lease the added rights, and how would any development be funded?",
+        "Is this part of a broader plan to monetise Shufersal's real estate portfolio, and how would proceeds be used?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EaTZrWUdyenlyRmRkOFc5SFlpSXFpNjdTS0t3YWFQeVlxM0RlSHp3ZDJrb1l6ZXQzVHhEaDVyWVltajYzd2FwSTd3c05PcXBpN0Fzb1JFb0s5cmE5dzRZOVJkZ2NrRDQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EaTZrWUdyenlyRmRkOFc5SFlpSXFpNjdTS0t3YWFQeVlxM0RlSHp3ZDJrb1l6ZXQzVHhEaDVyWVltajYzd2FwSTd3c05PcXBpN0Fzb1JFb0s5cmE5dzRZOVJkZ2NrRDQ?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "נדחתה בקשתו של תובע סדרתי לתבוע את שופרסל בטענה לליקויים במשלוחים - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EaTZrWUdyenlyRmRkOFc5SFlpSXFpNjdTS0t3YWFQeVlxM0RlSHp3ZDJrb1l6ZXQzVHhEaDVyWVltajYzd2FwSTd3c05PcXBpN0Fzb1JFb0s5cmE5dzRZOVJkZ2NrRDQ?oc=5",
+      "published": "Wed, 02 Dec 2026 05:57:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A court rejected a serial plaintiff's bid to sue Shufersal over delivery defects; this touches the online-delivery part of the thesis, but the exposure looks small and unlikely to change the margin or online-growth case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Court rejects serial plaintiff's bid to sue Shufersal over alleged delivery failures",
+      "summary": "According to a Bizportal headline, a court rejected a request by a serial plaintiff to sue Shufersal over alleged defects in its deliveries. This appears to be a proposed class action. The full article was not read, so the claim amount, the court, the grounds for rejection and any appeal are unknown.",
+      "why_it_matters": "The suit touches Shufersal's online delivery operation, which is central to the thesis. However, a dismissed claim from a serial litigant removes a minor legal overhang rather than changing margins, competitive position or online growth. It is a mild positive and useful context on how well the delivery service holds up to scrutiny. It does not change the case on its own, so the rating is worth_a_look rather than material.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "A request by a serial plaintiff to sue Shufersal over alleged delivery defects was rejected.",
+          "quote": "נדחתה בקשתו של תובע סדרתי לתבוע את שופרסל בטענה לליקויים במשלוחים",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What was the claimed amount in the delivery-related suit, and is the plaintiff appealing?",
+        "Are there other pending class actions over Shufersal Online delivery quality, pricing or service levels?",
+        "What are current complaint and delivery-failure rates for the online business, and how are they trending?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KTjlxNU9sSXF6QzJPS3ZPQVBNOEk1QnlSY1BHNHFvOTh1SE9lT3FvNUIzRnIxT1RYWWsxOVpDM0FiUGYzZGprell4VkVxSVo2WkFkYzZTUTdkS0htNlB5QkQyUGl1Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KTjlxNU9sSXF6QzJPS3ZPQVBNOEk1QnlSY1BHNHFvOTh1SE9lT3FvNUIzRnIxT1RYWWsxOVpDM0FiUGYzZGprell4VkVxSVo2WkFkYzZTUTdkS0htNlB5QkQyUGl1Zw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI May 2027 290.000 call (NVMI270521C00290000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KTjlxNU9sSXF6QzJPS3ZPQVBNOEk1QnlSY1BHNHFvOTh1SE9lT3FvNUIzRnIxT1RYWWsxOVpDM0FiUGYzZGprell4VkVxSVo2WkFkYzZTUTdkS0htNlB5QkQyUGl1Zw?oc=5",
+      "published": "Wed, 02 Dec 2026 19:57:23 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a May 2027 NVMI call option, a price-quote listing with no news about Nova's AI process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE90ckt3U1VHdUFRcUQ0UGtXejA4NHAtSklIRWdJVVhmR1N3X1NzS2xfNDVSTGtBbzh2aEFQZnlyN1FNU2lma1h3WTFmUHVZZHhCazhLLXd3cERyQ3BJcjV6bTJSQ3NoeWlLWDBTd3JpaWY2SkRyNFE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90ckt3U1VHdUFRcUQ0UGtXejA4NHAtSklIRWdJVVhmR1N3X1NzS2xfNDVSTGtBbzh2aEFQZnlyN1FNU2lma1h3WTFmUHVZZHhCazhLLXd3cERyQ3BJcjV6bTJSQ3NoeWlLWDBTd3JpaWY2SkRyNFE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 220.000 put (NVMI271217P00220000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90ckt3U1VHdUFRcUQ0UGtXejA4NHAtSklIRWdJVVhmR1N3X1NzS2xfNDVSTGtBbzh2aEFQZnlyN1FNU2lma1h3WTFmUHVZZHhCazhLLXd3cERyQ3BJcjV6bTJSQ3NoeWlLWDBTd3JpaWY2SkRyNFE?oc=5",
+      "published": "Wed, 02 Dec 2026 01:15:56 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart page for a Dec 2027 put option on NVMI, a product-page item with no fundamental news on Nova's AI process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUTVfSmk2Z25yYlpJOWEtOGZaR21mSkVDZjlsUXEta2RjV3Z6Sl96XzVKeWJLZUNnYXRHVE1iVmVLWlY2YTdhc3BsZ1VURHRaaGZIcGRjSDg1YUo4bDEyb25OSWJzR0hVbU91b0FKdEpyeWx6WWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUTVfSmk2Z25yYlpJOWEtOGZaR21mSkVDZjlsUXEta2RjV3Z6Sl96XzVKeWJLZUNnYXRHVE1iVmVLWlY2YTdhc3BsZ1VURHRaaGZIcGRjSDg1YUo4bDEyb25OSWJzR0hVbU91b0FKdEpyeWx6WWc?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Jan 2027 120.000 call (CAMT270115C00120000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUTVfSmk2Z25yYlpJOWEtOGZaR21mSkVDZjlsUXEta2RjV3Z6Sl96XzVKeWJLZUNnYXRHVE1iVmVLWlY2YTdhc3BsZ1VURHRaaGZIcGRjSDg1YUo4bDEyb25OSWJzR0hVbU91b0FKdEpyeWx6WWc?oc=5",
+      "published": "Wed, 02 Dec 2026 13:02:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for a Camtek options contract, a routine price-chart page with no information on guidance, orders, export exposure, competition, or the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1dTN3hQMml6cU9aRW5aTzdjRDZSdHBQd1Atd3ZZMjR3d0JVRW1NUG5Ybjd5bnRqVmZKUHBJQnlYeDNWdmRWLVN6MGo0dFZRZ1lCejk0S193X3FRRUJMM0I2NUNyYkV5ZjlGbzdUUVpmZnlfeDdoNVFHcW1DUGwtM2xTeFJfY0xzb2VYQWgyVFVsT1p3TXAxMmQ5Y1JuaVJsRnFxOXRFRmpyN0d4aXRlamlaS09aR3N4X0pBSTJZV2doRzM2WXoyOEU5NW9hR2I2dG1rOTJfdXBoZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1dTN3hQMml6cU9aRW5aTzdjRDZSdHBQd1Atd3ZZMjR3d0JVRW1NUG5Ybjd5bnRqVmZKUHBJQnlYeDNWdmRWLVN6MGo0dFZRZ1lCejk0S193X3FRRUJMM0I2NUNyYkV5ZjlGbzdUUVpmZnlfeDdoNVFHcW1DUGwtM2xTeFJfY0xzb2VYQWgyVFVsT1p3TXAxMmQ5Y1JuaVJsRnFxOXRFRmpyN0d4aXRlamlaS09aR3N4X0pBSTJZV2doRzM2WXoyOEU5NW9hR2I2dG1rOTJfdXBoZw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Register",
+      "title": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines - The Register",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa1dTN3hQMml6cU9aRW5aTzdjRDZSdHBQd1Atd3ZZMjR3d0JVRW1NUG5Ybjd5bnRqVmZKUHBJQnlYeDNWdmRWLVN6MGo0dFZRZ1lCejk0S193X3FRRUJMM0I2NUNyYkV5ZjlGbzdUUVpmZnlfeDdoNVFHcW1DUGwtM2xTeFJfY0xzb2VYQWgyVFVsT1p3TXAxMmQ5Y1JuaVJsRnFxOXRFRmpyN0d4aXRlamlaS09aR3N4X0pBSTJZV2doRzM2WXoyOEU5NW9hR2I2dG1rOTJfdXBoZw?oc=5",
+      "published": "Wed, 02 Dec 2026 21:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says TSMC is ready to manufacture next-gen optical engines for Ayar Labs and MediaTek, which touches advanced-node and packaging demand in the AI chip thesis, but it reads as a product-readiness update rather than a contract, capex, or financial change that alters the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Ayar Labs and MediaTek say TSMC is ready to produce next-gen optical engines",
+      "summary": "Based on the headline only (the full article from The Register was not read), Ayar Labs and MediaTek say TSMC is ready to begin producing next-generation optical engines. The headline gives no volumes, timing, customers or financial terms.",
+      "why_it_matters": "Optical engines tie into the advanced-packaging and AI interconnect demand the thesis depends on. Partners saying TSMC is production-ready points to TSMC extending its packaging lead into a new product area. The claim comes from partners, not TSMC, and there are no figures, so it adds context but is unlikely to change the investment case by itself. Rated worth_a_look.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Ayar Labs and MediaTek say TSMC is ready to start producing next-generation optical engines.",
+          "quote": "Ayar and MediaTek say TSMC is all ready to start cranking out next-gen optical engines",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What production timeline and volumes do you expect for optical engines, and which packaging platform will they use?",
+        "How much could co-packaged optics add to advanced-packaging revenue and capex over the next few years?",
+        "How many customers beyond Ayar Labs and MediaTek are committed, and which competitors are offering similar optical packaging?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGc1OVBNTENnRDdzbGZBaDVxemF1S1k5UC01OE1aUjdwWUtYeVFJbU03M3RXenJtRy1HQW9FdklHSkdhNnhqdUVwYzBtcWZzeXRtY1JPaEhRR2RCd2NhT3RORnNVeUR5U3NXNEtQOEpJZ0E2eVdLSl9MMk1PVXJGQ085M0p1RWxhSWNvSERFZGpfRFp0dEo4Nw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGc1OVBNTENnRDdzbGZBaDVxemF1S1k5UC01OE1aUjdwWUtYeVFJbU03M3RXenJtRy1HQW9FdklHSkdhNnhqdUVwYzBtcWZzeXRtY1JPaEhRR2RCd2NhT3RORnNVeUR5U3NXNEtQOEpJZ0E2eVdLSl9MMk1PVXJGQ085M0p1RWxhSWNvSERFZGpfRFp0dEo4Nw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC (TSM) Upgraded to Strong Buy: Here's Why - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGc1OVBNTENnRDdzbGZBaDVxemF1S1k5UC01OE1aUjdwWUtYeVFJbU03M3RXenJtRy1HQW9FdklHSkdhNnhqdUVwYzBtcWZzeXRtY1JPaEhRR2RCd2NhT3RORnNVeUR5U3NXNEtQOEpJZ0E2eVdLSl9MMk1PVXJGQ085M0p1RWxhSWNvSERFZGpfRFp0dEo4Nw?oc=5",
+      "published": "Thu, 26 Nov 2026 16:00:04 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst rating upgrade to Strong Buy on TSMC is sector-relevant sentiment that may reflect views on AI advanced-node demand, but it is third-party opinion and unlikely to change the long-term thesis by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC (TSM) upgraded to Strong Buy, per Yahoo Finance headline",
+      "summary": "A Yahoo Finance headline reports that TSMC (TSM) was upgraded to Strong Buy. Only the headline was available; the full article was not read, so the source of the upgrade and its reasoning are unknown. The 'Strong Buy' wording suggests a quantitative rank such as a Zacks Rank, rather than a fundamental analyst call, but that is unconfirmed.",
+      "why_it_matters": "An analyst or quant rating change is context, not a change to the investment case. It does not by itself affect TSMC's lead in advanced nodes and packaging, its capex plans, its balance sheet or its long-term earnings power. It may reflect upward estimate revisions, which would fit the AI-demand thesis, but we cannot confirm that from the headline. No sign of rising competition or leverage. Rated worth_a_look.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "TSMC (TSM) was upgraded to a Strong Buy rating.",
+          "quote": "TSMC (TSM) Upgraded to Strong Buy: Here's Why",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2N2VlNmYUZkQmlvX19sMElRWElCTjdCTUZwZzFXc0JyaHBrV3dBVEhnOTN1QlV6ZXcwb3NtekxJV1BlYUdhdUpxLWc0YTkyb1kxYVV3UEwxcjNhRXA0RzV1UERJM19xd0ZQSmhkR3pSaUwxcFpYNDh4dDlXZHFXejUtRnpNSi1nN0NCa2VGakUzMHozeXlKWEFkQ19zTzJOUS1SdjJaQ0ZNdUFnMUh3Rk03MEo0a29RYlJkcA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2N2VlNmYUZkQmlvX19sMElRWElCTjdCTUZwZzFXc0JyaHBrV3dBVEhnOTN1QlV6ZXcwb3NtekxJV1BlYUdhdUpxLWc0YTkyb1kxYVV3UEwxcjNhRXA0RzV1UERJM19xd0ZQSmhkR3pSaUwxcFpYNDh4dDlXZHFXejUtRnpNSi1nN0NCa2VGakUzMHozeXlKWEFkQ19zTzJOUS1SdjJaQ0ZNdUFnMUh3Rk03MEo0a29RYlJkcA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Motley Fool",
+      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2N2VlNmYUZkQmlvX19sMElRWElCTjdCTUZwZzFXc0JyaHBrV3dBVEhnOTN1QlV6ZXcwb3NtekxJV1BlYUdhdUpxLWc0YTkyb1kxYVV3UEwxcjNhRXA0RzV1UERJM19xd0ZQSmhkR3pSaUwxcFpYNDh4dDlXZHFXejUtRnpNSi1nN0NCa2VGakUzMHozeXlKWEFkQ19zTzJOUS1SdjJaQ0ZNdUFnMUh3Rk03MEo0a29RYlJkcA?oc=5",
+      "published": "Thu, 03 Dec 2026 11:15:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Motley Fool stock price prediction piece with no new company event, so it does not change the thesis of TSMC as the leading advanced-chip maker for AI and is not actionable.",
+    "headline_only": true
+  },
+  "maya-1786449": {
+    "item": {
+      "id": "maya-1786449",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1786449",
+      "published": "2026-12-03",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline doesn't name Menif, so it may not concern the company at all; if it does, a change in share count could signal dilution or a capital action relevant to the thesis of a non-bank lender's growth funded by capital raises, so the filing should be checked.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Menif: TASE notice of a change in the number of dormant (treasury) shares",
+      "summary": "TASE published a notice titled 'מניות רדומות-שינוי במספר המניות' (dormant shares – change in the number of shares) for Menif Financial Services. Only the headline was available and the full notice was not read, so the size and direction of the change and its cause are unknown.",
+      "why_it_matters": "This looks like a routine administrative TASE filing. It does not affect loan book growth, credit losses, funding costs or capital adequacy, so it is rated noise. One caveat: changes in dormant shares can come from buyback activity or from reissuing treasury shares, which would be a capital-allocation signal. Check the filing only to confirm it is not tied to a new or changed buyback or a share issuance.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of Menif's dormant shares; the details are unknown because only the headline was read.",
+          "quote": "מניות רדומות-שינוי במספר המניות",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What caused the change in dormant shares: buyback purchases, reissuance or a transfer to an employee plan?",
+        "Is there an active buyback program, and if so, what are its remaining size and its effect on capital ratios?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlBtU284V25wZUxGbUpscGpYVEJkZWNRblZqSU1JdDZGdnBhN29FbndOdHZEakF2ZmE1T1VGNnBuaFZ6Ynowb2thaTFLNEdrMERRdHllbXl5b21qdUdXRFpCUVFfVlpuY2FWUm9ldFVxcG5ZTkVlZTB6WkNIbjdlNjQ5Qkk4UmpvWmNwMXVneW1KMmtnbnBBM29SSXJaU2t1cXFXRTJzREk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlBtU284V25wZUxGbUpscGpYVEJkZWNRblZqSU1JdDZGdnBhN29FbndOdHZEakF2ZmE1T1VGNnBuaFZ6Ynowb2thaTFLNEdrMERRdHllbXl5b21qdUdXRFpCUVFfVlpuY2FWUm9ldFVxcG5ZTkVlZTB6WkNIbjdlNjQ5Qkk4UmpvWmNwMXVneW1KMmtnbnBBM29SSXJaU2t1cXFXRTJzREk?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Channel Eye",
+      "title": "Oakglen Wealth appoints business development executive to support Jersey growth - Channel Eye",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYlBtU284V25wZUxGbUpscGpYVEJkZWNRblZqSU1JdDZGdnBhN29FbndOdHZEakF2ZmE1T1VGNnBuaFZ6Ynowb2thaTFLNEdrMERRdHllbXl5b21qdUdXRFpCUVFfVlpuY2FWUm9ldFVxcG5ZTkVlZTB6WkNIbjdlNjQ5Qkk4UmpvWmNwMXVneW1KMmtnbnBBM29SSXJaU2t1cXFXRTJzREk?oc=5",
+      "published": "Wed, 02 Dec 2026 09:12:01 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Oakglen Wealth, a Jersey wealth firm, hiring a business development executive; it is not about Bank Leumi or its profitability, capital return, rates, credit losses, or Israel risk, so it is not relevant to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaDVsN0pnN1RZMXlkbUdkMnItZkl6WndXWHNMM2hxY05zWERDelNXTVFsQ09xWW40ek9qazNHTmkzbXVCb1FXTDl0MVJPSnF1MWs0alVfdlhuN1JKakxNdXdsUVh6TmI2Tm5LeVc5YlZGU1BRSmE3TjlZLV93WkFPdWEyTGZkMTNfcDcxSVVobkpHQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaDVsN0pnN1RZMXlkbUdkMnItZkl6WndXWHNMM2hxY05zWERDelNXTVFsQ09xWW40ek9qazNHTmkzbXVCb1FXTDl0MVJPSnF1MWs0alVfdlhuN1JKakxNdXdsUVh6TmI2Tm5LeVc5YlZGU1BRSmE3TjlZLV93WkFPdWEyTGZkMTNfcDcxSVVobkpHQQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Pluang",
+      "title": "Israel Discount Bank launches direct Bitcoin an... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaDVsN0pnN1RZMXlkbUdkMnItZkl6WndXWHNMM2hxY05zWERDelNXTVFsQ09xWW40ek9qazNHTmkzbXVCb1FXTDl0MVJPSnF1MWs0alVfdlhuN1JKakxNdXdsUVh6TmI2Tm5LeVc5YlZGU1BRSmE3TjlZLV93WkFPdWEyTGZkMTNfcDcxSVVobkpHQQ?oc=5",
+      "published": "Thu, 26 Nov 2026 18:28:24 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Israel Discount Bank, a competitor rather than Bank Leumi, and a crypto product launch is not a thesis driver (profitability, capital return, credit losses, or regulation affecting Leumi), so it is not really about this company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KMnVzMk90MWdWUHhqTk04TTUxVnZJY1FjbjhuRVJnd1NZLXU0VThoc0l4ZnkyUFVURzZoRnU5UDI1dmk0dk9pR3BoekZEdkJyZEZkaTFMOXlXUHQtVERsdWd4TEhLelN6?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KMnVzMk90MWdWUHhqTk04TTUxVnZJY1FjbjhuRVJnd1NZLXU0VThoc0l4ZnkyUFVURzZoRnU5UDI1dmk0dk9pR3BoekZEdkJyZEZkaTFMOXlXUHQtVERsdWd4TEhLelN6?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "Thu: Construction, renewable energy stocks fuel TASE surge - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KMnVzMk90MWdWUHhqTk04TTUxVnZJY1FjbjhuRVJnd1NZLXU0VThoc0l4ZnkyUFVURzZoRnU5UDI1dmk0dk9pR3BoekZEdkJyZEZkaTFMOXlXUHQtVERsdWd4TEhLelN6?oc=5",
+      "published": "Thu, 26 Nov 2026 22:26:44 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A TASE market-wrap headline about construction and renewable energy stocks surging; it is a sector price move, not a Bank Leumi-specific development affecting its profitability, capital returns, or credit losses.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTTM2U1hLWkZlTEM2QTlubjNPVUZEN2swWFhwdlNxOUZGQjl3cW5BcmFHVU13MnJWY041aUhWUEhnc09tRzFZMi1mbU1GOHM5VnM2ZnIxWVhzWUhMY19jOTFwRUh3NXFaejhUNmZDc3Y1c0lYbTlDOXFrMzhEMXozU0wzeGtJTXNpRmdUZ2JkMkQ2SzE0RHVodDFyQ01wT1ZnWHdxTjl1djFkcVRLSlhrZDh3ZFlRWG5GRXF1SFd1dVB5Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTTM2U1hLWkZlTEM2QTlubjNPVUZEN2swWFhwdlNxOUZGQjl3cW5BcmFHVU13MnJWY041aUhWUEhnc09tRzFZMi1mbU1GOHM5VnM2ZnIxWVhzWUhMY19jOTFwRUh3NXFaejhUNmZDc3Y1c0lYbTlDOXFrMzhEMXozU0wzeGtJTXNpRmdUZ2JkMkQ2SzE0RHVodDFyQ01wT1ZnWHdxTjl1djFkcVRLSlhrZDh3ZFlRWG5GRXF1SFd1dVB5Zw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "תל אביב אונליין",
+      "title": "הכול על מרתון ת\"א 2027: ההרשמה נפתחה - תל אביב אונליין",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTTM2U1hLWkZlTEM2QTlubjNPVUZEN2swWFhwdlNxOUZGQjl3cW5BcmFHVU13MnJWY041aUhWUEhnc09tRzFZMi1mbU1GOHM5VnM2ZnIxWVhzWUhMY19jOTFwRUh3NXFaejhUNmZDc3Y1c0lYbTlDOXFrMzhEMXozU0wzeGtJTXNpRmdUZ2JkMkQ2SzE0RHVodDFyQ01wT1ZnWHdxTjl1djFkcVRLSlhrZDh3ZFlRWG5GRXF1SFd1dVB5Zw?oc=5",
+      "published": "Thu, 03 Dec 2026 09:03:57 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Tel Aviv Marathon 2027 registration, not Bank Leumi, so it has no bearing on the bank's profitability, capital return, credit losses, or regulation that the thesis depends on.",
+    "headline_only": true
+  },
+  "maya-1786417": {
+    "item": {
+      "id": "maya-1786417",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1786417",
+      "published": "2026-12-03",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (dormant shares and a change in share count, per TASE) could reflect buyback cancellation or dilution relevant to the capital-return thesis, but the paywalled headline is too thin to confirm it's material or even specific to Leumi, so it's worth checking the filing.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Leumi: routine TASE notice on change in number of dormant shares",
+      "summary": "Maya carried a TASE-published notice titled 'Dormant shares – change in number of shares.' Only the headline was available; the full filing was not read. The notice gives no figures, and it does not say what caused the change.",
+      "why_it_matters": "This is a routine administrative filing. Under Israeli practice, dormant shares are typically shares held by the company itself, so a change in their number could reflect activity under an existing buyback programme. The headline gives no amount, and it does not mention any new or changed buyback or dividend policy. On its own it does not affect profitability, capital return policy or the balance sheet, so it is noise. It is worth checking only to confirm that any existing buyback is proceeding as planned.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות (published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the change in dormant shares reflect repurchases under the current buyback programme, and how much of the programme has been used to date?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxObndZdG9LT0U4QWJuTnltSlJ1eW8tbzM2NjN4RjFfN29jaFpHMkE4X2thbXFBSHUtR0xmM3R2WkFLZXpoTHNXN3JuNlpDckI4SnNrUHRTcEppOWZNRGpKWFNNZFNwdFVCcTJJbXZqYXl6clB4YjRQQ2FqNEVKVGh0M3BRSDQ4dl82Y0pramp1SU1uVmtTRk8xNWVLSm1OYlpVNmp2M2FhaWpfamUyc3lNUFpJdjEweV85UU84RjVmTnlVYVF5bTlR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObndZdG9LT0U4QWJuTnltSlJ1eW8tbzM2NjN4RjFfN29jaFpHMkE4X2thbXFBSHUtR0xmM3R2WkFLZXpoTHNXN3JuNlpDckI4SnNrUHRTcEppOWZNRGpKWFNNZFNwdFVCcTJJbXZqYXl6clB4YjRQQ2FqNEVKVGh0M3BRSDQ4dl82Y0pramp1SU1uVmtTRk8xNWVLSm1OYlpVNmp2M2FhaWpfamUyc3lNUFpJdjEweV85UU84RjVmTnlVYVF5bTlR?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "citybiz",
+      "title": "Powerfleet Completes $330 Million Refinancing Led by Morgan Stanley and Rand Merchant Bank - citybiz",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObndZdG9LT0U4QWJuTnltSlJ1eW8tbzM2NjN4RjFfN29jaFpHMkE4X2thbXFBSHUtR0xmM3R2WkFLZXpoTHNXN3JuNlpDckI4SnNrUHRTcEppOWZNRGpKWFNNZFNwdFVCcTJJbXZqYXl6clB4YjRQQ2FqNEVKVGh0M3BRSDQ4dl82Y0pramp1SU1uVmtTRk8xNWVLSm1OYlpVNmp2M2FhaWpfamUyc3lNUFpJdjEweV85UU84RjVmTnlVYVF5bTlR?oc=5",
+      "published": "Mon, 30 Nov 2026 14:19:05 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline concerns Powerfleet, a fleet telematics company, not Bank Hapoalim, so it does not bear on the bank's profitability, capital return, or credit exposure thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPMG1iUkVPLUJKd1VyekQxS0tWOWpUajg0bXl2c3c0YVBteWdhdURPbUQxc19VcEVQYlNXcTZVOTFxSEsyblNsaG5Xc19EeXdhd2pmZTQwMTVuRnI4UDlOaEhBR0lBa2VwWGtwUjRJc3ZxaVNybHNZVm1wc24yOGlTb1haTmZTbF9aeTdRc2F2MGJ6UWdSMC1JX0VHY0pYQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMG1iUkVPLUJKd1VyekQxS0tWOWpUajg0bXl2c3c0YVBteWdhdURPbUQxc19VcEVQYlNXcTZVOTFxSEsyblNsaG5Xc19EeXdhd2pmZTQwMTVuRnI4UDlOaEhBR0lBa2VwWGtwUjRJc3ZxaVNybHNZVm1wc24yOGlTb1haTmZTbF9aeTdRc2F2MGJ6UWdSMC1JX0VHY0pYQQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Development Finance Today",
+      "title": "AlbionArc Capital completes £55m hotel and members club loan - Development Finance Today",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMG1iUkVPLUJKd1VyekQxS0tWOWpUajg0bXl2c3c0YVBteWdhdURPbUQxc19VcEVQYlNXcTZVOTFxSEsyblNsaG5Xc19EeXdhd2pmZTQwMTVuRnI4UDlOaEhBR0lBa2VwWGtwUjRJc3ZxaVNybHNZVm1wc24yOGlTb1haTmZTbF9aeTdRc2F2MGJ6UWdSMC1JX0VHY0pYQQ?oc=5",
+      "published": "Wed, 02 Dec 2026 06:25:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns AlbionArc Capital, a UK lender completing a £55m hotel and members club loan, which has no connection to Bank Hapoalim, its Israeli banking franchise, or the thesis points on rates, credit losses, capital return, or Israel's credit and security situation.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4VU51dkRWTE5GV3ZaaWZiVjdLVm5rYl9wVURDbk5zVVJkWnRGVXVCNDFTVU9VWHhLa2I4TzRDQWZUVW1hR3VsX0FnR2NwNTBn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4VU51dkRWTE5GV3ZaaWZiVjdLVm5rYl9wVURDbk5zVVJkWnRGVXVCNDFTVU9VWHhLa2I4TzRDQWZUVW1hR3VsX0FnR2NwNTBn?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "מנכ״ל בנק הפועלים קורא לממשלה הבאה לטפל באיום הסנקציות כבר ביומה הראשון - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4VU51dkRWTE5GV3ZaaWZiVjdLVm5rYl9wVURDbk5zVVJkWnRGVXVCNDFTVU9VWHhLa2I4TzRDQWZUVW1hR3VsX0FnR2NwNTBn?oc=5",
+      "published": "Thu, 03 Dec 2026 07:54:23 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "The Hapoalim CEO's call for the next government to address sanctions risk flags a macro and security risk the thesis watches, but it is a statement rather than a ruling, regulation or balance-sheet change, so it is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim CEO urges next government to tackle sanctions threat from day one",
+      "summary": "Per a Funder headline, Bank Hapoalim's CEO is calling on Israel's next government to address the threat of sanctions from its first day in office. Only the headline was available; the full article was not read, so the type of sanctions, their source and any stated impact on the bank are unknown.",
+      "why_it_matters": "This is a CEO policy comment, not a company event, so it does not change the investment case by itself. Tier: worth_a_look. It does touch our watch items on Israel's credit rating and security/geopolitical situation. When the head of a leading bank publicly flags sanctions risk, that suggests international pressure that could affect Israeli banks' foreign activity, funding costs or sovereign rating. No figures, timeline or bank-specific exposure appear in the headline.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Bank Hapoalim's CEO called on the next government to deal with the sanctions threat starting on its first day.",
+          "quote": "מנכ״ל בנק הפועלים קורא לממשלה הבאה לטפל באיום הסנקציות כבר ביומה הראשון",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which sanctions threat is the CEO referring to, and from which jurisdictions or bodies?",
+        "What is Bank Hapoalim's direct exposure (correspondent banking, foreign funding, international operations) if sanctions materialize?",
+        "Could sanctions risk affect Israel's sovereign rating, and through it the bank's rating, funding costs or capital return plans?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1786438": {
+    "item": {
+      "id": "maya-1786438",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מרשם בעלי מניות, שינויים ומצבת הון-פדיון חלקי - פועלים אג\"ח 203 ודיווח מרכז בדבר פקיעת אופציות עובדים .",
+      "url": "https://maya.tase.co.il/he/reports/1786438",
+      "published": "2026-12-03",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This routine TASE filing covers Hapoalim's shareholder register, a partial bond redemption (series 203) and expiring employee options; it is unlikely to change the profitability and capital-return thesis, though it touches capital structure and minor dilution, so it is worth a quick check of the figures.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim files routine capital-status update: partial redemption of bond series 203 and expiry of employee options",
+      "summary": "Bank Hapoalim filed a TASE notice on Maya titled 'Register of shareholders, changes and capital status'. It covers a partial redemption of the Poalim bond series 203 and a consolidated report on employee options that have expired. Only the headline was available; the full filing was not read, so no amounts or details are known.",
+      "why_it_matters": "This looks like routine capital administration. A partial bond redemption is most likely a scheduled amortization payment. Expired employee options slightly reduce potential dilution, not increase it. Nothing in the headline points to a change in leverage, capital return, credit quality or regulation, so it does not touch the thesis on profitability and capital return. Rated noise. One caveat: if the redemption were early or unscheduled, it would bear on funding and capital management, but the headline does not say so.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The filing reports a partial redemption of Bank Hapoalim bond series 203.",
+          "quote": "פדיון חלקי - פועלים אג\"ח 203",
+          "verified": true
+        },
+        {
+          "claim": "The filing includes a consolidated report on the expiry of employee options.",
+          "quote": "דיווח מרכז בדבר פקיעת אופציות עובדים",
+          "verified": true
+        },
+        {
+          "claim": "The filing is a register of shareholders, changes and capital status notice.",
+          "quote": "מרשם בעלי מניות, שינויים ומצבת הון",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the partial redemption of series 203 part of the original amortization schedule, or an early redemption?",
+        "How many employee options expired, and what is the remaining overhang of outstanding options?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1786403": {
+    "item": {
+      "id": "maya-1786403",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1786403",
+      "published": "2026-12-03",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a generic TASE notice about dormant shares that does not name Bank Hapoalim, so it doesn't clearly touch the thesis; it would need a recheck only if it turns out to be a Hapoalim share-count change tied to buybacks or capital.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnFvck1oQkhPSkpuOUsyaUgzU1dJREE0Wkhwb0ZfRy1HaUdLdVhRYkZIUVNZWmd1RjJpNzM1dS1Zb0FjZ2pIVjhEYlU1eFBOcE9vY1E2aXJCbTJFT3N3R3RZbWhLbEN2WUFzczRTeTJpSEpLUENaYmdleE82QUxfdTJIQ09NT1dRdmdiNWdLd1p2eDV3S1pKenJydUNKSEY3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnFvck1oQkhPSkpuOUsyaUgzU1dJREE0Wkhwb0ZfRy1HaUdLdVhRYkZIUVNZWmd1RjJpNzM1dS1Zb0FjZ2pIVjhEYlU1eFBOcE9vY1E2aXJCbTJFT3N3R3RZbWhLbEN2WUFzczRTeTJpSEpLUENaYmdleE82QUxfdTJIQ09NT1dRdmdiNWdLd1p2eDV3S1pKenJydUNKSEY3?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Enlight Renewable Energy (TASE:ENLT) Stock May Trade At A Premium Despite A 262% Run - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnFvck1oQkhPSkpuOUsyaUgzU1dJREE0Wkhwb0ZfRy1HaUdLdVhRYkZIUVNZWmd1RjJpNzM1dS1Zb0FjZ2pIVjhEYlU1eFBOcE9vY1E2aXJCbTJFT3N3R3RZbWhLbEN2WUFzczRTeTJpSEpLUENaYmdleE82QUxfdTJIQ09NT1dRdmdiNWdLd1p2eDV3S1pKenJydUNKSEY3?oc=5",
+      "published": "Thu, 03 Dec 2026 06:15:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance valuation and share-price commentary piece about the stock's 262% run, which is a price-move story rather than news on project milestones, financing, or policy that would affect Enlight's Israel, Europe and US renewables pipeline thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3l4S2k0RTNDRTl6UlNsd0gtOFdBaWVGRUNZZlhFa1d1Ri1zcHFTQmZ2Q19HaFBwVG9SbHlGVXdRRTEta3lZbktnNnVka2UwNnJEVUd0R21aWDhWaTZGSmdZa1FjSnpvYzBkVG16TTJKUVZRRWtOTGxxSDRSRmJjM3AyQzFvUXdZdmswNVFJTEZLRmhuT2ZlUkV3VmYyOHpjMzZhYUhHM3NBN2k3dzlGa0dnQUw2WjZFNWwxRmZHM0c3cnNzRi1YTTNkYXpQbDhCWUhZdVdn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3l4S2k0RTNDRTl6UlNsd0gtOFdBaWVGRUNZZlhFa1d1Ri1zcHFTQmZ2Q19HaFBwVG9SbHlGVXdRRTEta3lZbktnNnVka2UwNnJEVUd0R21aWDhWaTZGSmdZa1FjSnpvYzBkVG16TTJKUVZRRWtOTGxxSDRSRmJjM3AyQzFvUXdZdmswNVFJTEZLRmhuT2ZlUkV3VmYyOHpjMzZhYUhHM3NBN2k3dzlGa0dnQUw2WjZFNWwxRmZHM0c3cnNzRi1YTTNkYXpQbDhCWUhZdVdn?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "www.marketscreener.com",
+      "title": "Deutsche Bank Adjusts Enlight Renewable Energy PT to $105 From $115, Maintains Buy Rating - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ3l4S2k0RTNDRTl6UlNsd0gtOFdBaWVGRUNZZlhFa1d1Ri1zcHFTQmZ2Q19HaFBwVG9SbHlGVXdRRTEta3lZbktnNnVka2UwNnJEVUd0R21aWDhWaTZGSmdZa1FjSnpvYzBkVG16TTJKUVZRRWtOTGxxSDRSRmJjM3AyQzFvUXdZdmswNVFJTEZLRmhuT2ZlUkV3VmYyOHpjMzZhYUhHM3NBN2k3dzlGa0dnQUw2WjZFNWwxRmZHM0c3cnNzRi1YTTNkYXpQbDhCWUhZdVdn?oc=5",
+      "published": "Wed, 02 Dec 2026 14:13:17 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Deutsche Bank cut its price target to $105 from $115 while keeping a Buy rating; this is an analyst rating/target change that does not alter the project-pipeline thesis by itself, so it is context rather than a material change.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Deutsche Bank cuts Enlight price target to $105 from $115, keeps Buy",
+      "summary": "Based on the headline only (full article not read): Deutsche Bank lowered its price target on Enlight Renewable Energy to $105 from $115 and kept its Buy rating. The headline does not give the reason for the cut.",
+      "why_it_matters": "This is an analyst rating change, so it is worth_a_look rather than material. The Buy rating is unchanged, but a target cut of about 9% may reflect a lower view of project timing, financing costs, interest rates or US tax-credit policy. Without the article we cannot tell which. On its own it does not change the pipeline-growth thesis, but it is worth checking whether the cut points to slower projects or a higher cost of capital.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Deutsche Bank lowered its price target on Enlight from $115 to $105.",
+          "quote": "Deutsche Bank Adjusts Enlight Renewable Energy PT to $105 From $115",
+          "verified": true
+        },
+        {
+          "claim": "Deutsche Bank kept its Buy rating.",
+          "quote": "Maintains Buy Rating",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have any project timelines, connection dates or financing terms changed in a way that could explain lower external valuations?",
+        "How exposed is the US pipeline to changes in energy tax-credit policy, and what is the plan if credits are reduced?",
+        "How are higher-for-longer interest rates affecting project financing costs and returns across Israel, Europe and the US?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTm9laUtyS2xhdVhKbFI5eFRSZ08yR3lyU0VadE16NmJocHEwcVRYR0xHU0liN0hCS2xxSWZQdkxzOGlkRVBOSFRVbXFCX0Njd19vcGF1VTRWNGs5QWRiRE1JeVdEeWYxOGlBal9lUG9GVE1wUGoxWlJBTkxrZFNJTDJMeElNTHdKN3R1ZXNmX1FEdlZzcWhOOTdxazZXMEo2ZllqUFRsLW4xR0dhYWhYRGlHU0JuWGR6cEJrajZyWUx2cnNsRlBCNjBTRGRjcjg3Qkh5S2FiOG1sYnZNWEZLaTEzSkMtT3pMTUFraklwYkZQcDNBbTNYTllBNHVMZ3Bvdkl1V1NYT0N1aWFtcVkzOXpsMEsxZjhCMXlWbQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTm9laUtyS2xhdVhKbFI5eFRSZ08yR3lyU0VadE16NmJocHEwcVRYR0xHU0liN0hCS2xxSWZQdkxzOGlkRVBOSFRVbXFCX0Njd19vcGF1VTRWNGs5QWRiRE1JeVdEeWYxOGlBal9lUG9GVE1wUGoxWlJBTkxrZFNJTDJMeElNTHdKN3R1ZXNmX1FEdlZzcWhOOTdxazZXMEo2ZllqUFRsLW4xR0dhYWhYRGlHU0JuWGR6cEJrajZyWUx2cnNsRlBCNjBTRGRjcjg3Qkh5S2FiOG1sYnZNWEZLaTEzSkMtT3pMTUFraklwYkZQcDNBbTNYTllBNHVMZ3Bvdkl1V1NYT0N1aWFtcVkzOXpsMEsxZjhCMXlWbQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Simply Wall St",
+      "title": "ENLT - Mature Renewables And Storage Pipeline Will Drive Long Term Cash Generation Potential - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTm9laUtyS2xhdVhKbFI5eFRSZ08yR3lyU0VadE16NmJocHEwcVRYR0xHU0liN0hCS2xxSWZQdkxzOGlkRVBOSFRVbXFCX0Njd19vcGF1VTRWNGs5QWRiRE1JeVdEeWYxOGlBal9lUG9GVE1wUGoxWlJBTkxrZFNJTDJMeElNTHdKN3R1ZXNmX1FEdlZzcWhOOTdxazZXMEo2ZllqUFRsLW4xR0dhYWhYRGlHU0JuWGR6cEJrajZyWUx2cnNsRlBCNjBTRGRjcjg3Qkh5S2FiOG1sYnZNWEZLaTEzSkMtT3pMTUFraklwYkZQcDNBbTNYTllBNHVMZ3Bvdkl1V1NYT0N1aWFtcVkzOXpsMEsxZjhCMXlWbQ?oc=5",
+      "published": "Thu, 03 Dec 2026 09:58:28 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Simply Wall St commentary piece on ENLT's pipeline with no new disclosed event such as a project reaching operation, financing, or guidance change, so it adds no new information to the thesis of a growing renewables pipeline in Israel, Europe and the US.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UVy0tSEVueXk3eldaS0NSNkhhdWJaZzgyVVI5eFh4dkRocjZNQUg4QzIwaFZFTUlwM29iQ0dRdFNjbzJyRGZNQkxTWE9OV2hfbjNiWjBPdlcyNHRZb3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UVy0tSEVueXk3eldaS0NSNkhhdWJaZzgyVVI5eFh4dkRocjZNQUg4QzIwaFZFTUlwM29iQ0dRdFNjbzJyRGZNQkxTWE9OV2hfbjNiWjBPdlcyNHRZb3c?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "YNET",
+      "title": "על רקע הדרמה הפוליטית: זינוק בבורסה בתל אביב - YNET",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UVy0tSEVueXk3eldaS0NSNkhhdWJaZzgyVVI5eFh4dkRocjZNQUg4QzIwaFZFTUlwM29iQ0dRdFNjbzJyRGZNQkxTWE9OV2hfbjNiWjBPdlcyNHRZb3c?oc=5",
+      "published": "Thu, 03 Dec 2026 08:30:28 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general Tel Aviv stock market move attributed to political drama, a daily price-move story that does not specifically name Enlight Renewable Energy or touch its project pipeline, financing, or tax-credit exposure.",
+    "headline_only": true
   }
 }
