@@ -243,3 +243,9 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-02T21:14:27+00:00,Enlight Renewable Energy,Google News,UBS Group Issues Pessimistic Forecast for Enlight Renewable Energy (NASDAQ:ENLT) Stock Price - Marke,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-02T21:14:28+00:00,Enlight Renewable Energy,Google News,ENLT Price Target Lowered by UBS -- Buy Rating Maintained - GuruFocus,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-02T21:14:30+00:00,TSMC,Google News,No Threat to TSMC Before 2028: Intel’s Foundry Gap Is Still Huge - 24/7 Wall St.,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T06:21:44+00:00,Navitas Petroleum,Google News,Falklands Oil Junior Jumps 17% After UN Tribunal Rejects Argentina Bid - The Globe and Mail,material,noise,1,True,worth_a_look,True
+2026-12-03T06:21:57+00:00,Navitas Petroleum,Google News,Eco (Atlantic) Oil and Gas Ltd Announces ITLOS Rejects Argentina's Falklands Challenge - The Globe a,material,noise,1,True,worth_a_look,True
+2026-12-03T06:21:59+00:00,TSMC,Google News,"Gov. Hobbs will skip President Trump's visit to TSMC Arizona on Friday, sending John Giles instead -",noise,noise,0,False,noise,True
+2026-12-03T06:22:10+00:00,TSMC,Google News,Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos County Project - The Texa,noise,worth_a_look,1,True,worth_a_look,True
+2026-12-03T06:22:12+00:00,Bank Hapoalim,Google News,אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - TradingView,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T06:22:14+00:00,Bank Hapoalim,Google News,הוגשה ייצוגית של 600 מיליון שקל נגד הפועלים על תקלות במערכת המסחר - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True

@@ -16153,5 +16153,634 @@
     "tier": "noise",
     "reason": "The headline is about Bank Hapoalim's rival, Bank Hapoalim's CEO is not named here, and the item is a political/social commentary on army efficiency rather than a financial, capital, or regulatory event affecting Hapoalim's profitability, capital return, or balance sheet; it is not about Bank Hapoalim (the headline refers to Bank Hapoalim's competitor Bank Leumi-style context in Hebrew, 'בנק הפועלים' is actually Bank Hapoalim, so the CEO remark is a non-financial statement with no thesis impact).",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdDhKUWpMZmRiMHFEV3NqcjRxVjU1NjVZOUE5Ym1Cd296TFZla2tGc2lvazlwRkVBdlFVMkNyTVNzNDU4Q2VqdnVQRGpVbzVUVmxka1hIMHljcE5BRHJVb1BfZExBb3U4eGszYU5KbTRFWi13anRMVE5YMGNHOXI5NkxZMTg0Qm5Odi1nQXhTbXE2dFFIUXc5bzRKX0ltWkpUN25kd2Vhb09Dd2ZIc0V0M21yVVdIUzlpNUYxd28tZk8zXzhlV24xU3N3TWxuM3lpN256eXpVVnQ3SDBlT3BFV0U2a3RyYnFxSFR2MjNiam05UQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdDhKUWpMZmRiMHFEV3NqcjRxVjU1NjVZOUE5Ym1Cd296TFZla2tGc2lvazlwRkVBdlFVMkNyTVNzNDU4Q2VqdnVQRGpVbzVUVmxka1hIMHljcE5BRHJVb1BfZExBb3U4eGszYU5KbTRFWi13anRMVE5YMGNHOXI5NkxZMTg0Qm5Odi1nQXhTbXE2dFFIUXc5bzRKX0ltWkpUN25kd2Vhb09Dd2ZIc0V0M21yVVdIUzlpNUYxd28tZk8zXzhlV24xU3N3TWxuM3lpN256eXpVVnQ3SDBlT3BFV0U2a3RyYnFxSFR2MjNiam05UQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "The Globe and Mail",
+      "title": "Falklands Oil Junior Jumps 17% After UN Tribunal Rejects Argentina Bid - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdDhKUWpMZmRiMHFEV3NqcjRxVjU1NjVZOUE5Ym1Cd296TFZla2tGc2lvazlwRkVBdlFVMkNyTVNzNDU4Q2VqdnVQRGpVbzVUVmxka1hIMHljcE5BRHJVb1BfZExBb3U4eGszYU5KbTRFWi13anRMVE5YMGNHOXI5NkxZMTg0Qm5Odi1nQXhTbXE2dFFIUXc5bzRKX0ltWkpUN25kd2Vhb09Dd2ZIc0V0M21yVVdIUzlpNUYxd28tZk8zXzhlV24xU3N3TWxuM3lpN256eXpVVnQ3SDBlT3BFV0U2a3RyYnFxSFR2MjNiam05UQ?oc=5",
+      "published": "Tue, 01 Dec 2026 04:08:15 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A UN tribunal rejecting Argentina's bid is a court ruling that bears directly on Sea Lion (Falklands) development, the key thesis driver, reducing legal challenge risk; the headline names a Falklands oil junior, which may or may not be Navitas, so the company link should be confirmed.",
+    "headline_only": true,
+    "brief": {
+      "headline": "UN tribunal reportedly rejects Argentina bid tied to the Falklands; positive read-through for Sea Lion legal risk",
+      "summary": "Headline only; the full article was not read. The Globe and Mail reports that a Falklands oil junior's shares jumped 17% after a UN tribunal rejected a bid by Argentina. The headline does not name the company. It is likely a Sea Lion partner such as Rockhopper, but that is unconfirmed. Navitas is not mentioned, and the headline gives no details on the case, its scope, or whether it can be appealed.",
+      "why_it_matters": "Legal challenges to Sea Lion are a key watch item, and Sea Lion development is half of the fund's thesis. If an international tribunal has rejected an Argentine challenge tied to Falklands oil activity, sovereign and legal risk around Sea Lion falls. That could ease project financing and partner decisions. A ruling that directly affects the company's core development asset is material under our rubric. The 17% share move belongs to another company and is noise on its own. Because we only have the headline, the significance must be confirmed: what exactly was ruled, whether it is final, and whether it binds Argentina's actions against Sea Lion participants.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "A UN tribunal rejected a bid by Argentina related to Falklands oil.",
+          "quote": "After UN Tribunal Rejects Argentina Bid",
+          "verified": true
+        },
+        {
+          "claim": "Shares of a Falklands oil junior rose 17% on the ruling; the headline does not name the company.",
+          "quote": "Falklands Oil Junior Jumps 17%",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What exactly did the UN tribunal rule on, and does it directly cover Sea Lion or its licence holders?",
+        "Is the ruling final, or can Argentina appeal or pursue other legal or sanctions measures against Sea Lion participants?",
+        "Does the ruling change the timeline or terms for Sea Lion project financing or the final investment decision?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Tier overstated: the source is a single headline that does not name Navitas, Sea Lion, or the scope of the ruling. There is no confirmed ruling that names or directly affects the company, so 'material' is not supported.",
+        "Key fact 1 says the Argentina bid was 'related to Falklands oil'. The headline only says a Falklands oil junior's shares rose after the ruling; the link between the bid and Falklands oil is an inference, not stated in the source.",
+        "The 'why_it_matters' discussion of easier project financing and partner decisions is speculation, not something in the source. It is hedged, so this is minor."
+      ],
+      "explanation": "The source is only a headline: a Falklands oil junior jumped 17% after a UN tribunal rejected an Argentina bid. It is clearly relevant context for the Sea Lion half of the thesis, since Argentine sovereign and legal pressure is a known risk for Falklands development. That makes it more than noise, and Agent B's 'noise' tier dismisses a potentially thesis-relevant legal development. However, the headline does not name Navitas or Sea Lion, and it gives no detail on what was ruled, whether the ruling is binding, or whether it directly affects Sea Lion participants. Under the rubric, a ruling is material when it names or directly affects the company, and that cannot be established from this source. The 17% move belongs to another company and is noise on its own. Worth_a_look is the right tier, with follow-up to confirm the scope of the ruling. Agent A's brief is largely faithful: it hedges appropriately, notes that it is working from the headline only, and correctly says the company is unnamed. Its main error is the tier, plus a small inferential stretch linking the Argentine bid to Falklands oil."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPV2QxU0ZwTFlkQmw1YmlBVi1YMWp6QWJ4SUxqNG9TZEVJa1BvSV8yU1JkQ2R2SVdMakJXZzAtUHd0bE9IOWdtYXhQTDdVVzh0SmxFYXlaUkQ1UmI0STdMODFiNVhyNFhrQ0RKZGxaaUVpU3VuNEs0WVJTbzdiR1BtbTlKakhQXzhJMUk2bDZDUV9NOHlwX2I4SEhsX1Vsbkdndm1MS0NYNFRmZE5VZEdvSzF6S05MSjBtelJzRUZsT1Jrd01mWjdyMVNqaFFLZkZHczExRHVIZGQ3UUdUUnNZUVZoNUpxcC1OZXFKeGx6aDdXZWhjQlc2RU9GcmdnQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPV2QxU0ZwTFlkQmw1YmlBVi1YMWp6QWJ4SUxqNG9TZEVJa1BvSV8yU1JkQ2R2SVdMakJXZzAtUHd0bE9IOWdtYXhQTDdVVzh0SmxFYXlaUkQ1UmI0STdMODFiNVhyNFhrQ0RKZGxaaUVpU3VuNEs0WVJTbzdiR1BtbTlKakhQXzhJMUk2bDZDUV9NOHlwX2I4SEhsX1Vsbkdndm1MS0NYNFRmZE5VZEdvSzF6S05MSjBtelJzRUZsT1Jrd01mWjdyMVNqaFFLZkZHczExRHVIZGQ3UUdUUnNZUVZoNUpxcC1OZXFKeGx6aDdXZWhjQlc2RU9GcmdnQQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "The Globe and Mail",
+      "title": "Eco (Atlantic) Oil and Gas Ltd Announces ITLOS Rejects Argentina's Falklands Challenge - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPV2QxU0ZwTFlkQmw1YmlBVi1YMWp6QWJ4SUxqNG9TZEVJa1BvSV8yU1JkQ2R2SVdMakJXZzAtUHd0bE9IOWdtYXhQTDdVVzh0SmxFYXlaUkQ1UmI0STdMODFiNVhyNFhrQ0RKZGxaaUVpU3VuNEs0WVJTbzdiR1BtbTlKakhQXzhJMUk2bDZDUV9NOHlwX2I4SEhsX1Vsbkdndm1MS0NYNFRmZE5VZEdvSzF6S05MSjBtelJzRUZsT1Jrd01mWjdyMVNqaFFLZkZHczExRHVIZGQ3UUdUUnNZUVZoNUpxcC1OZXFKeGx6aDdXZWhjQlc2RU9GcmdnQQ?oc=5",
+      "published": "Mon, 30 Nov 2026 07:34:09 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "The headline concerns Eco (Atlantic) Oil and Gas, not Navitas Petroleum, so it is not directly about the company; however, the ITLOS ruling on Argentina's Falklands challenge relates to the Falklands offshore jurisdiction that underpins the Sea Lion development thesis, so it is relevant sector and legal context worth monitoring.",
+    "headline_only": true,
+    "brief": {
+      "headline": "ITLOS reportedly rejects Argentina's Falklands challenge, a possible de-risking for Navitas's Sea Lion project",
+      "summary": "Based on the headline only (the full article was not read): Eco (Atlantic) Oil and Gas Ltd announced that ITLOS, the International Tribunal for the Law of the Sea, rejected a Falklands-related challenge brought by Argentina. The headline does not name Navitas or Sea Lion. It also does not say what the challenge covered, whether the ruling is final, or what Argentina can do next.",
+      "why_it_matters": "Sea Lion in the Falklands is half of our thesis, and Argentine legal and political opposition is a long-standing risk for the project and its financing. An international tribunal ruling against Argentina's Falklands challenge could reduce that overhang. That could make lenders and partners more comfortable funding Sea Lion. A court ruling that bears directly on the legal standing of Falklands development is material under our rubric. The positive read is provisional. We need to confirm the scope of the challenge, whether it covers hydrocarbon licensing, and whether Argentina can appeal or pursue domestic sanctions against operators.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "ITLOS rejected a Falklands challenge brought by Argentina, according to an announcement by Eco (Atlantic) Oil and Gas Ltd.",
+          "quote": "Eco (Atlantic) Oil and Gas Ltd Announces ITLOS Rejects Argentina's Falklands Challenge",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the ITLOS ruling cover the legal basis for Falklands hydrocarbon licensing, including the Sea Lion licences, and is it final?",
+        "Does the ruling change how lenders and partners view Sea Lion financing, or affect its timing or terms?",
+        "Does Argentina still have legal or political avenues, such as domestic sanctions on operators or suppliers, that could affect Sea Lion development?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The material tier overstates what the source supports. It is a single headline that does not name Navitas or Sea Lion and does not give the scope, finality or subject of the challenge.",
+        "The 'positive' verdict and the link to Sea Lion financing are inference, not source content. A labels them provisional, but they still drive a tier the source cannot support."
+      ],
+      "explanation": "The source is only a headline. It says Eco (Atlantic) Oil and Gas announced that ITLOS rejected Argentina's Falklands challenge. It does not mention Navitas, Sea Lion or hydrocarbon licensing, and it does not say what the challenge covered or whether the ruling is final. Agent B is wrong to call it noise. Argentine opposition is a real risk to the Sea Lion half of the thesis, so an international tribunal ruling against Argentina on the Falklands is relevant context worth checking. It does not reach material on this evidence. The ruling rejects a challenge, so the status quo stands and nothing about Navitas's assets changes. The scope is unknown, and the item comes second-hand through another company's announcement. If confirmation shows the ruling covers Falklands hydrocarbon licensing and is final, it could be upgraded. Agent A's brief is faithful: it says only the headline was read, it states that the headline does not name Navitas or Sea Lion, and its single key fact matches the quote. Its error is the tier, not misstated facts."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWFhaXBBcDRZTzZNNXZNY0dOeVB6NV9Ga1RWT0czRzIxelFlNjZQaV9aNUMwWEUzS0I4N3RFeW4wdWtfTWtncUdoSU5KMHRXdDVpc2VCQWNQUzVFZ2dRak55V1VzemlYeUpiMjF5ZS1RSFkyTmg2eGpGYnhvUFBmWGFNeGdTRUFRSFIxS0U3d0tOVmxzbFIzcV9xa2xMVl9aLTFodFRPQ29INjc0Yk90ZmQySkhtemNaLU9KWWRjYjM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWFhaXBBcDRZTzZNNXZNY0dOeVB6NV9Ga1RWT0czRzIxelFlNjZQaV9aNUMwWEUzS0I4N3RFeW4wdWtfTWtncUdoSU5KMHRXdDVpc2VCQWNQUzVFZ2dRak55V1VzemlYeUpiMjF5ZS1RSFkyTmg2eGpGYnhvUFBmWGFNeGdTRUFRSFIxS0U3d0tOVmxzbFIzcV9xa2xMVl9aLTFodFRPQ29INjc0Yk90ZmQySkhtemNaLU9KWWRjYjM?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Should You Add NVMI to Your Portfolio After a 41.7% Fall in 6 Months? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaWFhaXBBcDRZTzZNNXZNY0dOeVB6NV9Ga1RWT0czRzIxelFlNjZQaV9aNUMwWEUzS0I4N3RFeW4wdWtfTWtncUdoSU5KMHRXdDVpc2VCQWNQUzVFZ2dRak55V1VzemlYeUpiMjF5ZS1RSFkyTmg2eGpGYnhvUFBmWGFNeGdTRUFRSFIxS0U3d0tOVmxzbFIzcV9xa2xMVl9aLTFodFRPQ29INjc0Yk90ZmQySkhtemNaLU9KWWRjYjM?oc=5",
+      "published": "Fri, 27 Nov 2026 14:11:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic price-performance and stock-pick commentary on NVMI (Nova) after a 41.7% decline over six months, with no new guidance, orders, export, competition, or capital news tied to the AI process-control thesis, so it is a daily price-move style story an investor should not act on.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyRTdjS2lwY0tsLVZveEE1emx1NkROZ2ZXbG82TmpMMHpBZ2ZOZUJDN3h2eEhHVHV6LWtadTN0TFN1VzRad2hkdUI2Vi1SbHo1bTZNbG9HZEdrWXc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyRTdjS2lwY0tsLVZveEE1emx1NkROZ2ZXbG82TmpMMHpBZ2ZOZUJDN3h2eEhHVHV6LWtadTN0TFN1VzRad2hkdUI2Vi1SbHo1bTZNbG9HZEdrWXc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "ASML vs KLAC stock comparison - side by side - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyRTdjS2lwY0tsLVZveEE1emx1NkROZ2ZXbG82TmpMMHpBZ2ZOZUJDN3h2eEhHVHV6LWtadTN0TFN1VzRad2hkdUI2Vi1SbHo1bTZNbG9HZEdrWXc?oc=5",
+      "published": "Thu, 03 Dec 2026 01:12:07 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic side-by-side stock comparison of ASML and KLA with no company-specific news; it is not really about Nova and offers nothing on AI-driven process-control demand, guidance, orders, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcHBmOEpRb21XaWhoTnR0dnE5cURLcFd3a0JHWkFaSnRkQkdUQTVxdHY0ZURPVDRITnRoU2FOc1lkUFU3WHZ0bmR6U0tDYlBnQkJxcVhldS0yNzg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcHBmOEpRb21XaWhoTnR0dnE5cURLcFd3a0JHWkFaSnRkQkdUQTVxdHY0ZURPVDRITnRoU2FOc1lkUFU3WHZ0bmR6U0tDYlBnQkJxcVhldS0yNzg?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "AMAT vs KLAC stock comparison - side by side - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zcHBmOEpRb21XaWhoTnR0dnE5cURLcFd3a0JHWkFaSnRkQkdUQTVxdHY0ZURPVDRITnRoU2FOc1lkUFU3WHZ0bmR6U0tDYlBnQkJxcVhldS0yNzg?oc=5",
+      "published": "Thu, 03 Dec 2026 01:12:12 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic side-by-side stock comparison of Applied Materials and KLA, not about Nova, with no guidance, orders, export, or competitive news for the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoSlJBd0x1Yy1SRHF3ZnpxdEhoVXFJQ3VlQ2N1N2FwY0NKNFJ1dm51bURFS3JXVmlSbW11VGJhYlFYV19PZ3V2NEdsc3J2eFZITTZhU25LS2plZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoSlJBd0x1Yy1SRHF3ZnpxdEhoVXFJQ3VlQ2N1N2FwY0NKNFJ1dm51bURFS3JXVmlSbW11VGJhYlFYV19PZ3V2NEdsc3J2eFZITTZhU25LS2plZw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "ONTO vs TER - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoSlJBd0x1Yy1SRHF3ZnpxdEhoVXFJQ3VlQ2N1N2FwY0NKNFJ1dm51bURFS3JXVmlSbW11VGJhYlFYV19PZ3V2NEdsc3J2eFZITTZhU25LS2plZw?oc=5",
+      "published": "Thu, 03 Dec 2026 01:12:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Headline is a generic comparison of Onto Innovation (ONTO) and Teradyne (TER) from a market-commentary feed, with no concrete news about Nova's process-control business, orders, guidance, export exposure, or competition in the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN2JpcmxYc2YxRXlBWFFhZ09JX04waks4Z1Fvajc5RnJSaUpPNFRMUVp0cHE0UG1MWWZtZUlXMXJrMk02MkVKV3g4QXg2R1FmS3F0Tkp1OHVmRWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN2JpcmxYc2YxRXlBWFFhZ09JX04waks4Z1Fvajc5RnJSaUpPNFRMUVp0cHE0UG1MWWZtZUlXMXJrMk02MkVKV3g4QXg2R1FmS3F0Tkp1OHVmRWc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "ASML vs LRCX stock comparison - side by side - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jN2JpcmxYc2YxRXlBWFFhZ09JX04waks4Z1Fvajc5RnJSaUpPNFRMUVp0cHE0UG1MWWZtZUlXMXJrMk02MkVKV3g4QXg2R1FmS3F0Tkp1OHVmRWc?oc=5",
+      "published": "Thu, 03 Dec 2026 01:12:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock comparison of ASML and Lam Research (LRCX), not a Nova item; it is a price-level comparison with no news on Nova's process-control demand, guidance, big-customer orders, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWJIVjNPR3NFTko2TTlOc0ZnRXA1ajVYOTJOSXNHUFgwNHpzU0pPNGxyRk5WQ3J0QTM2SGVVMmQwZWt5V3h6QWc3SVptNmZZZ3JFSHZ5b2JkNk1hOGRMSDhvYjN5MS1NSmNTcERCdVFSSmZJQ0JPNEVpeEdGajZ3UF80TjVLaGNqdl9CSk9NT2hfMUZtY3JoT1ZoamsycjBIaVRCWnFB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWJIVjNPR3NFTko2TTlOc0ZnRXA1ajVYOTJOSXNHUFgwNHpzU0pPNGxyRk5WQ3J0QTM2SGVVMmQwZWt5V3h6QWc3SVptNmZZZ3JFSHZ5b2JkNk1hOGRMSDhvYjN5MS1NSmNTcERCdVFSSmZJQ0JPNEVpeEdGajZ3UF80TjVLaGNqdl9CSk9NT2hfMUZtY3JoT1ZoamsycjBIaVRCWnFB?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "Nova Ltd (NVMI) Shares Fall 3.7% -- What GF Score of 97 Tells Investors - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTWJIVjNPR3NFTko2TTlOc0ZnRXA1ajVYOTJOSXNHUFgwNHpzU0pPNGxyRk5WQ3J0QTM2SGVVMmQwZWt5V3h6QWc3SVptNmZZZ3JFSHZ5b2JkNk1hOGRMSDhvYjN5MS1NSmNTcERCdVFSSmZJQ0JPNEVpeEdGajZ3UF80TjVLaGNqdl9CSk9NT2hfMUZtY3JoT1ZoamsycjBIaVRCWnFB?oc=5",
+      "published": "Thu, 03 Dec 2026 00:00:47 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move story (shares down 3.7%) with a generic GF Score commentary and no new information on guidance, orders, export controls, China exposure, or competition affecting Nova's AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00ZzJXbldMU285ZlNfdmtXTkRZSjVxM1k2RUdrcE5sQ05TcUlNcXNQNkpHVkd1VnNBRUtsMTN1UmFnWi1SWENxTThJeHVzYXpKeE02TlF2YlFvSEtfdjlTUC1KaG9Tdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00ZzJXbldMU285ZlNfdmtXTkRZSjVxM1k2RUdrcE5sQ05TcUlNcXNQNkpHVkd1VnNBRUtsMTN1UmFnWi1SWENxTThJeHVzYXpKeE02TlF2YlFvSEtfdjlTUC1KaG9Tdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 590.000 call (NVMI270219C00590000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00ZzJXbldMU285ZlNfdmtXTkRZSjVxM1k2RUdrcE5sQ05TcUlNcXNQNkpHVkd1VnNBRUtsMTN1UmFnWi1SWENxTThJeHVzYXpKeE02TlF2YlFvSEtfdjlTUC1KaG9Tdw?oc=5",
+      "published": "Wed, 02 Dec 2026 17:45:12 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price and quote listing with no news about Nova's guidance, customer orders, export rules, or competition relevant to the process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BTnAxM1lzRGwxWjFUYkxudGt3R2Fjd1Q1WUIzTDBIQ0lOSUpZVjMzbzlUWHZzbnpTTHQwQWt4LTNDZzJsOGZhSTFqLVA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BTnAxM1lzRGwxWjFUYkxudGt3R2Fjd1Q1WUIzTDBIQ0lOSUpZVjMzbzlUWHZzbnpTTHQwQWt4LTNDZzJsOGZhSTFqLVA?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "רשת 13",
+      "title": "עוז דוידיאן, שחילץ יותר מ-120 צעירים מה\"נובה\": \"לא חושב שהזמן ירפא\" - רשת 13",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BTnAxM1lzRGwxWjFUYkxudGt3R2Fjd1Q1WUIzTDBIQ0lOSUpZVjMzbzlUWHZzbnpTTHQwQWt4LTNDZzJsOGZhSTFqLVA?oc=5",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The Hebrew headline is about Oz Davidian, who rescued over 120 young people from the Nova music festival attack, and says time will not heal; it is not about Nova Ltd. (semiconductor process control), so it has no bearing on the AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zUDBiUnZrZjh4bWFUYW5PUVVxWGpZd0lwTmxWTEdSeUl0N0NZQW5FTm1sRUhHTUswLTJ2LUl6eHE5dFdtelMzdFhHS0l2dFJlelVYUnc3QlBTb2cyMVdXSFN5YW1odw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zUDBiUnZrZjh4bWFUYW5PUVVxWGpZd0lwTmxWTEdSeUl0N0NZQW5FTm1sRUhHTUswLTJ2LUl6eHE5dFdtelMzdFhHS0l2dFJlelVYUnc3QlBTb2cyMVdXSFN5YW1odw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 110.000 put (CAMT261218P00110000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zUDBiUnZrZjh4bWFUYW5PUVVxWGpZd0lwTmxWTEdSeUl0N0NZQW5FTm1sRUhHTUswLTJ2LUl6eHE5dFdtelMzdFhHS0l2dFJlelVYUnc3QlBTb2cyMVdXSFN5YW1odw?oc=5",
+      "published": "Wed, 02 Dec 2026 07:12:42 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek put option contract, a generic price and quote listing with no news about Camtek's AI packaging inspection demand, guidance, customer orders, export or China exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cW1ldGxvWUJBMDJ5Z3loZzRPc0hWY3hQNUVOOGktSDA4UUFhOTVKY3RSaVp5UmhPNmMtdzNSNVNSQ3pfVlRxSkxZS3RBZmxvenZtdmhjb3dIODloaHlYWTFqd2NaZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cW1ldGxvWUJBMDJ5Z3loZzRPc0hWY3hQNUVOOGktSDA4UUFhOTVKY3RSaVp5UmhPNmMtdzNSNVNSQ3pfVlRxSkxZS3RBZmxvenZtdmhjb3dIODloaHlYWTFqd2NaZw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 120.000 put (CAMT261218P00120000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15cW1ldGxvWUJBMDJ5Z3loZzRPc0hWY3hQNUVOOGktSDA4UUFhOTVKY3RSaVp5UmhPNmMtdzNSNVNSQ3pfVlRxSkxZS3RBZmxvenZtdmhjb3dIODloaHlYWTFqd2NaZw?oc=5",
+      "published": "Wed, 02 Dec 2026 12:31:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek put option contract, a price and quote listing with no new company information, so it does not bear on Camtek's advanced packaging inspection thesis, guidance, orders, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSUJvTUFoR3VGNy1nVnhjSUh3cWUxMmFWNHluSWVvQzdySWhUSmxqYmJjd0dPdXljbDlTSklMY2t0QWtIbVM5QUttVUFhRGFqTXRGS180NFdHUnRDT1lIZVpEQ0lLb05ic1Z6RGZ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSUJvTUFoR3VGNy1nVnhjSUh3cWUxMmFWNHluSWVvQzdySWhUSmxqYmJjd0dPdXljbDlTSklMY2t0QWtIbVM5QUttVUFhRGFqTXRGS180NFdHUnRDT1lIZVpEQ0lLb05ic1Z6RGZ3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 120.000 put (CAMT261218P00120000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zSUJvTUFoR3VGNy1nVnhjSUh3cWUxMmFWNHluSWVvQzdySWhUSmxqYmJjd0dPdXljbDlTSklMY2t0QWtIbVM5QUttVUFhRGFqTXRGS180NFdHUnRDT1lIZVpEQ0lLb05ic1Z6RGZ3?oc=5",
+      "published": "Wed, 02 Dec 2026 11:41:54 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract price chart page for a Camtek put option, not news about Camtek's business, guidance, customers, or competition, so it has no bearing on the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLMW1GRm9QbFdwYi1Jd0F6bHZzS0tvNHVaSDNNbENDeGJNNnBpNDlsYzAxeEVGZmtpcWExUmVYdjZ1UFN3Umd6THYtM3p3TzBkcWl1M09uRnVHNmlBbW5nNmdUbmhQWDV3ZzRaV3ZB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLMW1GRm9QbFdwYi1Jd0F6bHZzS0tvNHVaSDNNbENDeGJNNnBpNDlsYzAxeEVGZmtpcWExUmVYdjZ1UFN3Umd6THYtM3p3TzBkcWl1M09uRnVHNmlBbW5nNmdUbmhQWDV3ZzRaV3ZB?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 135.000 call (CAMT261218C00135000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLMW1GRm9QbFdwYi1Jd0F6bHZzS0tvNHVaSDNNbENDeGJNNnBpNDlsYzAxeEVGZmtpcWExUmVYdjZ1UFN3Umd6THYtM3p3TzBkcWl1M09uRnVHNmlBbW5nNmdUbmhQWDV3ZzRaV3ZB?oc=5",
+      "published": "Wed, 02 Dec 2026 08:53:58 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract price chart page for a CAMT call option, not news about Camtek's business, competitive position, guidance, customers, or capital decisions, so it does not bear on the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pVlNCYlN0OGJzb29OOWlWNFlqSWxWckRQMlY1dW9wY19WWDdFLWtNaXFnQzNmbkhFdHpQeFlqeUh5T3BsQ0VTOUlTQWo2ZlczcU1XU1R0NldxbUFURTZyMFUzNkZTVmtXbnJuVE9iWjc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pVlNCYlN0OGJzb29OOWlWNFlqSWxWckRQMlY1dW9wY19WWDdFLWtNaXFnQzNmbkhFdHpQeFlqeUh5T3BsQ0VTOUlTQWo2ZlczcU1XU1R0NldxbUFURTZyMFUzNkZTVmtXbnJuVE9iWjc?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "טאואר צפויה לעלות כ-2.8% בפתיחה בתל אביב - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pVlNCYlN0OGJzb29OOWlWNFlqSWxWckRQMlY1dW9wY19WWDdFLWtNaXFnQzNmbkhFdHpQeFlqeUh5T3BsQ0VTOUlTQWo2ZlczcU1XU1R0NldxbUFURTZyMFUzNkZTVmtXbnJuVE9iWjc?oc=5",
+      "published": "Thu, 03 Dec 2026 05:31:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This headline is a pre-market price-move story about Tower Semiconductor (Tel Aviv), not Camtek, so it is not about the company's inspection-equipment thesis and carries no actionable Camtek information.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMijAJBVV95cUxQczl3V3dybFVUdVViNW8xUHRLTFZjZVotTVk0ekNzZWR0bHJ0SlZSdlA5b3RjcUEwcFN3dnZiN1VxbHZKaWVPOGp0LTVDdE5HZGoxbXZlS2l5Mmx4TXBmQmlfN1JvQ3k2QkF0aGljMFBkM2k3ai1DVEJJNDB5c29PQndnU19LaUtCOWRteFFCSHBVcUxFMktmZVppOHFNbmVKUXBvbHlQVkVBUmtfM0dFbURtVjh2azZvaUtVVjNHV0duaWN6N3JkMUJueTBEdUJFVU5KS3otTE9RUWNVM3doaHhhVGtLdHVNMnlfYllGT1pwd25LeFAtRThldTB6QVc5WEhHZ1FCeGE5M1Vs?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQczl3V3dybFVUdVViNW8xUHRLTFZjZVotTVk0ekNzZWR0bHJ0SlZSdlA5b3RjcUEwcFN3dnZiN1VxbHZKaWVPOGp0LTVDdE5HZGoxbXZlS2l5Mmx4TXBmQmlfN1JvQ3k2QkF0aGljMFBkM2k3ai1DVEJJNDB5c29PQndnU19LaUtCOWRteFFCSHBVcUxFMktmZVppOHFNbmVKUXBvbHlQVkVBUmtfM0dFbURtVjh2azZvaUtVVjNHV0duaWN6N3JkMUJueTBEdUJFVU5KS3otTE9RUWNVM3doaHhhVGtLdHVNMnlfYllGT1pwd25LeFAtRThldTB6QVc5WEhHZ1FCeGE5M1Vs?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "12News",
+      "title": "Gov. Hobbs will skip President Trump's visit to TSMC Arizona on Friday, sending John Giles instead - 12News",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQczl3V3dybFVUdVViNW8xUHRLTFZjZVotTVk0ekNzZWR0bHJ0SlZSdlA5b3RjcUEwcFN3dnZiN1VxbHZKaWVPOGp0LTVDdE5HZGoxbXZlS2l5Mmx4TXBmQmlfN1JvQ3k2QkF0aGljMFBkM2k3ai1DVEJJNDB5c29PQndnU19LaUtCOWRteFFCSHBVcUxFMktmZVppOHFNbmVKUXBvbHlQVkVBUmtfM0dFbURtVjh2azZvaUtVVjNHV0duaWN6N3JkMUJueTBEdUJFVU5KS3otTE9RUWNVM3doaHhhVGtLdHVNMnlfYllGT1pwd25LeFAtRThldTB6QVc5WEhHZ1FCeGE5M1Vs?oc=5",
+      "published": "Tue, 01 Dec 2026 22:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Political visit to TSMC Arizona by Trump and a state governor's absence touches US manufacturing policy and the Arizona fab buildout relevant to the thesis, but the headline alone signals no change in capex, tariffs, or export limits, so it is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Arizona Gov. Hobbs to skip Trump's Friday visit to TSMC Arizona, sending John Giles instead",
+      "summary": "Based on the headline only (the full article was not read): President Trump is scheduled to visit TSMC Arizona on Friday. Arizona Governor Katie Hobbs will not attend and is sending John Giles in her place. The headline gives no detail on the purpose of the visit or any announcements tied to it.",
+      "why_it_matters": "This is noise. The story is about state-level political attendance, not TSMC's business, and it has no bearing on TSMC's competitive advantage, capex, leverage or earnings power. The presidential visit itself is mild context for the fund's watch items on US tariffs and US manufacturing policy. Any announcements made during the visit, such as new investment commitments, tariff treatment or subsidies, would need separate assessment and could be material.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "President Trump is scheduled to visit TSMC Arizona on Friday.",
+          "quote": "President Trump's visit to TSMC Arizona on Friday",
+          "verified": true
+        },
+        {
+          "claim": "Arizona Governor Hobbs will not attend and is sending John Giles instead.",
+          "quote": "Gov. Hobbs will skip President Trump's visit to TSMC Arizona on Friday, sending John Giles instead",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Will any new US investment commitments, capex changes or tariff-related arrangements be announced during the presidential visit to TSMC Arizona?",
+        "Does the visit signal any change in US tariff or semiconductor policy toward TSMC's Taiwan-made chips?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVpSUm1rRFBOX1Z3Wi01bkNPWHpEVlJEbGsxejRLV1h1LWkwQ0VwaE5oZzNscmI0OTRfTG9qSG5XY0h5bU9yZXNBTjZvOGtVWURYUDBlS29XVmJrTXNEMDFkaW5xSDFVSWVjb1hJell2Z1VEYUx6X20yTFNXd0VmbmRFVk9HazA2NWlXTzNUbWdJYTA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVpSUm1rRFBOX1Z3Wi01bkNPWHpEVlJEbGsxejRLV1h1LWkwQ0VwaE5oZzNscmI0OTRfTG9qSG5XY0h5bU9yZXNBTjZvOGtVWURYUDBlS29XVmJrTXNEMDFkaW5xSDFVSWVjb1hJell2Z1VEYUx6X20yTFNXd0VmbmRFVk9HazA2NWlXTzNUbWdJYTA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Why TSMC (TSM) Dipped More Than Broader Market Today - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVpSUm1rRFBOX1Z3Wi01bkNPWHpEVlJEbGsxejRLV1h1LWkwQ0VwaE5oZzNscmI0OTRfTG9qSG5XY0h5bU9yZXNBTjZvOGtVWURYUDBlS29XVmJrTXNEMDFkaW5xSDFVSWVjb1hJell2Z1VEYUx6X20yTFNXd0VmbmRFVk9HazA2NWlXTzNUbWdJYTA?oc=5",
+      "published": "Wed, 02 Dec 2026 21:45:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move story about TSMC shares dipping more than the market, with no new fundamental information on monthly revenue, capex, advanced-node demand, or geopolitics that would change the AI-chip leadership thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY2pRVFZUTjZWdnl2eFNGeXJSTXhUOGl3QWNmNHFNcWdGVWZDaGlQZVlKRmhmLTlLeng1SkhfQlA0Wi1ONV9wSHhkSzdfdUI4ZTdhd2E1LU9GMmV0M3BXUzdqWVV4ZV9yUHIwOXNyRHVPY29FcklISkxMR3VIRTBBdDd1dHltVk9pNWRYNklNeXg2dDI4YWVaQjdtWndzdWJuV0poS2Z6X2hHdjBJUnQtUGlfQ1ZyTzVNbFRSQ3Y5Z0JVcWliUHVOVUFWWUZmb3JDWHJzNzRjRGlmQU1NdkpaWElZZW4tb3p0Ui0w?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY2pRVFZUTjZWdnl2eFNGeXJSTXhUOGl3QWNmNHFNcWdGVWZDaGlQZVlKRmhmLTlLeng1SkhfQlA0Wi1ONV9wSHhkSzdfdUI4ZTdhd2E1LU9GMmV0M3BXUzdqWVV4ZV9yUHIwOXNyRHVPY29FcklISkxMR3VIRTBBdDd1dHltVk9pNWRYNklNeXg2dDI4YWVaQjdtWndzdWJuV0poS2Z6X2hHdjBJUnQtUGlfQ1ZyTzVNbFRSQ3Y5Z0JVcWliUHVOVUFWWUZmb3JDWHJzNzRjRGlmQU1NdkpaWElZZW4tb3p0Ui0w?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Globe and Mail",
+      "title": "ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNY2pRVFZUTjZWdnl2eFNGeXJSTXhUOGl3QWNmNHFNcWdGVWZDaGlQZVlKRmhmLTlLeng1SkhfQlA0Wi1ONV9wSHhkSzdfdUI4ZTdhd2E1LU9GMmV0M3BXUzdqWVV4ZV9yUHIwOXNyRHVPY29FcklISkxMR3VIRTBBdDd1dHltVk9pNWRYNklNeXg2dDI4YWVaQjdtWndzdWJuV0poS2Z6X2hHdjBJUnQtUGlfQ1ZyTzVNbFRSQ3Y5Z0JVcWliUHVOVUFWWUZmb3JDWHJzNzRjRGlmQU1NdkpaWElZZW4tb3p0Ui0w?oc=5",
+      "published": "Tue, 01 Dec 2026 19:24:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock-comparison piece pitting ASML against TSMC with no new company-specific fact, so it adds nothing to the AI advanced-chip thesis, monthly revenue, capex, or geopolitical watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimAJBVV95cUxONUQ4YUI5WXcwbnlhdkxoLUQxV1Vfc3lScW1RNlJFZnZuY2Q2UmFqakdlTnFEM1lTalhhX2VRLWF2eGdEbkVWMXdtbTU1MnJFUnpaLWUwc0tUUWhzcGQ5UDBtaFNiSEJJcVlBTFdQZVVRYlZzMWp1dkFqNEFtZ2s3T3Z0d25ySWNEYnpNNUI2MzlCMDd6YWNhWU9rVi1sekRac2tVeTBPT0lYSUlmNEp6SWRlaExXZ3ZVWEdSb1VPMl85UUtpVjZMeWxNcXc3Vy1JSFA1blJjanNZb3o1UTdXdHp3N2JWcGdSeVRIU0pGdWpBWWxIYXloeUlYc2wyUVNzOHVpZEMxZlBtS211VHFvNmVoUU42bnla?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONUQ4YUI5WXcwbnlhdkxoLUQxV1Vfc3lScW1RNlJFZnZuY2Q2UmFqakdlTnFEM1lTalhhX2VRLWF2eGdEbkVWMXdtbTU1MnJFUnpaLWUwc0tUUWhzcGQ5UDBtaFNiSEJJcVlBTFdQZVVRYlZzMWp1dkFqNEFtZ2s3T3Z0d25ySWNEYnpNNUI2MzlCMDd6YWNhWU9rVi1sekRac2tVeTBPT0lYSUlmNEp6SWRlaExXZ3ZVWEdSb1VPMl85UUtpVjZMeWxNcXc3Vy1JSFA1blJjanNZb3o1UTdXdHp3N2JWcGdSeVRIU0pGdWpBWWxIYXloeUlYc2wyUVNzOHVpZEMxZlBtS211VHFvNmVoUU42bnla?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Texan",
+      "title": "Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos County Project - The Texan",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONUQ4YUI5WXcwbnlhdkxoLUQxV1Vfc3lScW1RNlJFZnZuY2Q2UmFqakdlTnFEM1lTalhhX2VRLWF2eGdEbkVWMXdtbTU1MnJFUnpaLWUwc0tUUWhzcGQ5UDBtaFNiSEJJcVlBTFdQZVVRYlZzMWp1dkFqNEFtZ2s3T3Z0d25ySWNEYnpNNUI2MzlCMDd6YWNhWU9rVi1sekRac2tVeTBPT0lYSUlmNEp6SWRlaExXZ3ZVWEdSb1VPMl85UUtpVjZMeWxNcXc3Vy1JSFA1blJjanNZb3o1UTdXdHp3N2JWcGdSeVRIU0pGdWpBWWxIYXloeUlYc2wyUVNzOHVpZEMxZlBtS211VHFvNmVoUU42bnla?oc=5",
+      "published": "Wed, 02 Dec 2026 16:39:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A tax abatement filing for a Brazos County (Texas) site suggests progress on TSMC's US advanced-chip fab buildout, which supports the AI-chip leadership thesis and US footprint, but it is a local incentive filing unlikely to change the investment case by itself; the headline says 'Taiwanese Semiconductor Company' without naming TSMC, so it is probably TSMC but should be confirmed.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Unnamed Taiwanese chip company seeks Texas tax abatement; headline does not identify TSMC",
+      "summary": "Based on the headline only (the full article was not read), a Taiwanese semiconductor company has filed a tax abatement application for a project in Brazos County, Texas. The headline does not name the company. Nothing here confirms it is TSMC, and TSMC's disclosed US fab build-out is in Arizona. No project size, investment amount or timeline appears in the headline.",
+      "why_it_matters": "As it stands, this is noise for the TSMC position because the item may not be about TSMC at all. A local tax-abatement filing by an unnamed Taiwanese chip firm does not affect TSMC's competitive advantage, capex, balance sheet or earnings power. If the full article showed this was a new TSMC site in Texas, it would be material: it would mean new US capex and would tie into the US tariff and onshoring themes. If it is another Taiwanese supplier or peer, it is at most sector context on supply-chain moves to the US. Confirming the company's identity is worth a quick check.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "A Taiwanese semiconductor company filed a tax abatement application for a project in Brazos County, Texas; the company is not named in the headline.",
+          "quote": "Taiwanese Semiconductor Company Files Tax Abatement Application for Brazos County Project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is TSMC or any TSMC affiliate behind the Brazos County, Texas tax abatement application, or is it another Taiwanese company?",
+        "Does TSMC plan any US manufacturing or packaging sites beyond Arizona, and how would they change the capex plan?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The claim that TSMC's disclosed US fab build-out is in Arizona comes from background knowledge, not the source. It is minor, but it is not supported by the headline.",
+        "The tier is too low. An unnamed Taiwanese chip firm seeking incentives for a Texas project may be TSMC, a supplier, or a competitor moving capacity onshore. That is sector or competition context worth checking, not pure noise. Agent A's own brief says confirming the identity is 'worth a quick check'."
+      ],
+      "explanation": "The source is only a headline. It says an unnamed Taiwanese semiconductor company filed a tax abatement application for a Brazos County, Texas project. Agent A correctly notes that the company is not identified and that no size, investment or timeline is given. Its key fact matches the headline exactly, so the brief is faithful apart from the Arizona context drawn from outside the source. On tier, the item is not confirmed to be about TSMC, so it cannot be material. However, a Taiwanese chip company building capacity in the US touches the onshoring and competition themes the fund is told to flag. If it were TSMC, it would mean new capex. That puts it at worth_a_look, not noise. Agent B's tier is the better call."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2FEOWFzdmM3S0tTS3Zwd3c2UmxqNXRJaTBuTUVLQU9Ya3lNeS1yTjB6bW9ZQnZ2LUFuRldVVmRpR3BlTDA5dDdEdlVpU2tPOV9kcTBqODAxdzRhcVgyYnozbFg1bjV2NmNqakx4ZXJZY3RzOW90U2w3QUJFRnNIVjhWWXRoVEdkYzkzZmRla2xtVEpveC00UC1JQ2hIc0hXNDdXR0UtbUVZSGM2M215V3JrUlZYRVk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2FEOWFzdmM3S0tTS3Zwd3c2UmxqNXRJaTBuTUVLQU9Ya3lNeS1yTjB6bW9ZQnZ2LUFuRldVVmRpR3BlTDA5dDdEdlVpU2tPOV9kcTBqODAxdzRhcVgyYnozbFg1bjV2NmNqakx4ZXJZY3RzOW90U2w3QUJFRnNIVjhWWXRoVEdkYzkzZmRla2xtVEpveC00UC1JQ2hIc0hXNDdXR0UtbUVZSGM2M215V3JrUlZYRVk?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "NPR",
+      "title": "As Washington scrutinizes Nvidia’s CEO, how is his native Taiwan reacting? - NPR",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2FEOWFzdmM3S0tTS3Zwd3c2UmxqNXRJaTBuTUVLQU9Ya3lNeS1yTjB6bW9ZQnZ2LUFuRldVVmRpR3BlTDA5dDdEdlVpU2tPOV9kcTBqODAxdzRhcVgyYnozbFg1bjV2NmNqakx4ZXJZY3RzOW90U2w3QUJFRnNIVjhWWXRoVEdkYzkzZmRla2xtVEpveC00UC1JQ2hIc0hXNDdXR0UtbUVZSGM2M215V3JrUlZYRVk?oc=5",
+      "published": "Wed, 02 Dec 2026 21:56:26 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Nvidia's CEO and Taiwan's public reaction to Washington's scrutiny of him, not about TSMC's advanced-node capacity, capex, or customer relationships, so it does not bear on the TSMC thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOC1EaF9YcGtybm5VaVJHUmVHc0R0R3RraURSZkZ4TGxJc0lpQzdiblE2YjJaTjFlSWNJcDRaRVdmRXJqdkpyTGNzWVpZRjVKRVM0UG1CX25Fa2dMRjZ2N2Nmd2dBTTYycVA3a2ZTREJBUXJFVHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOC1EaF9YcGtybm5VaVJHUmVHc0R0R3RraURSZkZ4TGxJc0lpQzdiblE2YjJaTjFlSWNJcDRaRVdmRXJqdkpyTGNzWVpZRjVKRVM0UG1CX25Fa2dMRjZ2N2Nmd2dBTTYycVA3a2ZTREJBUXJFVHc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "BigGo Finance",
+      "title": "Taiwan Semiconductor Bull Chang Hsi Sets NT$3,750 Target for Next Year, NT$5,000 the Year After; Sees Taiwan Weighted Index at 60,000 in 2027 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOC1EaF9YcGtybm5VaVJHUmVHc0R0R3RraURSZkZ4TGxJc0lpQzdiblE2YjJaTjFlSWNJcDRaRVdmRXJqdkpyTGNzWVpZRjVKRVM0UG1CX25Fa2dMRjZ2N2Nmd2dBTTYycVA3a2ZTREJBUXJFVHc?oc=5",
+      "published": "Wed, 02 Dec 2026 12:35:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a sell-side or market-commentator stock price target and index forecast (NT$3,750 next year, NT$5,000 the year after, Taiwan index at 60,000) rather than a company fact like earnings, capex, or demand; it does not change TSMC's competitive advantage, capital decisions, or long-term earnings power, so an analyst should not act on it.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE82OWMyNGYzbGt2MTNHaDVsaVBUOEdtbmtZZkhnOEstQXlxZ0dhbjN5S0RmaFVGSmlqeGF3Y0FWczJNV0VOdWZJT3RNUlZndWdUeWFDTGZmVU9wa1MzajdpNjhnN19aOEN0eHJmcw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82OWMyNGYzbGt2MTNHaDVsaVBUOEdtbmtZZkhnOEstQXlxZ0dhbjN5S0RmaFVGSmlqeGF3Y0FWczJNV0VOdWZJT3RNUlZndWdUeWFDTGZmVU9wa1MzajdpNjhnN19aOEN0eHJmcw?oc=5",
+      "company": "Menif Financial Services",
+      "source": "Google News",
+      "publisher": "מקור ראשון",
+      "title": "איראן תקפה בכטב\"מים בסיס של ארגון כורדי בעיראק - מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82OWMyNGYzbGt2MTNHaDVsaVBUOEdtbmtZZkhnOEstQXlxZ0dhbjN5S0RmaFVGSmlqeGF3Y0FWczJNV0VOdWZJT3RNUlZndWdUeWFDTGZmVU9wa1MzajdpNjhnN19aOEN0eHJmcw?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about an Iranian drone strike on a Kurdish group's base in Iraq and does not mention Menif Financial Services, so it is not about the company and has no bearing on its loan book, funding costs, capital, or Israel-related credit and security watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qdDZrNm5EUDg1OVh0b3FTYWktVHVJZmVFdWJPUjBZdVRpNkxVSlk2MGd4YVNTUm1lT0VhZHF2QnBrY01ob0t2aXBNTlpsUGdmZTdudFlpWGNxNHR0X0lOS0RWUldRdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qdDZrNm5EUDg1OVh0b3FTYWktVHVJZmVFdWJPUjBZdVRpNkxVSlk2MGd4YVNTUm1lT0VhZHF2QnBrY01ob0t2aXBNTlpsUGdmZTdudFlpWGNxNHR0X0lOS0RWUldRdw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "היום",
+      "title": "מגיש הפודקאסט המוכר יוביל את תחום השקעות הטכנולוגיה של לאומי פרטנרס - היום",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qdDZrNm5EUDg1OVh0b3FTYWktVHVJZmVFdWJPUjBZdVRpNkxVSlk2MGd4YVNTUm1lT0VhZHF2QnBrY01ob0t2aXBNTlpsUGdmZTdudFlpWGNxNHR0X0lOS0RWUldRdw?oc=5",
+      "published": "Wed, 02 Dec 2026 21:14:50 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns a podcast host taking over tech investments at Leumi Partners, a subsidiary's venture/investment unit, which is a routine personnel item that does not touch Bank Leumi's core profitability, capital return, credit losses, or balance sheet thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wLWpBYlNBandqckd1MlZUVWZCdlRuY0M5aldJbzJ5OGN3UGdIMnJTRmoyQjhlVXljZEVROF9MeTd1ZFVmQlJqVTRrMGZMT0dudUt6aFo3T1Utem1GaHVVRFF2OWFLbGVQQnc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wLWpBYlNBandqckd1MlZUVWZCdlRuY0M5aldJbzJ5OGN3UGdIMnJTRmoyQjhlVXljZEVROF9MeTd1ZFVmQlJqVTRrMGZMT0dudUt6aFo3T1Utem1GaHVVRFF2OWFLbGVQQnc?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wLWpBYlNBandqckd1MlZUVWZCdlRuY0M5aldJbzJ5OGN3UGdIMnJTRmoyQjhlVXljZEVROF9MeTd1ZFVmQlJqVTRrMGZMT0dudUt6aFo3T1Utem1GaHVVRFF2OWFLbGVQQnc?oc=5",
+      "published": "Wed, 02 Dec 2026 14:22:14 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A senior departure after 30 years at Hapoalim, the head of its Bit payments app, touches management continuity and the digital payments franchise, but it is not a CEO or CFO change and is unlikely to change the investment case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Head of Bit payments app, Zeev Hogi, leaving Bank Hapoalim after 30 years",
+      "summary": "According to the headline only (the full article was not read), Zeev Hogi, manager of Bit (Bank Hapoalim's payments app), is leaving after 30 years at the bank. The headline gives no reason for the departure, timing or successor.",
+      "why_it_matters": "Bit is Hapoalim's flagship digital payments product, which helps keep customers engaged with the bank. Losing its long-time head is worth watching for continuity, but he is not the CEO or CFO. On its own the departure is unlikely to change the profitability and capital-return thesis, so this is worth_a_look rather than material. It is worth monitoring if it points to wider management turnover, or if Bit's position against competing payment apps weakens.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The manager of Bit, Zeev Hogi, is leaving Bank Hapoalim.",
+          "quote": "מנהל ביט זאב חוגי עוזב",
+          "verified": true
+        },
+        {
+          "claim": "He has been at Hapoalim for 30 years.",
+          "quote": "אחרי 30 שנה בפועלים",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Why is Zeev Hogi leaving, and who will lead Bit going forward?",
+        "Does the departure signal any change in Bit's strategy, structure or plans to monetize the app?",
+        "How is Bit's user base and engagement trending against competing payment apps?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92akFvZk5jU2FlbFJsSUgxVlBSZWhWUzVmTUtVRFE5aGw5RDdyTlR0ek5HOVNkLVNRcnpoaXpPUUx5WE9ndlFQeF85eUN0ZHFwTWg5UFNDQnBPa1Q1Nnh0OGozb0E5REE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92akFvZk5jU2FlbFJsSUgxVlBSZWhWUzVmTUtVRFE5aGw5RDdyTlR0ek5HOVNkLVNRcnpoaXpPUUx5WE9ndlFQeF85eUN0ZHFwTWg5UFNDQnBPa1Q1Nnh0OGozb0E5REE?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "הוגשה ייצוגית של 600 מיליון שקל נגד הפועלים על תקלות במערכת המסחר - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92akFvZk5jU2FlbFJsSUgxVlBSZWhWUzVmTUtVRFE5aGw5RDdyTlR0ek5HOVNkLVNRcnpoaXpPUUx5WE9ndlFQeF85eUN0ZHFwTWg5UFNDQnBPa1Q1Nnh0OGozb0E5REE?oc=5",
+      "published": "Wed, 02 Dec 2026 23:17:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A NIS 600 million class action over trading-system glitches is a new legal and operational-risk item for Bank Hapoalim, but it is only a filing, not a ruling, and the amount looks small against the bank's capital, so it is unlikely to change the capital-return thesis by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "NIS 600 million class action filed against Bank Hapoalim over trading system malfunctions",
+      "summary": "Based only on the Bizportal headline (full article not read), a class action seeking NIS 600 million has been filed against Bank Hapoalim over malfunctions in its trading system. The headline gives no detail on the plaintiffs, the period of the outages or the legal basis.",
+      "why_it_matters": "This is a newly filed claim, not a court ruling or a settlement. Claimed amounts in Israeli class actions are often far above eventual outcomes, and the suit must still be certified. We judge it unlikely to change the profitability or capital return thesis on its own, so we rate it worth_a_look rather than material. It does point to operational and IT risk in the bank's securities trading platform, which could hurt customer retention in brokerage at a time when competition for trading customers is rising. We should watch for certification, any provision and any regulatory follow-up.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "A class action has been filed against Bank Hapoalim seeking NIS 600 million.",
+          "quote": "הוגשה ייצוגית של 600 מיליון שקל נגד הפועלים",
+          "verified": true
+        },
+        {
+          "claim": "The suit concerns malfunctions in the bank's trading system.",
+          "quote": "על תקלות במערכת המסחר",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What were the trading system malfunctions, how long did they last, and how many customers were affected?",
+        "Does management expect to book a provision for this claim, and how does it assess the likelihood of certification?",
+        "Has the Bank of Israel or the Israel Securities Authority raised concerns about the outages, and what IT investment is planned to prevent repeats?",
+        "Have the outages led to measurable customer attrition from the bank's trading platform to competitors?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0FiNUozVUpiTWtQYzhaNV9KaFUzcy15NENvVDEwdnQ0WjNGcHhjRUVVZlViZ01UR29qMUc5UGZLT2w3WXFMeXdMNG9kN3BlcV9TZWs5LUoxNTYwZVNWdlY1YXRGU2J1WkZLMFd6dTVCSWlFU1ZCM2JkX1QtZ0IwYkFtTjdSNm1lRHpOalJ6VUtCaWlaSno0NUVsTDQ4Z1poc3dKaTRMS0Q0SjBoaVFySF9wMHJOSnFxM3JYMmZEb3BIRUZ6?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0FiNUozVUpiTWtQYzhaNV9KaFUzcy15NENvVDEwdnQ0WjNGcHhjRUVVZlViZ01UR29qMUc5UGZLT2w3WXFMeXdMNG9kN3BlcV9TZWs5LUoxNTYwZVNWdlY1YXRGU2J1WkZLMFd6dTVCSWlFU1ZCM2JkX1QtZ0IwYkFtTjdSNm1lRHpOalJ6VUtCaWlaSno0NUVsTDQ4Z1poc3dKaTRMS0Q0SjBoaVFySF9wMHJOSnFxM3JYMmZEb3BIRUZ6?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "Is Enlight Renewable Energy Ltd (ENLT) Overvalued After 4.9% Rally? GF Value Says Overvalued - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR0FiNUozVUpiTWtQYzhaNV9KaFUzcy15NENvVDEwdnQ0WjNGcHhjRUVVZlViZ01UR29qMUc5UGZLT2w3WXFMeXdMNG9kN3BlcV9TZWs5LUoxNTYwZVNWdlY1YXRGU2J1WkZLMFd6dTVCSWlFU1ZCM2JkX1QtZ0IwYkFtTjdSNm1lRHpOalJ6VUtCaWlaSno0NUVsTDQ4Z1poc3dKaTRMS0Q0SjBoaVFySF9wMHJOSnFxM3JYMmZEb3BIRUZ6?oc=5",
+      "published": "Thu, 03 Dec 2026 03:36:20 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A valuation-opinion piece tied to a 4.9% share-price rally with no new company event; it says nothing about the pipeline reaching operation, project financing, guidance, or policy that drive the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKU0NLYTgwWUFXZy1Ca25ZeUsyeEU2SkJrakoxT0plaDI5ZDV2eXRDRk9LSW81bTBNNndTcHVEcjNTdWpTZXIwanRUeEk2UU1wbHZ4NmV5N0FGSnF3QmZUeHgxNm1jM1Zj?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKU0NLYTgwWUFXZy1Ca25ZeUsyeEU2SkJrakoxT0plaDI5ZDV2eXRDRk9LSW81bTBNNndTcHVEcjNTdWpTZXIwanRUeEk2UU1wbHZ4NmV5N0FGSnF3QmZUeHgxNm1jM1Zj?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "נתון אחד בדוחות של חברות האנרגיה הפך את המניות החבוטות ללהיט - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKU0NLYTgwWUFXZy1Ca25ZeUsyeEU2SkJrakoxT0plaDI5ZDV2eXRDRk9LSW81bTBNNndTcHVEcjNTdWpTZXIwanRUeEk2UU1wbHZ4NmV5N0FGSnF3QmZUeHgxNm1jM1Zj?oc=5",
+      "published": "Mon, 30 Nov 2026 03:52:07 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Globes piece about energy-sector earnings stocks ('one data point in energy company reports made beaten-down shares a hit') with no reference to Enlight Renewable Energy specifically, so it does not bear on the company's project pipeline, financing, or tax-credit exposure.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzMC1mWE1CUUdsemFwaWxHSU1WOElPRExyeWppYWdjRG9wVW14aV9OeDJYTG5yTG1xdnZrbFJwbWp3XzdTclN0eFdIdExNT0lqWmVyLXNkUXd0QjA5QVlDc1p3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzMC1mWE1CUUdsemFwaWxHSU1WOElPRExyeWppYWdjRG9wVW14aV9OeDJYTG5yTG1xdnZrbFJwbWp3XzdTclN0eFdIdExNT0lqWmVyLXNkUXd0QjA5QVlDc1p3?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "סלקום קיבלה בלעדיות במגעים לרכישת אייקון - בעלת איי דיגיטל - ב-500 מיליון שקל - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzMC1mWE1CUUdsemFwaWxHSU1WOElPRExyeWppYWdjRG9wVW14aV9OeDJYTG5yTG1xdnZrbFJwbWp3XzdTclN0eFdIdExNT0lqWmVyLXNkUXd0QjA5QVlDc1p3?oc=5",
+      "published": "Thu, 26 Nov 2026 07:26:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Cellcom (Salcom) negotiating an acquisition of Icon, owner of i-Digital, a telecom and digital company; it is not about Enlight Renewable Energy's renewable pipeline, project financing, or Israeli renewable policy, so it has no bearing on the thesis.",
+    "headline_only": true
   }
 }
