@@ -260,3 +260,13 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-03T11:23:28+00:00,Bank Hapoalim,Google News,מנכ״ל בנק הפועלים קורא לממשלה הבאה לטפל באיום הסנקציות כבר ביומה הראשון - פאנדר,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-03T11:23:31+00:00,Bank Hapoalim,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-פדיון חלקי - פועלים אג""ח 203 ודיווח מרכז בדבר פקיעת אופציות עובדי",noise,noise,0,False,noise,True
 2026-12-03T11:23:32+00:00,Enlight Renewable Energy,Google News,"Deutsche Bank Adjusts Enlight Renewable Energy PT to $105 From $115, Maintains Buy Rating - www.mark",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:25+00:00,Camtek,Google News,"Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down - Investing.com",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:27+00:00,Camtek,Google News,Goldman Sachs Downgrades Camtek to Sell From Neutral - marketscreener.com,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:28+00:00,Camtek,Google News,Camtek downgraded to Sell from Neutral at Goldman Sachs - TipRanks,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:30+00:00,Camtek,Google News,New Analyst Forecast: $CAMT Given $105 Price Target - Quiver Quantitative,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:31+00:00,Camtek,Google News,"CAMT Downgraded by Goldman Sachs to Sell, Price Target Lowered to $105 - GuruFocus",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:41+00:00,TSMC,Google News,What to know about Trump's complicated relationship with TSMC - azcentral.com and The Arizona Republ,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-03T15:27:44+00:00,TSMC,Google News,Why President Trump is visiting TSMC’s massive Arizona chip project - azcentral.com and The Arizona ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:46+00:00,Bank Leumi,Maya,S&P Global Ratings הודיעה על הוספת דירוג RXG לדירוג הבנק,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:48+00:00,Enlight Renewable Energy,Google News,"UBS Maintains Enlight Renewable Energy(ENLT.US) With Buy Rating, Cuts Target Price to $105 - Moomoo",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-03T15:27:50+00:00,Enlight Renewable Energy,Google News,האיחוד האירופי מקדם רפורמה ברשת החשמל - האם זו בשורה גם לחברות הקלינטק הישראליות? - ביזפורטל,worth_a_look,worth_a_look,0,False,worth_a_look,True
