@@ -286,3 +286,12 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-04T05:12:19+00:00,TSMC,Google News,Arizona Leaders To Join President Trump For Multibillion-Dollar TSMC Expansion - AZ FREE NEWS,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-04T05:12:31+00:00,TSMC,Google News,Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - WYMT,material,worth_a_look,1,True,material,True
 2026-12-04T05:12:39+00:00,TSMC,Google News,"Bryan, College Station mayors say TSMC contracts aren’t signed yet - KBTX News 3",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-04T10:10:42+00:00,Navitas Petroleum,Google News,Argentina's bid to stop UK oil activity near Falklands rejected by international court - Reuters,material,worth_a_look,1,True,material,True
+2026-12-04T10:10:50+00:00,Navitas Petroleum,Google News,Argentina Targets Four More Firms Over Falklands Oil Development - Crude Oil Prices Today | OilPrice,material,noise,1,True,material,True
+2026-12-04T10:11:04+00:00,Navitas Petroleum,Google News,Argentina to target 4 firms over Falklands oil project - UA.NEWS,material,worth_a_look,1,True,material,True
+2026-12-04T10:11:14+00:00,Navitas Petroleum,Google News,Argentina to sanction four entities over Falklands oil activities - Free Malaysia Today,material,noise,1,True,material,True
+2026-12-04T10:11:16+00:00,Shufersal,Google News,נדחתה ייצוגית נגד שופרסל בגין איחורים במשלוחים - מאירי ישלם 30 אלף שקל - News1 מחלקה ראשונה,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-04T10:11:18+00:00,Shufersal,Google News,"שופרסל ממשיכה לרדת, רמי לוי ויוחננוף מתחזקות: התחזית ל-2028 - אייס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-04T10:11:29+00:00,TSMC,Google News,Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - WKYT,material,worth_a_look,1,True,material,True
+2026-12-04T10:11:31+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-04T10:11:32+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
