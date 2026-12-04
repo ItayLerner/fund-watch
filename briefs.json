@@ -20011,5 +20011,418 @@
     "tier": "noise",
     "reason": "This is a Yahoo Finance quote page for an ENLT options contract, not news about Enlight's projects, financing, guidance or policy exposure, so it carries no information on the renewable pipeline thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZbVVlSl9nYjVMMU1QRHhBdFAtMTNVRTFVV0xBSHVHRkR5VnJkZ2dDRVlLQmFVX0VscW5abGE3WWtNNEwyRUpjaWEyUDlHNzJWbEpfbWhpN2Z0RWhHRDNPU0k2Q0xfdjlORjc3MnJlNnZWdS1Gbm04?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZbVVlSl9nYjVMMU1QRHhBdFAtMTNVRTFVV0xBSHVHRkR5VnJkZ2dDRVlLQmFVX0VscW5abGE3WWtNNEwyRUpjaWEyUDlHNzJWbEpfbWhpN2Z0RWhHRDNPU0k2Q0xfdjlORjc3MnJlNnZWdS1Gbm04?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "X",
+      "title": "🇦🇷🇬🇧 Argentina's attempt to temporarily block a major oil drilling project near the disputed Falkland Islands (Malvinas) has been rejected by the international maritime tribunal in Hamburg. At the center of the dispute is Sea Lion, an offshore oil field estimated t - X",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZbVVlSl9nYjVMMU1QRHhBdFAtMTNVRTFVV0xBSHVHRkR5VnJkZ2dDRVlLQmFVX0VscW5abGE3WWtNNEwyRUpjaWEyUDlHNzJWbEpfbWhpN2Z0RWhHRDNPU0k2Q0xfdjlORjc3MnJlNnZWdS1Gbm04?oc=5",
+      "published": "Sat, 28 Nov 2026 12:20:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "An international tribunal rejected Argentina's bid to temporarily block the Sea Lion project, a court ruling that removes a near-term legal challenge to the fund's thesis of Sea Lion development.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Hamburg maritime tribunal reportedly rejects Argentina's bid to temporarily block Sea Lion",
+      "summary": "Only the headline of an X post was available; the full article was not read. The post says the international maritime tribunal in Hamburg rejected Argentina's attempt to temporarily block a major oil drilling project near the Falkland Islands. It names the project as Sea Lion, the Falklands development in the fund's thesis. The post is truncated and comes from social media, so the ruling, its scope and whether Argentina's main case continues need to be confirmed against official tribunal or company sources.",
+      "why_it_matters": "Sea Lion development is one of the two pillars of our thesis, and legal challenges are on the watch list. A court ruling that names the project is material. A rejected bid to temporarily block drilling removes a near-term legal obstacle. That could support the timeline and financing talks. The word 'temporarily' suggests this was an interim ruling, so the broader dispute may still be open. Political and legal risk from Argentina remains a long-term factor for financing costs and partners. Positive if confirmed, but this is an unverified single source.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Argentina sought to temporarily block a major oil drilling project near the Falkland Islands, and the Hamburg maritime tribunal rejected the request.",
+          "quote": "Argentina's attempt to temporarily block a major oil drilling project near the disputed Falkland Islands (Malvinas) has been rejected by the international maritime tribunal in Hamburg.",
+          "verified": true
+        },
+        {
+          "claim": "The project at the center of the dispute is Sea Lion.",
+          "quote": "At the center of the dispute is Sea Lion",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Can you confirm the tribunal's ruling, and was it only a rejection of interim measures, with Argentina's main case still pending?",
+        "What are the next legal steps and timeline in the dispute, and could Argentina bring further challenges?",
+        "Does the ruling change the Sea Lion financing process, lender requirements or the final investment decision timeline?",
+        "Has the dispute affected partner commitments, contractors or insurance terms for Sea Lion?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTBrbzZzTVB1VUlNQlBBQ203N0ZaV2E5NEJ0RFRnaHZpQmxuYmNmNy1SX2NqQmRGTndUTi1HWEl6b3F1bzFjTzctVXNPVllUTlNTSmRuVWVqZjAtdXFPcVRDUERPYzB5NDJhM3hKNmM5UnBGbHNycXFOa1JFSmFLZmcyZHA4VzFVWW5LdEJBaE9sWEZ3b0gtQ3VCYw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTBrbzZzTVB1VUlNQlBBQ203N0ZaV2E5NEJ0RFRnaHZpQmxuYmNmNy1SX2NqQmRGTndUTi1HWEl6b3F1bzFjTzctVXNPVllUTlNTSmRuVWVqZjAtdXFPcVRDUERPYzB5NDJhM3hKNmM5UnBGbHNycXFOa1JFSmFLZmcyZHA4VzFVWW5LdEJBaE9sWEZ3b0gtQ3VCYw?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "energynews.pro",
+      "title": "Argentina opens sanction proceedings against Subsea 7 and three funds - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTTBrbzZzTVB1VUlNQlBBQ203N0ZaV2E5NEJ0RFRnaHZpQmxuYmNmNy1SX2NqQmRGTndUTi1HWEl6b3F1bzFjTzctVXNPVllUTlNTSmRuVWVqZjAtdXFPcVRDUERPYzB5NDJhM3hKNmM5UnBGbHNycXFOa1JFSmFLZmcyZHA4VzFVWW5LdEJBaE9sWEZ3b0gtQ3VCYw?oc=5",
+      "published": "Fri, 04 Dec 2026 11:32:03 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Argentina sanctioning Subsea 7 and three funds, not Navitas Petroleum; it does not touch Shenandoah, Sea Lion, or the company's financing, costs, or production, so it is not about the company and is noise.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZXpYbVFQcm9JOHUySTY1TVBwb2haTXNhYVkwUVZONVFWR2QwanhDNjI2TGtCTGVZcDFWU09XYUtGdW9HdkNkMEgxaWNiMlFqTVFtczZtLWZva3ZjeUtPbnJMbElKZW1QVHJvYi1iakpkVlJnQjM5eTVVTm5tZVNYRDc3cC1LU3NWUHZpV0JOMWZJLWpFV0ZDNERROXY1Y1I3T3hGWVlHQ2w?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZXpYbVFQcm9JOHUySTY1TVBwb2haTXNhYVkwUVZONVFWR2QwanhDNjI2TGtCTGVZcDFWU09XYUtGdW9HdkNkMEgxaWNiMlFqTVFtczZtLWZva3ZjeUtPbnJMbElKZW1QVHJvYi1iakpkVlJnQjM5eTVVTm5tZVNYRDc3cC1LU3NWUHZpV0JOMWZJLWpFV0ZDNERROXY1Y1I3T3hGWVlHQ2w?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "נשיא ארגנטינה מטיל סנקציות על גופים ישראליים בפרויקט הנפט של נאוויטס - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZXpYbVFQcm9JOHUySTY1TVBwb2haTXNhYVkwUVZONVFWR2QwanhDNjI2TGtCTGVZcDFWU09XYUtGdW9HdkNkMEgxaWNiMlFqTVFtczZtLWZva3ZjeUtPbnJMbElKZW1QVHJvYi1iakpkVlJnQjM5eTVVTm5tZVNYRDc3cC1LU3NWUHZpV0JOMWZJLWpFV0ZDNERROXY1Y1I3T3hGWVlHQ2w?oc=5",
+      "published": "Fri, 04 Dec 2026 11:03:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Argentina's president is imposing sanctions on Israeli entities in Navitas Petroleum's oil project, a regulatory and legal challenge that could affect Sea Lion-style development costs and project execution risk, though the article is paywalled and the project and exposure are unclear; the thesis watches legal challenges and project milestones closely.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina's president reportedly sanctions Israeli entities in a Navitas oil project, likely Sea Lion in the Falklands",
+      "summary": "TheMarker's headline says Argentina's president is imposing sanctions on Israeli entities involved in Navitas Petroleum's oil project. Only the headline was available; the full article was not read. The headline does not name the project, the entities or what the sanctions involve. Argentina claims sovereignty over the Falklands, so the target is probably Sea Lion. That is our inference, not something the headline states.",
+      "why_it_matters": "Rated material. This is a government action that directly names Navitas's oil project. If it concerns Sea Lion, it touches a core leg of the thesis and the 'Sea Lion financing, costs and legal challenges' watch item. Sanctions could complicate project finance, lender and contractor participation, and partners' appetite. They could also add legal or political risk to the Falklands development. The practical impact is unknown until we know who is targeted and how far the sanctions reach. Navitas and its partners operate under UK and Falklands jurisdiction, which may limit direct enforcement. The risk of delay to financing and FID is still real. Verdict negative pending detail.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina's president is imposing sanctions on Israeli entities involved in Navitas's oil project (per headline; full article not read).",
+          "quote": "נשיא ארגנטינה מטיל סנקציות על גופים ישראליים בפרויקט הנפט של נאוויטס",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which project and which entities are named? Is it Sea Lion, and are Navitas itself or its subsidiaries and directors targeted?",
+        "What do the sanctions actually restrict? Examples include business in Argentina, access to Argentine ports or services, or penalties on counterparties.",
+        "Could the sanctions affect Sea Lion project financing, lender appetite, contractor or FPSO supplier participation, or the FID timeline?",
+        "Are partners such as Rockhopper, or other counterparties, also targeted? How are the UK and Falklands governments responding?",
+        "Does Navitas have any exposure to Argentina (assets, contracts, financing) that the sanctions could hit, and is legal action planned?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQUlJd0pOZHoxV1BCX0trd0diclpmVGhzcjQ3WmpUREt0bEE2QkRjMFlPbWRZZ0IyR21qUHhTRUtoeTF2bTlucFRzLWNkOWhyMFdRTHdBUHRxeTZ4emNMcWNLVHk0UGtZYUgyWVZ1dGFjVVBDNnJELTUzZEZpRmFaUWZjRmVCYnZRX2cwV3pmUjVaX09ReFN2cnlSa3NzVzhQX3NkQ2kxOXVlU3V5aUFZdEtJRVo5YjNUZEZIZnR0SjZaY19V?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQUlJd0pOZHoxV1BCX0trd0diclpmVGhzcjQ3WmpUREt0bEE2QkRjMFlPbWRZZ0IyR21qUHhTRUtoeTF2bTlucFRzLWNkOWhyMFdRTHdBUHRxeTZ4emNMcWNLVHk0UGtZYUgyWVZ1dGFjVVBDNnJELTUzZEZpRmFaUWZjRmVCYnZRX2cwV3pmUjVaX09ReFN2cnlSa3NzVzhQX3NkQ2kxOXVlU3V5aUFZdEtJRVo5YjNUZEZIZnR0SjZaY19V?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "FreshPlaza",
+      "title": "Lidl GB is opening 36 new stores between now and the end of February - FreshPlaza",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQUlJd0pOZHoxV1BCX0trd0diclpmVGhzcjQ3WmpUREt0bEE2QkRjMFlPbWRZZ0IyR21qUHhTRUtoeTF2bTlucFRzLWNkOWhyMFdRTHdBUHRxeTZ4emNMcWNLVHk0UGtZYUgyWVZ1dGFjVVBDNnJELTUzZEZpRmFaUWZjRmVCYnZRX2cwV3pmUjVaX09ReFN2cnlSa3NzVzhQX3NkQ2kxOXVlU3V5aUFZdEtJRVo5YjNUZEZIZnR0SjZaY19V?oc=5",
+      "published": "Fri, 27 Nov 2026 18:36:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Lidl GB's store openings in the UK, which is not about Shufersal, Israel's supermarket chain, so it does not bear on its margins, online growth, or competition in Israel.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rYnpMazc2TU9mUkx1SDYzQTJMM3NSa0hBMUxxOW1rcEowQXZZVFlLaTFfZ1Y5LWt6Rk1XRlpxVTE1WjlWQU5TbXE1cks4TFdHRWE0SWJrWm9leVlRbXlN?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rYnpMazc2TU9mUkx1SDYzQTJMM3NSa0hBMUxxOW1rcEowQXZZVFlLaTFfZ1Y5LWt6Rk1XRlpxVTE1WjlWQU5TbXE1cks4TFdHRWE0SWJrWm9leVlRbXlN?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "YNET",
+      "title": "\"השתיל שגדל בבארי, ימשיך לצמוח באנגולה\": עץ הזית שניטע לזכר האדריכל שנרצח - YNET",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rYnpMazc2TU9mUkx1SDYzQTJMM3NSa0hBMUxxOW1rcEowQXZZVFlLaTFfZ1Y5LWt6Rk1XRlpxVTE1WjlWQU5TbXE1cks4TFdHRWE0SWJrWm9leVlRbXlN?oc=5",
+      "published": "Fri, 04 Dec 2026 12:42:11 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (Hebrew, roughly: a sapling grown in Be'eri will keep growing in Angola, an olive tree planted in memory of a murdered architect) has no connection to Nova or semiconductor process-control equipment, so it is not about the company and does not bear on the AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWMTJLa2MxWTBtZXFDZjFhMG1TZHZzX3hKZlZwN2U5a3h1RFZOcExwcDcxZ0JGTFVwdkNya01MT0xjOTE0N2t1b2IyMUtfOXNCdkR0REtXMDlUTnlTM05icVhmMzFLUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWMTJLa2MxWTBtZXFDZjFhMG1TZHZzX3hKZlZwN2U5a3h1RFZOcExwcDcxZ0JGTFVwdkNya01MT0xjOTE0N2t1b2IyMUtfOXNCdkR0REtXMDlUTnlTM05icVhmMzFLUQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Dec 2026 130.000 put (CAMT261218P00130000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWMTJLa2MxWTBtZXFDZjFhMG1TZHZzX3hKZlZwN2U5a3h1RFZOcExwcDcxZ0JGTFVwdkNya01MT0xjOTE0N2t1b2IyMUtfOXNCdkR0REtXMDlUTnlTM05icVhmMzFLUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 04:52:22 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract (CAMT December 2026 130 put), a derivatives price listing rather than company news, so it contains nothing bearing on AI-driven inspection demand, advanced packaging, guidance, customers, export controls or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mcFo2b3ZqYmVZUUFXWHR1M25xZlJ6Mk1rSE5lWXhkZGFQakhUOWpMbkJjVXlkNGxfaWR1eElpR081UE9DMmMwNHZwOHZtZUo4U0szdW5wRkpwcl91TmdjN0c4c0w5UQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mcFo2b3ZqYmVZUUFXWHR1M25xZlJ6Mk1rSE5lWXhkZGFQakhUOWpMbkJjVXlkNGxfaWR1eElpR081UE9DMmMwNHZwOHZtZUo4U0szdW5wRkpwcl91TmdjN0c4c0w5UQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 90.000 put (CAMT261218P00090000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mcFo2b3ZqYmVZUUFXWHR1M25xZlJ6Mk1rSE5lWXhkZGFQakhUOWpMbkJjVXlkNGxfaWR1eElpR081UE9DMmMwNHZwOHZtZUo4U0szdW5wRkpwcl91TmdjN0c4c0w5UQ?oc=5",
+      "published": "Fri, 04 Dec 2026 06:58:36 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for a Camtek put contract, a routine price and quote listing with no news on guidance, orders, export rules, or competition relevant to the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Reuters",
+      "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
+      "published": "Fri, 04 Dec 2026 11:05:44 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A groundbreaking on the TSMC Arizona expansion is a project milestone for a core advanced-node capacity build-out, bearing on the thesis of leading advanced AI chip manufacturing and on capex and US tariff/policy exposure.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump to break ground on TSMC Arizona expansion, a milestone in TSMC's US build-out",
+      "summary": "Based on the headline only (the full article was not read): Reuters reports that President Trump will break ground on an expansion of TSMC's Arizona operations, which it describes as being at the heart of the US chipmaking push. The headline does not give the scope, investment size, timing or node and packaging mix.",
+      "why_it_matters": "This is a project milestone tied directly to TSMC's capex plans and its standing with the US government, both on our watch list. Strong White House backing could help TSMC on US tariffs and export policy. The cost side is that more Arizona capacity likely means higher capex and higher-cost overseas fabs, which can weigh on margins and returns. Because it marks a step in a major capital project and in TSMC's Taiwan–US positioning, we rate it material. Its real weight depends on details we have not seen: whether the expansion is new or already announced, how big the spend is, and whether it covers advanced nodes or packaging.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Trump is set to break ground on an expansion of TSMC's Arizona operations.",
+          "quote": "Trump to break ground on TSMC Arizona expansion",
+          "verified": true
+        },
+        {
+          "claim": "Reuters frames the expansion as central to US efforts to build domestic chip manufacturing.",
+          "quote": "at heart of US chipmaking push",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is this Arizona expansion new capital beyond previously announced US commitments, and how does it change total capex guidance?",
+        "Which nodes and advanced packaging (e.g., CoWoS) capacity will the expansion cover, and on what timeline?",
+        "What is the expected margin dilution from Arizona fabs, and how will it be offset?",
+        "Does deeper US investment come with any tariff relief or Section 232 exemptions?",
+        "Are any key AI customers committed to taking the Arizona output?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Tier overstated: the source is only a headline about a groundbreaking ceremony. It gives no new investment amount, capex change, node or packaging scope, or timing, so nothing shown changes TSMC's capex, leverage or earnings outlook.",
+        "The headline 'a milestone in TSMC's US build-out' and the tariff and export-relief points are A's own interpretation and speculation, not content from the source. They are framed as possibilities, though, not as facts."
+      ],
+      "explanation": "The source is a single Reuters headline saying Trump will break ground on a TSMC Arizona expansion at the heart of the US chipmaking push. Agent A's brief says plainly that it is based only on the headline, quotes it accurately, and does not invent numbers, so it is faithful. On materiality, a presidential groundbreaking is mainly a ceremonial and political event. It most likely relates to US commitments TSMC has already announced. The source shows no new capital decision, no change in capex guidance, no customer contract and no regulatory outcome. Agent A itself concedes the weight 'depends on details we have not seen.' For a long-term holder, this is useful context on TSMC's US positioning and the ongoing margin drag from overseas fabs, but it does not change the investment case by itself. Worth_a_look is the right tier, which agrees with Agent B."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZzFMRWVMZmRzVUh6N2ZLM2F2OTNjUHhKOTFFeW1nLXFqUEE1NUJVS05wcC1tWFRoMEZUZXp2Rkx6QXIyS0VTdThZVmlDN1hUTng2SnBieGlBeFMtOFhMeGJmM1FmeGtLTDBJNTgycGxyVWUzc1MzS2FvQ0N0RHZLQjhQV0dDSERQcmRhaG1rQdIBowFBVV95cUxPay15XzBXTFNVZ2NCMU5Bd0h3RkNNMWt1cEFBY3MtYkZMVjF4TkJYUTFLNjZON0l4ZmhTSTU4SzJvYVhaRmdPSk41ZlNyaDgyY0IxUjItN25GLUFJaktKZjFCZTVCVmdLYlZiMG11Ri1yM2pXclVwRVVRN25SWE9iYTI5aXhIenBvTXhTbEhUT0RVQnFDRERPVkFVaHRaajF4MURr?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZzFMRWVMZmRzVUh6N2ZLM2F2OTNjUHhKOTFFeW1nLXFqUEE1NUJVS05wcC1tWFRoMEZUZXp2Rkx6QXIyS0VTdThZVmlDN1hUTng2SnBieGlBeFMtOFhMeGJmM1FmeGtLTDBJNTgycGxyVWUzc1MzS2FvQ0N0RHZLQjhQV0dDSERQcmRhaG1rQdIBowFBVV95cUxPay15XzBXTFNVZ2NCMU5Bd0h3RkNNMWt1cEFBY3MtYkZMVjF4TkJYUTFLNjZON0l4ZmhTSTU4SzJvYVhaRmdPSk41ZlNyaDgyY0IxUjItN25GLUFJaktKZjFCZTVCVmdLYlZiMG11Ri1yM2pXclVwRVVRN25SWE9iYTI5aXhIenBvTXhTbEhUT0RVQnFDRERPVkFVaHRaajF4MURr?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "WOWT",
+      "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - WOWT",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZzFMRWVMZmRzVUh6N2ZLM2F2OTNjUHhKOTFFeW1nLXFqUEE1NUJVS05wcC1tWFRoMEZUZXp2Rkx6QXIyS0VTdThZVmlDN1hUTng2SnBieGlBeFMtOFhMeGJmM1FmeGtLTDBJNTgycGxyVWUzc1MzS2FvQ0N0RHZLQjhQV0dDSERQcmRhaG1rQdIBowFBVV95cUxPay15XzBXTFNVZ2NCMU5Bd0h3RkNNMWt1cEFBY3MtYkZMVjF4TkJYUTFLNjZON0l4ZmhTSTU4SzJvYVhaRmdPSk41ZlNyaDgyY0IxUjItN25GLUFJaktKZjFCZTVCVmdLYlZiMG11Ri1yM2pXclVwRVVRN25SWE9iYTI5aXhIenBvTXhTbEhUT0RVQnFDRERPVkFVaHRaajF4MURr?oc=5",
+      "published": "Thu, 03 Dec 2026 17:55:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Trump attending the groundbreaking of TSMC's fifth Arizona plant signals US policy support for domestic advanced-chip capacity, relevant to the thesis and US tariff/onshoring watch items, but a ceremony alone is a milestone-adjacent event without new capex, timing, or contract details, so it is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump to attend groundbreaking of TSMC's fifth Phoenix fab",
+      "summary": "Based on the headline only (full article not read), President Trump will attend the groundbreaking of TSMC's fifth plant in Phoenix, Arizona. The headline gives no figures on investment size, timing, node, or capacity.",
+      "why_it_matters": "Rated material. Breaking ground on a fifth Arizona fab is a project milestone that bears on capex plans and US expansion. Presidential attendance suggests close alignment with the US administration, which may lower US tariff and geopolitical risk for TSMC. The trade-off is that more high-cost overseas capacity can weigh on margins and returns on capital. The real impact depends on details we don't have: capex size, node or packaging focus, customer commitments, and any tariff or subsidy terms.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC is breaking ground on a fifth plant in Phoenix.",
+          "quote": "groundbreaking of TSMC’s fifth Phoenix plant",
+          "verified": true
+        },
+        {
+          "claim": "President Trump will attend the groundbreaking.",
+          "quote": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the capex budget and timeline for the fifth Phoenix fab, and does it change total group capex guidance?",
+        "Which nodes or advanced packaging capacity will the fifth fab produce, and are customer commitments (e.g., AI customers) in place?",
+        "Is this expansion tied to any US tariff exemption, Section 232 relief, or subsidy arrangement?",
+        "What is the expected gross-margin dilution from the growing Arizona footprint, and how will it be offset?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: TSMC will break ground on its fifth Phoenix plant, and President Trump will attend. Under the rubric, a project milestone is material. Breaking ground on a new leading-edge fab bears on TSMC's capex, capacity and US footprint, and so on its long-term earnings power and balance sheet. Presidential attendance on its own would be context, but the groundbreaking itself is the milestone, so material is the right tier rather than worth_a_look. Agent A's brief is faithful. Both key facts are quoted correctly from the headline. It says plainly that no figures on investment size, node, timing or capacity are given. Its points about tariff risk, margin dilution and capex appear in the why-it-matters section and are hedged as inference rather than stated as fact. Calling the plant a 'fab' is an equivalent term, not an error. No numbers or claims are misstated."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0wxWFJkd0xBUnlaTi1vUDVvSW9RZzdMR0ZBcC10RUo1TzFlTXQyWnVuUC1LQmswaXVBSGxtNWI4VnFwT2pRUXR4dWMxRGJXOFp6eHRmNDJoX0JnbVI1QXVBN1M3WFNHYk1NVFRNUVA0am5zeDljMUwwQUkxZ2lRUkxKVXdKZmxnY2V4dFM3UnQ2TUhKbUpBTGgxZ3h1SnVRa2FNYl9jRXNCTXlqbFVXLVBvNjDSAcgBQVVfeXFMTVNsWWw0anloUm9tREx1SlhhRXRZbGd1WjVqbXUwSVJNRlI0ZWtEOURTTjVFaWpETnQ1MzlKODA0Xzk1VXZCNS1FWU9IbldhbzhCRTNibWtoNTFTd1ZpUTNrWW9CR0hseFJrRFlfOThYXzZpWTFmM3lXSV85ZWpCaTVLaTB0UGlxWFN6RThnOUJzdUVsX1JKV2ZOSmx3XzFGWmdGNUJnR2lHbWhZdjZORjlFNW1kd2VsWjJmNFV4clRIRk1ITjZEZDE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0wxWFJkd0xBUnlaTi1vUDVvSW9RZzdMR0ZBcC10RUo1TzFlTXQyWnVuUC1LQmswaXVBSGxtNWI4VnFwT2pRUXR4dWMxRGJXOFp6eHRmNDJoX0JnbVI1QXVBN1M3WFNHYk1NVFRNUVA0am5zeDljMUwwQUkxZ2lRUkxKVXdKZmxnY2V4dFM3UnQ2TUhKbUpBTGgxZ3h1SnVRa2FNYl9jRXNCTXlqbFVXLVBvNjDSAcgBQVVfeXFMTVNsWWw0anloUm9tREx1SlhhRXRZbGd1WjVqbXUwSVJNRlI0ZWtEOURTTjVFaWpETnQ1MzlKODA0Xzk1VXZCNS1FWU9IbldhbzhCRTNibWtoNTFTd1ZpUTNrWW9CR0hseFJrRFlfOThYXzZpWTFmM3lXSV85ZWpCaTVLaTB0UGlxWFN6RThnOUJzdUVsX1JKV2ZOSmx3XzFGWmdGNUJnR2lHbWhZdjZORjlFNW1kd2VsWjJmNFV4clRIRk1ITjZEZDE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "TSMC’s $22.6 billion Brazos County proposal raises questions about water, power and roads - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS0wxWFJkd0xBUnlaTi1vUDVvSW9RZzdMR0ZBcC10RUo1TzFlTXQyWnVuUC1LQmswaXVBSGxtNWI4VnFwT2pRUXR4dWMxRGJXOFp6eHRmNDJoX0JnbVI1QXVBN1M3WFNHYk1NVFRNUVA0am5zeDljMUwwQUkxZ2lRUkxKVXdKZmxnY2V4dFM3UnQ2TUhKbUpBTGgxZ3h1SnVRa2FNYl9jRXNCTXlqbFVXLVBvNjDSAcgBQVVfeXFMTVNsWWw0anloUm9tREx1SlhhRXRZbGd1WjVqbXUwSVJNRlI0ZWtEOURTTjVFaWpETnQ1MzlKODA0Xzk1VXZCNS1FWU9IbldhbzhCRTNibWtoNTFTd1ZpUTNrWW9CR0hseFJrRFlfOThYXzZpWTFmM3lXSV85ZWpCaTVLaTB0UGlxWFN6RThnOUJzdUVsX1JKV2ZOSmx3XzFGWmdGNUJnR2lHbWhZdjZORjlFNW1kd2VsWjJmNFV4clRIRk1ITjZEZDE?oc=5",
+      "published": "Fri, 04 Dec 2026 05:16:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Local coverage of TSMC's proposed $22.6B Texas (Brazos County) project raising water, power and road questions; this touches the US fab expansion relevant to the thesis and capex plans, but the headline is a local permitting-concern story unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC's reported $22.6B Brazos County, Texas proposal draws local questions on water, power and roads",
+      "summary": "Based on the headline only (the full article was not read), a local Texas outlet reports a $22.6 billion TSMC proposal in Brazos County. The story focuses on local concerns about water, power and roads. The headline does not say whether this is a new site or part of TSMC's already-announced US expansion, what it would build, or when.",
+      "why_it_matters": "This touches two watch items: capex plans and US manufacturing exposure tied to tariffs and geopolitics. A US site would extend geographic diversification away from Taiwan. It would also add capital spending, and US fabs have typically been costlier to run, which can weigh on margins. The angle here is local infrastructure friction, not a confirmed company decision, so it is worth_a_look rather than material. If the full article or a TSMC filing shows this is a new, incremental commitment beyond the existing US plan, it should be upgraded to material as a capex change. Watch whether water and power limits cause delays or extra costs.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "A TSMC proposal valued at $22.6 billion is reported for Brazos County.",
+          "quote": "TSMC’s $22.6 billion Brazos County proposal",
+          "verified": true
+        },
+        {
+          "claim": "The proposal is drawing local scrutiny over water, power and road infrastructure.",
+          "quote": "raises questions about water, power and roads",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the Brazos County proposal a new commitment beyond the already-announced US investment plan, and how does it change total capex guidance?",
+        "Which nodes or packaging capacity would the site serve, and is it tied to specific AI customer demand?",
+        "How will water and power supply be secured, and could infrastructure limits delay timing or raise costs?",
+        "What US subsidies or incentives apply, and what is the expected margin dilution from more US capacity?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTW5PeE5qdzJXU0hZWnA0VVh3WjVHMDBYZ3VxV1dwRnJJZkdYR21TTEc2MkxodW9RMDJZbVFLTTJ0Tm4tRU10VEQzQjU2U0JLZWxGLW1sc3ZUVHVISVQ3SmJ2cHdfczFMNDU4bFhhR3FLeEtENEdReDRRa2FEeHRobzhZV2E3ZVNIUW1iMEhtWk43SWtjSVpJbnhTek1ua3RiRW5idFAzQlM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTW5PeE5qdzJXU0hZWnA0VVh3WjVHMDBYZ3VxV1dwRnJJZkdYR21TTEc2MkxodW9RMDJZbVFLTTJ0Tm4tRU10VEQzQjU2U0JLZWxGLW1sc3ZUVHVISVQ3SmJ2cHdfczFMNDU4bFhhR3FLeEtENEdReDRRa2FEeHRobzhZV2E3ZVNIUW1iMEhtWk43SWtjSVpJbnhTek1ua3RiRW5idFAzQlM?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "The Zacks Analyst Blog Highlights Salesforce, Cisco, CrowdStrike, Taiwan Semiconductor, MongoDB and Zscaler - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTW5PeE5qdzJXU0hZWnA0VVh3WjVHMDBYZ3VxV1dwRnJJZkdYR21TTEc2MkxodW9RMDJZbVFLTTJ0Tm4tRU10VEQzQjU2U0JLZWxGLW1sc3ZUVHVISVQ3SmJ2cHdfczFMNDU4bFhhR3FLeEtENEdReDRRa2FEeHRobzhZV2E3ZVNIUW1iMEhtWk43SWtjSVpJbnhTek1ua3RiRW5idFAzQlM?oc=5",
+      "published": "Fri, 04 Dec 2026 07:46:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Zacks blog roundup covering multiple companies (Salesforce, Cisco, CrowdStrike, MongoDB, Zscaler) with TSMC only one name among many, so it offers no company-specific information on TSMC's advanced-node leadership, capex, or other thesis drivers and is not really about TSMC.",
+    "headline_only": true
+  },
+  "maya-1786808": {
+    "item": {
+      "id": "maya-1786808",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1786808",
+      "published": "2026-12-04",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This looks like a routine TASE notice about dormant shares and a share-count change, with no clear Leumi-specific change to capital return, buybacks, dividends or leverage that would affect the thesis of strong profitability and capital return; the headline doesn't confirm it concerns Leumi at all.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DY0p5LUVaTlJfSkRqamhhazRMLTh6MkUzMVQ5aFJhQUdjaHlBbnZsQmtqM1l6bjhiMjAwdkJpeVRYb2FWa3VnNFQ4ZWcwR1RMZnZKSlg2LW84bWZGWFdGRXJMbm9hekhUVTJaREdueXhjbms?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DY0p5LUVaTlJfSkRqamhhazRMLTh6MkUzMVQ5aFJhQUdjaHlBbnZsQmtqM1l6bjhiMjAwdkJpeVRYb2FWa3VnNFQ4ZWcwR1RMZnZKSlg2LW84bWZGWFdGRXJMbm9hekhUVTJaREdueXhjbms?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Investing.com",
+      "title": "בלנדר טכנו השלימה את רכישת החזקות בנק הפועלים בחברה — 20% מהון המניות מאת Investing.com - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DY0p5LUVaTlJfSkRqamhhazRMLTh6MkUzMVQ5aFJhQUdjaHlBbnZsQmtqM1l6bjhiMjAwdkJpeVRYb2FWa3VnNFQ4ZWcwR1RMZnZKSlg2LW84bWZGWFdGRXJMbm9hekhUVTJaREdueXhjbms?oc=5",
+      "published": "Fri, 04 Dec 2026 09:20:03 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Hapoalim is selling a 20% stake in an investee to Blender Techno, a capital-allocation move that is likely small against the bank's balance sheet and earnings, so it is context for the capital-return thesis rather than a case-changing event.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Blender completes buyback of Bank Hapoalim's 20% stake in the fintech lender",
+      "summary": "Based only on the headline (the full article was not read), Israeli fintech lender Blender has completed the purchase of Bank Hapoalim's holdings in it, which amounted to 20% of Blender's share capital. Hapoalim has therefore exited its stake. The headline gives no price, gain or loss.",
+      "why_it_matters": "This is a small portfolio exit for Hapoalim. A 20% stake in a small fintech is very unlikely to move the bank's capital, earnings or dividend and buyback capacity in any meaningful way, so it does not change the profitability and capital return thesis. It is worth a look as a signal of how management handles non-core and fintech holdings. The exit also ends Hapoalim's ties to a digital lending competitor, which could matter for the competition angle. Rated worth_a_look rather than material because of its likely immaterial size.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Blender has completed the purchase of Bank Hapoalim's holdings in the company.",
+          "quote": "בלנדר טכנו השלימה את רכישת החזקות בנק הפועלים בחברה",
+          "verified": true
+        },
+        {
+          "claim": "The stake represented 20% of Blender's share capital.",
+          "quote": "20% מהון המניות",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What was the sale price, and was any gain or loss booked on the Blender stake?",
+        "Does the exit reflect a broader strategy to reduce non-core or fintech holdings?",
+        "Does Hapoalim keep any commercial, funding or partnership relationship with Blender after the sale?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The brief describes Blender as an 'Israeli fintech lender' and a 'digital lending competitor'. The source headline only names 'בלנדר טכנו' and gives no description of its business, so this comes from outside knowledge.",
+        "The brief says the exit 'ends Hapoalim's ties' to Blender. The source does not support this, and it contradicts the brief's own management question asking whether a commercial or funding relationship remains."
+      ],
+      "explanation": "The source is a single headline: Blender Techno completed the purchase of Bank Hapoalim's holdings in the company, equal to 20% of its share capital. For Hapoalim, a large Israeli bank, selling a 20% stake in a small company is a minor portfolio disposal. It is very unlikely to meaningfully affect capital, earnings power, or capacity for dividends and buybacks. The '5%+ holder selling' trigger for material applies from Blender's side, not to Hapoalim as the covered company. This makes it worth_a_look as a signal of how management handles non-core holdings, not material. Agent A's core facts (completed purchase, 20% of share capital, no price disclosed) match the source, and the brief correctly flags that it rests on the headline alone. The 'buyback' framing is a fair reading of the company buying back its own shares. Its weak points are the characterization of Blender as a lending competitor and the claim that all ties end, neither of which is in the source. These do not change the tier."
+    }
   }
 }
