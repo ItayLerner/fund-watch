@@ -20424,5 +20424,754 @@
       ],
       "explanation": "The source is a single headline: Blender Techno completed the purchase of Bank Hapoalim's holdings in the company, equal to 20% of its share capital. For Hapoalim, a large Israeli bank, selling a 20% stake in a small company is a minor portfolio disposal. It is very unlikely to meaningfully affect capital, earnings power, or capacity for dividends and buybacks. The '5%+ holder selling' trigger for material applies from Blender's side, not to Hapoalim as the covered company. This makes it worth_a_look as a signal of how management handles non-core holdings, not material. Agent A's core facts (completed purchase, 20% of share capital, no price disclosed) match the source, and the brief correctly flags that it rests on the headline alone. The 'buyback' framing is a fair reading of the company buying back its own shares. Its weak points are the characterization of Blender as a lending competitor and the claim that all ties end, neither of which is in the source. These do not change the tier."
     }
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTk9TeWZ4bTdDUkl2YnZCd01ZbzNyNjNXM1piWjlQc3B4VUNDNF9MUmxsdHJlbVB2UWhqWjBCT0tNTF9xUFJJZncyanRtUHNRQjNsWFhYUW95MlZZaU9YR0x2OHRBNEYxSDUyU2lndlg2VEhsYW9yYzBJaDVFa1N2RUw0bnlDYmF6aEVPRDRRQkZtbzZjelpnRkpTRTZwRGZ5YnBpYTlTQWx4ZmFVMzBOalVyaWVlUHlHQkMzenpONkw4QURJX3dveXJKeF9fNGJBbEJMRVNZbGV2M21X?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTk9TeWZ4bTdDUkl2YnZCd01ZbzNyNjNXM1piWjlQc3B4VUNDNF9MUmxsdHJlbVB2UWhqWjBCT0tNTF9xUFJJZncyanRtUHNRQjNsWFhYUW95MlZZaU9YR0x2OHRBNEYxSDUyU2lndlg2VEhsYW9yYzBJaDVFa1N2RUw0bnlDYmF6aEVPRDRRQkZtbzZjelpnRkpTRTZwRGZ5YnBpYTlTQWx4ZmFVMzBOalVyaWVlUHlHQkMzenpONkw4QURJX3dveXJKeF9fNGJBbEJMRVNZbGV2M21X?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Eco (Atlantic) Oil and Gas Ltd Announces ITLOS Rejects Argentina's Falklands Challenge - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTk9TeWZ4bTdDUkl2YnZCd01ZbzNyNjNXM1piWjlQc3B4VUNDNF9MUmxsdHJlbVB2UWhqWjBCT0tNTF9xUFJJZncyanRtUHNRQjNsWFhYUW95MlZZaU9YR0x2OHRBNEYxSDUyU2lndlg2VEhsYW9yYzBJaDVFa1N2RUw0bnlDYmF6aEVPRDRRQkZtbzZjelpnRkpTRTZwRGZ5YnBpYTlTQWx4ZmFVMzBOalVyaWVlUHlHQkMzenpONkw4QURJX3dveXJKeF9fNGJBbEJMRVNZbGV2M21X?oc=5",
+      "published": "Mon, 30 Nov 2026 07:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "The headline concerns Eco (Atlantic) Oil and Gas, a Falklands licence holder and not Navitas Petroleum, so it is not directly about the company; however, a ruling that rejects Argentina's challenge touches Falklands offshore development, which is adjacent to the Sea Lion thesis, so it merits a check for read-across rather than being treated as material.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Eco Atlantic says ITLOS rejected Argentina's Falklands challenge, a possible easing of legal risk around Sea Lion",
+      "summary": "Only the headline was read, not the full article. Eco (Atlantic) Oil and Gas has announced that the International Tribunal for the Law of the Sea (ITLOS) rejected a challenge by Argentina relating to the Falklands. The headline does not say what the challenge covered, whether it concerned hydrocarbon licensing, or whether Navitas or Sea Lion is named.",
+      "why_it_matters": "Legal challenges to Sea Lion are on our watch list, and Argentina's opposition to Falklands oil development is a long-standing overhang on the project and its financing. An international tribunal rejecting an Argentine Falklands challenge looks like a regulatory or court ruling that directly affects the legal backdrop for Sea Lion. It could reduce perceived sovereignty and legal risk for lenders and partners. We rate it material and positive for the Sea Lion leg of the thesis. That rating rests on the headline alone, because the scope of the ruling is unconfirmed and the announcement comes from a different company, not Navitas. Confirm the details before relying on it.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Eco (Atlantic) Oil and Gas announced that ITLOS rejected Argentina's challenge concerning the Falklands.",
+          "quote": "Eco (Atlantic) Oil and Gas Ltd Announces ITLOS Rejects Argentina's Falklands Challenge",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the ITLOS ruling cover Falklands offshore licensing and hydrocarbon development, and does it apply to the Sea Lion licences?",
+        "Is the ruling final, or can Argentina appeal or pursue other legal or diplomatic measures against Falklands operators?",
+        "Has the Argentine challenge affected Sea Lion financing talks, lender appetite or the cost of debt, and does this ruling change those discussions?",
+        "Are there any remaining legal or sanctions-related risks from Argentina targeting companies involved in Sea Lion?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Tier overstated: the source is a single headline from a different company (Eco Atlantic), does not name Navitas or Sea Lion, and gives no detail on the scope of the ITLOS ruling. A 'material' rating is not supported when the link to Sea Lion licensing is unconfirmed.",
+        "The 'positive' verdict and the claim that the ruling reduces legal risk for Sea Lion lenders and partners are inferences, not facts in the source. Agent A does flag this caveat."
+      ],
+      "explanation": "The source is only a headline: Eco Atlantic announced that ITLOS rejected an Argentine challenge concerning the Falklands. A ruling on Falklands sovereignty or maritime claims is relevant background for the Sea Lion leg of the thesis, so B's 'noise' rating undersells it. However, the headline does not say what the challenge covered, whether it concerns hydrocarbon licensing, or whether it affects Sea Lion or Navitas. Without that, it cannot be called a ruling that directly affects the company. That makes it worth_a_look, pending confirmation of the ruling's scope. A's brief accurately reflects the headline, clearly says only the headline was read, and avoids invented specifics. It is faithful, but its tier is too high."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNR0VkQzFzNU1yX20tUG93XzFGalhobGZvUjR0T2FEanZyUFFIMFNTcXltVVNWTUpjc25OckRIQ0gtZ3R5WXgyQkFvLVBSWnVlcjdHVGNTWFduS2JSVFNtbkphSFVRcnlwdWhDbmgtcUFtblBaZDRZWHYxcm9xdHJSVFhNbjdnTVd2TGZIdWprQldpT2xsa295cEYzT2NkVlRkcVI2ZzZXT3FtdTRCajlwcnRnX0RmWXZOX3BGWnZkNTlmUnpqeVdrbVJpdWE3cjhuekh4VGZfR3JHOEo3RjlGekVLZjZtUng1WmluRHE2Q3BJMmVaR1NodmI0Zm4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNR0VkQzFzNU1yX20tUG93XzFGalhobGZvUjR0T2FEanZyUFFIMFNTcXltVVNWTUpjc25OckRIQ0gtZ3R5WXgyQkFvLVBSWnVlcjdHVGNTWFduS2JSVFNtbkphSFVRcnlwdWhDbmgtcUFtblBaZDRZWHYxcm9xdHJSVFhNbjdnTVd2TGZIdWprQldpT2xsa295cEYzT2NkVlRkcVI2ZzZXT3FtdTRCajlwcnRnX0RmWXZOX3BGWnZkNTlmUnpqeVdrbVJpdWE3cjhuekh4VGZfR3JHOEo3RjlGekVLZjZtUng1WmluRHE2Q3BJMmVaR1NodmI0Zm4?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Union-Bulletin",
+      "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - Union-Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNR0VkQzFzNU1yX20tUG93XzFGalhobGZvUjR0T2FEanZyUFFIMFNTcXltVVNWTUpjc25OckRIQ0gtZ3R5WXgyQkFvLVBSWnVlcjdHVGNTWFduS2JSVFNtbkphSFVRcnlwdWhDbmgtcUFtblBaZDRZWHYxcm9xdHJSVFhNbjdnTVd2TGZIdWprQldpT2xsa295cEYzT2NkVlRkcVI2ZzZXT3FtdTRCajlwcnRnX0RmWXZOX3BGWnZkNTlmUnpqeVdrbVJpdWE3cjhuekh4VGZfR3JHOEo3RjlGekVLZjZtUng1WmluRHE2Q3BJMmVaR1NodmI0Zm4?oc=5",
+      "published": "Sat, 28 Nov 2026 23:43:53 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A court or legal ruling rejecting Argentina's bid to halt drilling off the Falklands directly removes a legal challenge to Sea Lion development, a key part of the thesis, though the headline does not name Navitas and the ruling's exact scope is unclear from the headline alone.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina loses bid to halt Falklands oil drilling, a likely win for Navitas's Sea Lion project",
+      "summary": "Only the headline was available; the full article was not read. It reports that Argentina lost a bid to halt oil drilling off the UK-held Falkland Islands. The headline does not name Navitas or Sea Lion, nor which court or body ruled. Sea Lion is the main Falklands oil development and is central to our thesis, so the ruling very likely bears on it.",
+      "why_it_matters": "Legal challenges to Sea Lion are on our watch list. A failed Argentine attempt to stop Falklands drilling reduces legal and political risk to the project, which could help financing and the development timeline. A legal ruling that directly affects a core thesis asset is material under our rubric. Because only the headline was read, we still need to confirm the forum, the scope of the ruling, whether Argentina can appeal, and whether Sea Lion was specifically targeted.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Argentina's attempt to stop oil drilling off the Falkland Islands was unsuccessful.",
+          "quote": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Was the Argentine challenge aimed specifically at Sea Lion, and was Navitas a party to the proceedings?",
+        "Can Argentina appeal or bring further challenges, and in which forums?",
+        "Does the ruling remove any condition or uncertainty that was holding back Sea Lion project financing or lender commitments?",
+        "Are there remaining legal, sanctions or political risks from Argentina against Sea Lion partners, contractors or suppliers?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The statement that 'legal challenges to Sea Lion are on our watch list' does not come from the source or the stated thesis. It is an unsupported internal assertion, but a minor one.",
+        "The link to Sea Lion is inferred, not stated: the headline does not name Navitas or Sea Lion. The brief does acknowledge this openly."
+      ],
+      "explanation": "The source is only a headline: Argentina lost a bid to halt oil drilling off the Falkland Islands. Sea Lion is the Falklands oil development at the core of the Navitas thesis. A failed legal or regulatory challenge to Falklands drilling therefore bears directly on a key thesis asset's legal and political risk, financing prospects and timeline. That fits the rubric's 'regulatory or court rulings' and 'regulation that directly affects the company' categories, so the item is material rather than general sector context. Agent A's brief matches the headline. It correctly flags that only the headline was read, that Navitas and Sea Lion are not named, and that the forum and scope are unknown. Its positive reading and its points on financing are hedged appropriately. The one weak point is an unsupported reference to an internal watch list."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZk1tcXpMOUR1RDZjTDJmc1RsQ0N6UFY5UG4yLWpnRnhoQURCcFRrTzRjZS1TaFk5cUpSR2tXTEZhZWNZbFptb0tKNFdHSWtHUHFiTVVYMFc4SldkOGRrVFBZcV9Xb28?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZk1tcXpMOUR1RDZjTDJmc1RsQ0N6UFY5UG4yLWpnRnhoQURCcFRrTzRjZS1TaFk5cUpSR2tXTEZhZWNZbFptb0tKNFdHSWtHUHFiTVVYMFc4SldkOGRrVFBZcV9Xb28?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "cwibc.co.id",
+      "title": "Argentina Targets Four Firms Over Falklands Oil Project - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZk1tcXpMOUR1RDZjTDJmc1RsQ0N6UFY5UG4yLWpnRnhoQURCcFRrTzRjZS1TaFk5cUpSR2tXTEZhZWNZbFptb0tKNFdHSWtHUHFiTVVYMFc4SldkOGRrVFBZcV9Xb28?oc=5",
+      "published": "Fri, 04 Dec 2026 12:04:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina targeting four firms over the Falklands oil project bears directly on Sea Lion development, a core thesis pillar, and raises legal and regulatory challenge risk; the headline doesn't name Navitas, so confirm the target list includes Navitas before acting.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina reportedly targets four firms over a Falklands oil project, likely a legal or financing risk for Sea Lion",
+      "summary": "A headline from cwibc.co.id says Argentina is targeting four firms over a Falklands oil project. Only the headline was available; the full article was not read. The headline does not name the firms, the project or the action taken. The Falklands oil project is most likely Sea Lion, which Navitas is developing, but the source does not confirm this. It also does not say whether the action is sanctions, a lawsuit or something else.",
+      "why_it_matters": "Sea Lion development is half of the fund's thesis, and legal challenges and Sea Lion financing are explicit watch items. If Navitas is among the four firms, Argentine action could add legal costs. It could also deter lenders, contractors or partners, and complicate project financing or the development timeline. Because this is a government action that likely directly affects the company's core development asset, I rate it material, pending confirmation of which firms and what measures are involved. The source is obscure and only the headline was seen, so the brief rests on unverified detail.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina is taking action against four firms in connection with a Falklands oil project.",
+          "quote": "Argentina Targets Four Firms Over Falklands Oil Project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Navitas one of the four firms targeted by Argentina, and what specific measures (sanctions, legal proceedings, bans) have been taken?",
+        "Could this action affect Sea Lion project financing, lender appetite or contractor participation?",
+        "What legal exposure does Navitas have in Argentina, and what are the estimated costs of defending against these actions?",
+        "Does this change the Sea Lion development timeline or final investment decision schedule?",
+        "Has the UK or Falkland Islands government responded, and what protections exist for the partners?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The headline's framing ('likely a legal or financing risk for Sea Lion') is speculation. The source does not name Sea Lion, Navitas or the nature of the action, although the summary does acknowledge this.",
+        "The claim that legal challenges and Sea Lion financing are 'explicit watch items' comes from fund context, not from the source. That is acceptable, but it is not sourced."
+      ],
+      "explanation": "The source is only a headline. It says Argentina is targeting four firms over a Falklands oil project. Sea Lion is effectively the Falklands oil development, and Navitas operates it. A government action aimed at the firms involved is therefore plausibly a legal or regulatory action that directly affects half of the fund's thesis asset. That could affect financing, contractors or partners. Under the rules, a regulatory or legal action that directly affects the company is material. The fund should treat this as material and confirm the details, even though the specifics are unverified. Agent A's brief is faithful. It quotes only the headline, clearly states that the firms, project and type of action are not identified, and hedges its inferences appropriately. It contains no wrong numbers and no invented facts presented as sourced."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IVHVvb29lWXdiUzctNkNuZlJESmFJeWdZbzBLMXdRZHl2VzJYb1pPNW5DMzJsbFZFUk9qYTBFcUg2VTBGMHp1OEtFZHotN1hhdUVRc0NXdHFPdE9VVFd5cG9RQ3hvdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IVHVvb29lWXdiUzctNkNuZlJESmFJeWdZbzBLMXdRZHl2VzJYb1pPNW5DMzJsbFZFUk9qYTBFcUg2VTBGMHp1OEtFZHotN1hhdUVRc0NXdHFPdE9VVFd5cG9RQ3hvdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 180.000 put (NVMI270219P00180000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IVHVvb29lWXdiUzctNkNuZlJESmFJeWdZbzBLMXdRZHl2VzJYb1pPNW5DMzJsbFZFUk9qYTBFcUg2VTBGMHp1OEtFZHotN1hhdUVRc0NXdHFPdE9VVFd5cG9RQ3hvdw?oc=5",
+      "published": "Thu, 03 Dec 2026 16:13:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a routine price-quote listing with no new fact about Nova's AI process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xcG9fbE1fYjA0TXVHU2lhbXRQT1JIQ3JfZTYzdlllSU8xQk9tN1R0cFFtay1UdlB0elBXZ1V5UmItalEzelFtb3BPUUhGSFhhQ3Vqb0ZUaVE0M3ZYQ1NqUmJ6U3VGUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xcG9fbE1fYjA0TXVHU2lhbXRQT1JIQ3JfZTYzdlllSU8xQk9tN1R0cFFtay1UdlB0elBXZ1V5UmItalEzelFtb3BPUUhGSFhhQ3Vqb0ZUaVE0M3ZYQ1NqUmJ6U3VGUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 700.000 call (NVMI270219C00700000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xcG9fbE1fYjA0TXVHU2lhbXRQT1JIQ3JfZTYzdlllSU8xQk9tN1R0cFFtay1UdlB0elBXZ1V5UmItalEzelFtb3BPUUhGSFhhQ3Vqb0ZUaVE0M3ZYQ1NqUmJ6U3VGUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 03:11:33 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options-quote page for an NVMI February 2027 call contract, a price-quote listing with no new information about Nova's guidance, customer orders, export restrictions, China exposure, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ycy1tM3dsckZfbW1tSTdkdUEwRFpIbHVwZmc0b3I3Z3dBWlhrWWUzVmZsYUppZkNEenNNa1IxS0xoYUJqNzc5OU9CVF9HMDhCdC1LU2g5R2lEb2pJV0hXVjhpVExDQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ycy1tM3dsckZfbW1tSTdkdUEwRFpIbHVwZmc0b3I3Z3dBWlhrWWUzVmZsYUppZkNEenNNa1IxS0xoYUJqNzc5OU9CVF9HMDhCdC1LU2g5R2lEb2pJV0hXVjhpVExDQQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT May 2027 100.000 put (CAMT270521P00100000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Ycy1tM3dsckZfbW1tSTdkdUEwRFpIbHVwZmc0b3I3Z3dBWlhrWWUzVmZsYUppZkNEenNNa1IxS0xoYUJqNzc5OU9CVF9HMDhCdC1LU2g5R2lEb2pJV0hXVjhpVExDQQ?oc=5",
+      "published": "Fri, 04 Dec 2026 07:11:43 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract, a generic price and quote listing with no new company information affecting advanced-packaging inspection demand, competition, guidance, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmZkZGY3RmtLeVRiS1pqaGZVSkUyV2JRZWFKRFlyWHY2V3VHNHIxdGJVM2tTeDFCRnZRRS04TW10SHJ5aVV2MTZrb0lKTzJsVTFVb2RtU3NwdHMxemxoZVBzQkh1VGNmNWY1MjlveHVfczIzanZQTy04Y2g3M19TQ3U2UzVQZUM3aVJjYjJhR0ZKWlBxX3hKMG5LRDM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmZkZGY3RmtLeVRiS1pqaGZVSkUyV2JRZWFKRFlyWHY2V3VHNHIxdGJVM2tTeDFCRnZRRS04TW10SHJ5aVV2MTZrb0lKTzJsVTFVb2RtU3NwdHMxemxoZVBzQkh1VGNmNWY1MjlveHVfczIzanZQTy04Y2g3M19TQ3U2UzVQZUM3aVJjYjJhR0ZKWlBxX3hKMG5LRDM?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "AZ Family",
+      "title": "LIVE: Trump expected at TSMC groundbreaking for latest Arizona expansion - AZ Family",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmZkZGY3RmtLeVRiS1pqaGZVSkUyV2JRZWFKRFlyWHY2V3VHNHIxdGJVM2tTeDFCRnZRRS04TW10SHJ5aVV2MTZrb0lKTzJsVTFVb2RtU3NwdHMxemxoZVBzQkh1VGNmNWY1MjlveHVfczIzanZQTy04Y2g3M19TQ3U2UzVQZUM3aVJjYjJhR0ZKWlBxX3hKMG5LRDM?oc=5",
+      "published": "Thu, 03 Dec 2026 21:28:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Trump attending a TSMC Arizona expansion groundbreaking is a sign of US policy support for domestic advanced-chip capacity, which bears on the thesis's US tariff and geopolitics watch items, but the headline alone does not disclose capex, node, or customer details that would change the case.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump expected at groundbreaking for TSMC's latest Arizona expansion",
+      "summary": "AZ Family is running live coverage of a groundbreaking for TSMC's latest Arizona expansion, with President Trump expected to attend. Only the headline was available; the full article was not read. The headline does not give the size, cost, technology node or timeline of the expansion.",
+      "why_it_matters": "Rated worth_a_look. A groundbreaking moves the Arizona build-out forward and ties into two watch items: capex plans and US tariffs. A presidential appearance points to political goodwill in Washington, which could help on tariffs and export rules. It also suggests more US capacity, which supports TSMC's hold on advanced chips for US AI customers. The cost is heavier capex in higher-cost US fabs, which could weigh on margins and returns. The expansion was likely announced before and may already be in capex guidance. Without details, this reads as a ceremonial milestone rather than new information that changes the thesis. Upgrade to material if the article shows new capex, a new advanced-node or packaging scope, or tariff concessions tied to the project.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC is holding a groundbreaking for its latest Arizona expansion.",
+          "quote": "TSMC groundbreaking for latest Arizona expansion",
+          "verified": true
+        },
+        {
+          "claim": "President Trump is expected to attend the event.",
+          "quote": "Trump expected at TSMC groundbreaking",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the scope of this Arizona phase (fab, advanced packaging, or both), and which nodes will it run?",
+        "Is the capex for this expansion already in current guidance, or is it new spending?",
+        "Are any tariff exemptions, subsidies or other US government commitments tied to this expansion?",
+        "What is the expected margin dilution from Arizona production, and how will it be offset through pricing with US customers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCTjkzWndpQ0hnejZrU3o4QWxSYzZEV2E3aUdXM3RNQ0F1NUNxMExabWd6WjRjSWEtSjFLVGZNc244ZTRwZGdJTWJrZjA1UHNQSVBEWHNZWm1YeGdXOURPRGwwOXA0NVdEVEpZV2pZcEhzRHpxVXp2YmxzYUw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCTjkzWndpQ0hnejZrU3o4QWxSYzZEV2E3aUdXM3RNQ0F1NUNxMExabWd6WjRjSWEtSjFLVGZNc244ZTRwZGdJTWJrZjA1UHNQSVBEWHNZWm1YeGdXOURPRGwwOXA0NVdEVEpZV2pZcEhzRHpxVXp2YmxzYUw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "FOX 10 Phoenix",
+      "title": "President Trump in Phoenix for TSMC groundbreaking - FOX 10 Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCTjkzWndpQ0hnejZrU3o4QWxSYzZEV2E3aUdXM3RNQ0F1NUNxMExabWd6WjRjSWEtSjFLVGZNc244ZTRwZGdJTWJrZjA1UHNQSVBEWHNZWm1YeGdXOURPRGwwOXA0NVdEVEpZV2pZcEhzRHpxVXp2YmxzYUw?oc=5",
+      "published": "Fri, 04 Dec 2026 13:50:23 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A presidential appearance at TSMC's Arizona groundbreaking is relevant to the US manufacturing and tariff backdrop behind TSMC's advanced-node expansion, but the headline gives no new capex, timeline, or policy terms, so it is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump attends TSMC groundbreaking in Phoenix; headline gives no detail on new capex or tariff terms",
+      "summary": "FOX 10 Phoenix reports that President Trump was in Phoenix for a TSMC groundbreaking. Only the headline was available; the full article was not read. The headline does not say which facility is being started, whether any new investment was announced, or whether tariffs or other policy were discussed.",
+      "why_it_matters": "A groundbreaking marks construction progress on TSMC's Arizona expansion. A sitting president attending signals strong US political backing, which could matter for US tariff and export-limit risk. However, a ceremony tied to capex that was likely already announced does not by itself change the investment case. It would become material only if the event came with new capex commitments, tariff exemptions or new customer deals, none of which the headline mentions. A larger US footprint also raises long-term questions about capital intensity and margins. Rated worth_a_look pending the details.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "President Trump was in Phoenix for a TSMC groundbreaking event.",
+          "quote": "President Trump in Phoenix for TSMC groundbreaking",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which Arizona facility does this groundbreaking cover, and does it come with any capex beyond what was already announced?",
+        "Were any US tariff exemptions, subsidies or policy assurances tied to the expanded Arizona investment?",
+        "How will added US capacity affect group capex plans and gross margin dilution over the next several years?",
+        "Are advanced-node or advanced-packaging customer commitments in place for the new Arizona capacity?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The New York Times",
+      "title": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
+      "published": "Fri, 04 Dec 2026 15:08:25 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Feature on TSMC's U.S. factory amid the global AI chip race touches on the thesis (advanced-node capacity and geographic diversification away from Taiwan), but a general spotlight piece with no new company-specific financial, capex, or policy event is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "NYT feature puts TSMC's U.S. factory in focus amid global AI race; no new event in headline",
+      "summary": "The New York Times ran a piece headlined on TSMC's ('Taiwan Chip Giant') U.S. factory in the context of a global AI contest. Only the headline was available; the full article was not read. The headline does not report a specific event such as a new investment, delay, cost figure, customer win or policy change.",
+      "why_it_matters": "TSMC's U.S. manufacturing ties into several watch items: capex plans, US tariffs, and Taiwan geopolitics. That makes the topic relevant context for the thesis that TSMC is the leading manufacturer of advanced chips for AI. The headline itself signals media attention, not a disclosed change to capex, margins, leverage or competitive position, so it is unlikely to move the investment case alone. Rated worth_a_look. It should be checked for any new detail on U.S. fab costs, timelines or policy pressure.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The New York Times is highlighting TSMC's U.S. factory in the context of global AI competition.",
+          "quote": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have the cost, timeline or capacity plans for the U.S. fabs changed, and what is the expected margin dilution from overseas production?",
+        "Will advanced-node and advanced packaging capacity in the U.S. be expanded to meet AI customer demand, and how does that affect total capex guidance?",
+        "How are U.S. tariff and policy discussions affecting the pace or scale of U.S. investment?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Tier is overstated: the source is only a headline for a media feature and discloses no new event, figure or policy change. That is nothing an investor can act on, so the item is noise rather than worth_a_look.",
+        "Minor: the source never names TSMC; it says 'Taiwan Chip Giant'. Identifying this as TSMC is a reasonable inference but not stated in the source.",
+        "The links to capex plans, tariffs and Taiwan geopolitics are the analyst's own framing, not content from the source. The brief does present them as context rather than facts from the article."
+      ],
+      "explanation": "The source is a single NYT headline saying TSMC's U.S. factory is 'in spotlight' amid the global AI contest. There is no reported investment, delay, cost figure, customer change, policy action or other development. Agent A's brief openly says only the headline was available and that no specific event is reported. Its one key fact quotes the headline accurately, so the brief is faithful. However, Agent A itself concludes that the headline signals media attention rather than any disclosed change, and its main point is that the full article should be checked. For a concentrated long-term holder, a feature story with no new information does not bear on competitive advantage, capital decisions, leverage or earnings power. Agent B's noise rating is correct."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSWZhVnQ1TlBnT1FNNXZwaW9OU0VZX1VpUXgwRHJsdjQ5cU5kQjRjTG9RdTVCQlpSazVlc0drN19uSWthVy1HSDl0dU1GTUxzYXhoRXRLZDkxWi1oWTc3bXZOTXRpbXN1TGV0WmFneHJqQW4yVFNIUW1LM2dheS1zdktWNHEzYWE3Zk8tV0F4aXozRWFRdHc3ZlZxR3h5NGlmNm1DY1hoQ09hTnZaRTh1YVcwb2hrVEVVdFBfbU5zUXhGck4tel9nbTFsQVUxam9rNXZSdGZaMDFtd0xTNDk3czFSc2VGc2ZGaTNObFlSNnBKTlR0LVNoQXFfSGVqX2ZQQTEybllPdVZJZk0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSWZhVnQ1TlBnT1FNNXZwaW9OU0VZX1VpUXgwRHJsdjQ5cU5kQjRjTG9RdTVCQlpSazVlc0drN19uSWthVy1HSDl0dU1GTUxzYXhoRXRLZDkxWi1oWTc3bXZOTXRpbXN1TGV0WmFneHJqQW4yVFNIUW1LM2dheS1zdktWNHEzYWE3Zk8tV0F4aXozRWFRdHc3ZlZxR3h5NGlmNm1DY1hoQ09hTnZaRTh1YVcwb2hrVEVVdFBfbU5zUXhGck4tel9nbTFsQVUxam9rNXZSdGZaMDFtd0xTNDk3czFSc2VGc2ZGaTNObFlSNnBKTlR0LVNoQXFfSGVqX2ZQQTEybllPdVZJZk0?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "12News",
+      "title": "TSMC to hold groundbreaking ceremony in north Phoenix with President Donald Trump - 12News",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSWZhVnQ1TlBnT1FNNXZwaW9OU0VZX1VpUXgwRHJsdjQ5cU5kQjRjTG9RdTVCQlpSazVlc0drN19uSWthVy1HSDl0dU1GTUxzYXhoRXRLZDkxWi1oWTc3bXZOTXRpbXN1TGV0WmFneHJqQW4yVFNIUW1LM2dheS1zdktWNHEzYWE3Zk8tV0F4aXozRWFRdHc3ZlZxR3h5NGlmNm1DY1hoQ09hTnZaRTh1YVcwb2hrVEVVdFBfbU5zUXhGck4tel9nbTFsQVUxam9rNXZSdGZaMDFtd0xTNDk3czFSc2VGc2ZGaTNObFlSNnBKTlR0LVNoQXFfSGVqX2ZQQTEybllPdVZJZk0?oc=5",
+      "published": "Fri, 04 Dec 2026 14:42:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A groundbreaking ceremony for TSMC's Phoenix fab with President Trump is a project milestone tied to US manufacturing and tariff policy, which matters to the thesis, but a ceremony alone does not change capex, revenue, or the investment case, so it is context rather than a material event.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC to hold Phoenix groundbreaking with President Trump; likely a known US build-out step",
+      "summary": "Based only on the headline (the full article was not read), TSMC will hold a groundbreaking ceremony in north Phoenix attended by President Donald Trump. The headline does not say which facility is being built, how much it costs, or when.",
+      "why_it_matters": "Rated worth_a_look. A groundbreaking is a step forward on TSMC's US expansion, and having the President attend points to closer ties with Washington, which bears on US tariffs and Taiwan geopolitics. However, the headline gives no new capex figure, no capacity detail and no customer commitment. It most likely marks an investment already announced rather than a change to the case. The longer-term questions remain: higher-cost US fabs could weigh on margins and add to capex intensity. It would become material if the article reveals new capex, new advanced-node or packaging capacity in Arizona, or tariff relief tied to the investment.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC is holding a groundbreaking ceremony in north Phoenix.",
+          "quote": "TSMC to hold groundbreaking ceremony in north Phoenix",
+          "verified": true
+        },
+        {
+          "claim": "President Donald Trump is expected to attend.",
+          "quote": "with President Donald Trump",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which facility is being started (fab, advanced packaging, or something else), and is it within the US investment already announced or new spending?",
+        "Does this US commitment come with any tariff exemption or Section 232 relief for TSMC or its customers?",
+        "What is the expected margin dilution from Arizona capacity, and how will pricing offset higher US costs?",
+        "Which customers have committed to this new Phoenix capacity, and what node or packaging technology will it run?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "CNBC",
+      "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94bEE2RzZvX3FjaTZvT3FfVWN6dTNYaFdSTkpnWDhzc1dod1E1bW5ScWQ0S0dZQjFxenBIWlBpMjFkaFpyMzJOZ0lsSXp2UnRRb1NObTlfUGlzRW1UUHMxY194VmFCNFdMaVlJMFVUZl9ZSGpxaURDNlVKTG5QUdIBgwFBVV95cUxOeFV3dmNqckxoQXRDdGlaTnJkNXlQeUFuZzFHZEl5U254UzBqR3YyYURZMWZjdUx1VnRwUE9iSTk1ZWhOQ2pybmNOb3JtempJcjdKTkR3a2Rkb0t3LU1pb3FaNHBrVU56QldHWm1QXzVaQ09ZUzNiNjRGZTc0X2J6VVV1Zw?oc=5",
+      "published": "Fri, 04 Dec 2026 19:08:07 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Arizona fab expansion groundbreaking with high-profile attendees supports TSMC's US capacity and advanced-node/packaging footprint, but a ceremony alone is not a capex, contract, or guidance change, so it is context rather than a case-changing event; watch for the phase-two capex and US tariff implications.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC breaks ground on next Arizona phase with Trump, Apple's Cook and AMD's Su in attendance",
+      "summary": "Based on the headline only (full article not read): TSMC held a groundbreaking for the next phase of its Arizona chip campus. President Trump, Apple CEO Tim Cook and AMD CEO Lisa Su attended. The headline gives no detail on investment size, node, packaging capacity or timing.",
+      "why_it_matters": "Worth a look, not material. This looks like a ceremonial step in the US expansion rather than new capital-allocation news, though we cannot confirm that from the headline alone. The presence of Trump and two major customers points to political goodwill on US tariffs and continued anchor-customer commitment to US capacity. Both support the thesis around Taiwan geopolitics risk. The usual trade-off still applies: US fabs add to capex and may dilute margins. The full article should be checked for any new capex figures, node or advanced-packaging plans, or tariff-related commitments. Any of these could raise the item to material.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC held a groundbreaking at the next phase of its Arizona chip campus.",
+          "quote": "TSMC groundbreaking at next phase of Arizona chip campus",
+          "verified": true
+        },
+        {
+          "claim": "Apple's Tim Cook, AMD's Lisa Su and President Trump attended.",
+          "quote": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the capex size and timeline for this Arizona phase, and does it change total group capex guidance?",
+        "Which nodes and advanced-packaging capacity (e.g., CoWoS) will this phase host?",
+        "What is the expected gross-margin dilution from Arizona, and how will it be offset through pricing?",
+        "Is this phase tied to any US tariff exemption or government commitment?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXNCT2VqdllGRTd3cnhVXzBLcjFuZTRFZW1jdEswc01FMS1rbTNaQWV6N2xLQ0Y1Tl9WNnZXcEs0LXRFeE9FRmNhUnQzZzRCa3d6X012SjJZNlBpV2ljVzkxSUh3cWczQ1Y0bjRLcGd1OFY1WnBKMFNkWEhhOWpydEdwTFd3cU55OTUzNVQzNW1va0w3Vmc0RGFFMWtSQW44THNoY3lNakswa2NLQmJ6UFhOVlM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXNCT2VqdllGRTd3cnhVXzBLcjFuZTRFZW1jdEswc01FMS1rbTNaQWV6N2xLQ0Y1Tl9WNnZXcEs0LXRFeE9FRmNhUnQzZzRCa3d6X012SjJZNlBpV2ljVzkxSUh3cWczQ1Y0bjRLcGd1OFY1WnBKMFNkWEhhOWpydEdwTFd3cU55OTUzNVQzNW1va0w3Vmc0RGFFMWtSQW44THNoY3lNakswa2NLQmJ6UFhOVlM?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Nikkei Asia",
+      "title": "TSMC to accelerate US factory expansion at $265bn Arizona site - Nikkei Asia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXNCT2VqdllGRTd3cnhVXzBLcjFuZTRFZW1jdEswc01FMS1rbTNaQWV6N2xLQ0Y1Tl9WNnZXcEs0LXRFeE9FRmNhUnQzZzRCa3d6X012SjJZNlBpV2ljVzkxSUh3cWczQ1Y0bjRLcGd1OFY1WnBKMFNkWEhhOWpydEdwTFd3cU55OTUzNVQzNW1va0w3Vmc0RGFFMWtSQW44THNoY3lNakswa2NLQmJ6UFhOVlM?oc=5",
+      "published": "Fri, 04 Dec 2026 14:01:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Accelerating the US factory expansion to a $265bn Arizona build-out is a major capital-allocation and capex decision that directly affects TSMC's advanced-node capacity, long-term earnings power, and the balance-sheet and leverage implications of the thesis (leading AI chip manufacturer), as well as US tariff and geopolitical exposure.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC reportedly accelerating expansion at its $265bn Arizona site",
+      "summary": "Nikkei Asia reports that TSMC will accelerate its US factory expansion at its Arizona site, which the headline values at $265bn. Only the headline was available; the full article was not read. Timing, the scope of the faster build-out, any change to total capex and the nodes or packaging involved are all unknown.",
+      "why_it_matters": "This is a change to TSMC's capex plans and US manufacturing timeline, both on our watch list. Faster US build-out could ease US tariff and Taiwan geopolitical risk and strengthen ties with US AI customers. It also brings heavier near-term capital spending and likely margin dilution from higher-cost US fabs. That combination could shift long-term returns on capital, so we rate it material. The verdict is mixed until the details are confirmed.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC plans to speed up its US factory expansion in Arizona, according to Nikkei Asia.",
+          "quote": "TSMC to accelerate US factory expansion at $265bn Arizona site",
+          "verified": true
+        },
+        {
+          "claim": "The headline puts the Arizona site at $265bn.",
+          "quote": "$265bn Arizona site",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does accelerating Arizona raise total capex guidance, or is spending being pulled forward or shifted from Taiwan?",
+        "Which nodes and advanced packaging capacity are being brought forward in Arizona, and on what timeline?",
+        "What is the expected gross margin dilution from faster US ramp-up, and how will it be offset through pricing?",
+        "Is the acceleration tied to US tariff negotiations or customer commitments, and which customers are anchoring demand?",
+        "How will the faster build-out be funded, and does it change the balance sheet or dividend outlook?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVNTakY0d1Y4TUZhd3FoTnZZbVRTc0dIVEh3WWM2STJuT3BMdlkwUHJRV09BQlpBa3pET3ZGLXdJNDRSUXlXaGpBV2JYcTY1RTB6R1ZqbzZJNDJtN1hMOVRLejBiRTVvVU5Hdm1fY3E5bFdVSTNaTUo1RWM3ZkhUXzJCNDl5cUV3T2twSzNPMA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVNTakY0d1Y4TUZhd3FoTnZZbVRTc0dIVEh3WWM2STJuT3BMdlkwUHJRV09BQlpBa3pET3ZGLXdJNDRSUXlXaGpBV2JYcTY1RTB6R1ZqbzZJNDJtN1hMOVRLejBiRTVvVU5Hdm1fY3E5bFdVSTNaTUo1RWM3ZkhUXzJCNDl5cUV3T2twSzNPMA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC Is Over 24% Off Its High. I'd Buy the Dip. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeVNTakY0d1Y4TUZhd3FoTnZZbVRTc0dIVEh3WWM2STJuT3BMdlkwUHJRV09BQlpBa3pET3ZGLXdJNDRSUXlXaGpBV2JYcTY1RTB6R1ZqbzZJNDJtN1hMOVRLejBiRTVvVU5Hdm1fY3E5bFdVSTNaTUo1RWM3ZkhUXzJCNDl5cUV3T2twSzNPMA?oc=5",
+      "published": "Tue, 01 Dec 2026 14:35:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an opinion piece about a short-term share price decline (down about 24% from its high) and a buy-the-dip call, with no new company fact, earnings, capex, or demand data bearing on TSMC's advanced-chip leadership or the AI thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2RHYkdxYlZBS2FGNkRLSEdaRlowc0JENFZlUFhWY0hPTURqVmpaNUFVZVV4dWJ5bUVuelEwenlFLWdnSjRYOElPdzhJRFZDSTg5aV9RUGVfS3lOeWdkLWhIYUN1eGVuWk1XSnYyVEpkb0VDRHJSNjZDU0hYQlNIVjFMZXJiUU5lZldTQXdPTXV6N2tT0gGoAUFVX3lxTE5PYXY3UDkwNFhWSXNKdjVibXJCM1c0cXRfRTdCRnVZblp5Tk9jbHJwXzBBZTlBZFlac1A5cXhyN2t1SGttdVZCWG5zNkxBZFlPQ2U1WGJRMDJFcnctU1pTWnhub1NtZEdYaF9ZTkVJRk00ZGhUV21VWUYwd0FiNGUzcHdyYW9KR0ZodVVHNnV5d3JCMXRrcFJBNjI5UjVISjFqRXdwQjlCWA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2RHYkdxYlZBS2FGNkRLSEdaRlowc0JENFZlUFhWY0hPTURqVmpaNUFVZVV4dWJ5bUVuelEwenlFLWdnSjRYOElPdzhJRFZDSTg5aV9RUGVfS3lOeWdkLWhIYUN1eGVuWk1XSnYyVEpkb0VDRHJSNjZDU0hYQlNIVjFMZXJiUU5lZldTQXdPTXV6N2tT0gGoAUFVX3lxTE5PYXY3UDkwNFhWSXNKdjVibXJCM1c0cXRfRTdCRnVZblp5Tk9jbHJwXzBBZTlBZFlac1A5cXhyN2t1SGttdVZCWG5zNkxBZFlPQ2U1WGJRMDJFcnctU1pTWnhub1NtZEdYaF9ZTkVJRk00ZGhUV21VWUYwd0FiNGUzcHdyYW9KR0ZodVVHNnV5d3JCMXRrcFJBNjI5UjVISjFqRXdwQjlCWA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "AZ Family",
+      "title": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant - AZ Family",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2RHYkdxYlZBS2FGNkRLSEdaRlowc0JENFZlUFhWY0hPTURqVmpaNUFVZVV4dWJ5bUVuelEwenlFLWdnSjRYOElPdzhJRFZDSTg5aV9RUGVfS3lOeWdkLWhIYUN1eGVuWk1XSnYyVEpkb0VDRHJSNjZDU0hYQlNIVjFMZXJiUU5lZldTQXdPTXV6N2tT0gGoAUFVX3lxTE5PYXY3UDkwNFhWSXNKdjVibXJCM1c0cXRfRTdCRnVZblp5Tk9jbHJwXzBBZTlBZFlac1A5cXhyN2t1SGttdVZCWG5zNkxBZFlPQ2U1WGJRMDJFcnctU1pTWnhub1NtZEdYaF9ZTkVJRk00ZGhUV21VWUYwd0FiNGUzcHdyYW9KR0ZodVVHNnV5d3JCMXRrcFJBNjI5UjVISjFqRXdwQjlCWA?oc=5",
+      "published": "Thu, 03 Dec 2026 17:55:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline on a planned groundbreaking for TSMC's fifth Arizona fab with a presidential appearance; it signals US manufacturing and tariff-policy relevance to the thesis, but it is a ceremony with no disclosed capex, timing, or cost change, so it is unlikely to alter the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump to attend groundbreaking of TSMC's fifth Phoenix plant",
+      "summary": "Based on the headline only (full article not read), President Trump is set to attend the groundbreaking of TSMC's fifth plant in Phoenix, Arizona. The headline gives no details on timing, investment size, node, or capacity.",
+      "why_it_matters": "This is a construction step in TSMC's US expansion and a visible political event. It touches two items on our watch list: capex plans and US tariffs. Presidential attendance suggests continued US government support, which may help TSMC's position on tariffs and in US-Taiwan relations. That would be a positive for the geopolitical side of the thesis. Against that, more Arizona fabs mean heavier capex and higher-cost overseas capacity that could weigh on margins. The headline alone does not show a change in TSMC's capital plans or earnings power. It appears to be a milestone within the already-planned Arizona build-out, so it is worth a look rather than material. That rating would change if the article reveals new spending, a new node, or a tariff concession.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC is breaking ground on a fifth plant in Phoenix, Arizona.",
+          "quote": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant",
+          "verified": true
+        },
+        {
+          "claim": "President Trump is expected to attend the groundbreaking.",
+          "quote": "Trump to attend groundbreaking of TSMC’s fifth Phoenix plant",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the fifth Phoenix plant part of the previously announced Arizona investment, or does it add to the total capex commitment?",
+        "Which process node or advanced packaging capability will the fifth plant support, and when is production expected?",
+        "What is the expected margin dilution from Arizona capacity, and how will pricing offset it?",
+        "Is the US expansion tied to any tariff exemptions or other commitments from the US government?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajN1R2szVVQ4X1FscENrdGxyMlJ2SnVkY1M2UGsxQm1xbWhzY3J4LTB2V0lCcTB4ZHFabGw0T1JMcU80ZFU3ZjRFRG52RG1jQklRalIwdEl2SFRRaVQ2Z3ZLTThRZzNpa0VsQlZlMU55RDhxV3hCUFZlREZDNmlNVlNLNDhqUnM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajN1R2szVVQ4X1FscENrdGxyMlJ2SnVkY1M2UGsxQm1xbWhzY3J4LTB2V0lCcTB4ZHFabGw0T1JMcU80ZFU3ZjRFRG52RG1jQklRalIwdEl2SFRRaVQ2Z3ZLTThRZzNpa0VsQlZlMU55RDhxV3hCUFZlREZDNmlNVlNLNDhqUnM?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KTAR News 92.3 FM",
+      "title": "Trump in Phoenix for TSMC groundbreaking at $265B campus - KTAR News 92.3 FM",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOajN1R2szVVQ4X1FscENrdGxyMlJ2SnVkY1M2UGsxQm1xbWhzY3J4LTB2V0lCcTB4ZHFabGw0T1JMcU80ZFU3ZjRFRG52RG1jQklRalIwdEl2SFRRaVQ2Z3ZLTThRZzNpa0VsQlZlMU55RDhxV3hCUFZlREZDNmlNVlNLNDhqUnM?oc=5",
+      "published": "Fri, 04 Dec 2026 17:33:44 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Milestone at TSMC's $265B Arizona campus (project milestone, capex scale) bears directly on the advanced-node and US-footprint thesis, though the item is a headline and may be largely ceremonial.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump attends TSMC groundbreaking at $265B Phoenix campus",
+      "summary": "Only the headline was available; the full article was not read. It reports that President Trump was in Phoenix for a TSMC groundbreaking at a campus valued at $265B. The headline does not say what is being built, when spending happens, or whether $265B is new or previously announced.",
+      "why_it_matters": "Rated material. A groundbreaking is a project milestone tied to very large capital spending, which bears directly on TSMC's capex plans, balance sheet and future returns. A US president attending suggests the Arizona buildout is closely tied to US tariff and policy relations, which could lower tariff risk for TSMC and its customers. The cost is heavy capex on US fabs that may earn lower margins than Taiwan fabs. Whether this changes the case depends on whether the $265B figure is an increase over earlier commitments, which the headline does not say.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "President Trump was in Phoenix for a TSMC groundbreaking.",
+          "quote": "Trump in Phoenix for TSMC groundbreaking at $265B campus",
+          "verified": true
+        },
+        {
+          "claim": "The headline values the Phoenix campus at $265B.",
+          "quote": "$265B campus",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $265B figure a new, larger commitment, or does it restate earlier Arizona investment plans?",
+        "Which facilities broke ground (advanced-node fabs, advanced packaging, or other), and what are their timelines?",
+        "How will this spending be phased into annual capex guidance, and how will it be funded without raising leverage?",
+        "Did this commitment come with any US tariff relief or other policy assurances for TSMC or its customers?",
+        "What margin dilution do you expect from the Arizona fabs relative to Taiwan production?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline, but it reports a TSMC groundbreaking, which is a project milestone, at a campus tied to a very large $265B capital figure. Both are listed as material: project milestones, plus capital decisions affecting capex and the balance sheet. Agent A correctly says only the headline was available and does not invent details. It accurately reports Trump's presence, Phoenix, the groundbreaking and the $265B figure. Its tariff and margin points are clearly hedged analysis rather than claims of fact. It also flags that the headline does not say whether $265B is new or previously announced. Agent B's facts match, but its worth_a_look tier underrates a major capex milestone for the thesis company."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzVFN1REZUpvR1lKY1ZVc0s0Ukw4Wk1Mc3AzemVmUE1rT3lNWGFYZ3gwWW42VXhWQ3RzSWp6VUswUnJuVm13b1hHdnk2a0dTTTdaQ18yNDI1YkF5clFxczNHdGRPY0s2TG5lX05MN2hHNHpxZnZ3Q0lSQW4yblgyWWxEY3FVU0NPTi0zMHRld3BwUW1YcUtUMFMyTW5UMmdENGVnczdpUFRLczQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzVFN1REZUpvR1lKY1ZVc0s0Ukw4Wk1Mc3AzemVmUE1rT3lNWGFYZ3gwWW42VXhWQ3RzSWp6VUswUnJuVm13b1hHdnk2a0dTTTdaQ18yNDI1YkF5clFxczNHdGRPY0s2TG5lX05MN2hHNHpxZnZ3Q0lSQW4yblgyWWxEY3FVU0NPTi0zMHRld3BwUW1YcUtUMFMyTW5UMmdENGVnczdpUFRLczQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzVFN1REZUpvR1lKY1ZVc0s0Ukw4Wk1Mc3AzemVmUE1rT3lNWGFYZ3gwWW42VXhWQ3RzSWp6VUswUnJuVm13b1hHdnk2a0dTTTdaQ18yNDI1YkF5clFxczNHdGRPY0s2TG5lX05MN2hHNHpxZnZ3Q0lSQW4yblgyWWxEY3FVU0NPTi0zMHRld3BwUW1YcUtUMFMyTW5UMmdENGVnczdpUFRLczQ?oc=5",
+      "published": "Fri, 04 Dec 2026 15:35:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic 'better buy' comparison piece about TSMC and ASML that contains no new company-specific information on revenue, capex, advanced-node demand, or competition that would change the AI-chip manufacturing thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTIzZ3BNa2lSSUlScnJBcTVuUFJ3RmJLcmFyUEhSaWJLc0JXYzctWktaUWgxbS1UTjliTTh1RE5PWDR6ODE1dW5CaGc1SkFYamdycHd1bDY0UmgtVG9hUWdkNjFQV1I1bGZ3R0U2SFJvUTBpSkZRZXJhOUd0ZDRvc3oxUDRvZVBUYm1QVlBiellCUkhYMWJYcXBFZDQ4THp0MFFhZlJ1V0VQMF9IZlBtSnh3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTIzZ3BNa2lSSUlScnJBcTVuUFJ3RmJLcmFyUEhSaWJLc0JXYzctWktaUWgxbS1UTjliTTh1RE5PWDR6ODE1dW5CaGc1SkFYamdycHd1bDY0UmgtVG9hUWdkNjFQV1I1bGZ3R0U2SFJvUTBpSkZRZXJhOUd0ZDRvc3oxUDRvZVBUYm1QVlBiellCUkhYMWJYcXBFZDQ4THp0MFFhZlJ1V0VQMF9IZlBtSnh3?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Completed Optical Engine Tape Out On COUPE - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTIzZ3BNa2lSSUlScnJBcTVuUFJ3RmJLcmFyUEhSaWJLc0JXYzctWktaUWgxbS1UTjliTTh1RE5PWDR6ODE1dW5CaGc1SkFYamdycHd1bDY0UmgtVG9hUWdkNjFQV1I1bGZ3R0U2SFJvUTBpSkZRZXJhOUd0ZDRvc3oxUDRvZVBUYm1QVlBiellCUkhYMWJYcXBFZDQ4THp0MFFhZlJ1V0VQMF9IZlBtSnh3?oc=5",
+      "published": "Fri, 04 Dec 2026 15:17:56 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "TSMC completing an optical engine tape-out on its COUPE silicon-photonics packaging platform signals progress in advanced packaging for AI interconnects, supporting the thesis, but a tape-out is an early technical milestone unlikely to move the investment case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC reports optical engine tape-out on COUPE; headline only, roadmap step rather than a value-changing event",
+      "summary": "Per a Yahoo Finance headline, TSMC has completed an optical engine tape-out on COUPE. The full article was not read. The headline gives no details on customers, timing, volumes or financial impact.",
+      "why_it_matters": "This is a technology milestone in the packaging and photonics roadmap, and the fund is watching advanced packaging. It mildly supports TSMC's competitive edge in AI chips. A single tape-out does not by itself change capex, earnings power or the balance sheet, so it is worth a look rather than material. There is no sign of rising competition or leverage in the headline.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "TSMC completed an optical engine tape-out on COUPE.",
+          "quote": "Taiwan Semiconductor Manufacturing (TSM) Completed Optical Engine Tape Out On COUPE",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "When do you expect COUPE-based optical engines to reach volume production, and for which customers?",
+        "How much do you expect COUPE and related co-packaged optics to add to advanced packaging revenue and capex?",
+        "Do you see competitors offering comparable integrated optical packaging, and how far ahead is TSMC?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMURMY3QyXzFzNG5YNThsRUdLQTgyR0I2cldfLUlwZE9aYjVveld6QnJLU0ZQRVYwX0g0dzVUOHk2dFpYT0VGVzhYSVVyUVM5TXFtSHQxSEg0aGNMOGxHbTVWLVZydGtZdVRYVHluWWZJTWh3LU5ycGtwSVZUQWg1VlBDLU12STVHcUswRk5idEVaMUN3aHVqaEhwU0Y0V1RYa1BV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMURMY3QyXzFzNG5YNThsRUdLQTgyR0I2cldfLUlwZE9aYjVveld6QnJLU0ZQRVYwX0g0dzVUOHk2dFpYT0VGVzhYSVVyUVM5TXFtSHQxSEg0aGNMOGxHbTVWLVZydGtZdVRYVHluWWZJTWh3LU5ycGtwSVZUQWg1VlBDLU12STVHcUswRk5idEVaMUN3aHVqaEhwU0Y0V1RYa1BV?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Here is What to Know Beyond Why Taiwan Semiconductor Manufacturing Company Ltd. (TSM) is a Trending Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMURMY3QyXzFzNG5YNThsRUdLQTgyR0I2cldfLUlwZE9aYjVveld6QnJLU0ZQRVYwX0g0dzVUOHk2dFpYT0VGVzhYSVVyUVM5TXFtSHQxSEg0aGNMOGxHbTVWLVZydGtZdVRYVHluWWZJTWh3LU5ycGtwSVZUQWg1VlBDLU12STVHcUswRk5idEVaMUN3aHVqaEhwU0Y0V1RYa1BV?oc=5",
+      "published": "Fri, 04 Dec 2026 13:00:05 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance 'trending stock' piece with no new company-specific information, so it does not affect TSMC's leading AI-chip thesis, capex, leverage, or geopolitical exposure.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rak4yNXhfNnNEV0ZDS0JaWWRCaDdqaEFjaXdXSWRXeFRKUU9aTmxSWGIwYjN6dm5hcEt5QWQ3VUdyS3lSdzcwZVNqUDNkeUprZ3kyNldybk54X3BTc3FlQzdXcnk3ODJi?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rak4yNXhfNnNEV0ZDS0JaWWRCaDdqaEFjaXdXSWRXeFRKUU9aTmxSWGIwYjN6dm5hcEt5QWQ3VUdyS3lSdzcwZVNqUDNkeUprZ3kyNldybk54X3BTc3FlQzdXcnk3ODJi?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "לקראת רכישת הוט מובייל: לאומי משקיע בדלק ישראל לפי שווי של מיליארד שקל - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rak4yNXhfNnNEV0ZDS0JaWWRCaDdqaEFjaXdXSWRXeFRKUU9aTmxSWGIwYjN6dm5hcEt5QWQ3VUdyS3lSdzcwZVNqUDNkeUprZ3kyNldybk54X3BTc3FlQzdXcnk3ODJi?oc=5",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline (Hebrew, roughly: ahead of Hot Mobile acquisition, Leumi invests in Delek Israel at a NIS 1 billion valuation) suggests a capital deployment by Leumi, but the article is paywalled and the amount and whether it affects capital returns or leverage are unclear, so it is unlikely to change the thesis on its own without further detail.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi invests in Delek Israel at a NIS 1 billion valuation, linked to a Hot Mobile purchase",
+      "summary": "Based only on the Globes headline (the full article was not read): Leumi is investing in Delek Israel at a valuation of NIS 1 billion, and the headline ties this to an upcoming purchase of Hot Mobile. The headline gives no size for Leumi's stake, no structure, and does not say which Leumi entity is investing.",
+      "why_it_matters": "This is a capital allocation decision outside core lending, so it touches the thesis on capital use and return. The investee's valuation, NIS 1 billion, looks small relative to a leading Israeli bank, and any minority stake would be smaller still. It is unlikely to move Leumi's capital, earnings power or dividend and buyback capacity. It is worth a look to see how much risk capital management puts into equity deals, including telecom exposure via Hot Mobile. Without the stake size it does not change the case. Rated worth_a_look.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi is investing in Delek Israel at a valuation of NIS 1 billion.",
+          "quote": "לאומי משקיע בדלק ישראל לפי שווי של מיליארד שקל",
+          "verified": true
+        },
+        {
+          "claim": "The headline links the investment to an upcoming purchase of Hot Mobile.",
+          "quote": "לקראת רכישת הוט מובייל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the size of Leumi's investment and stake in Delek Israel, and which entity is making it (the bank or a investment arm such as Leumi Partners)?",
+        "What is Leumi's role in the Hot Mobile purchase, and is the bank also providing acquisition financing or other credit exposure?",
+        "What capital consumption does the investment carry, and does it affect planned dividends and buybacks?",
+        "What is the overall ceiling and strategy for Leumi's non-financial equity investments?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmxDUnAwOGlWNHByUTFOOF9yR244WUdXX2FfVWlva3VjcVZNenlnZ3lVOXRfelMzZXdvdk9lbTkxRHlBY0tzcFZwenAxWTU5a1pYdFZGa0VZVWhJWnI2LTFTbjNyMURHUG9LRDVncWZUbnA1cC1GZENFak11eGk2MHNmb2RGSXYyZGplZDhFTTlhRWZPb2otZTlPOVpMdXh5WFo2dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmxDUnAwOGlWNHByUTFOOF9yR244WUdXX2FfVWlva3VjcVZNenlnZ3lVOXRfelMzZXdvdk9lbTkxRHlBY0tzcFZwenAxWTU5a1pYdFZGa0VZVWhJWnI2LTFTbjNyMURHUG9LRDVncWZUbnA1cC1GZENFak11eGk2MHNmb2RGSXYyZGplZDhFTTlhRWZPb2otZTlPOVpMdXh5WFo2dw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Wisevoter",
+      "title": "Canada Global Secures $90M Loan for Aventura Campus - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRmxDUnAwOGlWNHByUTFOOF9yR244WUdXX2FfVWlva3VjcVZNenlnZ3lVOXRfelMzZXdvdk9lbTkxRHlBY0tzcFZwenAxWTU5a1pYdFZGa0VZVWhJWnI2LTFTbjNyMURHUG9LRDVncWZUbnA1cC1GZENFak11eGk2MHNmb2RGSXYyZGplZDhFTTlhRWZPb2otZTlPOVpMdXh5WFo2dw?oc=5",
+      "published": "Fri, 04 Dec 2026 14:54:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Canada Global's $90M loan for an Aventura campus, which is not about Bank Hapoalim and does not touch its profitability, capital return, credit losses, or Israeli regulatory or security factors in the thesis.",
+    "headline_only": true
   }
 }
