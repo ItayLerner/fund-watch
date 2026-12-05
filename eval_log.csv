@@ -314,3 +314,15 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-04T20:12:12+00:00,TSMC,Google News,Trump in Phoenix for TSMC groundbreaking at $265B campus - KTAR News 92.3 FM,material,worth_a_look,1,True,material,True
 2026-12-04T20:12:13+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) Completed Optical Engine Tape Out On COUPE - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-04T20:12:15+00:00,Bank Leumi,Google News,לקראת רכישת הוט מובייל: לאומי משקיע בדלק ישראל לפי שווי של מיליארד שקל - גלובס,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-05T09:48:50+00:00,Navitas Petroleum,Google News,Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - The Washington Post,material,worth_a_look,1,True,material,True
+2026-12-05T09:48:58+00:00,Navitas Petroleum,Google News,Mercosur presidents back Argentina over oil activity in the Falklands - MercoPress,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-05T09:49:13+00:00,Navitas Petroleum,Google News,Falklands Oil Junior Jumps 17% After UN Tribunal Rejects Argentina Bid - The Globe and Mail,material,noise,1,True,worth_a_look,True
+2026-12-05T09:49:14+00:00,TSMC,Google News,Trump joins TSMC groundbreaking for Arizona chip campus - Al Jazeera,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-05T09:49:16+00:00,TSMC,Google News,Chip giant TSMC announces surprise $100B US investment as Trump visits massive Arizona construction ,material,material,0,False,material,True
+2026-12-05T09:49:26+00:00,TSMC,Google News,WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny - PBS,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-05T09:49:27+00:00,TSMC,Google News,TSMC breaks ground on fifth Arizona chipmaking plant - The Verge,material,material,0,False,material,True
+2026-12-05T09:49:40+00:00,TSMC,Google News,Trump accused Taiwan of 'stealing' US chip business — now he's breaking ground on Taiwanese giant TS,material,worth_a_look,1,True,material,True
+2026-12-05T09:49:41+00:00,TSMC,Google News,TSMC adds $100B to Arizona factory because everyone is thirsty for chips - TechCrunch,material,material,0,False,material,True
+2026-12-05T09:49:43+00:00,TSMC,Google News,TSMC says it has not increased investment in Arizona factory - Reuters,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-05T09:49:44+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing company's latest expansion - KXLY.com,noise,noise,0,False,noise,True
+2026-12-05T09:49:51+00:00,Bank Leumi,Google News,"Bank Leumi stock reports 123,229-share buyback purchase - AD HOC NEWS",noise,worth_a_look,1,True,noise,True
