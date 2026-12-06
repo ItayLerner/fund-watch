@@ -326,3 +326,17 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-05T09:49:43+00:00,TSMC,Google News,TSMC says it has not increased investment in Arizona factory - Reuters,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-05T09:49:44+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing company's latest expansion - KXLY.com,noise,noise,0,False,noise,True
 2026-12-05T09:49:51+00:00,Bank Leumi,Google News,"Bank Leumi stock reports 123,229-share buyback purchase - AD HOC NEWS",noise,worth_a_look,1,True,noise,True
+2026-12-06T09:48:57+00:00,Navitas Petroleum,Google News,Argentina to sanction three Israeli mutual funds over stakes in Navitas's Falklands oil project - Th,material,material,0,False,material,True
+2026-12-06T09:49:10+00:00,Navitas Petroleum,Google News,Subsea7 in Argentina's Crosshairs Over Falklands Oil Development - Offshore Engineer Magazine,material,noise,1,True,worth_a_look,True
+2026-12-06T09:49:12+00:00,Navitas Petroleum,Google News,Navitas given green light for Falkland Islands oil project - גלובס,material,material,0,False,material,True
+2026-12-06T09:49:24+00:00,Navitas Petroleum,Google News,Argentina Sanctions Four Firms Over Falklands Offshore Oil Exploration - News and Statistics - Index,material,noise,1,True,material,True
+2026-12-06T09:49:35+00:00,Navitas Petroleum,Google News,Argentina sanctions three 'Israeli' funds over disputed Falklands oil project - Roya News,material,worth_a_look,1,True,material,True
+2026-12-06T09:49:39+00:00,Navitas Petroleum,Google News,Sea Lion Oil Project After ITLOS: Risks Removed and Risks Remaining - Discovery Alert,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-06T09:49:49+00:00,Navitas Petroleum,Google News,Falklands Oil Project Sparks Fresh UK-Argentina Dispute - Dosya Haber,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-06T09:50:00+00:00,Navitas Petroleum,Google News,Argentina sanctions five more companies over oil near the Falkland Islands ᐉ News from Fakti.bg - Wo,material,noise,1,True,material,True
+2026-12-06T09:50:02+00:00,Shufersal,Google News,כמה עולים דגני הבוקר שלכם? המהלך החדש של שופרסל על המדף - C14,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-06T09:50:03+00:00,Shufersal,Google News,שופרסל שוברת את שוק דגני הבוקר: השיקה מותגים חדשים שיימכרו בזול - אייס,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-06T09:50:12+00:00,Shufersal,Google News,שופרסל יוצאת למלחמה על קערת הבוקר: קורנפלקס ב-14.90 שקל - מעריב,worth_a_look,noise,1,True,noise,True
+2026-12-06T09:50:22+00:00,TSMC,Google News,TSMC breaks ground on fifth Phoenix chip plant as Trump overstates investment by $100B - KTAR News 9,material,worth_a_look,1,True,material,True
+2026-12-06T09:50:24+00:00,TSMC,Google News,TSMC adds $100B to Arizona factory because everyone is thirsty for chips - Yahoo Finance,material,material,0,False,material,True
+2026-12-06T09:50:26+00:00,Menif Financial Services,Google News,"מנכ""ל מניף: ""אם מחר המחירים יירדו ב־10% בבת אחת, ברור שמצב מניף יהיה פחות טוב"" - כלכליסט",worth_a_look,worth_a_look,0,False,worth_a_look,True

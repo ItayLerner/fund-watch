@@ -22026,5 +22026,1148 @@
     "tier": "noise",
     "reason": "The headline is a Tel Aviv market-wrap story about Nvidia's announcement and a stock jump; it is not about Enlight Renewable Energy's projects, financing, guidance, or renewable policy, so it does not bear on the pipeline thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iZ0dENWJ5U2ZmZXFRS0hnelB6UjAxVktPSWJCaUJRV2YyT2xraDZ4UExvY1JZZlJKWlRKTF9SQ2xTNFlWNTAzWEZJV0VRNmpQSkpQNS1SS3c0M0N4RmRN?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iZ0dENWJ5U2ZmZXFRS0hnelB6UjAxVktPSWJCaUJRV2YyT2xraDZ4UExvY1JZZlJKWlRKTF9SQ2xTNFlWNTAzWEZJV0VRNmpQSkpQNS1SS3c0M0N4RmRN?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "The Jerusalem Post",
+      "title": "Argentina to sanction three Israeli mutual funds over stakes in Navitas's Falklands oil project - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iZ0dENWJ5U2ZmZXFRS0hnelB6UjAxVktPSWJCaUJRV2YyT2xraDZ4UExvY1JZZlJKWlRKTF9SQ2xTNFlWNTAzWEZJV0VRNmpQSkpQNS1SS3c0M0N4RmRN?oc=5",
+      "published": "Sat, 05 Dec 2026 16:08:31 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina's planned sanctions on Israeli mutual funds holding stakes in the Falklands project touch Sea Lion's development, a thesis pillar, but the headline suggests investor-targeted measures rather than a direct hit to Navitas's licenses, financing, or costs, so it is context to monitor for legal or political escalation rather than an immediate change to the case.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina moves to sanction three Israeli mutual funds over their stakes in Navitas's Falklands (Sea Lion) project",
+      "summary": "Based on the headline only (the full article was not read): The Jerusalem Post reports that Argentina plans to sanction three Israeli mutual funds over their stakes in Navitas's Falklands oil project. The headline does not name the funds, give the size of their holdings, or describe the form of the sanctions.",
+      "why_it_matters": "Rated material. This is a government action aimed at investors in Sea Lion, which is one of the two pillars of our thesis. Sanctioning shareholders could deter local institutions from holding Navitas equity or debt. That could tighten Sea Lion financing and raise funding costs, which are key watch items. It also signals that Argentina's sovereignty dispute may escalate into legal or political pressure on the project. We cannot judge the scale without the full article, but the direction is negative for financing access.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina intends to sanction three Israeli mutual funds because of their stakes in Navitas's Falklands oil project.",
+          "quote": "Argentina to sanction three Israeli mutual funds over stakes in Navitas's Falklands oil project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which funds are targeted, how much Navitas equity or debt do they hold, and do you expect them to sell?",
+        "Could the Argentine sanctions affect Sea Lion project financing, lenders, contractors or the partnership with Rockhopper?",
+        "What legal or diplomatic steps, including UK government support, are you taking to protect the project and its investors from Argentine measures?",
+        "Is there a risk that Argentina will extend sanctions to Navitas bondholders, banks or service providers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSENXS200bXRWQTR1SXpmNzI5ZTBvMDV3TklCSUNHUU1lcU1fVTJuRGpaM3NZX3FJUUdodnljcXJtMFR1OWlkWW41aHo1Q0JGd0liZ3RCNGFmQWViREhoUkViMFR5MlNKUFpVT01LdUhjSi1BbVk5TnQ4cjRoZi14b0plZFpGQVpVYl9YbDZzZ0ppVktrU2sySkU0U1RiQXFVbTVUSg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSENXS200bXRWQTR1SXpmNzI5ZTBvMDV3TklCSUNHUU1lcU1fVTJuRGpaM3NZX3FJUUdodnljcXJtMFR1OWlkWW41aHo1Q0JGd0liZ3RCNGFmQWViREhoUkViMFR5MlNKUFpVT01LdUhjSi1BbVk5TnQ4cjRoZi14b0plZFpGQVpVYl9YbDZzZ0ppVktrU2sySkU0U1RiQXFVbTVUSg?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Offshore Engineer Magazine",
+      "title": "Subsea7 in Argentina's Crosshairs Over Falklands Oil Development - Offshore Engineer Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSENXS200bXRWQTR1SXpmNzI5ZTBvMDV3TklCSUNHUU1lcU1fVTJuRGpaM3NZX3FJUUdodnljcXJtMFR1OWlkWW41aHo1Q0JGd0liZ3RCNGFmQWViREhoUkViMFR5MlNKUFpVT01LdUhjSi1BbVk5TnQ4cjRoZi14b0plZFpGQVpVYl9YbDZzZ0ppVktrU2sySkU0U1RiQXFVbTVUSg?oc=5",
+      "published": "Fri, 04 Dec 2026 05:24:08 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "The headline concerns Subsea7, a contractor, facing Argentine political pushback over Falklands oil development, which bears on Sea Lion's development timeline and legal/political risk to the thesis, though it does not directly name Navitas and is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina targets Subsea7 over Falklands oil work, a potential execution risk for Sea Lion",
+      "summary": "Only the headline was available; the full article was not read. Offshore Engineer reports that Subsea7 is in Argentina's crosshairs over Falklands oil development. The headline does not name Navitas or Sea Lion, or say what action Argentina is taking. Sea Lion is the main Falklands oil development, so this likely concerns a contractor on the fund's core growth project. That link is not confirmed by the source.",
+      "why_it_matters": "Sea Lion development is half of the fund's thesis, and legal or political challenges are on the watch list. Argentine pressure on a major subsea contractor could disrupt Sea Lion in several ways. It could delay execution, raise contractor costs or risk premiums, make it harder to secure Sea Lion financing, or discourage other suppliers and lenders. Argentina has pursued Falklands-linked companies before, but the scope and teeth of this action are unknown from the headline alone. Because it directly touches the execution and funding of a thesis-critical project, I rate it material pending confirmation of Subsea7's role on Sea Lion and the nature of the Argentine measures.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina is targeting Subsea7 in connection with Falklands oil development.",
+          "quote": "Subsea7 in Argentina's Crosshairs Over Falklands Oil Development",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Subsea7 contracted on Sea Lion, and what is the scope and value of its work?",
+        "What specific action has Argentina taken (sanctions, legal proceedings, licence bans), and does it extend to Navitas or its partners?",
+        "Could this delay Sea Lion's schedule or raise its costs, and are alternative contractors available?",
+        "Have Sea Lion lenders or financing counterparties raised concerns, and do financing documents include political or sanctions-related conditions?",
+        "Does Navitas or its Argentine-exposed partners face any direct legal exposure from Argentine measures?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Tier overstated: the source is a headline only. It does not name Navitas or Sea Lion, does not confirm Subsea7 is a Sea Lion contractor, and does not say what action Argentina is taking. Calling it material rests on an unconfirmed link.",
+        "The claim that Argentina has pursued Falklands-linked companies before is background knowledge, not in the source.",
+        "The reference to legal or political challenges being 'on the watch list' is not supported by the source or the stated thesis.",
+        "The list of possible consequences (financing difficulty, supplier and lender flight, higher contractor costs) is speculation beyond what the source contains."
+      ],
+      "explanation": "The source is a single headline: Argentina is targeting Subsea7 over Falklands oil development. Sea Lion is the Falklands development central to the Navitas thesis, so the item is clearly relevant context. Agent B's noise rating ignores that link. But the headline does not name Navitas or Sea Lion, does not confirm Subsea7's role on the project, and gives no detail on the nature or force of any Argentine measure. Pressure on a third-party contractor, with unknown scope, is unlikely to change the investment case on its own. It is worth monitoring and worth putting to management, so worth_a_look is the right tier. Agent A's brief is broadly faithful: it openly says only the headline was read and that the Sea Lion link is unconfirmed, and its one key fact matches the source. However, it adds some background claims and speculative consequences, and its material rating overreaches given the thin source."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XcE85VWJuanpWNXdGWEVFay1nWm5MbWxxNW1OelVKd1NQMm5NMnNnVFhPOWhYNi1WeXdZcUc3ZzdMbFd6eW40Z0xZQ3RwQ3VJUDVKS3pMN0lVYzUyMGpUS2hQbkt2ZFJP?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XcE85VWJuanpWNXdGWEVFay1nWm5MbWxxNW1OelVKd1NQMm5NMnNnVFhPOWhYNi1WeXdZcUc3ZzdMbFd6eW40Z0xZQ3RwQ3VJUDVKS3pMN0lVYzUyMGpUS2hQbkt2ZFJP?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "Navitas given green light for Falkland Islands oil project - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XcE85VWJuanpWNXdGWEVFay1nWm5MbWxxNW1OelVKd1NQMm5NMnNnVFhPOWhYNi1WeXdZcUc3ZzdMbFd6eW40Z0xZQ3RwQ3VJUDVKS3pMN0lVYzUyMGpUS2hQbkt2ZFJP?oc=5",
+      "published": "Mon, 30 Nov 2026 10:21:18 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A regulatory green light for the Sea Lion project in the Falklands directly advances the fund's thesis of developing Sea Lion, a project milestone that could change the long-term earnings case.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Navitas reportedly gets 'green light' for Falklands (Sea Lion) oil project",
+      "summary": "Globes reports that Navitas has been given a green light for its Falkland Islands oil project, which is presumably Sea Lion. Only the headline was available; the full article was not read. The headline does not say who gave the approval (regulator, partners or board), whether this is a final investment decision, or how the project will be financed.",
+      "why_it_matters": "Sea Lion development is one of the two pillars of our thesis, so a green light for the Falklands project is a project milestone and rated material. If this is regulatory approval or FID, it lowers execution risk on a key growth asset. It also likely moves Navitas toward heavy capital spending, so financing structure, dilution and leverage need checking. The details have to be confirmed from the full article or a company filing.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Navitas has been given approval to proceed with its Falkland Islands oil project, per a Globes headline.",
+          "quote": "Navitas given green light for Falkland Islands oil project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Who granted the green light (Falklands government/regulator, partners, or board FID), and are any approvals still outstanding?",
+        "How will Navitas fund its share of Sea Lion capex: project finance, new debt, equity or partner carry? What is the expected impact on leverage and dilution?",
+        "What are the updated capex, schedule to first oil and breakeven oil price for Sea Lion?",
+        "Are there any remaining legal or environmental challenges that could delay the project?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkstVjZXakNhREljendGZjgyazJ4dUt5em5UMVJQZHBlSVhjbU1LMF9MbTl3T2hNSkRjNl9KdU1aNWJyNlBnbTl0am1BZDhEUkhDUFFKakJDNUE1VEN2Y094cUQzM2ZrODF1bWJwbC1HSlFXWHpHdUJaZkVXdGtVMHBnMFBfbEtZUTZnX29TTjRvR0NhbS1HVXI5MkFXd3JuLWMtTDMxWjR3WlJwZUZ3VTVhakV6eUk1X1Yw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkstVjZXakNhREljendGZjgyazJ4dUt5em5UMVJQZHBlSVhjbU1LMF9MbTl3T2hNSkRjNl9KdU1aNWJyNlBnbTl0am1BZDhEUkhDUFFKakJDNUE1VEN2Y094cUQzM2ZrODF1bWJwbC1HSlFXWHpHdUJaZkVXdGtVMHBnMFBfbEtZUTZnX29TTjRvR0NhbS1HVXI5MkFXd3JuLWMtTDMxWjR3WlJwZUZ3VTVhakV6eUk1X1Yw?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "IndexBox",
+      "title": "Argentina Sanctions Four Firms Over Falklands Offshore Oil Exploration - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkstVjZXakNhREljendGZjgyazJ4dUt5em5UMVJQZHBlSVhjbU1LMF9MbTl3T2hNSkRjNl9KdU1aNWJyNlBnbTl0am1BZDhEUkhDUFFKakJDNUE1VEN2Y094cUQzM2ZrODF1bWJwbC1HSlFXWHpHdUJaZkVXdGtVMHBnMFBfbEtZUTZnX29TTjRvR0NhbS1HVXI5MkFXd3JuLWMtTDMxWjR3WlJwZUZ3VTVhakV6eUk1X1Yw?oc=5",
+      "published": "Sat, 05 Dec 2026 04:00:24 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina sanctioning firms over Falklands offshore exploration directly touches the Sea Lion development thesis, raising possible legal and regulatory challenges to the project, though the headline does not confirm Navitas is among the four sanctioned firms.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina sanctions four firms over Falklands offshore oil exploration; Sea Lion exposure unconfirmed",
+      "summary": "Only the headline was available; the full article was not read. A headline published by IndexBox reports that Argentina has sanctioned four firms over Falklands offshore oil exploration. The headline does not name the firms or describe the sanctions. Navitas is developing Sea Lion in the Falklands, so it or its partners could be among those sanctioned, but the headline does not confirm this.",
+      "why_it_matters": "Sea Lion is half of our thesis, and legal challenges to the project are on the watch list. Sanctions by Argentina over Falklands offshore exploration bear directly on that risk. They could complicate Sea Lion financing, contractor and service-provider participation, or the partners' operations in Argentina. If Navitas or its Sea Lion partners are named, this is a new government action against the company. We rate it material on that basis, pending confirmation of which firms are involved and what the sanctions are. If the four firms turn out to have no link to Sea Lion, this should be downgraded to worth_a_look as a sign of sovereign pressure on the basin.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina has sanctioned four firms in connection with Falklands offshore oil exploration.",
+          "quote": "Argentina Sanctions Four Firms Over Falklands Offshore Oil Exploration",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Navitas, or any Sea Lion partner, contractor or lender, among the four firms Argentina has sanctioned?",
+        "What do the sanctions involve in practice, and does Navitas have any assets, operations or business relationships in Argentina that are exposed?",
+        "Could the sanctions affect Sea Lion project financing, lender appetite, or the willingness of drilling and FPSO contractors to take part?",
+        "Do the sanctions change the expected timing of Sea Lion milestones or final investment decision (FID)?",
+        "What legal or diplomatic steps, including UK government support, are planned in response?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The brief's mention that legal challenges to Sea Lion are 'on the watch list' comes from fund context, not the source. This is minor and does not misstate the source.",
+        "The effects on financing, contractors and timing are framed as possibilities, appropriately, but none are supported by the source."
+      ],
+      "explanation": "The source is a single headline: Argentina has sanctioned four firms over Falklands offshore oil exploration. It does not name Navitas. However, Falklands offshore oil activity is essentially the Sea Lion project, which Navitas is developing and which is half of the thesis. A government sanction aimed at firms doing exactly that is very likely to directly affect Navitas or its partners, contractors or lenders. It goes to sovereign and legal risk around Sea Lion financing and execution. That fits 'regulatory action that names or directly affects the company'. Agent B's noise rating ignores how central the Falklands are to the thesis. Agent A's brief is faithful. It states plainly that only the headline was read and that the firms are not named, it does not invent facts, and it sets the right condition for downgrading if no Sea Lion link is confirmed. Material is the correct tier pending confirmation of the firms involved."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUi1UekdYSDFveVA0ekV6UENzTGdjdkppWW40UFhpUzV0U0V2ejZCSzJDajF6Ylh1aF9TdDJWMk8xYXlRRHFhN0JyUGU1OWFDWGNRWFgzS0ZGMmVTb0EzY0NGZEpBbC14Y2xkUko1bThGcG0wclJwY2hENWtPYmxERWxrVzZXMmJPbXRUWEtrclNjclQ1U1JSSG9HdFJBMWkxTXo2WjVOS1RZS1RkYjBWMA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUi1UekdYSDFveVA0ekV6UENzTGdjdkppWW40UFhpUzV0U0V2ejZCSzJDajF6Ylh1aF9TdDJWMk8xYXlRRHFhN0JyUGU1OWFDWGNRWFgzS0ZGMmVTb0EzY0NGZEpBbC14Y2xkUko1bThGcG0wclJwY2hENWtPYmxERWxrVzZXMmJPbXRUWEtrclNjclQ1U1JSSG9HdFJBMWkxTXo2WjVOS1RZS1RkYjBWMA?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Roya News",
+      "title": "Argentina sanctions three 'Israeli' funds over disputed Falklands oil project - Roya News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUi1UekdYSDFveVA0ekV6UENzTGdjdkppWW40UFhpUzV0U0V2ejZCSzJDajF6Ylh1aF9TdDJWMk8xYXlRRHFhN0JyUGU1OWFDWGNRWFgzS0ZGMmVTb0EzY0NGZEpBbC14Y2xkUko1bThGcG0wclJwY2hENWtPYmxERWxrVzZXMmJPbXRUWEtrclNjclQ1U1JSSG9HdFJBMWkxTXo2WjVOS1RZS1RkYjBWMA?oc=5",
+      "published": "Sat, 05 Dec 2026 17:11:34 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina sanctioning funds tied to the disputed Falklands oil project bears directly on Sea Lion development and its legal/regulatory challenges, a core thesis watch item, though the headline does not name Navitas explicitly and the sanctions target funds rather than the company itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina sanctions three 'Israeli' funds over Falklands oil project, a possible threat to Sea Lion financing",
+      "summary": "Based on the headline only (the full article was not read), Roya News reports that Argentina has sanctioned three funds it describes as 'Israeli' over a disputed Falklands oil project. Navitas is an Israeli company developing Sea Lion, the main Falklands oil project, so the action very likely relates to Sea Lion and its backers. The headline does not name Navitas, the funds, or what the sanctions involve.",
+      "why_it_matters": "Sea Lion is one of the two pillars of our thesis, and financing is a key watch item. Sanctions on funds tied to the project could deter lenders and investors, raise the cost of capital, or delay final financing. Argentina has a history of legal action against Falklands oil participants, and an escalation that targets financiers is a new and direct regulatory and legal risk. Rated material because a government action of this kind could directly affect Sea Lion's funding and timeline. The real impact depends on details not in the headline: whether the funds are Navitas lenders or shareholders, and whether the sanctions can be enforced outside Argentina.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina has sanctioned three funds it describes as Israeli over a Falklands oil project.",
+          "quote": "Argentina sanctions three 'Israeli' funds over disputed Falklands oil project",
+          "verified": true
+        },
+        {
+          "claim": "The project targeted is described as a disputed Falklands oil project, consistent with Sea Lion.",
+          "quote": "disputed Falklands oil project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which three funds were sanctioned, and are they lenders to, investors in, or shareholders of Navitas or Sea Lion?",
+        "Do the sanctions have any practical effect on Sea Lion's financing package, drawdowns or timeline?",
+        "Have any financing partners signaled reluctance or asked for changed terms after Argentina's action?",
+        "What legal or diplomatic steps (UK, Falklands government, Israel) is Navitas taking to protect the project and its financiers?",
+        "Does Navitas expect Argentina to take further measures against the company, its contractors or offtakers?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The claim that Argentina has a history of legal action against Falklands oil participants is background knowledge, not from the source. It is plausible and does not misstate the source.",
+        "The link to Sea Lion and Navitas is an inference. The headline names neither Navitas nor the funds. Agent A says this clearly and hedges it ('very likely')."
+      ],
+      "explanation": "The source is a single headline: Argentina has sanctioned three funds it calls 'Israeli' over a disputed Falklands oil project. Navitas is an Israeli company developing Sea Lion, the leading Falklands oil development, and Sea Lion is one of the two pillars of the thesis. A government sanction on funds tied to that project is a new regulatory and legal action that directly affects the company. It could weigh on project financing, the cost of capital and the timeline, which fits the 'regulation that names or directly affects the company' test for material. Agent B's worth_a_look underrates a direct state action against the project's financial backers. Agent A's brief matches the headline. It says plainly that only the headline was available, and it flags that the funds and the sanctions' scope are unconfirmed. Its quotes are accurate and it invents no numbers or facts about the source. The only additions are hedged context and inference."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzRJVFpBT25tcjFkX2V6V2RQRk9MRktoTmcyT09waTVtMlFtN0lROVhRcnltdzFFdmhlZGpaN0V4Q09ncmh4cm1BX1dsb1poTGtlckh2UHpHMlg0T2d0TjdNOVc0NEl5TEZ4SzF0V1Fyd1FCQzVra2hKUVpIc0g1a1N5M205bzA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzRJVFpBT25tcjFkX2V6V2RQRk9MRktoTmcyT09waTVtMlFtN0lROVhRcnltdzFFdmhlZGpaN0V4Q09ncmh4cm1BX1dsb1poTGtlckh2UHpHMlg0T2d0TjdNOVc0NEl5TEZ4SzF0V1Fyd1FCQzVra2hKUVpIc0g1a1N5M205bzA?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Heart 104.9 FM",
+      "title": "OUTRAGE AS ISRAELI OIL FIRM APPROVED TO EXPLORE SA WATERS - Heart 104.9 FM",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVzRJVFpBT25tcjFkX2V6V2RQRk9MRktoTmcyT09waTVtMlFtN0lROVhRcnltdzFFdmhlZGpaN0V4Q09ncmh4cm1BX1dsb1poTGtlckh2UHpHMlg0T2d0TjdNOVc0NEl5TEZ4SzF0V1Fyd1FCQzVra2hKUVpIc0g1a1N5M205bzA?oc=5",
+      "published": "Fri, 04 Dec 2026 10:41:25 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns an Israeli oil firm exploring South African waters and does not reference Navitas Petroleum, so it is not really about the company and does not touch the Shenandoah or Sea Lion thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWRLT2Fkcm4teVNqZy1aeFhIYUFQOUM2TlJXR0otMzNOS29LdFZ5Z1dSMkJmOFd0LXNFNDcyaDJjajN3ZWM0QVg5RWVZMER3Q3drWnFGcTBsUC1VYWhrcnY5UExUS2dnODhWcUFWLWFscW0xZTAzNDZBYzZFV2pKcndCa1JGdktGeGlV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWRLT2Fkcm4teVNqZy1aeFhIYUFQOUM2TlJXR0otMzNOS29LdFZ5Z1dSMkJmOFd0LXNFNDcyaDJjajN3ZWM0QVg5RWVZMER3Q3drWnFGcTBsUC1VYWhrcnY5UExUS2dnODhWcUFWLWFscW0xZTAzNDZBYzZFV2pKcndCa1JGdktGeGlV?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Discovery Alert",
+      "title": "Sea Lion Oil Project After ITLOS: Risks Removed and Risks Remaining - Discovery Alert",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWRLT2Fkcm4teVNqZy1aeFhIYUFQOUM2TlJXR0otMzNOS29LdFZ5Z1dSMkJmOFd0LXNFNDcyaDJjajN3ZWM0QVg5RWVZMER3Q3drWnFGcTBsUC1VYWhrcnY5UExUS2dnODhWcUFWLWFscW0xZTAzNDZBYzZFV2pKcndCa1JGdktGeGlV?oc=5",
+      "published": "Sun, 29 Nov 2026 20:57:37 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Analysis piece on Sea Lion (Falklands) risks after an ITLOS ruling; it touches the Sea Lion development thesis and legal challenges, but it is commentary on previously known events rather than a new company-specific development that changes the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Discovery Alert analysis says an ITLOS development removed some Sea Lion risks while others remain",
+      "summary": "Only the headline was available; the full article was not read. Discovery Alert, a minor outlet, published an analysis titled \"Sea Lion Oil Project After ITLOS: Risks Removed and Risks Remaining.\" ITLOS is the International Tribunal for the Law of the Sea. The headline suggests an ITLOS proceeding or ruling touching Sea Lion has occurred, and that it cleared some risks but not all. The headline does not say what the tribunal decided, who the parties were, or which risks remain.",
+      "why_it_matters": "Sea Lion is half of the fund's thesis, and legal challenges to it are on the watch list. An international tribunal ruling bearing on the Falklands project would itself be material, since a court ruling could affect the project's legal standing and its financing. This item, however, is secondary commentary from a small outlet, and only the headline is available. On its own it is worth_a_look. It should prompt us to verify the underlying ITLOS decision directly. If the ruling is new to us and bears on Sea Lion's title or permits, that ruling should be treated as material. The verdict is mixed because the headline itself points to both risks removed and risks remaining.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "An analysis piece links the Sea Lion project's risk profile to an ITLOS development, describing some risks as removed and others as remaining.",
+          "quote": "Sea Lion Oil Project After ITLOS: Risks Removed and Risks Remaining",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What exactly did ITLOS decide, and does it directly involve Sea Lion, the Falklands licence area, or Navitas?",
+        "Which legal or sovereignty risks to Sea Lion does management consider resolved, and which remain open, such as further appeals or other proceedings?",
+        "Does the outcome affect Sea Lion financing discussions with lenders, the timeline to sanction, or the project's cost of capital?",
+        "Are any further legal challenges expected that could delay development or affect permits?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEJCbTVBOVRkTXpmVGdBd25qR0tKckEwQVRmTFNncm5oRnA1aDdBQ29ZQXJkdVZTRWw5VnRTWGN2cVZlRlVMVm0zbXlwclhTN2JCOE9KaTBkVW9aWGloUk5ONnJOWjJRYVlSckJrVElTaU4tdi0zbUxTblFYWTN2SFJmQkZoOEtKdEpzMEpzX05aYzZMZHNhRGE4blE1bzg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEJCbTVBOVRkTXpmVGdBd25qR0tKckEwQVRmTFNncm5oRnA1aDdBQ29ZQXJkdVZTRWw5VnRTWGN2cVZlRlVMVm0zbXlwclhTN2JCOE9KaTBkVW9aWGloUk5ONnJOWjJRYVlSckJrVElTaU4tdi0zbUxTblFYWTN2SFJmQkZoOEtKdEpzMEpzX05aYzZMZHNhRGE4blE1bzg?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Dosya Haber",
+      "title": "Falklands Oil Project Sparks Fresh UK-Argentina Dispute - Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEJCbTVBOVRkTXpmVGdBd25qR0tKckEwQVRmTFNncm5oRnA1aDdBQ29ZQXJkdVZTRWw5VnRTWGN2cVZlRlVMVm0zbXlwclhTN2JCOE9KaTBkVW9aWGloUk5ONnJOWjJRYVlSckJrVElTaU4tdi0zbUxTblFYWTN2SFJmQkZoOEtKdEpzMEpzX05aYzZMZHNhRGE4blE1bzg?oc=5",
+      "published": "Sun, 29 Nov 2026 20:51:04 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A fresh UK-Argentina dispute over the Falklands oil project bears directly on Sea Lion development, a core thesis pillar, and could raise legal, diplomatic, or timing risk for the project.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Headline flags fresh UK-Argentina dispute over Falklands oil project, likely Sea Lion",
+      "summary": "Only the headline was available; the full article was not read. A minor outlet, Dosya Haber, reports that a Falklands oil project has sparked a fresh dispute between the UK and Argentina. The headline does not name the project or Navitas. Sea Lion is the main Falklands oil development, and Navitas is a partner in it. The headline gives no details on what Argentina has said or done.",
+      "why_it_matters": "Sea Lion development is half of our thesis. Argentine sovereignty objections are a long-standing risk to the project. Argentina has a record of threatening legal or commercial sanctions against companies working in the Falklands, and that kind of pressure could make Sea Lion financing harder or invite legal challenges. Still, UK-Argentina friction over the Falklands comes up repeatedly. This headline names no concrete measure, sanction or court action, and it comes from a low-profile source. That makes it worth_a_look rather than material. It would become material if Argentina takes formal steps that name Navitas or its partners, or that hit lenders and contractors.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "A Falklands oil project has triggered a new diplomatic dispute between the UK and Argentina.",
+          "quote": "Falklands Oil Project Sparks Fresh UK-Argentina Dispute",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Has Argentina announced any specific legal, regulatory or commercial measures against Sea Lion, Navitas or its partners, contractors or lenders?",
+        "Does the renewed dispute affect the timing, terms or availability of Sea Lion project financing?",
+        "What legal and political risk protections, such as UK government support or contract structures, are in place for Sea Lion?",
+        "Is any contractor or service provider reconsidering its involvement because of Argentine pressure?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Minor: the why_it_matters section draws on outside background, such as Argentina's record of threatening sanctions against Falklands operators. The source does not contain this, but it is framed as context rather than as a reported fact.",
+        "Minor: calling Dosya Haber a 'minor outlet' and 'low-profile source' is the agent's own characterization, not something stated in the source."
+      ],
+      "explanation": "The source is a single headline: a Falklands oil project has sparked a fresh UK-Argentina dispute. It names neither Navitas nor Sea Lion. Sea Lion is the principal Falklands oil development and half of the thesis, so the item is not merely irrelevant noise. Renewed sovereignty friction is a real risk factor for project financing and contractor participation. However, the source reports no concrete measure, sanction, ruling or regulation naming the company, so it does not meet the material bar. Worth_a_look is the right tier. Agent A's brief is faithful: it says only the headline was read, that the project and Navitas are not named, and that no details are given. Its single key fact quotes the headline accurately. The extra context is reasonable framing, not a misstatement."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0xGMVpiYlVNU1NkR1dvamctcTR5WVBGclJFU0thQ0pSQjlpaG9FSkJMSDd1T3VuV3hTNm5BTjZWMkdsdjJaSG9rU245c2w1dGtxZ0NQc2JZTGtxYUZ2Vl9jYkFJSkxqdkFxTUlTcTluRTd6eEVsaGR2T0JYMHJWeG9CLUxObnFORjBYMmNSMC1SdnZqZmlnTHo2NXhieWFrZWdJd2tXbUhwWDNnZTBiN0pR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0xGMVpiYlVNU1NkR1dvamctcTR5WVBGclJFU0thQ0pSQjlpaG9FSkJMSDd1T3VuV3hTNm5BTjZWMkdsdjJaSG9rU245c2w1dGtxZ0NQc2JZTGtxYUZ2Vl9jYkFJSkxqdkFxTUlTcTluRTd6eEVsaGR2T0JYMHJWeG9CLUxObnFORjBYMmNSMC1SdnZqZmlnTHo2NXhieWFrZWdJd2tXbUhwWDNnZTBiN0pR?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Fakti.bg",
+      "title": "Argentina sanctions five more companies over oil near the Falkland Islands ᐉ News from Fakti.bg - World - Fakti.bg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0xGMVpiYlVNU1NkR1dvamctcTR5WVBGclJFU0thQ0pSQjlpaG9FSkJMSDd1T3VuV3hTNm5BTjZWMkdsdjJaSG9rU245c2w1dGtxZ0NQc2JZTGtxYUZ2Vl9jYkFJSkxqdkFxTUlTcTluRTd6eEVsaGR2T0JYMHJWeG9CLUxObnFORjBYMmNSMC1SdnZqZmlnTHo2NXhieWFrZWdJd2tXbUhwWDNnZTBiN0pR?oc=5",
+      "published": "Fri, 04 Dec 2026 02:49:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina sanctioning companies over oil activity near the Falklands is relevant to the Sea Lion thesis as a sign of legal and political friction around the project, but the headline doesn't name Navitas Petroleum and the sanctions may not directly hit it, so it is context rather than a material change.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina sanctions five more companies over Falklands oil, a direct risk signal for Sea Lion",
+      "summary": "Per the headline only (full article not read), Argentina has sanctioned five more companies over oil activity near the Falkland Islands. The headline does not say which companies were named or whether Navitas or its Sea Lion partners and contractors are among them.",
+      "why_it_matters": "Sea Lion in the Falklands is half of our thesis. Sanctions aimed at Falklands oil activity bear directly on the project's contractors, financing and legal risk. The word 'more' points to an escalating Argentine campaign. Even if Navitas is not named, sanctions can deter service providers, lenders and partners, which could raise costs or slow financing and development. Because this policy directly affects Sea Lion, we rate it material. The tier should be revisited once we know who was sanctioned and what penalties apply.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina has sanctioned five more companies over oil near the Falklands, which implies earlier sanctions as well.",
+          "quote": "Argentina sanctions five more companies over oil near the Falkland Islands",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are Navitas, its Sea Lion partners, or any key contractors or vessel providers among the five newly sanctioned companies, or among those sanctioned earlier?",
+        "What practical effect do Argentine sanctions have on Sea Lion's financing, contractor availability and supply chain?",
+        "Have any lenders, contractors or partners raised concerns or asked for changed terms because of the sanctions?",
+        "Does Navitas have any assets, contracts or exposure in Argentina that could be targeted?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: Argentina has sanctioned five more companies over oil near the Falkland Islands. Sea Lion is effectively the Falklands oil development and half of the Navitas thesis. A widening Argentine sanctions campaign aimed at Falklands oil activity therefore directly affects the project's contractors, partners, financing and legal risk. That fits the rule for new or changed regulation that directly affects the company, which outweighs Agent B's noise call. It is still uncertain which companies were named, and the tier should be revisited once the targets and penalties are known. Agent A's brief is faithful. It says plainly that it relied on the headline alone, does not claim Navitas was named, and correctly reads 'more' as meaning earlier sanctions. Its points about escalation and knock-on effects are labelled as interpretation, not as facts from the source."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS01rTV84QldaRjdTM1dTOW82dXhzRTJjQ29sOWVLdk5DNkhVOFh5WkVUakR0NlBUSlN4MmJia2kwNXBKVlJ3WGdVQ1VVV2tkSWVmTGVRY3RFNGdyYWZteXhZcTVsWDBaQWpVUGdlNA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS01rTV84QldaRjdTM1dTOW82dXhzRTJjQ29sOWVLdk5DNkhVOFh5WkVUakR0NlBUSlN4MmJia2kwNXBKVlJ3WGdVQ1VVV2tkSWVmTGVRY3RFNGdyYWZteXhZcTVsWDBaQWpVUGdlNA?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "הידיד של ישראל עולה שלב במאבק: גם הקרנות הישראליות במוקד - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCS01rTV84QldaRjdTM1dTOW82dXhzRTJjQ29sOWVLdk5DNkhVOFh5WkVUakR0NlBUSlN4MmJia2kwNXBKVlJ3WGdVQ1VVV2tkSWVmTGVRY3RFNGdyYWZteXhZcTVsWDBaQWpVUGdlNA?oc=5",
+      "published": "Sat, 05 Dec 2026 13:37:32 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (Hebrew, Maariv: 'Israel's friend escalates the struggle: Israeli funds also in focus') does not reference Navitas Petroleum, Shenandoah, Sea Lion, or any oil and gas matter, so it appears to be about an unrelated political or investment dispute and is not really about this company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwVTZEdm9rRTJ1eExoUDkzSFpPOFZZVGFLbWpoekxUV0w4VVRmNTJIc3JWeWhvNmFxWVFSTHBBb1ZQckJnWTh1WHJHREpzdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwVTZEdm9rRTJ1eExoUDkzSFpPOFZZVGFLbWpoekxUV0w4VVRmNTJIc3JWeWhvNmFxWVFSTHBBb1ZQckJnWTh1WHJHREpzdw?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "C14",
+      "title": "המניה הישראלית מזנקת לאחר הניצחון המשפטי על ארגנטינה - C14",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwVTZEdm9rRTJ1eExoUDkzSFpPOFZZVGFLbWpoekxUV0w4VVRmNTJIc3JWeWhvNmFxWVFSTHBBb1ZQckJnWTh1WHJHREpzdw?oc=5",
+      "published": "Mon, 30 Nov 2026 08:46:50 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is in Hebrew and concerns an Israeli stock (C14) and a legal win against Argentina, which has nothing to do with Navitas Petroleum, Shenandoah, Sea Lion, or the other thesis drivers, so it is not about the company and is noise.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VcEpFd0tqSE5EOENzclAwSTBLMHlSR3c4MjNkbDFhYmVhcnVaSzd6d0hza1lidVNvUmQ4SmxxWF82el91ZWtGeXVocjB4aEp0aXRWRzB4VldLRmtxb3RwR3hoQzh1dEN5?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VcEpFd0tqSE5EOENzclAwSTBLMHlSR3c4MjNkbDFhYmVhcnVaSzd6d0hza1lidVNvUmQ4SmxxWF82el91ZWtGeXVocjB4aEp0aXRWRzB4VldLRmtxb3RwR3hoQzh1dEN5?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "תל אביב ננעלה בעליות; פאלו אלטו זינקה במעל 10%, בז\"א ובז\"ן צנחו - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VcEpFd0tqSE5EOENzclAwSTBLMHlSR3c4MjNkbDFhYmVhcnVaSzd6d0hza1lidVNvUmQ4SmxxWF82el91ZWtGeXVocjB4aEp0aXRWRzB4VldLRmtxb3RwR3hoQzh1dEN5?oc=5",
+      "published": "Mon, 30 Nov 2026 15:59:32 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Tel Aviv market wrap (Palo Alto jumping over 10%, Delek-type Israeli energy names falling) and does not concern Navitas Petroleum's Shenandoah production, Sea Lion financing, or any other thesis item; it is a daily price-move story.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSktOS3Z5dXZYdXBtWjNQMmpzZjVZVTBJSmtwMXRxSTdXT3ZJemJZcVZIZzlpd05NaVZpbU4zRHFxSGRrVWczNFZDdWoxUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSktOS3Z5dXZYdXBtWjNQMmpzZjVZVTBJSmtwMXRxSTdXT3ZJemJZcVZIZzlpd05NaVZpbU4zRHFxSGRrVWczNFZDdWoxUQ?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "C14",
+      "title": "כמה עולים דגני הבוקר שלכם? המהלך החדש של שופרסל על המדף - C14",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zSktOS3Z5dXZYdXBtWjNQMmpzZjVZVTBJSmtwMXRxSTdXT3ZJemJZcVZIZzlpd05NaVZpbU4zRHFxSGRrVWczNFZDdWoxUQ?oc=5",
+      "published": "Sun, 06 Dec 2026 08:32:17 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline describes a Shufersal shelf and pricing move on breakfast cereals, which bears on the margin and price-competition watch items, but it reads as a consumer-facing story from a non-financial outlet and is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal makes an unspecified 'new move on the shelf' involving breakfast cereal prices (headline only)",
+      "summary": "C14 reports a 'new move' by Shufersal on the shelf tied to breakfast cereal prices. The headline translates as 'How much does your breakfast cereal cost? Shufersal's new move on the shelf.' The full article was not read. It is unclear whether the move is a price cut, a private-label launch, a price-display change or a response to regulation.",
+      "why_it_matters": "Rated worth_a_look. Any pricing action in a core grocery category touches the margin thesis and the watch items on competition, price regulation and food inflation. But this is a single category in a consumer-media story, with no figures or sign of a broad policy shift. On its own it is unlikely to change the investment case. It should be checked in case it signals a wider price push or regulatory pressure on shelf pricing.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shufersal has taken a new step on the shelf related to breakfast cereal prices.",
+          "quote": "כמה עולים דגני הבוקר שלכם? המהלך החדש של שופרסל על המדף",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What exactly is the new shelf move in breakfast cereals: price cuts, private label expansion or a change in price display?",
+        "Is this move a response to competitors, to supplier pricing, or to regulatory pressure on food prices?",
+        "What is the expected effect on gross margin in this category, and will the move be extended to other categories?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jU3ZLaGpLRG1GZ1RvTFNQZEFWRC00a21qd01NdURoX1QwbWlvdHFFc3I4U0xkQTMzZHZZR3FJbEstdVBIb3Q5ck5KVzRWTURiWTE3WTB2WHdCSVk5WTk2ZXBqNGM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jU3ZLaGpLRG1GZ1RvTFNQZEFWRC00a21qd01NdURoX1QwbWlvdHFFc3I4U0xkQTMzZHZZR3FJbEstdVBIb3Q5ck5KVzRWTURiWTE3WTB2WHdCSVk5WTk2ZXBqNGM?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "שופרסל שוברת את שוק דגני הבוקר: השיקה מותגים חדשים שיימכרו בזול - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5jU3ZLaGpLRG1GZ1RvTFNQZEFWRC00a21qd01NdURoX1QwbWlvdHFFc3I4U0xkQTMzZHZZR3FJbEstdVBIb3Q5ck5KVzRWTURiWTE3WTB2WHdCSVk5WTk2ZXBqNGM?oc=5",
+      "published": "Sun, 06 Dec 2026 07:54:08 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Shufersal launching cheaper private-label breakfast cereal brands is a competitive move relevant to the margin thesis, but a single category launch is unlikely to change the case by itself; the source is a trade/consumer outlet (Ice) and the headline is in Hebrew, so details are limited.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal launches new low-priced breakfast cereal brands, per Ice headline",
+      "summary": "Based on the headline only (the full article was not read), Ice reports that Shufersal has launched new breakfast cereal brands that will be sold cheaply, framed as \"breaking\" the cereal market. The headline does not say whether these are private-label brands or how prices compare with competitors, and it gives no volumes or margin details.",
+      "why_it_matters": "This is a single product-category move, so it is unlikely to change the investment case by itself. It is worth a look because it touches the margin thesis. If these are private-label or exclusive brands, they could support gross margin and customer traffic. Cheap pricing could also signal price competition in the category or pressure from food-price regulation, which could weigh on margins. Without the article, the net effect on margins cannot be judged.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shufersal is presented as disrupting the breakfast cereal market.",
+          "quote": "שופרסל שוברת את שוק דגני הבוקר",
+          "verified": true
+        },
+        {
+          "claim": "Shufersal launched new brands that will be sold at low prices.",
+          "quote": "השיקה מותגים חדשים שיימכרו בזול",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are the new cereal brands private-label or exclusive imports, and how does their gross margin compare with branded cereals?",
+        "Is this part of a broader private-label expansion, and what share of sales does private label now represent?",
+        "Was the launch driven by competitive pressure from discounters or by government food-price and import-reform pressure?",
+        "Will the new brands also be sold through the online channel?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QXR3bzRRcFZkQ0dGYXczS0tzQWIyclZhUzZLQXZlWU1yNlkzYUhTNXpLdklVcDRYMjBuSEVWZTRndVJIbWNQLXQybjJyLTlCQmMxRjhYRVNGVXJuX3d4V3QtckxuTHQ2X1NSSg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QXR3bzRRcFZkQ0dGYXczS0tzQWIyclZhUzZLQXZlWU1yNlkzYUhTNXpLdklVcDRYMjBuSEVWZTRndVJIbWNQLXQybjJyLTlCQmMxRjhYRVNGVXJuX3d4V3QtckxuTHQ2X1NSSg?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "שופרסל יוצאת למלחמה על קערת הבוקר: קורנפלקס ב-14.90 שקל - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90QXR3bzRRcFZkQ0dGYXczS0tzQWIyclZhUzZLQXZlWU1yNlkzYUhTNXpLdklVcDRYMjBuSEVWZTRndVJIbWNQLXQybjJyLTlCQmMxRjhYRVNGVXJuX3d4V3QtckxuTHQ2X1NSSg?oc=5",
+      "published": "Sun, 06 Dec 2026 08:24:21 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline suggests Shufersal is starting a price fight on a single breakfast cereal, which is a small signal of competitive pricing pressure that bears on the margin thesis, but one product's price is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal launches cornflakes price push at 14.90 shekels (headline only)",
+      "summary": "Maariv reports that Shufersal is 'going to war over the breakfast bowl,' selling cornflakes at 14.90 shekels. Only the headline was available; the full article was not read. It is unclear whether this is a private-label launch, a temporary promotion or a lasting price cut, and the headline gives no scale or margin details.",
+      "why_it_matters": "A single-category price move is unlikely to change the investment case on its own, so this is worth_a_look. It is relevant to two watch items: margins and competition or price regulation. If it is a private-label launch, it could support gross margin. If it is an aggressive price cut, it could signal price competition that pressures margins, or a response to political pressure on food prices. Without the article, the direction cannot be judged.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shufersal is pricing cornflakes at 14.90 shekels as part of what the headline calls a war over the breakfast bowl.",
+          "quote": "שופרסל יוצאת למלחמה על קערת הבוקר: קורנפלקס ב-14.90 שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the 14.90-shekel cornflakes a private-label product, a branded price cut or a temporary promotion, and what is the expected gross-margin effect?",
+        "Is this move a response to price competition from discounters or to regulatory and political pressure on food prices?",
+        "Does Shufersal plan similar price moves in other staple categories, and how will they be funded without eroding overall margins?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a Maariv headline saying Shufersal is 'going to war over the breakfast bowl' with cornflakes at 14.90 shekels. That is a single-product consumer promotion, essentially marketing or PR. It gives no sign of scale, margin impact, a private-label strategy shift, online growth, or a broader price war with competitors. It does not touch Shufersal's competitive advantage, capital decisions, leverage or long-term earnings power, so it is noise. Agent A's brief is faithful. It translates the headline correctly, says plainly that only the headline was available, and hedges on what the move means. Its questions are speculation framed as questions, not claims presented as fact. The only issue is that it rated the item worth_a_look; noise is the better tier."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80M09xZEVLeVAwa3ZIWlhDVUFHQ19CRlZMV2FNcHA3bEtkQXgxLTN4eVp4MUo2UktydEJNMENoZTVYX29pQTcySkFudTAwQlByUVNqNHdRVTU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80M09xZEVLeVAwa3ZIWlhDVUFHQ19CRlZMV2FNcHA3bEtkQXgxLTN4eVp4MUo2UktydEJNMENoZTVYX29pQTcySkFudTAwQlByUVNqNHdRVTU?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "Nova Measuring Instruments Ltd. (NVMI) latest stock news and headlines - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80M09xZEVLeVAwa3ZIWlhDVUFHQ19CRlZMV2FNcHA3bEtkQXgxLTN4eVp4MUo2UktydEJNMENoZTVYX29pQTcySkFudTAwQlByUVNqNHdRVTU?oc=5",
+      "published": "Sun, 06 Dec 2026 09:32:55 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock news landing page aggregator with no specific event; it gives no concrete guidance, customer order, export restriction, or competitive development affecting Nova's AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fMWRaaWFjMGZ2WTlXaDJhcGNZSzVlbWtRYm1wWFBsZEQ0WU5JeTBSOTN6Si1ZTTlpOXFpYnZES3NZUk1xUkQ2M1MtZGFybHdPMUdRTktCQW9FTGR0X0xQUHktYjJuQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fMWRaaWFjMGZ2WTlXaDJhcGNZSzVlbWtRYm1wWFBsZEQ0WU5JeTBSOTN6Si1ZTTlpOXFpYnZES3NZUk1xUkQ2M1MtZGFybHdPMUdRTktCQW9FTGR0X0xQUHktYjJuQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 220.000 call (NVMI270219C00220000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fMWRaaWFjMGZ2WTlXaDJhcGNZSzVlbWtRYm1wWFBsZEQ0WU5JeTBSOTN6Si1ZTTlpOXFpYnZES3NZUk1xUkQ2M1MtZGFybHdPMUdRTktCQW9FTGR0X0xQUHktYjJuQQ?oc=5",
+      "published": "Sat, 05 Dec 2026 18:46:17 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for an NVMI call contract, a generic price-quote listing with no news on Nova's guidance, orders, export exposure, or competition that bears on the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OREk0Y3RQc1hvWnZsbjZEQXVuR3dZM0JhTDc5RlhKdWE4dTVTYlY5ZXVxUUVEZDBpZDdnQmQyVnhialM5WWNFRmxtUXIwcVlxTTJXdkFELU5vMkJiMWxUcTJNZ05XQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OREk0Y3RQc1hvWnZsbjZEQXVuR3dZM0JhTDc5RlhKdWE4dTVTYlY5ZXVxUUVEZDBpZDdnQmQyVnhialM5WWNFRmxtUXIwcVlxTTJXdkFELU5vMkJiMWxUcTJNZ05XQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 510.000 call (NVMI270219C00510000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OREk0Y3RQc1hvWnZsbjZEQXVuR3dZM0JhTDc5RlhKdWE4dTVTYlY5ZXVxUUVEZDBpZDdnQmQyVnhialM5WWNFRmxtUXIwcVlxTTJXdkFELU5vMkJiMWxUcTJNZ05XQQ?oc=5",
+      "published": "Sat, 05 Dec 2026 06:50:56 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price/quote listing with no news about Nova's AI process-control demand, guidance, customers, export rules, or competition, so it has no bearing on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NWYwbHg2eEhrNVlrOWR4RG9TMWRpa1lOTng3T2I1UDQwM3J1aTNrYWNIQXB4eW5tMURjOUlWVG9GQ2VKMkZjWTgyNGFDSW8xVkJHWVlBY1JkNDZIOVBfMFg5YlRJVWlOazU1a2V6d1NocjZqNmc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NWYwbHg2eEhrNVlrOWR4RG9TMWRpa1lOTng3T2I1UDQwM3J1aTNrYWNIQXB4eW5tMURjOUlWVG9GQ2VKMkZjWTgyNGFDSW8xVkJHWVlBY1JkNDZIOVBfMFg5YlRJVWlOazU1a2V6d1NocjZqNmc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 175.000 put (NVMI261218P00175000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54NWYwbHg2eEhrNVlrOWR4RG9TMWRpa1lOTng3T2I1UDQwM3J1aTNrYWNIQXB4eW5tMURjOUlWVG9GQ2VKMkZjWTgyNGFDSW8xVkJHWVlBY1JkNDZIOVBfMFg5YlRJVWlOazU1a2V6d1NocjZqNmc?oc=5",
+      "published": "Sat, 05 Dec 2026 02:41:33 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for an NVMI options contract, a price-chart page with no new company information, so it does not bear on Nova's AI process-control thesis, guidance, orders, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zcjI1UkVWc01GQy1XS0FIZWo0WlAwRU43eU1KMkJHeXJvclFnR291YlM0dTNub191S3NaWWc1eW50dXNtVEZ2MmZEWVp3TWtwY1RmR2RTX1l3cWxIcjJmSVlXR3M3cVh1c1FRRlBtNE9OS1FucWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zcjI1UkVWc01GQy1XS0FIZWo0WlAwRU43eU1KMkJHeXJvclFnR291YlM0dTNub191S3NaWWc1eW50dXNtVEZ2MmZEWVp3TWtwY1RmR2RTX1l3cWxIcjJmSVlXR3M3cVh1c1FRRlBtNE9OS1FucWc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2026 260.000 call (NVMI261218C00260000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zcjI1UkVWc01GQy1XS0FIZWo0WlAwRU43eU1KMkJHeXJvclFnR291YlM0dTNub191S3NaWWc1eW50dXNtVEZ2MmZEWVp3TWtwY1RmR2RTX1l3cWxIcjJmSVlXR3M3cVh1c1FRRlBtNE9OS1FucWc?oc=5",
+      "published": "Sat, 05 Dec 2026 16:43:48 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo options seasonal returns chart for a Nova (NVMI) call contract, a routine market-data page with no news on guidance, customer orders, export controls, China exposure, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iYXBnLWdIekVUY1Jnc0tEckRWTVZvdnFOSVpfWU1jMGcxZTh3LTl1alJHWkhuLTQ4ZHhCUG1wVGp6QXRKSHlEeTFrNldvTzdvN0tCU21EcW5UTjJJcDh1MVRDWmEzaE5r?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iYXBnLWdIekVUY1Jnc0tEckRWTVZvdnFOSVpfWU1jMGcxZTh3LTl1alJHWkhuLTQ4ZHhCUG1wVGp6QXRKSHlEeTFrNldvTzdvN0tCU21EcW5UTjJJcDh1MVRDWmEzaE5r?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הישראלית שצנחה בכ-20% - וצפויה לפי האנליסטים להכפיל את ערכה - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iYXBnLWdIekVUY1Jnc0tEckRWTVZvdnFOSVpfWU1jMGcxZTh3LTl1alJHWkhuLTQ4ZHhCUG1wVGp6QXRKSHlEeTFrNldvTzdvN0tCU21EcW5UTjJJcDh1MVRDWmEzaE5r?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Globes price-move story about an unnamed Israeli stock that plunged about 20% and may not be Nova at all; a short-term price move with no visible change to Nova's AI process-control thesis, guidance, customers, export exposure or competition makes it noise.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQkV4ZWhZeG9CZ19IUTlYUWhpLS0yVFlYUWhJSkV4UGhBYkk3OUZYaUlscEdvSnVyQm5tNmc4OVBIWmZyYk90VFBadlU2cmMyZGM2RmotRHVEYlhGM3BpeVo2cWpkdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQkV4ZWhZeG9CZ19IUTlYUWhpLS0yVFlYUWhJSkV4UGhBYkk3OUZYaUlscEdvSnVyQm5tNmc4OVBIWmZyYk90VFBadlU2cmMyZGM2RmotRHVEYlhGM3BpeVo2cWpkdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "מקור ראשון",
+      "title": "7 שנות מאסר לפושע שהציג עצמו כשותפו של הנרצח וגנב ציוד מהנובה - מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQkV4ZWhZeG9CZ19IUTlYUWhpLS0yVFlYUWhJSkV4UGhBYkk3OUZYaUlscEdvSnVyQm5tNmc4OVBIWmZyYk90VFBadlU2cmMyZGM2RmotRHVEYlhGM3BpeVo2cWpkdw?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The Hebrew headline concerns a criminal sentence for theft of equipment from Nova (a different context, not the semiconductor company), so it is not about Nova's process-control thesis, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsUnoybTJKcjNrdnlWRHJyc1B4dU5oaVF2N3BxcDVZQXlXUEJTSzUyZlhwZnpPVFhCZHk4LUhHMllDMXFmNXdWTTU1TzU4NUp3dkd0VVZ4bngycnhzOTR5al8yaDlEQW1Ya0szT0t1NmhzOHJGTVRCXzQ3R2M?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsUnoybTJKcjNrdnlWRHJyc1B4dU5oaVF2N3BxcDVZQXlXUEJTSzUyZlhwZnpPVFhCZHk4LUhHMllDMXFmNXdWTTU1TzU4NUp3dkd0VVZ4bngycnhzOTR5al8yaDlEQW1Ya0szT0t1NmhzOHJGTVRCXzQ3R2M?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Simply Wall St",
+      "title": "Camtek (NasdaqGM:CAMT) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsUnoybTJKcjNrdnlWRHJyc1B4dU5oaVF2N3BxcDVZQXlXUEJTSzUyZlhwZnpPVFhCZHk4LUhHMllDMXFmNXdWTTU1TzU4NUp3dkd0VVZ4bngycnhzOTR5al8yaDlEQW1Ya0szT0t1NmhzOHJGTVRCXzQ3R2M?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic stock forecast and analyst-prediction aggregator page with no new company-specific fact (no guidance, order, customer, or regulatory change) bearing on Camtek's advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdnpWUlkxdTJSc1JFUFVIbF9QeXA2dTZaVGJuOURqWkRXVzdVa2Z3VldESDFQOVBSeVdFbFp2QjBwZWNSTndPTUg4T2dtbG5wN0I1NzNFTEpnZzBPQjVz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdnpWUlkxdTJSc1JFUFVIbF9QeXA2dTZaVGJuOURqWkRXVzdVa2Z3VldESDFQOVBSeVdFbFp2QjBwZWNSTndPTUg4T2dtbG5wN0I1NzNFTEpnZzBPQjVz?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "CoinCodex",
+      "title": "Camtek Ltd. (CAMT) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdnpWUlkxdTJSc1JFUFVIbF9QeXA2dTZaVGJuOURqWkRXVzdVa2Z3VldESDFQOVBSeVdFbFp2QjBwZWNSTndPTUg4T2dtbG5wN0I1NzNFTEpnZzBPQjVz?oc=5",
+      "published": "Thu, 03 Dec 2026 23:48:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic automated stock price prediction piece with no new company-specific fundamentals, guidance, orders, or competitive developments bearing on Camtek's advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmRRX1c3OVc2QTZRUl93NEtwdVp4Q3l5SUtINEdkRUJ3aU1yejg1WEtsa3dlaEFGRmVWcWdFeEN6Z3cwMEExV2pHck1XODJZZHRXWUVmRWJ0bkF2MkxVX0N6WFNNQ0o1R0t0VWsxQ2NMWTlyaDlib2NNbjViaVMzdXJxQUw3ckJRRmVUZ2VoU3RUdzZlckw2Z2k2bm1mMFBlLXVZTm54REhTaWcwTTl3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmRRX1c3OVc2QTZRUl93NEtwdVp4Q3l5SUtINEdkRUJ3aU1yejg1WEtsa3dlaEFGRmVWcWdFeEN6Z3cwMEExV2pHck1XODJZZHRXWUVmRWJ0bkF2MkxVX0N6WFNNQ0o1R0t0VWsxQ2NMWTlyaDlib2NNbjViaVMzdXJxQUw3ckJRRmVUZ2VoU3RUdzZlckw2Z2k2bm1mMFBlLXVZTm54REhTaWcwTTl3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "A Look at Camtek Ltd (CAMT) After 5.2% Decline -- GF Value $133.96 vs Price $99.21 - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmRRX1c3OVc2QTZRUl93NEtwdVp4Q3l5SUtINEdkRUJ3aU1yejg1WEtsa3dlaEFGRmVWcWdFeEN6Z3cwMEExV2pHck1XODJZZHRXWUVmRWJ0bkF2MkxVX0N6WFNNQ0o1R0t0VWsxQ2NMWTlyaDlib2NNbjViaVMzdXJxQUw3ckJRRmVUZ2VoU3RUdzZlckw2Z2k2bm1mMFBlLXVZTm54REhTaWcwTTl3?oc=5",
+      "published": "Sat, 05 Dec 2026 01:14:05 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a GuruFocus daily price-move story about a 5.2% decline with a GF Value comparison; it contains no change to Camtek's advanced-packaging inspection thesis, guidance, customer orders, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ODQ5bXdXOXNwbkk1b2twQjFQUk9QYzNKczdCQnA3ZmhDZzZIT254dFFtdEFZaDExc1c1Vzg2TFZ3cTFELXRqeEFISXk2RWNSY3ltam1oMWtHNzJ1cEw0M2FuNVowdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ODQ5bXdXOXNwbkk1b2twQjFQUk9QYzNKczdCQnA3ZmhDZzZIT254dFFtdEFZaDExc1c1Vzg2TFZ3cTFELXRqeEFISXk2RWNSY3ltam1oMWtHNzJ1cEw0M2FuNVowdw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Jan 2027 210.000 call (CAMT270115C00210000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3ODQ5bXdXOXNwbkk1b2twQjFQUk9QYzNKczdCQnA3ZmhDZzZIT254dFFtdEFZaDExc1c1Vzg2TFZ3cTFELXRqeEFISXk2RWNSY3ltam1oMWtHNzJ1cEw0M2FuNVowdw?oc=5",
+      "published": "Fri, 04 Dec 2026 16:09:13 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract, a generic price and quote listing with no company news, so it has no bearing on the AI-driven advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmc2VqbFNLNE14ZUpwMFFadU0tYUcyNjZzU2tORE8zU2xkdzNKZGdGa2R6WEdtVzJmVkdmeG9mUXFDOEhIRTNxNlNYbVBDTmNYUDktUGx5RElCZmlVdklzQ05KYS1FZ09idUFOdDA2M3h3aGhjbUE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmc2VqbFNLNE14ZUpwMFFadU0tYUcyNjZzU2tORE8zU2xkdzNKZGdGa2R6WEdtVzJmVkdmeG9mUXFDOEhIRTNxNlNYbVBDTmNYUDktUGx5RElCZmlVdklzQ05KYS1FZ09idUFOdDA2M3h3aGhjbUE?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 130.000 put (CAMT261218P00130000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmc2VqbFNLNE14ZUpwMFFadU0tYUcyNjZzU2tORE8zU2xkdzNKZGdGa2R6WEdtVzJmVkdmeG9mUXFDOEhIRTNxNlNYbVBDTmNYUDktUGx5RElCZmlVdklzQ05KYS1FZ09idUFOdDA2M3h3aGhjbUE?oc=5",
+      "published": "Fri, 04 Dec 2026 21:09:09 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for a Camtek options contract, a routine market-data item with no change to Camtek's advanced packaging inspection thesis, competitive position, customer orders, export exposure, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tbkxyMGE0eVJ2OWhyUy0wbjRCcHpTVW5XYXZfd1hVUkd5X2l2dWtuTkNZOHU0RE1sN3lwZE13dXdHcEdoMmtxZUJEajdYcXAzeUxtNHdzNG9xMENyQWFNNmxRNHJiR1I4NmdtY0RB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tbkxyMGE0eVJ2OWhyUy0wbjRCcHpTVW5XYXZfd1hVUkd5X2l2dWtuTkNZOHU0RE1sN3lwZE13dXdHcEdoMmtxZUJEajdYcXAzeUxtNHdzNG9xMENyQWFNNmxRNHJiR1I4NmdtY0RB?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Jan 2027 60.000 put (CAMT270115P00060000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tbkxyMGE0eVJ2OWhyUy0wbjRCcHpTVW5XYXZfd1hVUkd5X2l2dWtuTkNZOHU0RE1sN3lwZE13dXdHcEdoMmtxZUJEajdYcXAzeUxtNHdzNG9xMENyQWFNNmxRNHJiR1I4NmdtY0RB?oc=5",
+      "published": "Fri, 04 Dec 2026 16:13:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options price-chart page for a Camtek put contract, a trading-quote item with no new information about Camtek's advanced packaging inspection demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5USjhPWWFTNlJWcXF0Q0Z0cHg0d0padEJmOUk5WWtfWnpoWXF4NzU5MTlDVkdyOUt0NUNsYkllQl92WWFtUzRPVUlZLV9vcHNaS2cyOU1iYlRGTzZGQXFmaXo3Tkl2QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5USjhPWWFTNlJWcXF0Q0Z0cHg0d0padEJmOUk5WWtfWnpoWXF4NzU5MTlDVkdyOUt0NUNsYkllQl92WWFtUzRPVUlZLV9vcHNaS2cyOU1iYlRGTzZGQXFmaXo3Tkl2QQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Jan 2027 300.000 call (CAMT270115C00300000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5USjhPWWFTNlJWcXF0Q0Z0cHg0d0padEJmOUk5WWtfWnpoWXF4NzU5MTlDVkdyOUt0NUNsYkllQl92WWFtUzRPVUlZLV9vcHNaS2cyOU1iYlRGTzZGQXFmaXo3Tkl2QQ?oc=5",
+      "published": "Sun, 06 Dec 2026 05:14:45 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract, a generic price and trading listing with no company news, so it has no bearing on the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kN0RWcUJOVGxqNURLZWR0NG1pTkFONmZoZzNmSVFvNHFDVGhDV3NwUUJrc1R3QXFkS25wVU5oeG9ibFEwWHdsem9xbVBHWndDbkxoVWluS2w1V2NSdTF5NngxSmxiaVd2NDN5RU5aekkwVGY0S0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kN0RWcUJOVGxqNURLZWR0NG1pTkFONmZoZzNmSVFvNHFDVGhDV3NwUUJrc1R3QXFkS25wVU5oeG9ibFEwWHdsem9xbVBHWndDbkxoVWluS2w1V2NSdTF5NngxSmxiaVd2NDN5RU5aekkwVGY0S0E?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Dec 2026 130.000 put (CAMT261218P00130000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kN0RWcUJOVGxqNURLZWR0NG1pTkFONmZoZzNmSVFvNHFDVGhDV3NwUUJrc1R3QXFkS25wVU5oeG9ibFEwWHdsem9xbVBHWndDbkxoVWluS2w1V2NSdTF5NngxSmxiaVd2NDN5RU5aekkwVGY0S0E?oc=5",
+      "published": "Fri, 04 Dec 2026 21:22:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for a Camtek put option, a routine derivatives price page with no news on Camtek's AI packaging inspection demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bEpNaC1fcmVrdjZHb1ZjMnZ5dHdkNEhXZlR2N3l6YXp3WE8weE01SjgyRlFkTzZUbXlTb3RhYnVMVVJZYnlkTzZBaEZHY05lbU9JdUxUVDRncEJhcExQaTlDNWZXSklidWRoSGF1dWZaTUVIalE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bEpNaC1fcmVrdjZHb1ZjMnZ5dHdkNEhXZlR2N3l6YXp3WE8weE01SjgyRlFkTzZUbXlTb3RhYnVMVVJZYnlkTzZBaEZHY05lbU9JdUxUVDRncEJhcExQaTlDNWZXSklidWRoSGF1dWZaTUVIalE?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Dec 2027 75.000 call (CAMT271217C00075000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45bEpNaC1fcmVrdjZHb1ZjMnZ5dHdkNEhXZlR2N3l6YXp3WE8weE01SjgyRlFkTzZUbXlTb3RhYnVMVVJZYnlkTzZBaEZHY05lbU9JdUxUVDRncEJhcExQaTlDNWZXSklidWRoSGF1dWZaTUVIalE?oc=5",
+      "published": "Fri, 04 Dec 2026 15:10:01 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for a Camtek options contract, a generic price-chart item with no change to Camtek's AI packaging inspection demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jNktQelhWTmlpOU1WVTg3SDZXTEtxbU13M2tBdV9PN2puMUtDU2FfRmYwcEZwRGdJOUpUWE1TbzBEQVpjZ1Foc0d1NEVDLUFFT0U2N1Vzcnc1UnJsLWNJYm5fU3haSlp5aXc2ZDJ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jNktQelhWTmlpOU1WVTg3SDZXTEtxbU13M2tBdV9PN2puMUtDU2FfRmYwcEZwRGdJOUpUWE1TbzBEQVpjZ1Foc0d1NEVDLUFFT0U2N1Vzcnc1UnJsLWNJYm5fU3haSlp5aXc2ZDJ3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Jan 2027 60.000 put (CAMT270115P00060000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jNktQelhWTmlpOU1WVTg3SDZXTEtxbU13M2tBdV9PN2puMUtDU2FfRmYwcEZwRGdJOUpUWE1TbzBEQVpjZ1Foc0d1NEVDLUFFT0U2N1Vzcnc1UnJsLWNJYm5fU3haSlp5aXc2ZDJ3?oc=5",
+      "published": "Fri, 04 Dec 2026 16:37:06 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options price chart page for a CAMT put contract, not news about Camtek's business, guidance, orders, export exposure, or competition, so it has no bearing on the AI packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmlvc1BEaGZsS3p1MFd5RENGbzQ2S1hGNU1Cd3FLRllxVXdjNms2UmRzcGNrREZvVWdYQm9fNGxoaHdTV1BIZGNJS0p5NFlzOFljUTlrLW11Z3lXZ2EtU29Cb090OXFGNzc5OUpGc3ZvX3FfQVlGdlhNZ196WVEwdm1FX1lnd3ZGZ1B2czhZVVUxdkR5TTNsMU5TUkM3VFk2Vzgw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmlvc1BEaGZsS3p1MFd5RENGbzQ2S1hGNU1Cd3FLRllxVXdjNms2UmRzcGNrREZvVWdYQm9fNGxoaHdTV1BIZGNJS0p5NFlzOFljUTlrLW11Z3lXZ2EtU29Cb090OXFGNzc5OUpGc3ZvX3FfQVlGdlhNZ196WVEwdm1FX1lnd3ZGZ1B2czhZVVUxdkR5TTNsMU5TUkM3VFk2Vzgw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "הבורסה: \"הרחבת שעות המסחר בנאסד\"ק עשויה לחזק משקיעים זרים בת\"א\" - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSmlvc1BEaGZsS3p1MFd5RENGbzQ2S1hGNU1Cd3FLRllxVXdjNms2UmRzcGNrREZvVWdYQm9fNGxoaHdTV1BIZGNJS0p5NFlzOFljUTlrLW11Z3lXZ2EtU29Cb090OXFGNzc5OUpGc3ZvX3FfQVlGdlhNZ196WVEwdm1FX1lnd3ZGZ1B2czhZVVUxdkR5TTNsMU5TUkM3VFk2Vzgw?oc=5",
+      "published": "Sun, 06 Dec 2026 09:22:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Tel Aviv Stock Exchange commentary on Nasdaq trading hours and foreign investor flows, not about Camtek's inspection equipment business, advanced packaging demand, guidance, orders, or competition, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE40S3p4bEU0TWx0cFpDUU5hMEdVMUUxWGpVN3JUTW01REVLVUdpOTM2cTNkVnFTbzlyTHoxaGpZSzRQLXczcmlKaERlNTV4eF9PelQyYWRTYnZ1d3pmYy1XNGNET3J6aHp0V0hZYmVzb0t2YUplT1hDcVFB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40S3p4bEU0TWx0cFpDUU5hMEdVMUUxWGpVN3JUTW01REVLVUdpOTM2cTNkVnFTbzlyTHoxaGpZSzRQLXczcmlKaERlNTV4eF9PelQyYWRTYnZ1d3pmYy1XNGNET3J6aHp0V0hZYmVzb0t2YUplT1hDcVFB?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KTAR News 92.3 FM",
+      "title": "TSMC breaks ground on fifth Phoenix chip plant as Trump overstates investment by $100B - KTAR News 92.3 FM",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40S3p4bEU0TWx0cFpDUU5hMEdVMUUxWGpVN3JUTW01REVLVUdpOTM2cTNkVnFTbzlyTHoxaGpZSzRQLXczcmlKaERlNTV4eF9PelQyYWRTYnZ1d3pmYy1XNGNET3J6aHp0V0hZYmVzb0t2YUplT1hDcVFB?oc=5",
+      "published": "Fri, 04 Dec 2026 21:59:12 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Groundbreaking on a fifth Phoenix plant bears on TSMC's US capacity and capex plans, but the headline's focus on Trump overstating the investment figure and no disclosed numbers from TSMC make it context rather than a change to the thesis.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC breaks ground on fifth Phoenix fab; Trump reportedly overstates investment by $100B",
+      "summary": "Based on the headline only (full article not read): TSMC has started construction on a fifth chip plant in Phoenix, Arizona. The headline also says President Trump overstated the size of TSMC's investment by $100B. The headline gives no detail on cost, timing, process node or packaging capacity for the new plant.",
+      "why_it_matters": "Material: breaking ground on a fifth Arizona fab is a project milestone that commits more capex to US manufacturing. That ties into two watch items, capex plans and US tariffs. Building in the US likely reduces tariff and geopolitical risk and supports relationships with US AI customers. The cost is a heavier capex load at fabs that are probably higher-cost. Trump's reported $100B overstatement points to political pressure and a gap between official rhetoric and what TSMC has actually committed. We need the actual figures before judging the effect on margins and capital allocation.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC has begun construction of a fifth chip plant in Phoenix.",
+          "quote": "TSMC breaks ground on fifth Phoenix chip plant",
+          "verified": true
+        },
+        {
+          "claim": "According to the headline, Trump overstated TSMC's investment by $100B.",
+          "quote": "Trump overstates investment by $100B",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What are the expected cost, timeline and process node (or advanced packaging role) of the fifth Phoenix fab, and does it change total capex guidance?",
+        "What is TSMC's actual total committed US investment, given the gap with the figure Trump cited?",
+        "How will adding more Arizona capacity affect gross margins, and is this expansion tied to tariff exemptions or US government commitments?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: TSMC broke ground on a fifth Phoenix chip plant, and Trump overstated TSMC's investment by $100B. Starting construction on a new leading-edge fab is a project milestone, which the rubric lists as material. It also commits further capex and bears directly on the AI-manufacturing thesis, US capacity and capital allocation, so Agent A's material tier is correct. Agent A's brief is faithful. It says plainly that it is based on the headline only, and both quotes are verbatim from the source. It does not invent cost, timing or node details; it explicitly notes these are missing. Its points about tariff and geopolitical risk, higher-cost fabs and political pressure are hedged inferences in the why-it-matters section, not facts attributed to the source."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2R5TVFXQ20wWmFDaHYtOS03ejlseF81ZDFpMlNCVnRnVFg5YnRXZmZxRnZ4Mm4wb0g2SFdHNC03Mk00VkRNOEdtUFJFR0ZJNzliaUxEYVZaYkM0cTBfVkVpWGZMWFRlWUhyaUM3TmlDMnVBRnJQLVdaVUIzZGVMTm05dkFXenM4OEtVLXFMUUlZb1o2MVE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2R5TVFXQ20wWmFDaHYtOS03ejlseF81ZDFpMlNCVnRnVFg5YnRXZmZxRnZ4Mm4wb0g2SFdHNC03Mk00VkRNOEdtUFJFR0ZJNzliaUxEYVZaYkM0cTBfVkVpWGZMWFRlWUhyaUM3TmlDMnVBRnJQLVdaVUIzZGVMTm05dkFXenM4OEtVLXFMUUlZb1o2MVE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS2R5TVFXQ20wWmFDaHYtOS03ejlseF81ZDFpMlNCVnRnVFg5YnRXZmZxRnZ4Mm4wb0g2SFdHNC03Mk00VkRNOEdtUFJFR0ZJNzliaUxEYVZaYkM0cTBfVkVpWGZMWFRlWUhyaUM3TmlDMnVBRnJQLVdaVUIzZGVMTm05dkFXenM4OEtVLXFMUUlZb1o2MVE?oc=5",
+      "published": "Fri, 04 Dec 2026 22:07:35 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A $100B expansion of TSMC's Arizona fab is a major capex commitment that directly affects capital allocation, advanced-node capacity, and the AI chip demand thesis, with US tariff and geopolitical implications.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC reportedly adds $100B to its Arizona investment, citing strong chip demand",
+      "summary": "A Yahoo Finance headline says TSMC is adding $100B to its Arizona factory because demand for chips is strong. Only the headline was available; the full article was not read. The timing, structure, and whether this is new money or a restatement of an earlier pledge are unconfirmed.",
+      "why_it_matters": "A capex commitment this large bears directly on the thesis and the watch list. It points to sustained advanced-node and AI demand. It also deepens TSMC's US footprint, which could ease US tariff and Taiwan-concentration risk. The trade-offs are higher capital intensity, likely margin dilution from higher-cost US fabs, and some pressure on free cash flow. If this is new capital, it is material. If it repeats a prior announcement, it would be noise. Confirm before acting.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC is adding $100B to its Arizona factory investment.",
+          "quote": "TSMC adds $100B to Arizona factory",
+          "verified": true
+        },
+        {
+          "claim": "The headline attributes the move to strong demand for chips.",
+          "quote": "because everyone is thirsty for chips",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $100B incremental to previously announced Arizona commitments, and over what timeframe?",
+        "How will this change annual capex guidance, and how will it be funded (cash flow versus debt)?",
+        "What gross margin dilution do you expect from the expanded US capacity, and how will pricing offset it?",
+        "Which nodes and advanced packaging capacity (e.g., CoWoS) will the additional Arizona investment cover?",
+        "Is the expansion tied to US tariff relief, subsidies, or specific customer commitments?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmdLbXV2cjF6WGZndTN4Qzg2RjhZQmNXcE5kQ3NDVmpRbl8tclJHeFFpcjBVd29GLW4wX1lOa1E2bkhKYmxaMzExSTQtS2N2Q3F1a0JwX0VhemJ5NWFYNVRjWFRwS0ZIT1NKdGdGcUdEZzFPblFPckdUVVpzam5WNnRtS1VXN0xGQjdMdkNEMzVqUS1GbXp6UV84SThfeG9j?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmdLbXV2cjF6WGZndTN4Qzg2RjhZQmNXcE5kQ3NDVmpRbl8tclJHeFFpcjBVd29GLW4wX1lOa1E2bkhKYmxaMzExSTQtS2N2Q3F1a0JwX0VhemJ5NWFYNVRjWFRwS0ZIT1NKdGdGcUdEZzFPblFPckdUVVpzam5WNnRtS1VXN0xGQjdMdkNEMzVqUS1GbXp6UV84SThfeG9j?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmdLbXV2cjF6WGZndTN4Qzg2RjhZQmNXcE5kQ3NDVmpRbl8tclJHeFFpcjBVd29GLW4wX1lOa1E2bkhKYmxaMzExSTQtS2N2Q3F1a0JwX0VhemJ5NWFYNVRjWFRwS0ZIT1NKdGdGcUdEZzFPblFPckdUVVpzam5WNnRtS1VXN0xGQjdMdkNEMzVqUS1GbXp6UV84SThfeG9j?oc=5",
+      "published": "Sat, 05 Dec 2026 13:35:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic opinion piece promoting TSMC as a buy with no new company-specific fact (no earnings, capex, node, customer, or policy development), so it adds nothing to the thesis that TSMC leads in advanced AI chip manufacturing.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9keEpqdzl0RkRuVkx4YUxZaWVpc09uMzM0NXRuUWw2aU1URGFUeWpOb0k1TFc2aFo0OW5JVHpWOHFoMTVJdVFUZWI5NmhlbDlOaFN5Qmxma0I2ckJSc3dJTWphMkY?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9keEpqdzl0RkRuVkx4YUxZaWVpc09uMzM0NXRuUWw2aU1URGFUeWpOb0k1TFc2aFo0OW5JVHpWOHFoMTVJdVFUZWI5NmhlbDlOaFN5Qmxma0I2ckJSc3dJTWphMkY?oc=5",
+      "company": "Menif Financial Services",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "מנכ\"ל מניף: \"אם מחר המחירים יירדו ב־10% בבת אחת, ברור שמצב מניף יהיה פחות טוב\" - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9keEpqdzl0RkRuVkx4YUxZaWVpc09uMzM0NXRuUWw2aU1URGFUeWpOb0k1TFc2aFo0OW5JVHpWOHFoMTVJdVFUZWI5NmhlbDlOaFN5Qmxma0I2ckJSc3dJTWphMkY?oc=5",
+      "published": "Sat, 05 Dec 2026 04:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline is a CEO comment that Menif's position would worsen if prices fell 10%, hinting at sensitivity to asset values or collateral, which bears on the non-bank lender's credit-loss risk, but it is a remark with no new loan book, funding, or capital data, so it is unlikely to change the case alone.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Menif CEO concedes a sudden 10% price drop would hurt the company",
+      "summary": "Based on the headline only; the full Calcalist article was not read. In what appears to be an interview, Menif's CEO says that if prices fell 10% at once, Menif's position would clearly be worse. The headline does not say which prices. Given Menif's business as a non-bank lender, they may be collateral prices such as real estate, but this is unconfirmed.",
+      "why_it_matters": "This is commentary, not a new event. It contains no new figures on the loan book, credit losses, funding or capital. It does show that management openly admits the company is sensitive to a sharp fall in prices, which bears on credit-loss risk in the thesis. That is useful context but does not change the case by itself, so it is worth_a_look. The full interview should be read for any comments on loan-to-value buffers, collateral exposure and recent credit trends.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Menif's CEO said a sudden 10% drop in prices would leave the company in a worse position.",
+          "quote": "מנכ\"ל מניף: \"אם מחר המחירים יירדו ב־10% בבת אחת, ברור שמצב מניף יהיה פחות טוב\"",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which prices were you referring to (real estate or other collateral), and how large is the loan book's exposure to them?",
+        "What are the average and tail loan-to-value ratios, and how much buffer would absorb a 10% collateral price drop without credit losses?",
+        "Have you stress-tested provisions and capital for such a scenario, and what were the results?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcXhMTGRib0M4QjRUTm5pVUxlZWNsNXgyS0d6Nk9pR0VUWnliV1hOTm91WVBlOUxXUVA2MEVndjBxWFZVcEpBbk91Y0V0LVVCTUJCUkVoSEEta3dTclRqTktRMmFYai00Z2tpc3R5SXQ1VDRncEdqYWdaUmdvemp4QVFYVHF0OGpVRHk3ZmVXclB6OXVobEJPOGx4aXVtN3NsQ1hGYU4xcWRDUWh4VldaMG5rZDRTa3lOeUZ3UjZrVWE1c0NoNzJpTXpmeVV1TVotbWZVcg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcXhMTGRib0M4QjRUTm5pVUxlZWNsNXgyS0d6Nk9pR0VUWnliV1hOTm91WVBlOUxXUVA2MEVndjBxWFZVcEpBbk91Y0V0LVVCTUJCUkVoSEEta3dTclRqTktRMmFYai00Z2tpc3R5SXQ1VDRncEdqYWdaUmdvemp4QVFYVHF0OGpVRHk3ZmVXclB6OXVobEJPOGx4aXVtN3NsQ1hGYU4xcWRDUWh4VldaMG5rZDRTa3lOeUZ3UjZrVWE1c0NoNzJpTXpmeVV1TVotbWZVcg?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "www.pei-privaterealestate.com",
+      "title": "Term Sheet: Tristan's European credit fundraise; Leumi's back leverage play; Blue Owl's CMBS boost - www.pei-privaterealestate.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcXhMTGRib0M4QjRUTm5pVUxlZWNsNXgyS0d6Nk9pR0VUWnliV1hOTm91WVBlOUxXUVA2MEVndjBxWFZVcEpBbk91Y0V0LVVCTUJCUkVoSEEta3dTclRqTktRMmFYai00Z2tpc3R5SXQ1VDRncEdqYWdaUmdvemp4QVFYVHF0OGpVRHk3ZmVXclB6OXVobEJPOGx4aXVtN3NsQ1hGYU4xcWRDUWh4VldaMG5rZDRTa3lOeUZ3UjZrVWE1c0NoNzJpTXpmeVV1TVotbWZVcg?oc=5",
+      "published": "Fri, 04 Dec 2026 10:21:27 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a multi-topic private-markets deal roundup where Leumi appears only as one passing item (a back-leverage financing play), with no concrete detail on Leumi's earnings, capital, dividends, or leverage, so it does not meaningfully bear on the bank's profitability or capital return thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ualdKX3FvZE1ISHgxNHZfM25HeE1yd2VENkdfWHpWNDBlR3BiY2NGdVQ1ZFZmdUJCb3FEQ3I0Q1RCanYzSm1uRlk5a2FEQ0kzTFV0THNCdkpxMGhVM0dPWFRCMA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ualdKX3FvZE1ISHgxNHZfM25HeE1yd2VENkdfWHpWNDBlR3BiY2NGdVQ1ZFZmdUJCb3FEQ3I0Q1RCanYzSm1uRlk5a2FEQ0kzTFV0THNCdkpxMGhVM0dPWFRCMA?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "לאומי פרטנרס וכלל ביטוח במשא ומתן מתקדם להשקעת ענק בתנובה - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ualdKX3FvZE1ISHgxNHZfM25HeE1yd2VENkdfWHpWNDBlR3BiY2NGdVQ1ZFZmdUJCb3FEQ3I0Q1RCanYzSm1uRlk5a2FEQ0kzTFV0THNCdkpxMGhVM0dPWFRCMA?oc=5",
+      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Leumi Partners (Bank Leumi's investment arm) and Clal Insurance negotiating an investment in Tnuva, a food company; it is not about Bank Leumi's own banking franchise, capital, dividends, or credit exposure, so it does not bear on the thesis of strong profitability and capital return at Bank Leumi, though it may be a minor side note for Leumi's merchant-banking activity.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BMEpnYm8tRENmQ19XTHcyOFVaa29yZmJZR3JIcHpYSldLWklVSXE1NW84T0ZHZW1TM0ZPMG4zaEt3aFVMaTQ4aVhZNWNOb3V0OW1ORUxFM3Qwb1RNR0tr?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BMEpnYm8tRENmQ19XTHcyOFVaa29yZmJZR3JIcHpYSldLWklVSXE1NW84T0ZHZW1TM0ZPMG4zaEt3aFVMaTQ4aVhZNWNOb3V0OW1ORUxFM3Qwb1RNR0tr?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "בשווי 12 מיליארד שקל: בנק לאומי וכלל ביטוח נלחמים על תנובה - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BMEpnYm8tRENmQ19XTHcyOFVaa29yZmJZR3JIcHpYSldLWklVSXE1NW84T0ZHZW1TM0ZPMG4zaEt3aFVMaTQ4aVhZNWNOb3V0OW1ORUxFM3Qwb1RNR0tr?oc=5",
+      "published": "Sun, 06 Dec 2026 06:33:48 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Bank Leumi and Clal Insurance competing for Tnuva, a food company, which is not a Bank Leumi business; it is an item about a third-party deal and does not bear on Leumi's profitability, capital return, or balance sheet unless Leumi is financing a sizeable stake, which the headline does not establish.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeElFZkc1LW5uU1gxN2JROGhVb1o0WkNSS1JXNlhpQmh1MDFVMlBPU09JV1Z0R05VN2REekhBa19STHBBNTE2eHU1SHVmWHlucXZCZHJyOEhKQnZDODZHcDJDTTh6SmpneVhWUjJ5OGc5QXVPZWd6YVBzRVhVc0hSZnp0Vl9UZ0I1M1Q1UHdzX29qdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeElFZkc1LW5uU1gxN2JROGhVb1o0WkNSS1JXNlhpQmh1MDFVMlBPU09JV1Z0R05VN2REekhBa19STHBBNTE2eHU1SHVmWHlucXZCZHJyOEhKQnZDODZHcDJDTTh6SmpneVhWUjJ5OGc5QXVPZWd6YVBzRVhVc0hSZnp0Vl9UZ0I1M1Q1UHdzX29qdw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "The Real Deal",
+      "title": "Adam Neumann’s Flow, Canada Global swap interests in Aventura, El Portal projects - The Real Deal",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeElFZkc1LW5uU1gxN2JROGhVb1o0WkNSS1JXNlhpQmh1MDFVMlBPU09JV1Z0R05VN2REekhBa19STHBBNTE2eHU1SHVmWHlucXZCZHJyOEhKQnZDODZHcDJDTTh6SmpneVhWUjJ5OGc5QXVPZWd6YVBzRVhVc0hSZnp0Vl9UZ0I1M1Q1UHdzX29qdw?oc=5",
+      "published": "Fri, 04 Dec 2026 23:14:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Adam Neumann's Flow and Canada Global real estate swap interests in Florida projects, which does not involve Bank Hapoalim, its capital return, credit losses, or Israeli regulation in the fund's thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5Y0ZlTEJUYTlDMVRrb2NEOGJBbEkySC14REVGMkpvUmlseTdpd3Jwd1Nqdkt1bGVZQ2NqQl9rcm1VRkJzVkxpbUtvb25tOXM2M2RBekhvcGtHWGNpWEpUbE8zaXBEUjF2Zy1tVDNMZU9Hd01s?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5Y0ZlTEJUYTlDMVRrb2NEOGJBbEkySC14REVGMkpvUmlseTdpd3Jwd1Nqdkt1bGVZQ2NqQl9rcm1VRkJzVkxpbUtvb25tOXM2M2RBekhvcGtHWGNpWEpUbE8zaXBEUjF2Zy1tVDNMZU9Hd01s?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Fri: TASE closes flat - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5Y0ZlTEJUYTlDMVRrb2NEOGJBbEkySC14REVGMkpvUmlseTdpd3Jwd1Nqdkt1bGVZQ2NqQl9rcm1VRkJzVkxpbUtvb25tOXM2M2RBekhvcGtHWGNpWEpUbE8zaXBEUjF2Zy1tVDNMZU9Hd01s?oc=5",
+      "published": "Sun, 06 Dec 2026 09:11:06 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily market wrap saying the TASE closed flat, which is a routine price-level story and not about Bank Hapoalim specifically, so it carries no thesis-relevant information on profitability, capital return, or credit quality.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMlVaZ2NlUGFYSG4xSEpCUDVlZF9OOFAyYUVTNzFLb0puNzRtdGFaYjRkeGljZ0xUbXVVUVNOcS1BWm5wTkhJdHVfTWRtUWlQbF83akI4Tkg0YXRiWGZGMGZqRlJNUFh0YV8wcjE3S3d3WmY0ME94RHdTeU00WER6ZFpxNlAteFdsdkF3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMlVaZ2NlUGFYSG4xSEpCUDVlZF9OOFAyYUVTNzFLb0puNzRtdGFaYjRkeGljZ0xUbXVVUVNOcS1BWm5wTkhJdHVfTWRtUWlQbF83akI4Tkg0YXRiWGZGMGZqRlJNUFh0YV8wcjE3S3d3WmY0ME94RHdTeU00WER6ZFpxNlAteFdsdkF3?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Simply Wall St",
+      "title": "Enlight Renewable Energy (TASE:ENLT) - Stock Analysis - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMlVaZ2NlUGFYSG4xSEpCUDVlZF9OOFAyYUVTNzFLb0puNzRtdGFaYjRkeGljZ0xUbXVVUVNOcS1BWm5wTkhJdHVfTWRtUWlQbF83akI4Tkg0YXRiWGZGMGZqRlJNUFh0YV8wcjE3S3d3WmY0ME94RHdTeU00WER6ZFpxNlAteFdsdkF3?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic Simply Wall St stock-analysis commentary with no new company event such as project milestones, financing, guidance, or policy change, so it adds nothing to the thesis around the Israel, Europe and US pipeline.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aX1RxU0JCUWxOVUZGaHhIR1l5NWNjMHkxV2lGaHFZUWlzOExNcXBRVm1odlFxWkVCLW9UMUFZOEZnZDVrS3JyNTBReEQ3ZGtUd21kb3B2STdrNGptQ1E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aX1RxU0JCUWxOVUZGaHhIR1l5NWNjMHkxV2lGaHFZUWlzOExNcXBRVm1odlFxWkVCLW9UMUFZOEZnZDVrS3JyNTBReEQ3ZGtUd21kb3B2STdrNGptQ1E?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "YNET",
+      "title": "סיפור על אהבה וחושך - שממנו יצא אוכל עם הרבה אור - YNET",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aX1RxU0JCUWxOVUZGaHhIR1l5NWNjMHkxV2lGaHFZUWlzOExNcXBRVm1odlFxWkVCLW9UMUFZOEZnZDVrS3JyNTBReEQ3ZGtUd21kb3B2STdrNGptQ1E?oc=5",
+      "published": "Sun, 06 Dec 2026 05:59:07 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (a Hebrew YNET story about love and darkness leading to food with light) is not about Enlight Renewable Energy or its renewable project pipeline, so it has no bearing on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YTWVaekU1TVpOQTMxMTFZN21VRGNNRGpsaHhjM0o1ZTltQ2luQnNsck1HWGxRVTNtQW9ubE53T3M3YW50NWtKa3UtcVFXUDhVem1CcUlCcG5MVzdtRVhF?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YTWVaekU1TVpOQTMxMTFZN21VRGNNRGpsaHhjM0o1ZTltQ2luQnNsck1HWGxRVTNtQW9ubE53T3M3YW50NWtKa3UtcVFXUDhVem1CcUlCcG5MVzdtRVhF?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "זינק ב-12.7% בשבוע ו-144% בשנתיים: המדד הלוהט של ת\"א - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YTWVaekU1TVpOQTMxMTFZN21VRGNNRGpsaHhjM0o1ZTltQ2luQnNsck1HWGxRVTNtQW9ubE53T3M3YW50NWtKa3UtcVFXUDhVem1CcUlCcG5MVzdtRVhF?oc=5",
+      "published": "Sun, 06 Dec 2026 05:05:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a market-wrap style piece about a Tel Aviv index's weekly and two-year price performance (Ace Tel Aviv index), not about Enlight Renewable Energy's project pipeline, financing, guidance or renewable policy, so it does not bear on the thesis.",
+    "headline_only": true
   }
 }
