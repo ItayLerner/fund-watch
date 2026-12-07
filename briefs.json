@@ -24909,5 +24909,910 @@
     "tier": "noise",
     "reason": "The headline is a generic comparison of deposit rates across Israeli banks, not a Hapoalim-specific event; it does not touch its dividends, capital, credit losses, or rate-decision exposure in a way that would change the thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQmkyNVQ1XzI2M0VKazdKWjhheUVvemRLWGxRTWllUVItUzFWR3U4RUdLOEZoOHZrd1VoTE1LZUh4cGZOUFZEaUNqWmprcVBXUDFWWV8yYkZSS1gwVXJ1bmVQMF91TWpDWDNnamZoVmx2ZzFWY0VQc3pSTnhwei15MWJvX1YycFQyU0h3QzhrbDNUcXdQdUVSNjBmVmJpYkFlRXFNNjRKcWZ5dU90cnpuWjdWejJyY2dMVzFaaFdIdjZFUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQmkyNVQ1XzI2M0VKazdKWjhheUVvemRLWGxRTWllUVItUzFWR3U4RUdLOEZoOHZrd1VoTE1LZUh4cGZOUFZEaUNqWmprcVBXUDFWWV8yYkZSS1gwVXJ1bmVQMF91TWpDWDNnamZoVmx2ZzFWY0VQc3pSTnhwei15MWJvX1YycFQyU0h3QzhrbDNUcXdQdUVSNjBmVmJpYkFlRXFNNjRKcWZ5dU90cnpuWjdWejJyY2dMVzFaaFdIdjZFUQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Navitas Petroleum stock faces Argentina sanctions proceedings - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQmkyNVQ1XzI2M0VKazdKWjhheUVvemRLWGxRTWllUVItUzFWR3U4RUdLOEZoOHZrd1VoTE1LZUh4cGZOUFZEaUNqWmprcVBXUDFWWV8yYkZSS1gwVXJ1bmVQMF91TWpDWDNnamZoVmx2ZzFWY0VQc3pSTnhwei15MWJvX1YycFQyU0h3QzhrbDNUcXdQdUVSNjBmVmJpYkFlRXFNNjRKcWZ5dU90cnpuWjdWejJyY2dMVzFaaFdIdjZFUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 15:51:58 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline suggests sanctions proceedings tied to Argentina, which could bear on Navitas's Sea Lion or legal-challenge exposure, but the paywalled article gives no detail on scope, financial impact, or whether it names the company as a direct party, so it is unconfirmed context rather than a clear thesis-changing event.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Navitas Petroleum faces Argentina sanctions proceedings, a possible legal challenge to Sea Lion",
+      "summary": "An AD HOC NEWS headline says Navitas Petroleum faces Argentina sanctions proceedings. We have only the headline; the full article was not read. It does not say what the proceedings cover, what stage they are at, or what penalties could follow. The link to the Falklands (Sea Lion) is our inference, not stated in the headline.",
+      "why_it_matters": "Sea Lion in the Falklands is half of our thesis, and legal challenges to it are on our watch list. Sanctions proceedings by Argentina that name the company could affect Sea Lion financing, partners and lenders, even if Argentina has little power to enforce them. Because this is a legal action that names the company and touches a core project, we rate it material. The source is a secondary aggregator and only the headline is available, so the scope and severity need checking before any action.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Navitas Petroleum is facing sanctions proceedings brought in Argentina.",
+          "quote": "Navitas Petroleum stock faces Argentina sanctions proceedings",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What exactly do the Argentine sanctions proceedings cover, and are they tied to Sea Lion activity in the Falklands?",
+        "What penalties or restrictions could follow, and can Argentina enforce them against Navitas assets, partners or contractors?",
+        "Could the proceedings affect Sea Lion project financing, lender appetite or partner commitments, and have any lenders raised concerns?",
+        "Do the proceedings create any risk to Navitas' other operations, such as Shenandoah, or to its existing debt covenants?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline saying Navitas Petroleum faces Argentina sanctions proceedings. A legal or regulatory action by a sovereign state that names the company is material under the rules. That holds especially because Argentina's grievance with Navitas almost certainly concerns Falklands (Sea Lion) activity, which is half of the thesis. Such proceedings can affect project financing, partners, lenders and contractors even if direct enforcement is limited. The thin, secondary-aggregator sourcing is a reason to verify, not to downgrade. Agent A's brief stays within the headline. It says plainly that only the headline was read, that scope, stage and penalties are unknown, and that the Sea Lion link is an inference. Its single key fact matches the quoted headline. Writing 'brought in Argentina' instead of 'Argentina sanctions proceedings' is a reasonable paraphrase. No numbers are misstated and no unsupported facts are presented as fact."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQkYydlRaNDF1aDlFVV8zeHJraVdnUFVsUmJYbHVabGhENEFGQ2VucC1UdHczMG01VVVxcG8zUVJBN2h5R25GaXotRjhsQUdPMEtvODd5STBqX1NTSFRDcUhQMEVEX1p2aHpGTEVCTkR6dlg1M0RkcWpn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQkYydlRaNDF1aDlFVV8zeHJraVdnUFVsUmJYbHVabGhENEFGQ2VucC1UdHczMG01VVVxcG8zUVJBN2h5R25GaXotRjhsQUdPMEtvODd5STBqX1NTSFRDcUhQMEVEX1p2aHpGTEVCTkR6dlg1M0RkcWpn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "ASML upgraded by New Street - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CQkYydlRaNDF1aDlFVV8zeHJraVdnUFVsUmJYbHVabGhENEFGQ2VucC1UdHczMG01VVVxcG8zUVJBN2h5R25GaXotRjhsQUdPMEtvODd5STBqX1NTSFRDcUhQMEVEX1p2aHpGTEVCTkR6dlg1M0RkcWpn?oc=5",
+      "published": "Mon, 07 Dec 2026 18:24:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns ASML, not Nova; an analyst rating change on a different company is not about Nova's process-control thesis, so it is not actionable for this holding.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5V3BQX05ZTThac0ZPNzNQd01SYVlDaTg1cFdaLW9iVTUwWmxSN1NPQ0xKOGszMFpydXdWXzBGQW43WDZ1aS00TFJmOHFGVGk4OFlnbzNueTNhM29tUk9McmpyN2JUZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5V3BQX05ZTThac0ZPNzNQd01SYVlDaTg1cFdaLW9iVTUwWmxSN1NPQ0xKOGszMFpydXdWXzBGQW43WDZ1aS00TFJmOHFGVGk4OFlnbzNueTNhM29tUk9McmpyN2JUZw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 410.000 put (NVMI270219P00410000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5V3BQX05ZTThac0ZPNzNQd01SYVlDaTg1cFdaLW9iVTUwWmxSN1NPQ0xKOGszMFpydXdWXzBGQW43WDZ1aS00TFJmOHFGVGk4OFlnbzNueTNhM29tUk9McmpyN2JUZw?oc=5",
+      "published": "Sun, 06 Dec 2026 12:44:37 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Feb 2027 put option on NVMI (Nova); it contains no new fundamental information on guidance, orders, export controls, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KVUo1NzRxbFhfSUd4U01mVG5GUExxQ1pVdXFVcWhGQnNscVA0WWdSdFNMcTVBb3BKdk95eThLckQ1a3lnTExyeVdaSUJNcUFMRmdpQkh2Sl9oM09jeXotZy1sUi1YZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KVUo1NzRxbFhfSUd4U01mVG5GUExxQ1pVdXFVcWhGQnNscVA0WWdSdFNMcTVBb3BKdk95eThLckQ1a3lnTExyeVdaSUJNcUFMRmdpQkh2Sl9oM09jeXotZy1sUi1YZw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT May 2027 110.000 call (CAMT270521C00110000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KVUo1NzRxbFhfSUd4U01mVG5GUExxQ1pVdXFVcWhGQnNscVA0WWdSdFNMcTVBb3BKdk95eThLckQ1a3lnTExyeVdaSUJNcUFMRmdpQkh2Sl9oM09jeXotZy1sUi1YZw?oc=5",
+      "published": "Mon, 07 Dec 2026 10:23:11 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek May 2027 call option, a generic price and quote listing with no company news, guidance, orders, export or competition developments bearing on the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rek5nbmxjb3hpRTRiWGJ1OGVYNGViekhMd3hFa3ljbFFBYWVCLVZydWQ3eTAwVXVpQnBIZkYtdGVBS3AyNTA4dEdCTTRqSll3MlZDSmNobGtfcE5SVGRaTXpxQXVtUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rek5nbmxjb3hpRTRiWGJ1OGVYNGViekhMd3hFa3ljbFFBYWVCLVZydWQ3eTAwVXVpQnBIZkYtdGVBS3AyNTA4dEdCTTRqSll3MlZDSmNobGtfcE5SVGRaTXpxQXVtUQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Jan 2027 90.000 call (CAMT270115C00090000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rek5nbmxjb3hpRTRiWGJ1OGVYNGViekhMd3hFa3ljbFFBYWVCLVZydWQ3eTAwVXVpQnBIZkYtdGVBS3AyNTA4dEdCTTRqSll3MlZDSmNobGtfcE5SVGRaTXpxQXVtUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 16:10:33 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract, not news about Camtek's business, so it has no bearing on AI-driven advanced packaging inspection demand, guidance, customers, export controls, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4td29FZFR1SXR2QzlsWDVQeEV1cG96VXB6UzV0U3JLYlMtSGZiaVZFTW5jcDlqTUwzNU9PSXgwZS03eXVFQVp4NkljUTRucjF0SEREWk1pME1TQm9tTkYzag?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4td29FZFR1SXR2QzlsWDVQeEV1cG96VXB6UzV0U3JLYlMtSGZiaVZFTW5jcDlqTUwzNU9PSXgwZS03eXVFQVp4NkljUTRucjF0SEREWk1pME1TQm9tTkYzag?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "CAMT270521C00110000 Interactive Stock Chart | CAMT May 2027 110.000 call Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4td29FZFR1SXR2QzlsWDVQeEV1cG96VXB6UzV0U3JLYlMtSGZiaVZFTW5jcDlqTUwzNU9PSXgwZS03eXVFQVp4NkljUTRucjF0SEREWk1pME1TQm9tTkYzag?oc=5",
+      "published": "Mon, 07 Dec 2026 09:43:36 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options quote page for a May 2027 Camtek call contract, a routine price-chart item with no news on guidance, big-customer orders, export or China exposure, or competition affecting the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZ1NWRk5WcGkyRlQ1a2d1OHBZQWNDN3kwT0psQ2EyMFM3T1NVUlpQb3dvN2xsYmF0Y1FIZFNDMVhHMzlaMFZCUzdXRnp0VXIyYWRxQV9yaTc2SnJkQTV5NQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZ1NWRk5WcGkyRlQ1a2d1OHBZQWNDN3kwT0psQ2EyMFM3T1NVUlpQb3dvN2xsYmF0Y1FIZFNDMVhHMzlaMFZCUzdXRnp0VXIyYWRxQV9yaTc2SnJkQTV5NQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "CAMT270521C00115000 Interactive Stock Chart | CAMT May 2027 115.000 call Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SZ1NWRk5WcGkyRlQ1a2d1OHBZQWNDN3kwT0psQ2EyMFM3T1NVUlpQb3dvN2xsYmF0Y1FIZFNDMVhHMzlaMFZCUzdXRnp0VXIyYWRxQV9yaTc2SnJkQTV5NQ?oc=5",
+      "published": "Mon, 07 Dec 2026 10:31:36 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance stock chart page for a Camtek May 2027 call option, a quote page with no company news about Camtek's inspection equipment business, advanced packaging demand, guidance, orders, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR2JxazJzNVh2dlBqTEhDUW42V2dyWV84RVppNFlqOWE0UWF2Zm13YzdSc3lmRTZPX2FUQTdPMzNGYU03clpDQnEydmlza0x6YXJGQUMyZlhSS1lMUVFoMGhSc1RPYXpu?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR2JxazJzNVh2dlBqTEhDUW42V2dyWV84RVppNFlqOWE0UWF2Zm13YzdSc3lmRTZPX2FUQTdPMzNGYU03clpDQnEydmlza0x6YXJGQUMyZlhSS1lMUVFoMGhSc1RPYXpu?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "עם רוח גבית מוול סטריט: הבורסה בת\"א ננעלה בעליות. אלו המניות שבלטו - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TR2JxazJzNVh2dlBqTEhDUW42V2dyWV84RVppNFlqOWE0UWF2Zm13YzdSc3lmRTZPX2FUQTdPMzNGYU03clpDQnEydmlza0x6YXJGQUMyZlhSS1lMUVFoMGhSc1RPYXpu?oc=5",
+      "published": "Mon, 07 Dec 2026 10:10:11 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Tel Aviv stock market wrap saying the exchange closed higher with Wall Street tailwind; it is a general market summary, not about Camtek's advanced packaging inspection demand, guidance, customers, or competition, and no Camtek-specific news is evident from the headline.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZFFaRFJ3cnhtMkw1ZFNhbmZDRWluX1p3QTNyTGFzclRwYmFPdVhOaFpvQTY1NlJ2QkRFdm11VG1TS3BiazJ3UXptTXJhQWg5QWhtTmpWNy1fMFRGaWZNWkhwNGYwb0NoOEdZMkVHbHlZWGF5U2lvWFE1N0Z2U1FXUzcwWDhvUWpJenFOb3BnY0lRYWw4UVRQVXpqbTNMaGsxRlZ6S3MxdURmYnZoYkhudURvMkZWOWUxTjRqbFlFUWtIRGh6VGxVeUdtbjV0dGoyLXo3blZFVGs2cXhCU05YRjhPYmwtUUlmcE1J?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZFFaRFJ3cnhtMkw1ZFNhbmZDRWluX1p3QTNyTGFzclRwYmFPdVhOaFpvQTY1NlJ2QkRFdm11VG1TS3BiazJ3UXptTXJhQWg5QWhtTmpWNy1fMFRGaWZNWkhwNGYwb0NoOEdZMkVHbHlZWGF5U2lvWFE1N0Z2U1FXUzcwWDhvUWpJenFOb3BnY0lRYWw4UVRQVXpqbTNMaGsxRlZ6S3MxdURmYnZoYkhudURvMkZWOWUxTjRqbFlFUWtIRGh6VGxVeUdtbjV0dGoyLXo3blZFVGs2cXhCU05YRjhPYmwtUUlmcE1J?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Advanced Manufacturing",
+      "title": "Taiwan Semiconductor Starts Plant Construction in Arizona - Advanced Manufacturing",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPZFFaRFJ3cnhtMkw1ZFNhbmZDRWluX1p3QTNyTGFzclRwYmFPdVhOaFpvQTY1NlJ2QkRFdm11VG1TS3BiazJ3UXptTXJhQWg5QWhtTmpWNy1fMFRGaWZNWkhwNGYwb0NoOEdZMkVHbHlZWGF5U2lvWFE1N0Z2U1FXUzcwWDhvUWpJenFOb3BnY0lRYWw4UVRQVXpqbTNMaGsxRlZ6S3MxdURmYnZoYkhudURvMkZWOWUxTjRqbFlFUWtIRGh6VGxVeUdtbjV0dGoyLXo3blZFVGs2cXhCU05YRjhPYmwtUUlmcE1J?oc=5",
+      "published": "Mon, 07 Dec 2026 19:14:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Starting construction on a new Arizona plant is a project milestone for TSMC's US expansion, bearing on its advanced-node capacity, capex plans, and the US tariff and export-policy exposure that the thesis tracks.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC reportedly begins construction of an Arizona plant",
+      "summary": "Based only on the headline (the full article was not read), Advanced Manufacturing reports that TSMC has started construction of a plant in Arizona. The headline does not say which facility this is (fab number, advanced packaging, or other), how much it will cost, its timeline, or which node it will use. It may also be a re-publication of older news, since TSMC's Arizona build-out has been under way for several years.",
+      "why_it_matters": "Rated material because a construction start is a project milestone tied to several watch items: capex plans, US tariffs, and Taiwan geopolitics. More US capacity can reduce tariff and Taiwan-concentration risk for TSMC's AI customers and help protect its position. It also adds capex, and US fabs have historically carried higher costs that can dilute margins. Whether it changes the case depends on facts the headline does not give: which plant it is, whether it is new spending beyond already-announced plans, and which node or packaging it will produce. If it turns out to be a planned or previously announced step, it would drop to context.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC has started construction of a plant in Arizona, per the headline.",
+          "quote": "Taiwan Semiconductor Starts Plant Construction in Arizona",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which Arizona facility is this (fab number or advanced packaging), and which process node or packaging technology will it run?",
+        "Is this spending already included in the announced Arizona investment and current capex guidance, or is it incremental?",
+        "What is the expected cost premium and gross-margin dilution from this plant versus Taiwan fabs, and how will pricing to US customers offset it?",
+        "How does this plant affect TSMC's exposure to US tariffs, and does it secure commitments from AI customers for US-made supply?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Tier overstated: the source is only a headline with no detail on which plant, its cost, node, timeline, or whether it is new spending. A further construction start within TSMC's long-running, already-announced Arizona build-out is unlikely to change the case by itself. Agent A's own reasoning says it would drop to context if it is a planned step.",
+        "Background claims not in the source, such as US fabs carrying higher costs and margin dilution, and the tariff and Taiwan-risk effects, are presented as context. They are reasonable framing but are not supported by the source."
+      ],
+      "explanation": "The source is just a headline: 'Taiwan Semiconductor Starts Plant Construction in Arizona.' Agent A's key fact and quote match it, and the brief openly says only the headline was read and that the plant's identity, cost, node and timeline are unknown. So the brief is faithful. The issue is the tier. TSMC's Arizona expansion has been publicly committed and under way for years. With no sign that this is new or incremental spending, a change in node strategy, or a shift in capex or leverage, a construction start on another Arizona facility is relevant context for the AI-chip thesis, not a case-changing event. Worth_a_look is the right tier. It should be upgraded only if follow-up shows incremental capex, a new advanced node or packaging capability, or a material margin or leverage effect."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFLeWRCODVSLVJCbGVsZHI5bDFVdHJ4Wm9femJhYWkzSWdwRDhrUDZuRW93MWYxT2MyYU1OZHQyY2l4amctN0R5eHUtU3RUa0RnYm9FNzNkbU1RNUVPd21GeFhGeWJfR0lCR1VGM2RseUxaQXF5ZGhWNWhrZGlmQWVIYnhESHB3NDNtb0t0dDZfekdueW9ySzBIcHBGOGh0UUlRLVRLVjRWSUhMeTJSVnpvaXRrWGNBSVlGbkFsOVdxRlhMazNXUFNQSElQczVVMkE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFLeWRCODVSLVJCbGVsZHI5bDFVdHJ4Wm9femJhYWkzSWdwRDhrUDZuRW93MWYxT2MyYU1OZHQyY2l4amctN0R5eHUtU3RUa0RnYm9FNzNkbU1RNUVPd21GeFhGeWJfR0lCR1VGM2RseUxaQXF5ZGhWNWhrZGlmQWVIYnhESHB3NDNtb0t0dDZfekdueW9ySzBIcHBGOGh0UUlRLVRLVjRWSUhMeTJSVnpvaXRrWGNBSVlGbkFsOVdxRlhMazNXUFNQSElQczVVMkE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "24/7 Wall St.",
+      "title": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEFLeWRCODVSLVJCbGVsZHI5bDFVdHJ4Wm9femJhYWkzSWdwRDhrUDZuRW93MWYxT2MyYU1OZHQyY2l4amctN0R5eHUtU3RUa0RnYm9FNzNkbU1RNUVPd21GeFhGeWJfR0lCR1VGM2RseUxaQXF5ZGhWNWhrZGlmQWVIYnhESHB3NDNtb0t0dDZfekdueW9ySzBIcHBGOGh0UUlRLVRLVjRWSUhMeTJSVnpvaXRrWGNBSVlGbkFsOVdxRlhMazNXUFNQSElQczVVMkE?oc=5",
+      "published": "Mon, 07 Dec 2026 17:45:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Opinion/comparison piece on TSMC versus Broadcom in custom AI chips; it touches the advanced-chip and AI demand thesis and possible competitive dynamics, but it is commentary rather than a company-specific event that would change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "24/7 Wall St. comparison piece: TSMC vs. Broadcom on foundry scale vs. custom AI chips",
+      "summary": "Only the headline was available; the full article was not read. The 24/7 Wall St. piece compares Taiwan Semiconductor with Broadcom and frames 'one bottleneck' as the thing that separates TSMC's foundry scale from Broadcom's custom AI chip business. The headline does not say what the bottleneck is.",
+      "why_it_matters": "This looks like a stock-comparison opinion piece, not company news. The headline shows no new revenue, capex, contract, regulatory or geopolitical development. Broadcom designs custom AI chips that are largely made by foundries such as TSMC, so it is more a customer than a direct competitor. Nothing in the headline points to rising competition or leverage at TSMC. Rated noise; worth opening only if the bottleneck turns out to be something TSMC-specific, such as advanced packaging capacity.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The article compares TSMC with Broadcom and says one bottleneck separates foundry scale from custom AI chips.",
+          "quote": "Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tOTFJUjh4VzlfUVF4R3NYUUNtUE9zWTlLcFlaMEZENlg5ZXFncV8wZ3ZGYmItT1B3Vm1DRE1QUkNjQ2k2b25OYVFxUVBieU5uVXhYbzZLdzk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tOTFJUjh4VzlfUVF4R3NYUUNtUE9zWTlLcFlaMEZENlg5ZXFncV8wZ3ZGYmItT1B3Vm1DRE1QUkNjQ2k2b25OYVFxUVBieU5uVXhYbzZLdzk?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Webull",
+      "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027 - Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tOTFJUjh4VzlfUVF4R3NYUUNtUE9zWTlLcFlaMEZENlg5ZXFncV8wZ3ZGYmItT1B3Vm1DRE1QUkNjQ2k2b25OYVFxUVBieU5uVXhYbzZLdzk?oc=5",
+      "published": "Fri, 04 Dec 2026 15:39:42 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a speculative stock price prediction piece with no new company fact, earnings, guidance, or capital decision, so it does not change TSMC's advanced-chip leadership thesis or balance sheet view.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWlpdDRoaVBobWFFem5LdEpxb04ybUVVMFp6ZEFmQmloR1FIYXNwTUVNZ1ZwdG1hOXRvQ3V0RUJQZmlCUkE1VVdfM3RZSjVWVWw0SmZDWVN3R3hIaEFUek1zaUFPRUk5YkM4SklmUXE1Mk9rWE9paUliQWc1TW1vaHNuWjFPMndvQi1OVlJOb2tsQ0tCc3NybTBwV18yaTAwZE5LWlh3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWlpdDRoaVBobWFFem5LdEpxb04ybUVVMFp6ZEFmQmloR1FIYXNwTUVNZ1ZwdG1hOXRvQ3V0RUJQZmlCUkE1VVdfM3RZSjVWVWw0SmZDWVN3R3hIaEFUek1zaUFPRUk5YkM4SklmUXE1Mk9rWE9paUliQWc1TW1vaHNuWjFPMndvQi1OVlJOb2tsQ0tCc3NybTBwV18yaTAwZE5LWlh3?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Why Is Taiwan Semiconductor Manufacturing (TSM) Reconsidering A Longtan Fab In Taiwan? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWWlpdDRoaVBobWFFem5LdEpxb04ybUVVMFp6ZEFmQmloR1FIYXNwTUVNZ1ZwdG1hOXRvQ3V0RUJQZmlCUkE1VVdfM3RZSjVWVWw0SmZDWVN3R3hIaEFUek1zaUFPRUk5YkM4SklmUXE1Mk9rWE9paUliQWc1TW1vaHNuWjFPMndvQi1OVlJOb2tsQ0tCc3NybTBwV18yaTAwZE5LWlh3?oc=5",
+      "published": "Mon, 07 Dec 2026 16:09:33 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A possible change to TSMC's Longtan fab plans touches its capex and capacity allocation, which the thesis tracks, but a headline alone does not show a confirmed decision or a meaningful change to the investment case.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC reportedly reconsidering a Longtan fab in Taiwan; details unclear from headline only",
+      "summary": "Yahoo Finance ran a piece asking why TSMC is reconsidering a fab in Longtan, Taiwan. Only the headline was available; the full article was not read. The headline does not say whether TSMC is reviving, delaying, resizing or cancelling the project. It also gives no node, timing or capex figures.",
+      "why_it_matters": "Capex plans and advanced-node capacity are on our watch list, so any change to TSMC's Taiwan fab roadmap deserves attention. A revived Longtan plan could point to stronger advanced-node demand. A pullback could point to capex discipline or a shift of capacity abroad. Without details, and given that this reads as an explainer rather than a company announcement, it is unlikely to change the case by itself. Rated worth_a_look until TSMC confirms any change to its fab plans or capex guidance.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TSMC is reported to be reconsidering a fab at Longtan in Taiwan.",
+          "quote": "Why Is Taiwan Semiconductor Manufacturing (TSM) Reconsidering A Longtan Fab In Taiwan?",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Longtan being revived, delayed, resized or dropped, and which node or packaging technology would it serve?",
+        "Does any change to Longtan alter total capex guidance or the split between Taiwan and overseas capacity?",
+        "Is the decision driven by AI-related advanced-node demand, land, water or power constraints, or geopolitical and tariff factors?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRlNRQXlFZFZ3Umt5Q3NyMHFKOVdncUZiV2ljRVJGLVdEcUZaRGlFX29ncTkzYl9ydnJhbUluRUVsR1V6NVV2VFlWM2FEUEp1clRlT01jWkVNdFUtOXpMVlN3TEtMTmZQREJpUFdNbHNlSTJpRTFrRHpKZ0hZaTNjOVJLMHA1TjExSzUyRVJRS3BZaEg0S1Q0QXBETnJYOThPYVRsUGhwbjBPUl9DcWZWMEdaanBBMExOV0VfNHRQN3pHSkFOMFA0RFJlOWpjSlBQbkdvTlhR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRlNRQXlFZFZ3Umt5Q3NyMHFKOVdncUZiV2ljRVJGLVdEcUZaRGlFX29ncTkzYl9ydnJhbUluRUVsR1V6NVV2VFlWM2FEUEp1clRlT01jWkVNdFUtOXpMVlN3TEtMTmZQREJpUFdNbHNlSTJpRTFrRHpKZ0hZaTNjOVJLMHA1TjExSzUyRVJRS3BZaEg0S1Q0QXBETnJYOThPYVRsUGhwbjBPUl9DcWZWMEdaanBBMExOV0VfNHRQN3pHSkFOMFA0RFJlOWpjSlBQbkdvTlhR?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Motley Fool",
+      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRlNRQXlFZFZ3Umt5Q3NyMHFKOVdncUZiV2ljRVJGLVdEcUZaRGlFX29ncTkzYl9ydnJhbUluRUVsR1V6NVV2VFlWM2FEUEp1clRlT01jWkVNdFUtOXpMVlN3TEtMTmZQREJpUFdNbHNlSTJpRTFrRHpKZ0hZaTNjOVJLMHA1TjExSzUyRVJRS3BZaEg0S1Q0QXBETnJYOThPYVRsUGhwbjBPUl9DcWZWMEdaanBBMExOV0VfNHRQN3pHSkFOMFA0RFJlOWpjSlBQbkdvTlhR?oc=5",
+      "published": "Sat, 05 Dec 2026 01:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Motley Fool comparison piece with a stock-pick framing about Micron versus TSMC, offering no new company-specific information on TSMC's capex, advanced-node demand, or competitive position that would change the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbE9sWEJLdUFQSzQyVGdoRkxiVHNseHByVk1ncjZaMjVqTk16cXl5cEJITDh3VnNrNHdtYlhkWGRPMUttRmNjOVZOWGdDRHlGLVRrWE9scWUxVkltc3UzVGI1SlIweHFyR29pZDAzUEt3a2NUR1lUWHhGV0NGNW91bUhTSlBmUUItbWk4MmtNZ2JkRzdDcjZnSWRVN3h4NXpxcmdF?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbE9sWEJLdUFQSzQyVGdoRkxiVHNseHByVk1ncjZaMjVqTk16cXl5cEJITDh3VnNrNHdtYlhkWGRPMUttRmNjOVZOWGdDRHlGLVRrWE9scWUxVkltc3UzVGI1SlIweHFyR29pZDAzUEt3a2NUR1lUWHhGV0NGNW91bUhTSlBmUUItbWk4MmtNZ2JkRzdDcjZnSWRVN3h4NXpxcmdF?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbE9sWEJLdUFQSzQyVGdoRkxiVHNseHByVk1ncjZaMjVqTk16cXl5cEJITDh3VnNrNHdtYlhkWGRPMUttRmNjOVZOWGdDRHlGLVRrWE9scWUxVkltc3UzVGI1SlIweHFyR29pZDAzUEt3a2NUR1lUWHhGV0NGNW91bUhTSlBmUUItbWk4MmtNZ2JkRzdDcjZnSWRVN3h4NXpxcmdF?oc=5",
+      "published": "Sat, 05 Dec 2026 01:20:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Comparison piece on Micron versus TSMC during an AI capex supercycle; it is opinion-driven sector context rather than new TSMC data, though it touches on the capex and AI-demand theme the thesis tracks.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Yahoo Finance opinion piece compares Micron and TSMC as plays on the capex supercycle",
+      "summary": "This is based on the headline only; the full article was not read. Yahoo Finance ran a comparison piece titled \"Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.\" The headline frames both companies as beneficiaries of a capex supercycle and offers a stock-picking view. It gives no company-specific news, numbers, or disclosures about TSMC.",
+      "why_it_matters": "This is a generic investment-opinion article, not an event. It contains no new information on TSMC's monthly revenue, capex plans, advanced-node or packaging demand, geopolitics, tariffs, or export limits. Micron is a memory maker, not a direct foundry competitor, so the piece does not point to rising competition. Nothing here affects TSMC's competitive advantage, balance sheet, or long-term earnings power. Rated noise.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The article is a comparative stock-pick piece on Micron and TSMC, framing both as beneficiaries of a capex supercycle.",
+          "quote": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWZ0TXJsN2hCaHdYSTJ2cjRYUU5GUThiR3JhTUgzRG1BMEdBSEtlNzUxUk5rWGRxUkNyZmpUa2R4LU9KU2JKUi0ybjBpcFBnNUctVE16THlaTVowYjhjallaTHZid1p1WThfLVoySGRGQnExbTJ3dFozSVZVc2Y0VVJBamYwUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWZ0TXJsN2hCaHdYSTJ2cjRYUU5GUThiR3JhTUgzRG1BMEdBSEtlNzUxUk5rWGRxUkNyZmpUa2R4LU9KU2JKUi0ybjBpcFBnNUctVE16THlaTVowYjhjallaTHZid1p1WThfLVoySGRGQnExbTJ3dFozSVZVc2Y0VVJBamYwUQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "The Jewish Independent",
+      "title": "International Sanctions Target Israeli Firms and Individuals - The Jewish Independent",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWZ0TXJsN2hCaHdYSTJ2cjRYUU5GUThiR3JhTUgzRG1BMEdBSEtlNzUxUk5rWGRxUkNyZmpUa2R4LU9KU2JKUi0ybjBpcFBnNUctVE16THlaTVowYjhjallaTHZid1p1WThfLVoySGRGQnExbTJ3dFozSVZVc2Y0VVJBamYwUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 05:49:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns international sanctions on Israeli firms and individuals generally and does not name Bank Leumi, so it is not really about this company's thesis (profitability, capital return, credit losses), though it may be a faint sector or Israel-risk backdrop worth monitoring.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0l5YmpSXzdPSjdJS2Z0bk9wdzUySnpfR2tMaUlUalBrZnBOTkZKX0ZfeDRLbWtNZjVxZlpBUnBvczU4ZUZyWnhaU05uOGJubW1CRzY4YlVNSTctcWpFeGZfVmJzSURtQ0wteHVTSGJBcWNfQ0JCZ2N6U0t5dF9pSmR3cUJjUVlib0RwcEMtNUZwVzBFUUFFQmtFeUZJMlY3blBCYTl0bjAzeTFrRnpNUzdKS1Brc1U?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0l5YmpSXzdPSjdJS2Z0bk9wdzUySnpfR2tMaUlUalBrZnBOTkZKX0ZfeDRLbWtNZjVxZlpBUnBvczU4ZUZyWnhaU05uOGJubW1CRzY4YlVNSTctcWpFeGZfVmJzSURtQ0wteHVTSGJBcWNfQ0JCZ2N6U0t5dF9pSmR3cUJjUVlib0RwcEMtNUZwVzBFUUFFQmtFeUZJMlY3blBCYTl0bjAzeTFrRnpNUzdKS1Brc1U?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Leumi Partners signs MOU to buy 10% Tnuva stake - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT0l5YmpSXzdPSjdJS2Z0bk9wdzUySnpfR2tMaUlUalBrZnBOTkZKX0ZfeDRLbWtNZjVxZlpBUnBvczU4ZUZyWnhaU05uOGJubW1CRzY4YlVNSTctcWpFeGZfVmJzSURtQ0wteHVTSGJBcWNfQ0JCZ2N6U0t5dF9pSmR3cUJjUVlib0RwcEMtNUZwVzBFUUFFQmtFeUZJMlY3blBCYTl0bjAzeTFrRnpNUzdKS1Brc1U?oc=5",
+      "published": "Mon, 07 Dec 2026 16:44:31 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi Partners (Bank Leumi's investment arm) signing an MOU to buy a 10% stake in Tnuva is a non-binding step in a deal that is a sizable but not core-banking investment, so it is unlikely to change the bank's profitability, capital return, or balance sheet by itself; it is worth tracking for any capital or leverage implications if it advances.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners signs MOU to buy 10% stake in Tnuva",
+      "summary": "Based on the headline only (the full article was not read), Leumi Partners, Bank Leumi's investment arm, has signed a memorandum of understanding to buy a 10% stake in Tnuva. The headline gives no price, financing details, timeline or closing conditions.",
+      "why_it_matters": "This is a capital allocation decision by a Leumi subsidiary. An MOU is preliminary, not a binding deal. A minority stake in a food company is likely small relative to the bank's capital and earnings, so on its own it is unlikely to change the profitability and capital-return thesis. That makes it worth_a_look rather than material. Size matters, though. If the stake proves large, it could tie up capital that would otherwise go to dividends or buybacks, or raise the capital charge on equity holdings. Without the deal value we cannot judge the impact yet.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners has signed a memorandum of understanding to acquire a 10% stake in Tnuva.",
+          "quote": "Leumi Partners signs MOU to buy 10% Tnuva stake",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the price of the 10% Tnuva stake, and how much of the group's capital (CET1) will it consume?",
+        "Is the MOU binding? What conditions, approvals and timeline remain before closing?",
+        "How does this investment fit with the planned dividend and buyback payout, and could it reduce capital returns to shareholders?",
+        "What is Leumi Partners' strategy and target size for non-financial equity holdings, and what return hurdle does this deal meet?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbFhLX202VFNwMnF1WF9GTUxCQ1UxWkZ1bUlJWUNKcEdEQ2dyNFh4VUFvS25MUGNfX1d5ZEVNd29GQlBJWE10d0x3WjR2VUdKbENUdHhBSEZwa0lWUWF2SFM1WGVZYTAyMVp1am90YmZ1eTItVG5JQUlTRVNSMTZNbTEwdkpWOHZLSzVGRjVDeEczdXdYSHBSa3VVaFZBT0U1R1BYeEE3OHVZbHZvdm4zdERwaXg3RGdtWFVNc2xhYm1QM3RybWZJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbFhLX202VFNwMnF1WF9GTUxCQ1UxWkZ1bUlJWUNKcEdEQ2dyNFh4VUFvS25MUGNfX1d5ZEVNd29GQlBJWE10d0x3WjR2VUdKbENUdHhBSEZwa0lWUWF2SFM1WGVZYTAyMVp1am90YmZ1eTItVG5JQUlTRVNSMTZNbTEwdkpWOHZLSzVGRjVDeEczdXdYSHBSa3VVaFZBT0U1R1BYeEE3OHVZbHZvdm4zdERwaXg3RGdtWFVNc2xhYm1QM3RybWZJ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Bank Leumi stock faces partial redemption across four bond series - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbFhLX202VFNwMnF1WF9GTUxCQ1UxWkZ1bUlJWUNKcEdEQ2dyNFh4VUFvS25MUGNfX1d5ZEVNd29GQlBJWE10d0x3WjR2VUdKbENUdHhBSEZwa0lWUWF2SFM1WGVZYTAyMVp1am90YmZ1eTItVG5JQUlTRVNSMTZNbTEwdkpWOHZLSzVGRjVDeEczdXdYSHBSa3VVaFZBT0U1R1BYeEE3OHVZbHZvdm4zdERwaXg3RGdtWFVNc2xhYm1QM3RybWZJ?oc=5",
+      "published": "Mon, 07 Dec 2026 15:51:27 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Headline suggests a partial redemption of four Leumi bond series, which touches the balance sheet and funding structure, but the paywalled headline is vague and may be routine debt management rather than a leverage or capital change, so it warrants checking the primary filing before treating it as material.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Leumi: partial redemption across four bond series, likely routine debt servicing",
+      "summary": "An AD HOC NEWS headline reports that Bank Leumi faces a partial redemption across four bond series. Only the headline was available; the full article was not read. It gives no amounts, series names, or reason for the redemption.",
+      "why_it_matters": "Partial redemptions of Israeli bank bond series are usually scheduled amortization payments, much like a routine payment notice. Nothing in the headline points to stress, early refinancing, a change in leverage, or a change to capital return. On its own this does not touch the thesis of strong profitability and capital return. It would only matter if the full notice showed an unscheduled early redemption tied to a capital or funding decision, which we cannot confirm from the headline. The source is also an aggregator, and its wording ('stock faces') is imprecise.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Bank Leumi is subject to a partial redemption across four bond series.",
+          "quote": "Bank Leumi stock faces partial redemption across four bond series",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are these partial redemptions scheduled amortizations, or early or optional calls?",
+        "What is the total amount redeemed, and will it be refinanced or funded from existing liquidity?",
+        "Does the redemption include any subordinated or capital-qualifying instruments that would affect capital ratios?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline from an aggregator saying Bank Leumi faces a partial redemption across four bond series. It gives no amounts, no series details, and nothing suggesting an unscheduled call, refinancing stress, or any change to leverage, capital ratios or capital return. Partial redemptions of Israeli bank bond series are normally scheduled amortization notices. That makes this a routine debt-servicing notice, which fits noise rather than worth_a_look. Nothing in the source points to rising leverage or any threat to the profitability and capital-return thesis. Agent A's brief stays within the source. It says plainly that only the headline was available and that amounts and reasons are missing. Its view that such redemptions are usually scheduled is presented as interpretation, not as a sourced fact, and it hedges correctly on the chance of an early call. Its single key fact quotes the headline accurately. No factual errors found."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15emN5cWdHTW4yZlhTZzVPenVNUGJuVktMUXhrTUZMOHRUTXJRcmdJekxEYXRyb19yVTJDUEtOUGxjSGlRRjF4b2k5Y2NSb2lHYzZ4OExzZFFkdFR3UWNINktWUVY?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15emN5cWdHTW4yZlhTZzVPenVNUGJuVktMUXhrTUZMOHRUTXJRcmdJekxEYXRyb19yVTJDUEtOUGxjSGlRRjF4b2k5Y2NSb2lHYzZ4OExzZFFkdFR3UWNINktWUVY?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "מזכר הבנות נחתם: בנק לאומי רוכש 10% מתנובה תמורת 1.2 מיליארד שקל | דיווח - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15emN5cWdHTW4yZlhTZzVPenVNUGJuVktMUXhrTUZMOHRUTXJRcmdJekxEYXRyb19yVTJDUEtOUGxjSGlRRjF4b2k5Y2NSb2lHYzZ4OExzZFFkdFR3UWNINktWUVY?oc=5",
+      "published": "Mon, 07 Dec 2026 15:53:57 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Bank Leumi signed an MOU to buy 10% of Tnuva for about NIS 1.2 billion, a sizable non-core investment that bears on capital allocation and the balance sheet, which the thesis monitors; it is a memorandum of understanding, so terms may still change.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Report: Bank Leumi signs MOU to buy 10% of Tnuva for NIS 1.2 billion",
+      "summary": "According to a Maariv report headline, Bank Leumi has signed a memorandum of understanding to buy 10% of Tnuva, the Israeli food company, for NIS 1.2 billion. Only the headline was available; the full article was not read. Deal terms, timing, funding, regulatory approvals and the seller are unknown.",
+      "why_it_matters": "Rated material. This is a capital allocation decision: a large equity stake in a non-bank company. That bears directly on the thesis of strong profitability and capital return. The NIS 1.2 billion could otherwise go to dividends or buybacks, and an equity stake carries capital charges and concentration risk. The report also raises questions about management's investment discipline. On the other hand, it could bring attractive returns or strategic ties. It is an MOU, not a final deal, and needs confirmation from the company.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Per the report, Bank Leumi signed an MOU to acquire 10% of Tnuva for NIS 1.2 billion.",
+          "quote": "מזכר הבנות נחתם: בנק לאומי רוכש 10% מתנובה תמורת 1.2 מיליארד שקל",
+          "verified": true
+        },
+        {
+          "claim": "The information comes from a media report by Maariv, not a company filing.",
+          "quote": "דיווח - מעריב",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the strategic and financial rationale for a 10% stake in Tnuva? What return do you expect on the NIS 1.2 billion?",
+        "What is the capital impact, including risk-weighting of the equity holding and the effect on the CET1 ratio?",
+        "Does this investment change planned dividends or buybacks?",
+        "What regulatory approvals are needed, for example from the Bank of Israel, for limits on bank holdings in non-financial companies? When do you expect a binding agreement?",
+        "Is this part of a broader strategy to make non-banking equity investments?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSDlYVnpmZWFHWE03YmJRNHFPQVhJNHcxQXBlUWY1Qk55TlZYMkg5aXp4QWZTUEhySmFXZEJzOUwtUjdxZXRmRUVZMlFKMlozdWNyMmNLa21iNjNGUTFJOHJFSklOTlU1V0lBNUVITGk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSDlYVnpmZWFHWE03YmJRNHFPQVhJNHcxQXBlUWY1Qk55TlZYMkg5aXp4QWZTUEhySmFXZEJzOUwtUjdxZXRmRUVZMlFKMlozdWNyMmNLa21iNjNGUTFJOHJFSklOTlU1V0lBNUVITGk?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "לאומי פרטנרס תרכוש 10% מתנובה ב-1.2 מיליארד שקל לפי שווי של 12 מיליארד - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lSDlYVnpmZWFHWE03YmJRNHFPQVhJNHcxQXBlUWY1Qk55TlZYMkg5aXp4QWZTUEhySmFXZEJzOUwtUjdxZXRmRUVZMlFKMlozdWNyMmNLa21iNjNGUTFJOHJFSklOTlU1V0lBNUVITGk?oc=5",
+      "published": "Mon, 07 Dec 2026 15:31:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi Partners, Bank Leumi's investment arm, buying a 10% stake in Tnuva for NIS 1.2 billion is a capital deployment that bears on the bank's capital allocation, but at this size it is unlikely to change the case for Leumi's profitability and capital return by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners to buy 10% of Tnuva for NIS 1.2bn at a NIS 12bn valuation",
+      "summary": "Based on the headline only (full article not read), Leumi Partners will buy a 10% stake in Tnuva. The price is NIS 1.2 billion, which values Tnuva at NIS 12 billion. Leumi Partners is Bank Leumi's investment arm. The headline gives no detail on timing, funding, approvals or the seller.",
+      "why_it_matters": "This is a capital allocation decision by Leumi's investment arm. A minority stake of about NIS 1.2bn is small next to the balance sheet of a leading Israeli bank. On its own it is unlikely to change the thesis on profitability and capital return, so we rate it worth_a_look rather than material. It is still worth tracking for three reasons. First, capital put into equity stakes is capital not returned through dividends or buybacks. Second, a large holding in a single non-bank company adds concentration risk and capital charges. Third, it shows how management is using its excess capital. We should confirm whether this is part of a larger pattern of principal investments.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners will acquire 10% of Tnuva for NIS 1.2 billion at a NIS 12 billion valuation.",
+          "quote": "לאומי פרטנרס תרכוש 10% מתנובה ב-1.2 מיליארד שקל לפי שווי של 12 מיליארד",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How will the Tnuva stake be funded, and what is its effect on CET1 and regulatory capital charges?",
+        "Does this investment change the planned payout ratio or the buyback capacity for the coming year?",
+        "What return and exit horizon does Leumi Partners target on this stake, and how large is its total equity investment portfolio?",
+        "Are regulatory approvals required, and are there any limits on bank holdings in non-financial companies?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: Leumi Partners will buy 10% of Tnuva for NIS 1.2bn, valuing Tnuva at NIS 12bn. Agent A states these numbers correctly and openly says the article body was not read. Identifying Leumi Partners as Bank Leumi's investment arm is accurate background context, not an invented fact. The points on capital charges, concentration and payout are framed as analysis and questions, not as claims from the source. On tier: this is a minority financial stake taken by the bank's private-equity arm, not a change of control or a deal that reshapes the bank. NIS 1.2bn is small next to Leumi's equity base and earnings, so it is unlikely by itself to change the profitability and capital-return thesis. It is still a capital-allocation signal worth monitoring, so worth_a_look is more appropriate than material."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PelBvSkZZQUhxdXpQd1Y0U2N5aFF0eGFFUWFtR1BDaW04S183STk3SkZqUGRudzhZMGNGbzdQa1Q1U3p1d25udVNTX2Jkbl9XX2c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PelBvSkZZQUhxdXpQd1Y0U2N5aFF0eGFFUWFtR1BDaW04S183STk3SkZqUGRudzhZMGNGbzdQa1Q1U3p1d25udVNTX2Jkbl9XX2c?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "וואלה",
+      "title": "לאומי פרטנרס חתמה על מזכר הבנות לרכישת 10% ממניות תנובה תמורת 1.2 מיליארד שקל - וואלה",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PelBvSkZZQUhxdXpQd1Y0U2N5aFF0eGFFUWFtR1BDaW04S183STk3SkZqUGRudzhZMGNGbzdQa1Q1U3p1d25udVNTX2Jkbl9XX2c?oc=5",
+      "published": "Mon, 07 Dec 2026 14:55:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi Partners, the bank's investment arm, signed a non-binding MoU for 10% of Tnuva for NIS 1.2bn; it touches capital allocation but is preliminary and small relative to the bank's balance sheet, so it is unlikely to change the Leumi capital-return thesis by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners signs MOU to buy 10% of Tnuva for NIS 1.2 billion",
+      "summary": "Per a Walla headline, Leumi Partners, Bank Leumi's investment arm, signed a memorandum of understanding to acquire 10% of Tnuva shares for NIS 1.2 billion. We only have the headline and did not read the full article. The deal terms, timing, seller, funding and conditions are unknown, and an MOU is not a binding final agreement.",
+      "why_it_matters": "This is a capital allocation decision by Leumi's merchant-banking arm. It is a minority stake bought through an investment subsidiary, and NIS 1.2 billion is modest against a large bank's capital base. On its own it is unlikely to change the thesis of strong profitability and capital return, so we rate it worth_a_look rather than material. It is still worth tracking on three points: how much capital is committed to equity stakes versus buybacks and dividends, the regulatory capital treatment of the holding, and any concentration or regulatory scrutiny of a bank owning part of a major Israeli food company.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners signed a memorandum of understanding to acquire 10% of Tnuva's shares.",
+          "quote": "לאומי פרטנרס חתמה על מזכר הבנות לרכישת 10% ממניות תנובה",
+          "verified": true
+        },
+        {
+          "claim": "The consideration is NIS 1.2 billion.",
+          "quote": "תמורת 1.2 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the expected regulatory capital (CET1) impact of the Tnuva stake, and does it affect planned buybacks or dividend payout?",
+        "What are the remaining conditions to turn the MOU into a binding agreement, and what is the expected timeline?",
+        "Are regulatory approvals needed, for example from the Bank of Israel or competition authorities, given a bank holding a stake in a major food company?",
+        "What return and exit horizon does Leumi Partners target for this investment, and how large is its overall equity portfolio relative to bank capital?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a Walla headline: Leumi Partners signed an MOU to buy 10% of Tnuva for NIS 1.2 billion. This is a non-binding MOU for a minority financial stake, bought through the bank's merchant-banking arm. NIS 1.2 billion is small against Leumi's capital base, which is in the tens of billions of shekels. It is a capital allocation decision worth monitoring, especially for its CET1 and buyback impact and possible regulatory scrutiny. It does not, however, change Leumi's competitive position, leverage or long-term earnings power in a way that alters the profitability and capital-return thesis. That makes it worth_a_look, not material. Agent A's brief matches the source on the 10% stake, the NIS 1.2 billion price and the MOU status. It correctly says it relied on the headline alone and flags the unknowns. Describing Leumi Partners as Bank Leumi's investment arm is accurate context, not a distortion."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uWnUyVGcwZTlTTklITjdvbGNzTDczSEJHTElaZWpYTVlDb0kzV1hnVlJvRjZ5NjVmaTFvQkdod2FuU1JkTU1yY09lcDVjRW5xVEFocUF6UTJNMnNPUXY1WmczN3B2V3Vpak1r?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uWnUyVGcwZTlTTklITjdvbGNzTDczSEJHTElaZWpYTVlDb0kzV1hnVlJvRjZ5NjVmaTFvQkdod2FuU1JkTU1yY09lcDVjRW5xVEFocUF6UTJNMnNPUXY1WmczN3B2V3Vpak1r?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uWnUyVGcwZTlTTklITjdvbGNzTDczSEJHTElaZWpYTVlDb0kzV1hnVlJvRjZ5NjVmaTFvQkdod2FuU1JkTU1yY09lcDVjRW5xVEFocUF6UTJNMnNPUXY1WmczN3B2V3Vpak1r?oc=5",
+      "published": "Mon, 07 Dec 2026 15:12:43 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Leumi is buying a 10% stake in Tnuva for NIS 1.2 billion, a sizable capital deployment that bears on capital decisions and balance sheet use relative to the thesis of strong capital return.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi reportedly buying a 10% stake in Tnuva for NIS 1.2 billion",
+      "summary": "According to a TradingView headline, Bank Leumi is buying 10% of Tnuva, the Israeli food company, for 1.2 billion shekels. Only the headline was available. The full article was not read, so the deal structure, timing, funding and regulatory approvals are unknown.",
+      "why_it_matters": "This is a capital allocation decision by Leumi itself: an equity investment in a non-financial company. It is material under our rubric (M&A involving the company, capital decisions). The NIS 1.2 billion could otherwise go to dividends and buybacks, which are central to our capital-return thesis. The stake also adds equity-market exposure and capital consumption. Israeli bank rules limit holdings in non-financial companies, so approval may be needed. It may also signal how management plans to deploy excess capital. The verdict is mixed until we know the strategic rationale, the expected return and the effect on capital ratios and payout plans.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Leumi is acquiring a 10% stake in Tnuva for NIS 1.2 billion.",
+          "quote": "לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the strategic and financial rationale for a 10% stake in Tnuva, and what return do you expect on the NIS 1.2 billion?",
+        "How does the investment affect CET1 and capital ratios, and does it change planned dividends or buybacks?",
+        "Does the deal need Bank of Israel or other regulatory approval given the limits on bank holdings in non-financial companies?",
+        "Is this a one-off or the start of a broader strategy of equity investments in non-financial companies?",
+        "Is the stake held directly by the bank or through an investment arm, and are there governance rights such as board seats?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnX09PTnY5Vm9jVzFlLWF1TWhzLXFBMFJQWlNGNDYzMzdTOGEydEh1cEdDT2xvQUZXLXhqM2dKWGF3NmFYRVAwb0tlT0g3UkVGVVBvakZDSmZmT0ZHeU9yNEhkN1g2QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnX09PTnY5Vm9jVzFlLWF1TWhzLXFBMFJQWlNGNDYzMzdTOGEydEh1cEdDT2xvQUZXLXhqM2dKWGF3NmFYRVAwb0tlT0g3UkVGVVBvakZDSmZmT0ZHeU9yNEhkN1g2QQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "לאומי פרטנרס רוכשת 10% מתנובה לפי שווי חברה של 1.2 מיליארד שקל - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnX09PTnY5Vm9jVzFlLWF1TWhzLXFBMFJQWlNGNDYzMzdTOGEydEh1cEdDT2xvQUZXLXhqM2dKWGF3NmFYRVAwb0tlT0g3UkVGVVBvakZDSmZmT0ZHeU9yNEhkN1g2QQ?oc=5",
+      "published": "Mon, 07 Dec 2026 15:50:20 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi Partners, the bank's investment arm, is buying a 10% stake in Tnuva at a NIS 1.2bn valuation; it touches Leumi's capital allocation, but the size is small relative to the bank and unlikely to change the thesis of strong profitability and capital return by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners to buy 10% of Tnuva at a NIS 1.2bn company valuation",
+      "summary": "Based only on the headline (full article not read), Leumi Partners, Bank Leumi's investment arm, is acquiring a 10% stake in Tnuva, the Israeli food company. The deal values Tnuva at NIS 1.2 billion. The headline gives no detail on structure, seller, timing or financing.",
+      "why_it_matters": "This is a capital-allocation decision by Leumi's private equity and investment arm. On the headline figures, the stake looks small relative to a bank of Leumi's size, so it is unlikely to change profitability, capital ratios or capacity for dividends and buybacks. It is worth a look as a signal of how Leumi deploys excess capital outside core banking. It also adds equity exposure to a non-bank asset. Not material by itself.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners is acquiring a 10% stake in Tnuva.",
+          "quote": "לאומי פרטנרס רוכשת 10% מתנובה",
+          "verified": true
+        },
+        {
+          "claim": "The deal values Tnuva at NIS 1.2 billion.",
+          "quote": "לפי שווי חברה של 1.2 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the total investment amount, and is it funded from the bank's balance sheet or from co-investors?",
+        "What is the capital charge for this equity stake, and does it affect CET1 headroom for dividends and buybacks?",
+        "Who is the seller, and what governance or exit rights come with the 10% stake?",
+        "How large is Leumi Partners' total non-bank equity portfolio, and what is the target return and size limit?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmV0ZUOWVhTUdkSzkxS3ZScFNRQ2VmZXdkT0NibHNOc1prM0JLeENqak5VMjA0VV9ZSm5iNHFNU1FUVWpVTllBRlFyOUxuX0VNX1BOT0xDdjNXMW14Wmw1Q0ZtRlptUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmV0ZUOWVhTUdkSzkxS3ZScFNRQ2VmZXdkT0NibHNOc1prM0JLeENqak5VMjA0VV9ZSm5iNHFNU1FUVWpVTllBRlFyOUxuX0VNX1BOT0xDdjNXMW14Wmw1Q0ZtRlptUQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "לאומי חתם על מזכר הבנות לרכישת 10% מתנובה ב-1.2 מיליארד שקל - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmV0ZUOWVhTUdkSzkxS3ZScFNRQ2VmZXdkT0NibHNOc1prM0JLeENqak5VMjA0VV9ZSm5iNHFNU1FUVWpVTllBRlFyOUxuX0VNX1BOT0xDdjNXMW14Wmw1Q0ZtRlptUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 15:12:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Leumi signing a memorandum of understanding to buy a 10% stake in Tnuva for about NIS 1.2 billion is a capital allocation decision that could affect the balance sheet and capital return thesis, and the company is named directly.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi signs MOU to buy 10% of Tnuva for NIS 1.2bn (headline only)",
+      "summary": "According to a Calcalist headline, Bank Leumi has signed a memorandum of understanding to acquire 10% of Tnuva, the Israeli food company, for 1.2 billion shekels. Only the headline was available; the full article was not read. Deal terms, structure, timing, conditions and the strategic rationale are unknown.",
+      "why_it_matters": "This is a capital allocation decision: an equity stake in a non-banking company. Under our rubric, M&A involving the company makes it material, though the deal is only at the MOU stage and the size relative to Leumi's capital is not given in the headline. It bears on the thesis because capital spent on a minority stake in a food company could otherwise go to dividends and buybacks. It also raises questions about management's capital discipline, regulatory approval for a bank holding a non-financial stake, and capital-ratio treatment. The verdict is mixed: the stake could earn a return, but it signals a move away from core banking and possibly away from capital return.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Leumi signed a memorandum of understanding to acquire 10% of Tnuva for NIS 1.2 billion.",
+          "quote": "לאומי חתם על מזכר הבנות לרכישת 10% מתנובה ב-1.2 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the strategic and financial rationale for a 10% stake in Tnuva, and what return hurdle does it meet compared with buybacks?",
+        "Will this investment reduce planned dividends or buybacks, and what is its impact on CET1 and capital ratios?",
+        "What regulatory approvals from the Bank of Israel are required for a bank holding an equity stake in a non-financial company, and what conditions apply?",
+        "What are the remaining conditions to move from MOU to a binding agreement, and is there a path to a larger stake or governance rights?",
+        "Is this a one-off, or does it signal a broader strategy of non-banking equity investments?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0taXZDOHRORF9OMXpwUjRsUWJzRjN4Mmh2bDFwS2U2NDFkRi1wTkxoanZkS0IyUmhFSXprZ1g4TUNMU3ZFNHRBV3A5YWNZNlAtUFdLaDV1dXp2Z3VQNVlXQ1JVZVJ1UQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0taXZDOHRORF9OMXpwUjRsUWJzRjN4Mmh2bDFwS2U2NDFkRi1wTkxoanZkS0IyUmhFSXprZ1g4TUNMU3ZFNHRBV3A5YWNZNlAtUFdLaDV1dXp2Z3VQNVlXQ1JVZVJ1UQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "טלטלה בשוק מוצרי החלב בישראל: עסקת הענק של תנובה ובנק לאומי - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0taXZDOHRORF9OMXpwUjRsUWJzRjN4Mmh2bDFwS2U2NDFkRi1wTkxoanZkS0IyUmhFSXprZ1g4TUNMU3ZFNHRBV3A5YWNZNlAtUFdLaDV1dXp2Z3VQNVlXQ1JVZVJ1UQ?oc=5",
+      "published": "Mon, 07 Dec 2026 16:08:10 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A reported mega deal involving Bank Leumi and Tnuva could mean a large lending or credit exposure relevant to the thesis's watch items on credit losses and balance sheet risk, but the paywalled headline gives too little detail to call it material.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Maariv reports a 'giant deal' between Tnuva and Bank Leumi; nature and size are not stated in the headline",
+      "summary": "Maariv's headline reads, in translation: 'Shake-up in Israel's dairy products market: the giant deal of Tnuva and Bank Leumi.' Only the headline was available; the full article was not read. The headline does not say what the deal is. It could be a large financing, an equity investment (for example through Leumi's investment arm) or some other arrangement. It gives no deal value, terms or impact on Leumi.",
+      "why_it_matters": "Rated worth_a_look. A large corporate deal with Tnuva, Israel's dominant dairy group, could matter for Leumi's loan book concentration, fee income or capital use, depending on its form. If it is ordinary-course lending, even a big ticket is unlikely to move Leumi's earnings power or capital return on its own. If Leumi is taking an equity stake or a significant credit exposure, it touches capital allocation and should be checked. The headline frames the deal mainly as a dairy-market story, so the main impact appears to fall on Tnuva and its competitors rather than the bank. Upgrade to material if the full article shows an equity investment or an exposure that is large relative to Leumi's capital.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Maariv reports a large deal involving Tnuva and Bank Leumi that it describes as shaking up Israel's dairy products market.",
+          "quote": "טלטלה בשוק מוצרי החלב בישראל: עסקת הענק של תנובה ובנק לאומי",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the nature of the Tnuva transaction: lending, equity investment via Leumi's investment arm, or another arrangement?",
+        "What is the size of the exposure relative to Leumi's capital and single-borrower or sector concentration limits?",
+        "Does the deal affect capital allocated to dividends and buybacks?",
+        "What are the expected returns and risk profile versus Leumi's existing corporate book?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rbm84M0h4MXN4N21MZVdzcFlIWGFYYVFGYkV0NjFuMUNpYTFMaXBwczc0QXpCNHQwazNwa25qOUk5UUp4LWwwSnFmM0pIVE9tT3pxVmkwMnBrbWV1dUlyRg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rbm84M0h4MXN4N21MZVdzcFlIWGFYYVFGYkV0NjFuMUNpYTFMaXBwczc0QXpCNHQwazNwa25qOUk5UUp4LWwwSnFmM0pIVE9tT3pxVmkwMnBrbWV1dUlyRg?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "לאומי - כל הכתבות והמידע הקשורים ללאומי - עמוד 62 - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rbm84M0h4MXN4N21MZVdzcFlIWGFYYVFGYkV0NjFuMUNpYTFMaXBwczc0QXpCNHQwazNwa25qOUk5UUp4LWwwSnFmM0pIVE9tT3pxVmkwMnBrbWV1dUlyRg?oc=5",
+      "published": "Mon, 07 Dec 2026 05:01:24 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic archive or tag listing page of Leumi-related articles (page 62 of a Bizportal index), with no specific news event, so it gives no information about Bank Leumi's profitability, capital returns, or the other thesis items to act on.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45ajQ1WllOOEFldEgzVTJJOGtlOVl1QUZpYzBBTzV6Skd0bms3dXRTWG5FSXdOOWtWd212R3B1cl9KNmVaZ09VdjlpNUhvb3hOS0VwRlhkdkVOS3RISHNVVmxUWQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45ajQ1WllOOEFldEgzVTJJOGtlOVl1QUZpYzBBTzV6Skd0bms3dXRTWG5FSXdOOWtWd212R3B1cl9KNmVaZ09VdjlpNUhvb3hOS0VwRlhkdkVOS3RISHNVVmxUWQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45ajQ1WllOOEFldEgzVTJJOGtlOVl1QUZpYzBBTzV6Skd0bms3dXRTWG5FSXdOOWtWd212R3B1cl9KNmVaZ09VdjlpNUhvb3hOS0VwRlhkdkVOS3RISHNVVmxUWQ?oc=5",
+      "published": "Mon, 07 Dec 2026 15:12:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Leumi is buying a 10% stake in Tnuva for about 1.2 billion shekels, a sizable capital allocation decision that moves the balance sheet and capital deployment, which the thesis tracks closely.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi to buy 10% of Tnuva for NIS 1.2 billion (headline only)",
+      "summary": "According to a Calcalist headline, Bank Leumi is buying a 10% stake in Tnuva for 1.2 billion shekels. Only the headline was available; the full article was not read. Deal structure, the buying entity (bank or an investment arm), the seller, the valuation basis, the timing and any approvals are unknown.",
+      "why_it_matters": "This is a sizable capital allocation decision outside core banking. It bears on the thesis of strong capital return, since NIS 1.2 billion put into a minority equity stake is capital not returned through dividends or buybacks. A non-financial equity holding also brings capital-weight and concentration effects, plus possible regulatory scrutiny of bank holdings in non-financial companies. It says something about how management thinks about capital, so it is rated material. The verdict is mixed until the return profile and the effect on capital and distributions are known.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Leumi is buying a 10% stake in Tnuva for NIS 1.2 billion, per Calcalist.",
+          "quote": "לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which entity is making the investment (the bank itself or an investment/private equity arm), and what is the strategic or financial rationale for a minority stake in Tnuva?",
+        "What is the expected impact on CET1 and risk-weighted assets, and does this reduce planned dividends or buybacks?",
+        "Does the holding require regulatory approval or fall under limits on bank holdings in non-financial corporations?",
+        "What return hurdle and exit horizon apply to this investment, and are more non-banking equity investments planned?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kT3Bidk1jTXpFT3U5Q3lRejJZMmtyLTd4LWFyQXpMVzJGelozUS1LREg2ZnpJR0Y5VmlRMTY1ZlFtdnU2SHZ3THN1c1FER2RJVmFYYWR6N2V5WnZ2eUJ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kT3Bidk1jTXpFT3U5Q3lRejJZMmtyLTd4LWFyQXpMVzJGelozUS1LREg2ZnpJR0Y5VmlRMTY1ZlFtdnU2SHZ3THN1c1FER2RJVmFYYWR6N2V5WnZ2eUJ3?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "בנק לאומי נכנס לתנובה: ירכוש 10% מהמניות תמורת 1.2 מיליארד שקל - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kT3Bidk1jTXpFT3U5Q3lRejJZMmtyLTd4LWFyQXpMVzJGelozUS1LREg2ZnpJR0Y5VmlRMTY1ZlFtdnU2SHZ3THN1c1FER2RJVmFYYWR6N2V5WnZ2eUJ3?oc=5",
+      "published": "Mon, 07 Dec 2026 15:24:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Bank Leumi will buy a 10% stake in Tnuva for NIS 1.2 billion, a sizable capital allocation decision that uses balance-sheet capital and could affect leverage and capital return, which bears directly on the thesis of capital discipline and returns.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Leumi to buy 10% of Tnuva for NIS 1.2 billion",
+      "summary": "Per the headline only (full article not read), Bank Leumi is taking a stake in Tnuva, Israel's food and dairy group. It will acquire 10% of the shares for NIS 1.2 billion. The headline gives no detail on deal structure, the seller, regulatory approvals, timing or the capital impact.",
+      "why_it_matters": "This is a capital allocation decision by management: a NIS 1.2 billion equity stake in a non-bank company. That matters for a thesis built on capital return, because capital used here could otherwise fund dividends or buybacks. It also adds equity exposure outside core banking and raises questions about strategy and discipline. The amount is likely modest relative to Leumi's capital base, but M&A and capital deployment by the company sit in the material tier. Verdict is mixed until we know the expected return, the capital-ratio impact and any regulatory limits on banks holding non-financial companies.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Bank Leumi will acquire 10% of Tnuva's shares for NIS 1.2 billion.",
+          "quote": "בנק לאומי נכנס לתנובה: ירכוש 10% מהמניות תמורת 1.2 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the strategic and financial rationale for a 10% stake in Tnuva, and what return do you expect on the NIS 1.2 billion?",
+        "What is the impact on CET1 and capital ratios, and does this change planned dividends or buybacks?",
+        "Who is the seller, and what regulatory approvals are needed, including limits on bank holdings in non-financial companies?",
+        "Is this a passive financial investment, or does Leumi get board seats or a path to a larger stake?",
+        "Should we expect more non-bank equity investments of this kind?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
   }
 }

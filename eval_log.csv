@@ -363,3 +363,19 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-07T10:18:55+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
 2026-12-07T14:30:22+00:00,Navitas Petroleum,Google News,"Argentina Targets Subsea 7, Navitas Investors in Sea Lion Sanctions - News and Statistics - IndexBox",material,worth_a_look,1,True,material,True
 2026-12-07T14:30:24+00:00,Shufersal,Google News,נלחמים ביוקר המחיה: שופרסל משיקה מותגי דגני בוקר חדשים מאירופה - מעריב,noise,noise,0,False,noise,True
+2026-12-07T20:35:29+00:00,Navitas Petroleum,Google News,Navitas Petroleum stock faces Argentina sanctions proceedings - AD HOC NEWS,material,worth_a_look,1,True,material,True
+2026-12-07T20:35:39+00:00,TSMC,Google News,Taiwan Semiconductor Starts Plant Construction in Arizona - Advanced Manufacturing,material,worth_a_look,1,True,worth_a_look,True
+2026-12-07T20:35:41+00:00,TSMC,Google News,Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips - 24/,noise,noise,0,False,noise,True
+2026-12-07T20:35:43+00:00,TSMC,Google News,Why Is Taiwan Semiconductor Manufacturing (TSM) Reconsidering A Longtan Fab In Taiwan? - Yahoo Finan,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T20:35:45+00:00,TSMC,Google News,Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.,noise,noise,0,False,noise,True
+2026-12-07T20:35:47+00:00,Bank Leumi,Google News,Leumi Partners signs MOU to buy 10% Tnuva stake - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T20:35:56+00:00,Bank Leumi,Google News,Bank Leumi stock faces partial redemption across four bond series - AD HOC NEWS,noise,worth_a_look,1,True,noise,True
+2026-12-07T20:35:58+00:00,Bank Leumi,Google News,מזכר הבנות נחתם: בנק לאומי רוכש 10% מתנובה תמורת 1.2 מיליארד שקל | דיווח - מעריב,material,material,0,False,material,True
+2026-12-07T20:36:08+00:00,Bank Leumi,Google News,לאומי פרטנרס תרכוש 10% מתנובה ב-1.2 מיליארד שקל לפי שווי של 12 מיליארד - ביזפורטל,worth_a_look,material,1,True,worth_a_look,True
+2026-12-07T20:36:18+00:00,Bank Leumi,Google News,לאומי פרטנרס חתמה על מזכר הבנות לרכישת 10% ממניות תנובה תמורת 1.2 מיליארד שקל - וואלה,worth_a_look,material,1,True,worth_a_look,True
+2026-12-07T20:36:21+00:00,Bank Leumi,Google News,לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - TradingView,material,material,0,False,material,True
+2026-12-07T20:36:22+00:00,Bank Leumi,Google News,לאומי פרטנרס רוכשת 10% מתנובה לפי שווי חברה של 1.2 מיליארד שקל - ספונסר,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T20:36:24+00:00,Bank Leumi,Google News,לאומי חתם על מזכר הבנות לרכישת 10% מתנובה ב-1.2 מיליארד שקל - כלכליסט,material,material,0,False,material,True
+2026-12-07T20:36:26+00:00,Bank Leumi,Google News,טלטלה בשוק מוצרי החלב בישראל: עסקת הענק של תנובה ובנק לאומי - מעריב,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T20:36:28+00:00,Bank Leumi,Google News,לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - כלכליסט,material,material,0,False,material,True
+2026-12-07T20:36:30+00:00,Bank Leumi,Google News,בנק לאומי נכנס לתנובה: ירכוש 10% מהמניות תמורת 1.2 מיליארד שקל - אייס,material,material,0,False,material,True
