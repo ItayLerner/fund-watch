@@ -340,3 +340,19 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-06T09:50:22+00:00,TSMC,Google News,TSMC breaks ground on fifth Phoenix chip plant as Trump overstates investment by $100B - KTAR News 9,material,worth_a_look,1,True,material,True
 2026-12-06T09:50:24+00:00,TSMC,Google News,TSMC adds $100B to Arizona factory because everyone is thirsty for chips - Yahoo Finance,material,material,0,False,material,True
 2026-12-06T09:50:26+00:00,Menif Financial Services,Google News,"מנכ""ל מניף: ""אם מחר המחירים יירדו ב־10% בבת אחת, ברור שמצב מניף יהיה פחות טוב"" - כלכליסט",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:22:38+00:00,Navitas Petroleum,Google News,Argentina sanctions three 'Israeli' funds over disputed Falklands oil project - Roya News,material,worth_a_look,1,True,material,True
+2026-12-07T05:22:49+00:00,Navitas Petroleum,Google News,Argentina Targets Four Firms Over Falklands Oil Project - SuaraGarut.ID,material,worth_a_look,1,True,material,True
+2026-12-07T05:22:51+00:00,Shufersal,Google News,Shufersal launches cheap cereals as Israeli supermarkets compete - The Jerusalem Post,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:23:00+00:00,Shufersal,Google News,Shufersal stock: Profit falls as Hyper Neto launch is planned - AD HOC NEWS,material,worth_a_look,1,True,material,True
+2026-12-07T05:23:02+00:00,Shufersal,Google News,שופרסל נכנסת לשוק חדש עם מוצרים מאירופה - והמחירים מפתיעים - היום,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:23:04+00:00,Shufersal,Google News,שופרסל מחזקת את פעילות היבוא הישיר והעצמאי בשוק דגני הבוקר במסגרת אסטרטגיית The Brands - אולמרקטינג,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:23:06+00:00,Camtek,Google News,Goldman Sachs Downgrades Camtek(CAMT.US) to Sell Rating - Moomoo,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:23:07+00:00,Camtek,Google News,New Analyst Forecast: $CAMT Given $105 Price Target - Moomoo,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:23:17+00:00,TSMC,Google News,"Golden shovels, ‘YMCA,’ a $100 billion math error: Inside Trump’s Phoenix TSMC visit - Phoenix New T",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-07T05:23:27+00:00,TSMC,Google News,Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet - Bloomberg,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-07T05:23:29+00:00,TSMC,Google News,President Trump Delivers Historic Investment in American Technological Dominance - The White House (,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:23:36+00:00,Bank Leumi,Google News,Leumi Partners in advanced talks to acquire 10% of Tnuva at NIS 12 billion valuation - CTech,worth_a_look,material,1,True,worth_a_look,True
+2026-12-07T05:23:38+00:00,Bank Hapoalim,Google News,בנק הפועלים - כלכלית בראשון: יעלה בידם? - פאנדר,noise,noise,0,False,noise,True
+2026-12-07T05:23:41+00:00,Bank Hapoalim,Google News,אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - TradingView,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-07T05:23:43+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-07T05:23:49+00:00,Enlight Renewable Energy,Google News,אנלייט ושמיר אנרגיה חתמו על הסכם רכישת חשמל - פאנדר,worth_a_look,material,1,True,worth_a_look,True

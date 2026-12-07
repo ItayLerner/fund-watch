@@ -23169,5 +23169,1162 @@
     "tier": "noise",
     "reason": "The headline is a market-wrap style piece about a Tel Aviv index's weekly and two-year price performance (Ace Tel Aviv index), not about Enlight Renewable Energy's project pipeline, financing, guidance or renewable policy, so it does not bear on the thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVkRUeHRJcmN0U3k4eENQVXN2dmVHMDNWaXA2Q2V6U1ctcElCeFJ0d2t5M0hRSldTcTB1d0N5QV9nQzE4bThlbQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVkRUeHRJcmN0U3k4eENQVXN2dmVHMDNWaXA2Q2V6U1ctcElCeFJ0d2t5M0hRSldTcTB1d0N5QV9nQzE4bThlbQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Roya News",
+      "title": "Argentina sanctions three 'Israeli' funds over disputed Falklands oil project - Roya News",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1GVkRUeHRJcmN0U3k4eENQVXN2dmVHMDNWaXA2Q2V6U1ctcElCeFJ0d2t5M0hRSldTcTB1d0N5QV9nQzE4bThlbQ?oc=5",
+      "published": "Sat, 05 Dec 2026 17:10:15 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina sanctioning funds tied to the disputed Falklands oil project bears directly on Sea Lion development, a core thesis pillar, and raises legal and regulatory challenge risk to its financing and timeline, though the headline does not name Navitas explicitly and the sanctioned parties appear to be third-party funds.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina sanctions three 'Israeli' funds over disputed Falklands oil project, likely tied to Sea Lion",
+      "summary": "A Roya News headline reports that Argentina has sanctioned three 'Israeli' funds over a disputed Falklands oil project. Only the headline was read, not the full article. The headline does not say which project or entities are involved. Sea Lion is the main Falklands development, and Navitas is an Israeli participant in it, so the action probably concerns Navitas's project or its investors. We have not confirmed whether Navitas is named.",
+      "why_it_matters": "Rated material. Sea Lion is half of the investment thesis, and sanctions over it are a new legal and political action that directly affects the project. Argentina has no jurisdiction over the Falklands, so the direct operational impact may be limited. The bigger risk is to Sea Lion financing: sanctions on Israeli funds could deter lenders, investors or contractors with Argentine exposure, and could raise the cost of capital or delay funding. We need the full article to see who was sanctioned, what the measures are and whether more actions are expected.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina has imposed sanctions on three funds described as Israeli over a disputed Falklands oil project.",
+          "quote": "Argentina sanctions three 'Israeli' funds over disputed Falklands oil project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are Navitas or any of its shareholders, bondholders or financing partners among the three sanctioned funds?",
+        "Do the Argentine sanctions affect Sea Lion project financing, lender appetite or the timeline to final funding?",
+        "Do any Sea Lion contractors, suppliers or lenders have Argentine exposure that could make them withdraw?",
+        "What legal or diplomatic steps are Navitas and the UK/Falklands authorities taking in response, and are further Argentine measures expected?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor: the statement that Argentina has no jurisdiction over the Falklands, and the identification of Sea Lion and Navitas as an Israeli participant, come from background knowledge, not the source. Both are reasonable and clearly hedged, but they are not supported by the headline."
+      ],
+      "explanation": "The source is only a headline: Argentina has sanctioned three 'Israeli' funds over a disputed Falklands oil project. Sea Lion is the Falklands oil development, and Navitas, an Israeli company, is a key partner in it. So this is very likely a new government legal action aimed directly at a project that is half of the thesis. Under the rubric, a new regulatory or government action that directly affects the company is material. The practical risk to Sea Lion financing, contractors and the cost of capital could change the investment case, so material is more appropriate than worth_a_look. Agent A's brief is cautious and accurate. It says only the headline was read, it hedges the link to Navitas ('probably', 'not confirmed'), and its single key fact quotes the headline correctly. The only quibble is that some context comes from outside the source, but nothing is misstated."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QOC1vTTAzMVRyNXNVVmtvN1ZoMTMzZEVzalFZTmxzZy1vRTZzNWRSNmxIczQ0OE53WUVLVGhjX0VHVmdjc21JcG9VMVBtY250UmZ2amR5QkNkcDhzQlB6VUIzdTBRSlNBaGlZb1JtWQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QOC1vTTAzMVRyNXNVVmtvN1ZoMTMzZEVzalFZTmxzZy1vRTZzNWRSNmxIczQ0OE53WUVLVGhjX0VHVmdjc21JcG9VMVBtY250UmZ2amR5QkNkcDhzQlB6VUIzdTBRSlNBaGlZb1JtWQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "SuaraGarut.ID",
+      "title": "Argentina Targets Four Firms Over Falklands Oil Project - SuaraGarut.ID",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QOC1vTTAzMVRyNXNVVmtvN1ZoMTMzZEVzalFZTmxzZy1vRTZzNWRSNmxIczQ0OE53WUVLVGhjX0VHVmdjc21JcG9VMVBtY250UmZ2amR5QkNkcDhzQlB6VUIzdTBRSlNBaGlZb1JtWQ?oc=5",
+      "published": "Fri, 04 Dec 2026 12:00:58 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina targeting four firms over the Falklands oil project directly touches the Sea Lion development thesis, raising legal and regulatory challenge risk to the project's timeline and costs (assuming the named firms include Navitas Petroleum or its partners).",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina reportedly targets four firms over a Falklands oil project, a likely legal and political risk for Sea Lion",
+      "summary": "Only the headline was available; the full article was not read. The headline says Argentina is targeting four firms over a Falklands oil project. It does not name the firms, the project or the measures. Sea Lion is the main Falklands oil development and central to the Navitas thesis, so Navitas and its partners are plausibly among those targeted, but this is not confirmed. The source is a small outlet (SuaraGarut.ID), and the story needs checking against primary sources.",
+      "why_it_matters": "Rated material. Legal and regulatory challenges to Sea Lion are a named watch item. Argentine action against companies tied to Falklands oil could raise legal risk, complicate project financing and lender appetite, and possibly delay development. That would hit the Sea Lion half of the thesis. The tier is provisional: if the firms targeted do not include Navitas or its Sea Lion partners, or if the measures are only symbolic and repeat earlier steps, this would drop to worth_a_look.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina is taking action against four firms in connection with a Falklands oil project; the firms and the nature of the action are not specified in the headline.",
+          "quote": "Argentina Targets Four Firms Over Falklands Oil Project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Navitas, or any of its Sea Lion partners or contractors, among the four firms Argentina is targeting, and what specific measures have been taken?",
+        "Does this Argentine action affect Sea Lion financing talks, lender appetite or the timing of the final investment decision?",
+        "What legal exposure does Navitas have to Argentine sanctions or proceedings, including assets, operations or counterparties in Argentina?",
+        "Has the UK or Falklands government responded, and does the action threaten any project permits or contractor commitments?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline saying Argentina is targeting four firms over a Falklands oil project. Sea Lion is effectively the Falklands oil development, so Argentine legal or regulatory action against firms involved directly threatens the Sea Lion half of the Navitas thesis. It could affect financing, lender appetite and the timing of the final investment decision. That fits the material criteria for a regulatory or legal action that directly affects the company. The tier is provisional, because the headline names neither the firms nor the measures, the outlet is small, and Argentina has taken similar and often symbolic steps before. Agent A's brief stays within the source: it quotes the headline accurately, says plainly that the firms and measures are unknown, and labels Navitas's involvement as plausible but unconfirmed. It also says when the tier should be lowered. There are no factual errors."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaUZUR04zekRocHNNdVJQcnlxM2N0aTBtWjdCNTh3VHJ4QjJUb1J3WWh6NTFOMmdnWWlSMUV4LXpQRjBtUkFDN19BQ20zUnBDTzU3MS1seEN3RlF3RkZZelVSWHZMLWxfUHVkLXd1RmR4di1SYVBEMg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaUZUR04zekRocHNNdVJQcnlxM2N0aTBtWjdCNTh3VHJ4QjJUb1J3WWh6NTFOMmdnWWlSMUV4LXpQRjBtUkFDN19BQ20zUnBDTzU3MS1seEN3RlF3RkZZelVSWHZMLWxfUHVkLXd1RmR4di1SYVBEMg?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "The Jerusalem Post",
+      "title": "Shufersal launches cheap cereals as Israeli supermarkets compete - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uaUZUR04zekRocHNNdVJQcnlxM2N0aTBtWjdCNTh3VHJ4QjJUb1J3WWh6NTFOMmdnWWlSMUV4LXpQRjBtUkFDN19BQ20zUnBDTzU3MS1seEN3RlF3RkZZelVSWHZMLWxfUHVkLXd1RmR4di1SYVBEMg?oc=5",
+      "published": "Sun, 06 Dec 2026 14:40:18 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Shufersal launching cheap cereals amid supermarket competition is a competitive pricing move that bears on the margin thesis, but a single product launch is unlikely to change the case by itself; watch for whether it signals a broader price war.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal launches low-priced cereals amid supermarket competition in Israel",
+      "summary": "Based on the headline only (the full article was not read), Shufersal has launched cheap cereals as Israeli supermarkets compete. The headline does not say whether these are private-label products, how they are priced, or how widely they will be sold.",
+      "why_it_matters": "This bears on the competition and margins parts of the thesis. A low-price product launch framed around supermarket competition suggests rising price competition in Israeli grocery, which is a risk to margins we should flag. It could also reflect a push into private label, which often carries better margins. A single product launch is unlikely to change the investment case on its own, so this is worth a look rather than material. It is worth tracking as a sign of how intense price competition is becoming.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Shufersal has launched cheap cereals.",
+          "quote": "Shufersal launches cheap cereals as Israeli supermarkets compete",
+          "verified": true
+        },
+        {
+          "claim": "The launch comes as Israeli supermarkets compete with each other.",
+          "quote": "as Israeli supermarkets compete",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are the new cereals private-label, and how do their gross margins compare with the branded products they replace?",
+        "Is this launch a response to price moves by specific competitors, such as discount chains, and do you expect wider price cuts across categories?",
+        "How is the current competitive price environment affecting overall gross and operating margins?",
+        "Are the new products also sold through the online channel, and how does private label perform online versus in stores?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUTW5VVFhiWEdqaVYyX0RJV1ZBamtueko4MERETnJIZFh5cFIyT1R5bGhnTHllcFlNMEFlNUl3NGdCeUVxSlZQQzVzbmZzY3RzY1RTQ2FtWEE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUTW5VVFhiWEdqaVYyX0RJV1ZBamtueko4MERETnJIZFh5cFIyT1R5bGhnTHllcFlNMEFlNUl3NGdCeUVxSlZQQzVzbmZzY3RzY1RTQ2FtWEE?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "The Jerusalem Post",
+      "title": "The Jerusalem Post - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUTW5VVFhiWEdqaVYyX0RJV1ZBamtueko4MERETnJIZFh5cFIyT1R5bGhnTHllcFlNMEFlNUl3NGdCeUVxSlZQQzVzbmZzY3RzY1RTQ2FtWEE?oc=5",
+      "published": "Sun, 06 Dec 2026 14:40:18 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The item has only a source name (The Jerusalem Post) and no headline or text, so I cannot confirm it concerns Shufersal's margins, online sales, competition, or controlling shareholder, and nothing here is actionable for the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3BqQWZ3WEE4ZHNUaDJ6eDEza3AwcGhobjZFWDRZdFg3Vkd4el9XX212TWlXazZ3SXZkZklmZVFXdE92N0VDc2V5WE8zTTNFMEMycndaejJyRFZDREtqSHd6R2lfczl3QTBwWFFTMzBteVU1bFBkZm5zT1ByYTBqakhXNFgxeVpMcWJlNkFRM1E5bmZURXNsTzE3NlBkdFhyamhqUGYtQVM0WTVkRWFQWWVCX2NPOVZ6TlpJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3BqQWZ3WEE4ZHNUaDJ6eDEza3AwcGhobjZFWDRZdFg3Vkd4el9XX212TWlXazZ3SXZkZklmZVFXdE92N0VDc2V5WE8zTTNFMEMycndaejJyRFZDREtqSHd6R2lfczl3QTBwWFFTMzBteVU1bFBkZm5zT1ByYTBqakhXNFgxeVpMcWJlNkFRM1E5bmZURXNsTzE3NlBkdFhyamhqUGYtQVM0WTVkRWFQWWVCX2NPOVZ6TlpJ?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Shufersal stock: Profit falls as Hyper Neto launch is planned - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQT3BqQWZ3WEE4ZHNUaDJ6eDEza3AwcGhobjZFWDRZdFg3Vkd4el9XX212TWlXazZ3SXZkZklmZVFXdE92N0VDc2V5WE8zTTNFMEMycndaejJyRFZDREtqSHd6R2lfczl3QTBwWFFTMzBteVU1bFBkZm5zT1ByYTBqakhXNFgxeVpMcWJlNkFRM1E5bmZURXNsTzE3NlBkdFhyamhqUGYtQVM0WTVkRWFQWWVCX2NPOVZ6TlpJ?oc=5",
+      "published": "Mon, 07 Dec 2026 01:29:30 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline suggests a profit decline at Shufersal alongside a planned Hyper Neto launch, which bears on margins and competition, but the paywalled article and the vague AD HOC NEWS source make the magnitude and an official earnings basis unclear, so it warrants verification before treating it as a thesis-level margin signal.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal profit falls as it plans a 'Hyper Neto' launch (headline only)",
+      "summary": "An AD HOC NEWS headline says Shufersal's profit has fallen and that a 'Hyper Neto' launch is planned. Only the headline was available; the full article was not read. The headline gives no figures, no period, no cause for the decline and no detail on what Hyper Neto is or when it launches.",
+      "why_it_matters": "A profit decline goes straight to the margin pillar of our thesis, so this is material. If Hyper Neto is a discount format, it may be a response to price competition and could dilute margins further, but the headline does not confirm this. The source is a secondary aggregator, so we should check the reported numbers against Shufersal's own filings before drawing conclusions.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Shufersal's profit has declined.",
+          "quote": "Shufersal stock: Profit falls as Hyper Neto launch is planned",
+          "verified": true
+        },
+        {
+          "claim": "Shufersal is planning a launch under the Hyper Neto name.",
+          "quote": "Hyper Neto launch is planned",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How large was the profit decline, and how much came from gross margin pressure versus higher operating costs?",
+        "What is Hyper Neto (format, positioning, store count, timing), and is it a response to discount competitors?",
+        "How will Hyper Neto affect group margins and the existing store base, including cannibalization of Shufersal-branded stores?",
+        "How did online sales and online profitability perform in the period?",
+        "What capital spending does the Hyper Neto launch require, and will it raise leverage?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline, but it reports two things that bear directly on the thesis: Shufersal's profit fell, and a new 'Hyper Neto' launch is planned. An earnings decline hits the margin pillar. A new format launch is a capital and strategy decision that may signal a response to discount competition. Together these meet the material bar for a concentrated holder, even though no figures are given. Agent A's brief stays within the headline. It says plainly that only the headline was read, invents no numbers or periods, presents the discount-format reading of Hyper Neto as unconfirmed, and advises checking the company's own filings. Its key facts match the source text. Agent B's worth_a_look underrates a reported profit decline for a margin-driven thesis."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMY0psek1aNGgtRTFZRktnY3V2TUtFdEFWbXBEWWJNakpRSlRzNXNTSG01b1ZMeHdodTFfa3JmRTNrOFhrcUFfR1M1SGFodDVkZEE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMY0psek1aNGgtRTFZRktnY3V2TUtFdEFWbXBEWWJNakpRSlRzNXNTSG01b1ZMeHdodTFfa3JmRTNrOFhrcUFfR1M1SGFodDVkZEE?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "וואלה כסף",
+      "title": "שופרסל מסתערת על שוק דגני הבוקר. איפה הקורנפלקס הכי זול? - וואלה כסף",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMY0psek1aNGgtRTFZRktnY3V2TUtFdEFWbXBEWWJNakpRSlRzNXNTSG01b1ZMeHdodTFfa3JmRTNrOFhrcUFfR1M1SGFodDVkZEE?oc=5",
+      "published": "Sun, 06 Dec 2026 08:03:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a daily price-move story on Shufersal's share price plus a consumer price-comparison piece on cereal, with no change to margins, online sales, management, competition or regulation that would affect the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rUmtLVG9TT09tdlhHeGlTVGtodGlldS1Cc3VRZURFTV9tYzBDUk1hT3FaSVV2QTJkS2VHVkRmTV9ETTc5Y0syMDVaNk1jdGJRQW5XU3lqOWxFc1l5UDFCYi1yUmpzT3p5c3FVVE5B?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rUmtLVG9TT09tdlhHeGlTVGtodGlldS1Cc3VRZURFTV9tYzBDUk1hT3FaSVV2QTJkS2VHVkRmTV9ETTc5Y0syMDVaNk1jdGJRQW5XU3lqOWxFc1l5UDFCYi1yUmpzT3p5c3FVVE5B?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "היום",
+      "title": "שופרסל נכנסת לשוק חדש עם מוצרים מאירופה - והמחירים מפתיעים - היום",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rUmtLVG9TT09tdlhHeGlTVGtodGlldS1Cc3VRZURFTV9tYzBDUk1hT3FaSVV2QTJkS2VHVkRmTV9ETTc5Y0syMDVaNk1jdGJRQW5XU3lqOWxFc1l5UDFCYi1yUmpzT3p5c3FVVE5B?oc=5",
+      "published": "Sun, 06 Dec 2026 14:17:51 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says Shufersal is entering a new market with European products at surprising prices, which touches its competitive position and margins, but the paywalled article gives no detail on scale, pricing impact, or financial effect, so it is relevant context rather than a clear change to the case.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal reportedly enters a 'new market' with European products at 'surprising' prices (headline only)",
+      "summary": "Only the headline was available; the full article was not read. It says Shufersal is entering a new market with products from Europe and that the prices are surprising. The headline does not say what the market is, whether this is a new category, channel or geography, or how big the initiative is. The source is a low-profile outlet, and the clickbait-style wording suggests this may be a consumer or promotional piece.",
+      "why_it_matters": "Rated worth_a_look. European imports at low prices could touch the thesis in three ways: Israel's import liberalization and price regulation, the pressure on gross margin from aggressive pricing, and Shufersal's competitive position against discounters. Without details on scale, margin impact or channel (including online), it is unlikely to change the investment case on its own. It should be checked against company disclosures.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shufersal is entering a new market with products sourced from Europe.",
+          "quote": "שופרסל נכנסת לשוק חדש עם מוצרים מאירופה",
+          "verified": true
+        },
+        {
+          "claim": "The headline describes the prices as surprising; no figures are given.",
+          "quote": "והמחירים מפתיעים",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the 'new market' being entered: a category, a private-label or import line, a format, or a geography?",
+        "Is this initiative tied to Israel's import reform (European standards), and what is the expected effect on gross margin?",
+        "Will these European products be sold through the online channel, and what share of sales could they reach?",
+        "Is the low pricing a response to competition from discounters or other importers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwcmtEcXBWYUlCY20wMkUxS005akZ1SlluMXpnRmwyeUtFRlhzUUFQc19UT2N4S01keUVXSUhITGRBQzBkTDNnY19zVFhkWU1WWktR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwcmtEcXBWYUlCY20wMkUxS005akZ1SlluMXpnRmwyeUtFRlhzUUFQc19UT2N4S01keUVXSUhITGRBQzBkTDNnY19zVFhkWU1WWktR?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "PassportNews",
+      "title": "שופרסל מסתערת על מדף דגני הבוקר עם בשורה חדשה לצרכנים בישראל - PassportNews",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwcmtEcXBWYUlCY20wMkUxS005akZ1SlluMXpnRmwyeUtFRlhzUUFQc19UT2N4S01keUVXSUhITGRBQzBkTDNnY19zVFhkWU1WWktR?oc=5",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This headline describes a consumer product launch on a cereal shelf, which is PR-style product news with no visible effect on Shufersal's margins, online growth, competition, or price regulation, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQSlZoUU45VDhmTmNLbU9UYTdVMGNVMl9XQk42dy1IbVZ1dlRycFh1Wk9uRURNSHZyOFRuRXJldl9zNkJLX3dkbHZTMmNReEpHUkZLZmVFNzVmaC1nc19TY2xHTjBPdUNSSzRCV0xOXzV0eGdCOUVKdUVzRGJwRkFla3p3bW0yVWl0Q1pMSWUwZXp4UU1KeUFESFN5aUlNU25WeHlrVkR2YjFha01kM3V4QzN6WTh2cDZudURRX014c09nVWk2MUVfRkd0S3g4elhxeEZKQjVMSDhmdEhSSFdzOFZHOHdkZFlNNnd6X3dQTFlNbktlek9pb3VaU0tqaGpCYUtJOHg0SkxicDJFT25ZcHVNSUxzczh1MzlTdGd3THVlNEtGemZjNVRTdzV0LXYtY0JqY1hCOW9qLTNVSW5OdkZqYTNvQlNkRk1qUEl3b2JHTlpkcENqRTlFdWJjTnFobkMyU2JMX2RHM1hKenN5dlc4bjJXZ0lwR1BJT2NXQmZ2SGlULUxPeldDaU5QU1ZaWlpyc0tIeFpWUFNFRGZnVl9DOVEtbEJKX2V6SG9zUnBfaVFzTmtkMDhFNlR4VjZ5bUlPc3kza0x2SWZfWmxKQ0FCd0dBbndlY3g4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQSlZoUU45VDhmTmNLbU9UYTdVMGNVMl9XQk42dy1IbVZ1dlRycFh1Wk9uRURNSHZyOFRuRXJldl9zNkJLX3dkbHZTMmNReEpHUkZLZmVFNzVmaC1nc19TY2xHTjBPdUNSSzRCV0xOXzV0eGdCOUVKdUVzRGJwRkFla3p3bW0yVWl0Q1pMSWUwZXp4UU1KeUFESFN5aUlNU25WeHlrVkR2YjFha01kM3V4QzN6WTh2cDZudURRX014c09nVWk2MUVfRkd0S3g4elhxeEZKQjVMSDhmdEhSSFdzOFZHOHdkZFlNNnd6X3dQTFlNbktlek9pb3VaU0tqaGpCYUtJOHg0SkxicDJFT25ZcHVNSUxzczh1MzlTdGd3THVlNEtGemZjNVRTdzV0LXYtY0JqY1hCOW9qLTNVSW5OdkZqYTNvQlNkRk1qUEl3b2JHTlpkcENqRTlFdWJjTnFobkMyU2JMX2RHM1hKenN5dlc4bjJXZ0lwR1BJT2NXQmZ2SGlULUxPeldDaU5QU1ZaWlpyc0tIeFpWUFNFRGZnVl9DOVEtbEJKX2V6SG9zUnBfaVFzTmtkMDhFNlR4VjZ5bUlPc3kza0x2SWZfWmxKQ0FCd0dBbndlY3g4?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "אולמרקטינג",
+      "title": "שופרסל מחזקת את פעילות היבוא הישיר והעצמאי בשוק דגני הבוקר במסגרת אסטרטגיית The Brands - אולמרקטינג",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQSlZoUU45VDhmTmNLbU9UYTdVMGNVMl9XQk42dy1IbVZ1dlRycFh1Wk9uRURNSHZyOFRuRXJldl9zNkJLX3dkbHZTMmNReEpHUkZLZmVFNzVmaC1nc19TY2xHTjBPdUNSSzRCV0xOXzV0eGdCOUVKdUVzRGJwRkFla3p3bW0yVWl0Q1pMSWUwZXp4UU1KeUFESFN5aUlNU25WeHlrVkR2YjFha01kM3V4QzN6WTh2cDZudURRX014c09nVWk2MUVfRkd0S3g4elhxeEZKQjVMSDhmdEhSSFdzOFZHOHdkZFlNNnd6X3dQTFlNbktlek9pb3VaU0tqaGpCYUtJOHg0SkxicDJFT25ZcHVNSUxzczh1MzlTdGd3THVlNEtGemZjNVRTdzV0LXYtY0JqY1hCOW9qLTNVSW5OdkZqYTNvQlNkRk1qUEl3b2JHTlpkcENqRTlFdWJjTnFobkMyU2JMX2RHM1hKenN5dlc4bjJXZ0lwR1BJT2NXQmZ2SGlULUxPeldDaU5QU1ZaWlpyc0tIeFpWUFNFRGZnVl9DOVEtbEJKX2V6SG9zUnBfaVFzTmtkMDhFNlR4VjZ5bUlPc3kza0x2SWZfWmxKQ0FCd0dBbndlY3g4?oc=5",
+      "published": "Sun, 06 Dec 2026 15:05:14 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Shufersal is strengthening direct, independent imports of breakfast cereals under its The Brands strategy, which bears on margins and import costs, but a single category-level sourcing move is unlikely to change the case by itself; the headline gives no sizing or margin figures.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal expands direct, independent cereal imports under its 'The Brands' strategy",
+      "summary": "Only the headline was available; the full article was not read. According to the headline, Shufersal is strengthening its direct and independent import activity in the breakfast cereal market as part of its 'The Brands' strategy. The headline gives no figures on volumes, products, margins or timing.",
+      "why_it_matters": "Direct imports and own-brand programs can widen gross margins by bypassing local suppliers and importers. They also support Shufersal's pricing position as competition and price regulation pressure the sector. That fits the margin side of the thesis, but a single category move like cereals is unlikely to change the investment case by itself. Rating: worth_a_look. Watch whether 'The Brands' scales across more categories and shows up in reported gross margin.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Shufersal is strengthening its direct and independent import activity in the breakfast cereal market.",
+          "quote": "שופרסל מחזקת את פעילות היבוא הישיר והעצמאי בשוק דגני הבוקר",
+          "verified": true
+        },
+        {
+          "claim": "The move is part of Shufersal's 'The Brands' strategy.",
+          "quote": "במסגרת אסטרטגיית The Brands",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What share of sales do direct imports and 'The Brands' products represent today, and what is the target?",
+        "What gross margin uplift do direct-import categories deliver compared with branded supplier products?",
+        "Which other categories are next for direct import, and how are currency and shipping cost risks managed?",
+        "How are major local suppliers responding, and is there any risk to supplier terms or shelf relationships?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblcxcjRsdWJ0VktjUjd1Z080Mi14RElPWms0X2xpMGt0akVCN09wRjBReEduMzV1Z3VjVmVpSTNQSWQ3aFBWRW4zSGhTOE1BSGlUd3gyeG9BNWxFNTMxdW1pSUJLelpaa05YVjhoLWVwXzFBYjQ0cVh5NURDMHlUZkZWX3lGY2pHcFl2ZnVWVHJWXzJ0NHlXbFBleU9aNEl5YzJFbVhZUTU3a1V3VWgtWGhwOEIwQjk4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblcxcjRsdWJ0VktjUjd1Z080Mi14RElPWms0X2xpMGt0akVCN09wRjBReEduMzV1Z3VjVmVpSTNQSWQ3aFBWRW4zSGhTOE1BSGlUd3gyeG9BNWxFNTMxdW1pSUJLelpaa05YVjhoLWVwXzFBYjQ0cVh5NURDMHlUZkZWX3lGY2pHcFl2ZnVWVHJWXzJ0NHlXbFBleU9aNEl5YzJFbVhZUTU3a1V3VWgtWGhwOEIwQjk4?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "Onto Innovation (ONTO) executive Dolev gave up 3,248 shares at $194.71 to cover taxes or an exercise price - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOblcxcjRsdWJ0VktjUjd1Z080Mi14RElPWms0X2xpMGt0akVCN09wRjBReEduMzV1Z3VjVmVpSTNQSWQ3aFBWRW4zSGhTOE1BSGlUd3gyeG9BNWxFNTMxdW1pSUJLelpaa05YVjhoLWVwXzFBYjQ0cVh5NURDMHlUZkZWX3lGY2pHcFl2ZnVWVHJWXzJ0NHlXbFBleU9aNEl5YzJFbVhZUTU3a1V3VWgtWGhwOEIwQjk4?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This item concerns Onto Innovation (ONTO), a different company, and reports a routine executive share withholding for taxes or exercise price, so it is not about Nova or its AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yVFVzbTJCdkdaRnROVE9FdXVXclNFVThjb0NvQjNKZTFycFo0TWRvZVdhYlFqT1BKTlY2b2JRZkJqNHJWTDBFa04wTFpsd3RZMjN3elB3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yVFVzbTJCdkdaRnROVE9FdXVXclNFVThjb0NvQjNKZTFycFo0TWRvZVdhYlFqT1BKTlY2b2JRZkJqNHJWTDBFa04wTFpsd3RZMjN3elB3?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Tower Semiconductor Ltd. (TSEM.TA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yVFVzbTJCdkdaRnROVE9FdXVXclNFVThjb0NvQjNKZTFycFo0TWRvZVdhYlFqT1BKTlY2b2JRZkJqNHJWTDBFa04wTFpsd3RZMjN3elB3?oc=5",
+      "published": "Sat, 05 Dec 2026 15:43:55 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The item is a generic Yahoo Finance stock quote page for Tower Semiconductor, not Nova, so it is not about the company and carries no news relevant to Nova's process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUNzNHlhU3V0SzJfTlotZExaWGE4SExFMXdpZmlZQm1VRE5zcy03OHdaRDVKQUlKcUUxUzM5eXhhVndWb196TnJpNnluaGZfeEc2TFZ5aURCdGtwTnlyaTh3RmZYQUdQTlRIZUZ1akY3XzZjVXF2VXZOTHlJWW9SVG1Oc1V1WndhbzMxcmROUkItdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUNzNHlhU3V0SzJfTlotZExaWGE4SExFMXdpZmlZQm1VRE5zcy03OHdaRDVKQUlKcUUxUzM5eXhhVndWb196TnJpNnluaGZfeEc2TFZ5aURCdGtwTnlyaTh3RmZYQUdQTlRIZUZ1akY3XzZjVXF2VXZOTHlJWW9SVG1Oc1V1WndhbzMxcmROUkItdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Earnings Calendar for: - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMUNzNHlhU3V0SzJfTlotZExaWGE4SExFMXdpZmlZQm1VRE5zcy03OHdaRDVKQUlKcUUxUzM5eXhhVndWb196TnJpNnluaGZfeEc2TFZ5aURCdGtwTnlyaTh3RmZYQUdQTlRIZUZ1akY3XzZjVXF2VXZOTHlJWW9SVG1Oc1V1WndhbzMxcmROUkItdw?oc=5",
+      "published": "Fri, 04 Dec 2026 09:13:26 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic earnings calendar listing from Yahoo Finance with no specific Nova information, so it is not actionable for the AI process-control thesis; any actual Nova earnings date or guidance would need to be checked in the company's own release.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NeHEyaEt5UUFDdVBJMldScVFZakZyZGJ6R29hdE5MaTNFU0duYlJ2X1hsTHFGZGo3a2ZZVGFrcXRnZHpfUzM2U2JYajF0UjVHS0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NeHEyaEt5UUFDdVBJMldScVFZakZyZGJ6R29hdE5MaTNFU0duYlJ2X1hsTHFGZGo3a2ZZVGFrcXRnZHpfUzM2U2JYajF0UjVHS0E?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "Elbit Systems Ltd. (ESLT) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NeHEyaEt5UUFDdVBJMldScVFZakZyZGJ6R29hdE5MaTNFU0duYlJ2X1hsTHFGZGo3a2ZZVGFrcXRnZHpfUzM2U2JYajF0UjVHS0E?oc=5",
+      "published": "Sat, 05 Dec 2026 04:18:50 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The item is a stock quote page for Elbit Systems (ESLT), an unrelated defense company, not Nova Semiconductors, so it has no bearing on the AI process-control equipment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLU1qbGViTTFOTlJfZGNaQ2NwVEoxUVhRVDc2bVhyNXEzZ1NRblU4RDRJNzJBTEFMNzQ1SUhpeFhtZE1JR1h4TFdSS2M0RkY4dXJNQ2NNYWRHTi02RWJEcTJUeEYteVRtRkZxbE9OTGRISDh3b0N0elE1UzhFbl9lTFBHYldKTzVWZ21Sb0RDSzIzS0U?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLU1qbGViTTFOTlJfZGNaQ2NwVEoxUVhRVDc2bVhyNXEzZ1NRblU4RDRJNzJBTEFMNzQ1SUhpeFhtZE1JR1h4TFdSS2M0RkY4dXJNQ2NNYWRHTi02RWJEcTJUeEYteVRtRkZxbE9OTGRISDh3b0N0elE1UzhFbl9lTFBHYldKTzVWZ21Sb0RDSzIzS0U?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Nova (NVMI) Stock May Look Stretched As Earnings Carry The Story - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLU1qbGViTTFOTlJfZGNaQ2NwVEoxUVhRVDc2bVhyNXEzZ1NRblU4RDRJNzJBTEFMNzQ1SUhpeFhtZE1JR1h4TFdSS2M0RkY4dXJNQ2NNYWRHTi02RWJEcTJUeEYteVRtRkZxbE9OTGRISDh3b0N0elE1UzhFbl9lTFBHYldKTzVWZ21Sb0RDSzIzS0U?oc=5",
+      "published": "Tue, 01 Dec 2026 12:10:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A generic valuation-commentary headline about stock price stretch ahead of earnings, with no new guidance, orders, export or competitive facts for Nova's AI process-control thesis, so it is a short-term price story.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NMzJyX0VOWXBiaXVDTDh3SGd2cUpEMVprVm1ONlFCaXNnbTd1QV8wdUhYa2c2WHRTNTgtdHZGTW9iRlBHUU40RzU4MUpiaUlkcGplSHQ4OHczV1hYR0NPWEx5bjRlUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NMzJyX0VOWXBiaXVDTDh3SGd2cUpEMVprVm1ONlFCaXNnbTd1QV8wdUhYa2c2WHRTNTgtdHZGTW9iRlBHUU40RzU4MUpiaUlkcGplSHQ4OHczV1hYR0NPWEx5bjRlUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 740.000 call (NVMI270219C00740000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NMzJyX0VOWXBiaXVDTDh3SGd2cUpEMVprVm1ONlFCaXNnbTd1QV8wdUhYa2c2WHRTNTgtdHZGTW9iRlBHUU40RzU4MUpiaUlkcGplSHQ4OHczV1hYR0NPWEx5bjRlUQ?oc=5",
+      "published": "Sun, 06 Dec 2026 23:39:32 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Feb 2027 call option on NVMI (Nova), a routine price and quote listing with no news on guidance, orders, export controls, China exposure, or competition that would bear on the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ka1czRldWVmhiQ0Rja3ZsM3NrQ2oxbEsweXZhSjV6X002Rnd4dWtidDdiT0hDRi12Q2ptblhMZnpBX3hlTzNHc1RoUUhKMnc5T09hZkl0X0ZLR1Yta1JvVXhoZFdyLU5GZmVLX1BR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ka1czRldWVmhiQ0Rja3ZsM3NrQ2oxbEsweXZhSjV6X002Rnd4dWtidDdiT0hDRi12Q2ptblhMZnpBX3hlTzNHc1RoUUhKMnc5T09hZkl0X0ZLR1Yta1JvVXhoZFdyLU5GZmVLX1BR?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 280.000 call (NVMI270219C00280000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ka1czRldWVmhiQ0Rja3ZsM3NrQ2oxbEsweXZhSjV6X002Rnd4dWtidDdiT0hDRi12Q2ptblhMZnpBX3hlTzNHc1RoUUhKMnc5T09hZkl0X0ZLR1Yta1JvVXhoZFdyLU5GZmVLX1BR?oc=5",
+      "published": "Sun, 06 Dec 2026 18:58:22 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options quote page for an NVMI Feb 2027 call option, a trading-instrument listing with no new information on Nova's AI-driven process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yeXVENm9kYk00cTU1ZUQxdThGV3RvRlliMlFyNjI2R2plN05RNzBvdTl3QXpnbV9Na3FXWmsxWE9yaUFpVW9pS25lUGs4c0xjSXhNSm9UNjJxY0tPWkcyUEtuWm1BV0dEZFFWQ0xDM0VCdjdWOEE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yeXVENm9kYk00cTU1ZUQxdThGV3RvRlliMlFyNjI2R2plN05RNzBvdTl3QXpnbV9Na3FXWmsxWE9yaUFpVW9pS25lUGs4c0xjSXhNSm9UNjJxY0tPWkcyUEtuWm1BV0dEZFFWQ0xDM0VCdjdWOEE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 210.000 put (NVMI271217P00210000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yeXVENm9kYk00cTU1ZUQxdThGV3RvRlliMlFyNjI2R2plN05RNzBvdTl3QXpnbV9Na3FXWmsxWE9yaUFpVW9pS25lUGs4c0xjSXhNSm9UNjJxY0tPWkcyUEtuWm1BV0dEZFFWQ0xDM0VCdjdWOEE?oc=5",
+      "published": "Sun, 06 Dec 2026 17:03:44 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance page for an options contract (NVMI Dec 2027 put) with a seasonal returns chart, a routine market-data item that carries no news about Nova's AI-driven process-control demand, guidance, orders, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80cW1ibVZlaGs0R212MkRYTW5EYUVTcEhhakNYRVFnOE9oeU50Q29YUDYzMTZTN1BtOFFDdjFjWTlIY1ZGTEM0bHhPMllnZXJJSG1wRUJHYUNlSHdONHBOMjRUZkdvUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80cW1ibVZlaGs0R212MkRYTW5EYUVTcEhhakNYRVFnOE9oeU50Q29YUDYzMTZTN1BtOFFDdjFjWTlIY1ZGTEM0bHhPMllnZXJJSG1wRUJHYUNlSHdONHBOMjRUZkdvUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 560.000 call (NVMI270219C00560000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80cW1ibVZlaGs0R212MkRYTW5EYUVTcEhhakNYRVFnOE9oeU50Q29YUDYzMTZTN1BtOFFDdjFjWTlIY1ZGTEM0bHhPMllnZXJJSG1wRUJHYUNlSHdONHBOMjRUZkdvUQ?oc=5",
+      "published": "Sun, 06 Dec 2026 09:25:48 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Feb 2027 call option on NVMI (Nova), a stock price listing with no company-specific news on guidance, orders, export controls, China exposure, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMGF5NXhUSTZldFktM1pTUXY5MExWdFBOTHlSdFRZdHZPV1NVYTl5RWE3S3J5RjQwSXNWQ3dGbkpGejh1aUc1ZjhoOHktWkQtcU90Y1ZUTW4tRDh0Y3lCcHNZdXQzcF9CODRKNDU3QnZwNHFobjJhRHFWQl9remZWNEpZdEw2TFhLLTU3bDJFZG1abkwy?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMGF5NXhUSTZldFktM1pTUXY5MExWdFBOTHlSdFRZdHZPV1NVYTl5RWE3S3J5RjQwSXNWQ3dGbkpGejh1aUc1ZjhoOHktWkQtcU90Y1ZUTW4tRDh0Y3lCcHNZdXQzcF9CODRKNDU3QnZwNHFobjJhRHFWQl9remZWNEpZdEw2TFhLLTU3bDJFZG1abkwy?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Vietnam.vn",
+      "title": "פסטיבל הספורט 2025 - אירוע ספורטיבי, תרבותי והומניטרי. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMGF5NXhUSTZldFktM1pTUXY5MExWdFBOTHlSdFRZdHZPV1NVYTl5RWE3S3J5RjQwSXNWQ3dGbkpGejh1aUc1ZjhoOHktWkQtcU90Y1ZUTW4tRDh0Y3lCcHNZdXQzcF9CODRKNDU3QnZwNHFobjJhRHFWQl9remZWNEpZdEw2TFhLLTU3bDJFZG1abkwy?oc=5",
+      "published": "Tue, 01 Dec 2026 00:29:52 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a sports and cultural festival in Vietnam (Hebrew title, likely a name collision) and is not about Nova the semiconductor process-control company, so it has no bearing on the AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjhYVDROLTdsbHVoUGNBaGE4cU0yeWh4a0tuM0RHYXVXUlVTdDhlYllmVlFxV1dKM1JYTllnTFRnd3hheTdvc3RkV0h3NWNZN3BkYWlkVW9XRmlXM0VtQXNpbVVVdzZFQnNUTUtjOGFOcWxCNVlVQVRzNjJib1NyMWt2RzR3M1FiN19XNnczTW9tMWloVGlPVXBVSHlQZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjhYVDROLTdsbHVoUGNBaGE4cU0yeWh4a0tuM0RHYXVXUlVTdDhlYllmVlFxV1dKM1JYTllnTFRnd3hheTdvc3RkV0h3NWNZN3BkYWlkVW9XRmlXM0VtQXNpbVVVdzZFQnNUTUtjOGFOcWxCNVlVQVRzNjJib1NyMWt2RzR3M1FiN19XNnczTW9tMWloVGlPVXBVSHlQZw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Moomoo",
+      "title": "Goldman Sachs Downgrades Camtek(CAMT.US) to Sell Rating - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMjhYVDROLTdsbHVoUGNBaGE4cU0yeWh4a0tuM0RHYXVXUlVTdDhlYllmVlFxV1dKM1JYTllnTFRnd3hheTdvc3RkV0h3NWNZN3BkYWlkVW9XRmlXM0VtQXNpbVVVdzZFQnNUTUtjOGFOcWxCNVlVQVRzNjJib1NyMWt2RzR3M1FiN19XNnczTW9tMWloVGlPVXBVSHlQZw?oc=5",
+      "published": "Thu, 03 Dec 2026 14:32:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Goldman Sachs downgrading Camtek to Sell is an analyst rating change, which is relevant sentiment context for the AI advanced-packaging inspection thesis but unlikely to change the case by itself without fundamental data such as guidance or orders.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Goldman Sachs downgrades Camtek to Sell",
+      "summary": "Per a Moomoo headline, Goldman Sachs has downgraded Camtek (CAMT.US) to a Sell rating. The full article was not read, so the prior rating, price target and Goldman's reasoning are unknown.",
+      "why_it_matters": "This is an analyst rating change, which by our rubric is context rather than a change to the investment case on its own, so it is worth_a_look. A move to Sell from a major bank is still a negative signal. It is worth checking whether Goldman's reasoning touches our thesis: AI-driven advanced packaging demand, big-customer orders, China exposure and export restrictions, or rising competition. If the downgrade rests on a fundamental change rather than valuation, it should be escalated.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Goldman Sachs downgraded Camtek to a Sell rating.",
+          "quote": "Goldman Sachs Downgrades Camtek(CAMT.US) to Sell Rating",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have you seen any slowdown or pushout in advanced packaging or AI-related orders from major customers?",
+        "How has China revenue exposure changed, and what is the impact of current or expected export restrictions?",
+        "Are you seeing increased competitive pressure on pricing or share in advanced packaging inspection?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUGxnY1NxOTg0elFyZ0dpcEZweTI0MUVZcGtfNzdkVTVUckx2RUtUY2pfTncyLWhJekwxMlpKUWF3ei1IVnRuaE5pSlpRTVU2ZlhSNEdrMEdGMjRHOU50ZEZ5RFRxcnVtb0J4OTFBLXVSdGotU0FDMEU3UTlSNDQ2TEZDbDVlSFpvMlplcDhvR1B2ZTVhOEVV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUGxnY1NxOTg0elFyZ0dpcEZweTI0MUVZcGtfNzdkVTVUckx2RUtUY2pfTncyLWhJekwxMlpKUWF3ei1IVnRuaE5pSlpRTVU2ZlhSNEdrMEdGMjRHOU50ZEZ5RFRxcnVtb0J4OTFBLXVSdGotU0FDMEU3UTlSNDQ2TEZDbDVlSFpvMlplcDhvR1B2ZTVhOEVV?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Moomoo",
+      "title": "New Analyst Forecast: $CAMT Given $105 Price Target - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUGxnY1NxOTg0elFyZ0dpcEZweTI0MUVZcGtfNzdkVTVUckx2RUtUY2pfTncyLWhJekwxMlpKUWF3ei1IVnRuaE5pSlpRTVU2ZlhSNEdrMEdGMjRHOU50ZEZ5RFRxcnVtb0J4OTFBLXVSdGotU0FDMEU3UTlSNDQ2TEZDbDVlSFpvMlplcDhvR1B2ZTVhOEVV?oc=5",
+      "published": "Thu, 03 Dec 2026 14:21:26 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A new analyst price target on Camtek ($105) is relevant sentiment context for the AI advanced-packaging inspection thesis, but a single analyst rating change is unlikely to alter the long-term case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Analyst sets $105 price target on Camtek (CAMT)",
+      "summary": "Based on the headline only (full article not read): an analyst has issued a new forecast on Camtek with a $105 price target. The headline does not name the firm, the rating, or whether this is a new or changed target.",
+      "why_it_matters": "An analyst price target is an opinion and changes nothing in Camtek's fundamentals. Nothing in the headline bears on guidance, big-customer orders, export restrictions, China exposure, or competition in advanced packaging inspection. Analyst rating changes fall under worth_a_look, so this is worth_a_look rather than material. Without the full article we cannot tell whether the call reflects new information on AI-driven demand.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "A new analyst forecast assigns Camtek a $105 price target.",
+          "quote": "New Analyst Forecast: $CAMT Given $105 Price Target",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is advanced packaging inspection demand from AI customers tracking in line with prior guidance?",
+        "Has China revenue exposure or export-restriction risk changed since the last guidance update?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85amRqelp0YUJJQ1dVWWdMZEIyNlFNV1R2b1g1d2lsM1FHT0l2c1dQcTcxMHg5TFBsRjFxdWx0ZWNFUHFCNG1GYTFiMWxEdW9yUUVYZE16NmNrZFliZmhrbFBDTnVDUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85amRqelp0YUJJQ1dVWWdMZEIyNlFNV1R2b1g1d2lsM1FHT0l2c1dQcTcxMHg5TFBsRjFxdWx0ZWNFUHFCNG1GYTFiMWxEdW9yUUVYZE16NmNrZFliZmhrbFBDTnVDUQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Jan 2027 145.000 put (CAMT270115P00145000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85amRqelp0YUJJQ1dVWWdMZEIyNlFNV1R2b1g1d2lsM1FHT0l2c1dQcTcxMHg5TFBsRjFxdWx0ZWNFUHFCNG1GYTFiMWxEdW9yUUVYZE16NmNrZFliZmhrbFBDTnVDUQ?oc=5",
+      "published": "Tue, 01 Dec 2026 19:23:18 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract, a generic price and trading listing with no news about Camtek's advanced packaging demand, guidance, customers, export exposure, or competition, so it does not bear on the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZE54d3dkbWVrM0xQZ3BmS0VUdWlUclUydGxxSGl0R3lSeXpLYzExN1VacWNReGdONm5JdkNaSXFoNERFeTVkWGJNWUo0MHNCZEg5eW4yRE5yVEdYRkVhaUs0TzVydWNUVXZ1TW1R?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZE54d3dkbWVrM0xQZ3BmS0VUdWlUclUydGxxSGl0R3lSeXpLYzExN1VacWNReGdONm5JdkNaSXFoNERFeTVkWGJNWUo0MHNCZEg5eW4yRE5yVEdYRkVhaUs0TzVydWNUVXZ1TW1R?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Jan 2027 125.000 call (CAMT270115C00125000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZE54d3dkbWVrM0xQZ3BmS0VUdWlUclUydGxxSGl0R3lSeXpLYzExN1VacWNReGdONm5JdkNaSXFoNERFeTVkWGJNWUo0MHNCZEg5eW4yRE5yVEdYRkVhaUs0TzVydWNUVXZ1TW1R?oc=5",
+      "published": "Sun, 06 Dec 2026 09:32:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract price chart page for a CAMT call option, not news about Camtek's business, guidance, customers, export exposure, or competition, so it does not bear on the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UXlVLWZvR25DWFVqMnFieVh4SjRLMUJpY3lfSDBsZndtSno0RUpUSGRxS2ZneUFfQUd5Q0VVRFpDV19KcU12Rmxucm5ST1ZJQ09hQkQ3RWJVQWp3cE1CU2pJVG9heWhQZTU4V1JB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UXlVLWZvR25DWFVqMnFieVh4SjRLMUJpY3lfSDBsZndtSno0RUpUSGRxS2ZneUFfQUd5Q0VVRFpDV19KcU12Rmxucm5ST1ZJQ09hQkQ3RWJVQWp3cE1CU2pJVG9heWhQZTU4V1JB?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Dec 2026 155.000 call (CAMT261218C00155000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51UXlVLWZvR25DWFVqMnFieVh4SjRLMUJpY3lfSDBsZndtSno0RUpUSGRxS2ZneUFfQUd5Q0VVRFpDV19KcU12Rmxucm5ST1ZJQ09hQkQ3RWJVQWp3cE1CU2pJVG9heWhQZTU4V1JB?oc=5",
+      "published": "Sun, 06 Dec 2026 19:58:17 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract price-chart page for a CAMT call option, not news about Camtek's business, competitive position, orders, guidance, or export exposure relevant to the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wX3pzeHhOTGZSeE5XRGY3QWxHbUN6X05iZ1ZESEs0Y0N1c0JMX2ZWYkpnSW00MTAzelp4R2Y0NGFKZk9xWDI5eFU3bGtFWHd1LUJMallOY2sxakxwblRmMW5EX2NNaV9o?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wX3pzeHhOTGZSeE5XRGY3QWxHbUN6X05iZ1ZESEs0Y0N1c0JMX2ZWYkpnSW00MTAzelp4R2Y0NGFKZk9xWDI5eFU3bGtFWHd1LUJMallOY2sxakxwblRmMW5EX2NNaV9o?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "המניה הישראלית שזינקה 140% ביומיים - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wX3pzeHhOTGZSeE5XRGY3QWxHbUN6X05iZ1ZESEs0Y0N1c0JMX2ZWYkpnSW00MTAzelp4R2Y0NGFKZk9xWDI5eFU3bGtFWHd1LUJMallOY2sxakxwblRmMW5EX2NNaV9o?oc=5",
+      "published": "Sun, 06 Dec 2026 10:22:31 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a daily price-move story about an unnamed Israeli stock, so it doesn't clearly concern Camtek, and a short-term 140% jump doesn't bear on the AI advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jWVNCQllnSVNBZ29fWFo2MjZfaHgybTJjbkZGUzZQelljQTktTFZHV0luSjdTOUx4Y29kS0JVd21KUjZubXR5TVVaMW5tNENsdEdPQVlFYTc0b1RuVzdn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jWVNCQllnSVNBZ29fWFo2MjZfaHgybTJjbkZGUzZQelljQTktTFZHV0luSjdTOUx4Y29kS0JVd21KUjZubXR5TVVaMW5tNENsdEdPQVlFYTc0b1RuVzdn?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "גולדמן זאקס נגד השוק: 6 מניות AI שכדאי לקנות עכשיו - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jWVNCQllnSVNBZ29fWFo2MjZfaHgybTJjbkZGUzZQelljQTktTFZHV0luSjdTOUx4Y29kS0JVd21KUjZubXR5TVVaMW5tNENsdEdPQVlFYTc0b1RuVzdn?oc=5",
+      "published": "Mon, 07 Dec 2026 04:14:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "A generic Hebrew-language listicle of six AI stocks to buy from a Goldman Zacks-style column; it does not concern Camtek specifically, gives no company-level information affecting its advanced packaging inspection thesis, and is promotional fluff.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmQtTU9kTUZIdzByYkp6bGJGdW55eU9hS01TRjExTkpDX0FLUXBFXzZ3LXRrMGVub2pNMWo4cXhvdUhlMjIxc2liS0lPYVVkNFU4aVFObm1qWHh0TXFlb1hIYURsM3BBTGtKVnljcmcxUVg0QVFzcWtTeVBybVQ3aGtxU285ZTh6bU56MWFGeDlMcGhOMWtiU0l4dFU1TTBG?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmQtTU9kTUZIdzByYkp6bGJGdW55eU9hS01TRjExTkpDX0FLUXBFXzZ3LXRrMGVub2pNMWo4cXhvdUhlMjIxc2liS0lPYVVkNFU4aVFObm1qWHh0TXFlb1hIYURsM3BBTGtKVnljcmcxUVg0QVFzcWtTeVBybVQ3aGtxU285ZTh6bU56MWFGeDlMcGhOMWtiU0l4dFU1TTBG?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Phoenix New Times",
+      "title": "Golden shovels, ‘YMCA,’ a $100 billion math error: Inside Trump’s Phoenix TSMC visit - Phoenix New Times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmQtTU9kTUZIdzByYkp6bGJGdW55eU9hS01TRjExTkpDX0FLUXBFXzZ3LXRrMGVub2pNMWo4cXhvdUhlMjIxc2liS0lPYVVkNFU4aVFObm1qWHh0TXFlb1hIYURsM3BBTGtKVnljcmcxUVg0QVFzcWtTeVBybVQ3aGtxU285ZTh6bU56MWFGeDlMcGhOMWtiU0l4dFU1TTBG?oc=5",
+      "published": "Fri, 04 Dec 2026 23:38:46 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Trump's visit to TSMC's Phoenix fab touches US manufacturing and tariff policy relevant to the thesis, but the headline is political color with no new capex, contract, or regulatory change disclosed, so it is unlikely to alter the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump visits TSMC's Phoenix site; local report flags a '$100 billion math error'",
+      "summary": "Only the headline was available; the full article was not read. Phoenix New Times reports on a Trump visit to TSMC's Phoenix (Arizona) operations. The headline mentions golden shovels, which suggests a groundbreaking-style ceremony, the song 'YMCA,' and a '$100 billion math error.' The headline does not say who made the error or which figure it concerns.",
+      "why_it_matters": "The visit points to continued US political engagement with TSMC's Arizona build-out. That bears on the fund's watch items of US tariffs, Taiwan geopolitics and capex plans. The headline reads as a local color piece, and nothing in it shows a change to TSMC's capex, contracts, guidance or regulatory treatment. The '$100 billion math error' is worth checking, because a misstated investment figure could reflect confusion or friction over TSMC's US commitments. Without the article, it could equally be a speaking gaffe with no bearing on the company. Rated worth_a_look: useful context on US–TSMC relations, unlikely to change the investment case by itself.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Trump visited TSMC's Phoenix site.",
+          "quote": "Inside Trump’s Phoenix TSMC visit",
+          "verified": true
+        },
+        {
+          "claim": "The report references a $100 billion math error connected to the visit.",
+          "quote": "a $100 billion math error",
+          "verified": true
+        },
+        {
+          "claim": "The visit featured golden shovels and 'YMCA'.",
+          "quote": "Golden shovels, ‘YMCA,’",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Has TSMC's total committed US (Arizona) investment figure changed, and what is the correct number?",
+        "Did the visit coincide with any new commitments, groundbreakings or agreements with the US administration, including on tariffs or incentives?",
+        "Has TSMC's capex allocation between Arizona and Taiwan changed in response to US political pressure?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: a local color story about a Trump visit to TSMC's Phoenix site, mentioning golden shovels, 'YMCA' and a '$100 billion math error.' Nothing in it shows a change to TSMC's capex, contracts, guidance or regulatory treatment, so it is not material. Still, a presidential visit to TSMC's Arizona build-out bears on US–TSMC relations, tariffs and geopolitics, which are core to the AI-chip thesis. The '$100 billion' reference likely concerns the size of TSMC's US investment commitment, which makes it more than pure noise. That fits worth_a_look as relevant context unlikely to change the case alone. Agent A's brief is faithful. Its three key facts match the headline. It says plainly that only the headline was read. It flags the groundbreaking interpretation as an inference ('suggests') and does not claim who made the math error. It contains no invented numbers or misstated facts."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Bloomberg",
+      "title": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
+      "published": "Sat, 05 Dec 2026 01:38:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline ties TSMC's US plant (a Taiwan-geopolitics and US-policy angle on its AI-chip thesis) to a Nvidia scandal that could cloud AI demand, but with only a headline visible it is unclear whether the scandal directly affects TSMC's orders or capex, so it is context to monitor rather than a confirmed change to the case.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump to tout TSMC US plant while an unspecified Nvidia scandal clouds the AI investment story",
+      "summary": "Headline only; the full Bloomberg article was not read. Per the headline, President Trump plans to promote a TSMC plant, while what Bloomberg calls an \"Nvidia scandal\" casts doubt over the broader AI bet. The headline gives no details on the plant, the event or the nature of the scandal.",
+      "why_it_matters": "Worth a look, not material on the headline alone. Presidential support for a TSMC plant points to continued US political backing, which may ease tariff and geopolitical pressure. However, Nvidia is a key AI customer, and any scandal that weakens AI demand or brings new export or regulatory action could affect advanced-node and packaging demand, which is the core of our thesis. The headline does not show a direct change to TSMC's earnings, capex or competitive position. We need the full article to judge how serious the Nvidia issue is and whether it reaches TSMC.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Trump is set to publicly promote a TSMC plant.",
+          "quote": "Trump to Tout TSMC Plant",
+          "verified": true
+        },
+        {
+          "claim": "An Nvidia scandal is clouding the AI investment story that underpins TSMC's growth.",
+          "quote": "Even as Nvidia Scandal Clouds AI Bet",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the nature of the Nvidia issue, and do you see any effect on Nvidia's wafer or CoWoS orders or on your AI-related revenue outlook?",
+        "Does the administration's support for your US plant come with commitments on tariff relief, subsidies or extra US capex?",
+        "Could any regulatory or export-control fallout from the Nvidia matter affect TSMC's shipments or customer mix?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The brief's headline and questions call it a 'US plant', but the source says only 'TSMC Plant' without naming a location. The inference is likely but not stated.",
+        "Key fact 2 adds 'that underpins TSMC's growth' to the quoted text. This is the analyst's own framing, not something the source says."
+      ],
+      "explanation": "The source is a single Bloomberg headline with no body text. Trump promoting a TSMC plant is mostly political PR on its own. However, the headline also reports an 'Nvidia scandal' clouding the AI bet. Nvidia is one of TSMC's largest AI customers, so anything that threatens AI demand or invites regulatory or export action is relevant to the thesis. The headline gives no detail on scale or substance, so it cannot be judged material. It is still more than noise for a concentrated holder whose thesis rests on AI chip demand, so worth_a_look fits. Agent A's brief is appropriately hedged: it says only the headline was read and labels its speculation as speculation. Its two minor overreaches are calling the plant a 'US' plant and adding 'underpins TSMC's growth' to a quoted fact. Neither materially misstates the source."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI1R1kyaFRGRGZYNnhaTDVZVWttcTZEMlRQRFUzaGtOaUl3bnY1VHowR2Q2RElYT3BRQ1JqWE9Mel9aa2pTSUx1M1hSQXVEZFdpNk43cDhJUnUzaWdta09jU1RQQW9mVUE0OFlxdkJDalhvblMwRHdpS0Y5eDk5SG5Gc01SOTB0Z0hGSkFWWG1kVHFYZ1V5NlZOMGs3UkJXOU95NUVURTdLbDZDNEJHQ3N0WjJaTTQtX3laeUt2TllOY2s2eklnaVVn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI1R1kyaFRGRGZYNnhaTDVZVWttcTZEMlRQRFUzaGtOaUl3bnY1VHowR2Q2RElYT3BRQ1JqWE9Mel9aa2pTSUx1M1hSQXVEZFdpNk43cDhJUnUzaWdta09jU1RQQW9mVUE0OFlxdkJDalhvblMwRHdpS0Y5eDk5SG5Gc01SOTB0Z0hGSkFWWG1kVHFYZ1V5NlZOMGs3UkJXOU95NUVURTdLbDZDNEJHQ3N0WjJaTTQtX3laeUt2TllOY2s2eklnaVVn?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The White House (.gov)",
+      "title": "President Trump Delivers Historic Investment in American Technological Dominance - The White House (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEI1R1kyaFRGRGZYNnhaTDVZVWttcTZEMlRQRFUzaGtOaUl3bnY1VHowR2Q2RElYT3BRQ1JqWE9Mel9aa2pTSUx1M1hSQXVEZFdpNk43cDhJUnUzaWdta09jU1RQQW9mVUE0OFlxdkJDalhvblMwRHdpS0Y5eDk5SG5Gc01SOTB0Z0hGSkFWWG1kVHFYZ1V5NlZOMGs3UkJXOU95NUVURTdLbDZDNEJHQ3N0WjJaTTQtX3laeUt2TllOY2s2eklnaVVn?oc=5",
+      "published": "Sun, 06 Dec 2026 01:56:25 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Generic White House headline about US technological investment with no named TSMC detail; it may relate to US chip manufacturing and tariff policy affecting the thesis, but the headline alone does not confirm a direct impact on TSMC's advanced-node or packaging position, so it warrants a check of the full text.",
+    "headline_only": true,
+    "brief": {
+      "headline": "White House touts 'historic investment' in US tech dominance; headline does not name TSMC",
+      "summary": "Only the headline was available; the full article was not read. The White House headline announces a 'historic investment in American technological dominance.' It does not say who is investing, how much, or in which sector. Nothing in the headline links it to TSMC, semiconductors, tariffs or chip policy.",
+      "why_it_matters": "US industrial and technology policy bears on our TSMC watch items: US tariffs, export limits and pressure to build capacity in the US, which affects capex and margins. If this involves new or expanded TSMC US fab or packaging commitments, or tariff-linked conditions, it could move the case. Without the article we cannot confirm TSMC is involved. That makes it worth_a_look, not material, until the details are checked.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The White House announced what it calls a historic investment aimed at American technological dominance; the headline gives no investor, amount or sector.",
+          "quote": "President Trump Delivers Historic Investment in American Technological Dominance",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does this White House announcement involve any new or expanded TSMC investment commitments in the US, and if so, what is the amount and timing?",
+        "Would any new US commitment raise TSMC's capex guidance or change its overseas fab margin dilution outlook?",
+        "Is the announcement tied to tariff relief, Section 232 semiconductor tariffs or subsidy terms that affect TSMC?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTUZLbktiMzBQYUdZem54UnBVb3J0UEVUT2lBOEVpZlVKYWkzdXM4eGgxOTlLellXclhZRlhnUlRHUWUzdkpQQkF1SEZEbzVRWjBtRkV0aElZYjdXQzVtUHd1Z3NtME8zTnA4bU51US0zMERUTlJ4Y0k4ZEhJQ0dVV2NmeVlJSmJ5QmJVSFZQSDBUNjhnUVZCbkNaVXp4aUt6U0hVUFRHbHJVOUE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTUZLbktiMzBQYUdZem54UnBVb3J0UEVUT2lBOEVpZlVKYWkzdXM4eGgxOTlLellXclhZRlhnUlRHUWUzdkpQQkF1SEZEbzVRWjBtRkV0aElZYjdXQzVtUHd1Z3NtME8zTnA4bU51US0zMERUTlJ4Y0k4ZEhJQ0dVV2NmeVlJSmJ5QmJVSFZQSDBUNjhnUVZCbkNaVXp4aUt6U0hVUFRHbHJVOUE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Motley Fool",
+      "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTUZLbktiMzBQYUdZem54UnBVb3J0UEVUT2lBOEVpZlVKYWkzdXM4eGgxOTlLellXclhZRlhnUlRHUWUzdkpQQkF1SEZEbzVRWjBtRkV0aElZYjdXQzVtUHd1Z3NtME8zTnA4bU51US0zMERUTlJ4Y0k4ZEhJQ0dVV2NmeVlJSmJ5QmJVSFZQSDBUNjhnUVZCbkNaVXp4aUt6U0hVUFRHbHJVOUE?oc=5",
+      "published": "Sat, 05 Dec 2026 13:15:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Motley Fool opinion piece promoting TSMC as a buy, with no new company-specific fact (no earnings, capex, customer, or regulatory change) that alters the thesis of leading advanced-chip manufacturing for AI.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJLbmJFcER5eFdJdDM0c0dLNlhlOHNpeEIyZlAyZVFCZ0xaY3JMVllpT3Etd2J6cEV2b2M1bW5SbXI4SUVuSnpCZlA2bkpYNWVIbXNZMEJWeHU0VURuZ1UzTEM1dmxyeUxNMW53eWhNWl92WXdTMmpwdG51bExvMlV0R0NvTzI2Ykw4bC05ZGo2RU9iQm9jdmVXYXNCZFpNaGkwbk1OQmxTMWxNQlRZSEVTa1Zhdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJLbmJFcER5eFdJdDM0c0dLNlhlOHNpeEIyZlAyZVFCZ0xaY3JMVllpT3Etd2J6cEV2b2M1bW5SbXI4SUVuSnpCZlA2bkpYNWVIbXNZMEJWeHU0VURuZ1UzTEM1dmxyeUxNMW53eWhNWl92WXdTMmpwdG51bExvMlV0R0NvTzI2Ykw4bC05ZGo2RU9iQm9jdmVXYXNCZFpNaGkwbk1OQmxTMWxNQlRZSEVTa1Zhdw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJLbmJFcER5eFdJdDM0c0dLNlhlOHNpeEIyZlAyZVFCZ0xaY3JMVllpT3Etd2J6cEV2b2M1bW5SbXI4SUVuSnpCZlA2bkpYNWVIbXNZMEJWeHU0VURuZ1UzTEM1dmxyeUxNMW53eWhNWl92WXdTMmpwdG51bExvMlV0R0NvTzI2Ykw4bC05ZGo2RU9iQm9jdmVXYXNCZFpNaGkwbk1OQmxTMWxNQlRZSEVTa1Zhdw?oc=5",
+      "published": "Sun, 06 Dec 2026 15:51:21 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock-commentary headline about a share-price move alongside profit growth, with no new operational, capital, or regulatory development for TSMC's advanced-node leadership, capex, or Taiwan and export risks, so it does not change the AI-chip thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcTJQbXh1eW5EU0xZRjl4cFNxVWplWDhvdlNmNEJWQTM0alo0aGkwcEFwWkJGaE1HTXVVeUxrRldhUEcwWkFGeC10SzVaY3pvR0ZpWXNfcElqUkJ1YmhtU25pUnNyWERxLU93VUpnR0VWb2NSYmNpQmxpQ003Q0hpdjQ0dkJxR01FTGtoWmdJUGM0ZGFpV3FzakY5Q0I5eE9JdXdPRjRFYUpMc0hXWl9ucGJ5bUtaT1oyMzVVVG12cWNNaVI0UFoyeldydE4wZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcTJQbXh1eW5EU0xZRjl4cFNxVWplWDhvdlNmNEJWQTM0alo0aGkwcEFwWkJGaE1HTXVVeUxrRldhUEcwWkFGeC10SzVaY3pvR0ZpWXNfcElqUkJ1YmhtU25pUnNyWERxLU93VUpnR0VWb2NSYmNpQmxpQ003Q0hpdjQ0dkJxR01FTGtoWmdJUGM0ZGFpV3FzakY5Q0I5eE9JdXdPRjRFYUpMc0hXWl9ucGJ5bUtaT1oyMzVVVG12cWNNaVI0UFoyeldydE4wZw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Motley Fool",
+      "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcTJQbXh1eW5EU0xZRjl4cFNxVWplWDhvdlNmNEJWQTM0alo0aGkwcEFwWkJGaE1HTXVVeUxrRldhUEcwWkFGeC10SzVaY3pvR0ZpWXNfcElqUkJ1YmhtU25pUnNyWERxLU93VUpnR0VWb2NSYmNpQmxpQ003Q0hpdjQ0dkJxR01FTGtoWmdJUGM0ZGFpV3FzakY5Q0I5eE9JdXdPRjRFYUpMc0hXWl9ucGJ5bUtaT1oyMzVVVG12cWNNaVI0UFoyeldydE4wZw?oc=5",
+      "published": "Fri, 04 Dec 2026 15:15:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Motley Fool opinion piece comparing TSMC and ASML as investments, with no new company-specific fact about TSMC's advanced-node leadership, capex, or AI demand that would change the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0REJ6WmRSNWtYdGRPZlNkRnh5OWU1U2s2aGlsd2lBSUtFUXctNk5oNXdjbjhZbVdRUnBUN2h5ZG5jZXUyX1lZODFpUW9LbnhreWtjeHhfS0JhdlhUTHhiNl9GTnZWOWM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0REJ6WmRSNWtYdGRPZlNkRnh5OWU1U2s2aGlsd2lBSUtFUXctNk5oNXdjbjhZbVdRUnBUN2h5ZG5jZXUyX1lZODFpUW9LbnhreWtjeHhfS0JhdlhUTHhiNl9GTnZWOWM?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "CTech",
+      "title": "Leumi Partners in advanced talks to acquire 10% of Tnuva at NIS 12 billion valuation - CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0REJ6WmRSNWtYdGRPZlNkRnh5OWU1U2s2aGlsd2lBSUtFUXctNk5oNXdjbjhZbVdRUnBUN2h5ZG5jZXUyX1lZODFpUW9LbnhreWtjeHhfS0JhdlhUTHhiNl9GTnZWOWM?oc=5",
+      "published": "Sun, 06 Dec 2026 16:41:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi Partners (Bank Leumi's investment arm) in advanced talks for a 10% stake in Tnuva, a deal that is not yet signed and is small relative to Leumi's capital base, so it does not clearly change the thesis of strong profitability and capital return, though it touches capital deployment and non-core investment decisions worth monitoring.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners in advanced talks to buy 10% of Tnuva at NIS 12 billion valuation",
+      "summary": "Only the headline was available; the full article was not read. According to CTech, Leumi Partners, Bank Leumi's investment arm, is in advanced talks to acquire a 10% stake in Tnuva. The headline puts Tnuva's valuation at NIS 12 billion. No terms, funding details, sellers or timing are given in the headline.",
+      "why_it_matters": "This is a capital allocation decision by Leumi's investment arm, so it touches the capital return part of our thesis. A minority stake in a single company is a financial investment, not a change to the core banking franchise. At the scale implied by the headline it is unlikely to change Leumi's capital position or earnings power on its own. That makes it worth_a_look rather than material. Things to watch: how much capital the deal ties up versus dividends and buybacks, whether it affects regulatory capital, and any regulatory or reputational exposure from Tnuva's dominant position in Israeli dairy. The talks are not yet a signed deal.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners is in advanced talks, not a completed deal, to acquire a 10% stake in Tnuva.",
+          "quote": "Leumi Partners in advanced talks to acquire 10% of Tnuva",
+          "verified": true
+        },
+        {
+          "claim": "The reported valuation for Tnuva is NIS 12 billion.",
+          "quote": "at NIS 12 billion valuation",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the total investment, and how will it be funded and treated for regulatory capital?",
+        "Does this deal change capacity or plans for dividends and buybacks?",
+        "What return and exit horizon does Leumi Partners target, and how does this fit its strategy for non-banking holdings?",
+        "Are there regulatory or concentration concerns with a bank-affiliated stake in Tnuva, given Tnuva's market position?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a single headline: Leumi Partners, the bank's investment arm, is in advanced talks to buy 10% of Tnuva at a NIS 12 billion valuation. That implies roughly NIS 1.2 billion. This is a minority financial investment, not M&A involving Leumi itself, a change of control or a capital raise. It is also only talks, not a signed deal. Measured against the capital base of a leading Israeli bank, a stake of this size is unlikely on its own to change capital return capacity, leverage or long-term earnings power. It is a capital allocation item worth monitoring, which fits worth_a_look rather than material. Agent A's brief matches the source. Its key facts and quotes are correct, it says plainly that only the headline was available, and it labels the deal as talks rather than completed. The reference to Tnuva's dominant dairy position is background knowledge raised as a question to watch, not presented as a fact from the source, so it is not an error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMHFidWtXX3lhdHlWcE11Y0lEY1dZZ0dDR0REM1BoVG5ZMzFRNjBmeHZ3T0FDa1pBSk5IZjNqWHdMUkxzcGN1ZVp6QWtZUklPSGlfVFVZY1JUQW9aVVBwZmlvekQzTmhX?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMHFidWtXX3lhdHlWcE11Y0lEY1dZZ0dDR0REM1BoVG5ZMzFRNjBmeHZ3T0FDa1pBSk5IZjNqWHdMUkxzcGN1ZVp6QWtZUklPSGlfVFVZY1JUQW9aVVBwZmlvekQzTmhX?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "Tnuva seeks investors at NIS 12b valuation before TASE IPO - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FMHFidWtXX3lhdHlWcE11Y0lEY1dZZ0dDR0REM1BoVG5ZMzFRNjBmeHZ3T0FDa1pBSk5IZjNqWHdMUkxzcGN1ZVp6QWtZUklPSGlfVFVZY1JUQW9aVVBwZmlvekQzTmhX?oc=5",
+      "published": "Sun, 06 Dec 2026 16:52:45 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The item concerns Tnuva, a food company's TASE IPO valuation, and is not about Bank Leumi's profitability, capital return, leverage, or the bank-specific watch items, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNmFCM29wMG82M2VENnRpRjJCRzNBd0ltRm4tNUp2SEVuTjBQWWZxamNTNU1rVUtONWhBejlPSnBnQlU2anFlMWRfdFVXdkVveDI1M2FWaUZTNHZIaWdR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNmFCM29wMG82M2VENnRpRjJCRzNBd0ltRm4tNUp2SEVuTjBQWWZxamNTNU1rVUtONWhBejlPSnBnQlU2anFlMWRfdFVXdkVveDI1M2FWaUZTNHZIaWdR?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "דירוג מניות הבנקים בנובמבר: המנצח המפתיע והמפסיד הגדול - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNmFCM29wMG82M2VENnRpRjJCRzNBd0ltRm4tNUp2SEVuTjBQWWZxamNTNU1rVUtONWhBejlPSnBnQlU2anFlMWRfdFVXdkVveDI1M2FWaUZTNHZIaWdR?oc=5",
+      "published": "Sun, 06 Dec 2026 10:02:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Monthly sector stock-performance ranking of Israeli bank shares, a market-move recap rather than Bank Leumi-specific news; it does not change the thesis on profitability, capital return, or leverage.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE56U2IxU1Y2VW85TS1OWDl3cVZGZHNtZ21hWWk5U2hkSXZ4bkIwNXRFcHA5aVhPNEtkV3F5cVlWcDdBQzZYR3d3bWxZTHZNdE8yNkFxRXBZS0FFY3Z4Ylp4YnlWMUNYdUpTVVlGdnV0UmFBLU05emtoSg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56U2IxU1Y2VW85TS1OWDl3cVZGZHNtZ21hWWk5U2hkSXZ4bkIwNXRFcHA5aVhPNEtkV3F5cVlWcDdBQzZYR3d3bWxZTHZNdE8yNkFxRXBZS0FFY3Z4Ylp4YnlWMUNYdUpTVVlGdnV0UmFBLU05emtoSg?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "CommercialCafe",
+      "title": "Florida Developer Secures $100 Million Loan for 800 Brickell - CommercialCafe",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56U2IxU1Y2VW85TS1OWDl3cVZGZHNtZ21hWWk5U2hkSXZ4bkIwNXRFcHA5aVhPNEtkV3F5cVlWcDdBQzZYR3d3bWxZTHZNdE8yNkFxRXBZS0FFY3Z4Ylp4YnlWMUNYdUpTVVlGdnV0UmFBLU05emtoSg?oc=5",
+      "published": "Fri, 04 Dec 2026 04:07:15 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns a Florida real estate developer's $100 million loan for an 800 Brickell project, which is not about Bank Hapoalim and has no bearing on its profitability, capital return, credit losses, or Israeli regulatory and credit-rating watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NTTF6NUNzWml4cm15eEpod1VtNG51V1dHd2U4b3ZONDJ2TDJzN2dfRVZQakZhZDZPZVNPT1dTcnR0R2JwRGtKM0kxbjEzcUst?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NTTF6NUNzWml4cm15eEpod1VtNG51V1dHd2U4b3ZONDJ2TDJzN2dfRVZQakZhZDZPZVNPT1dTcnR0R2JwRGtKM0kxbjEzcUst?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "בנק הפועלים - כלכלית בראשון: יעלה בידם? - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NTTF6NUNzWml4cm15eEpod1VtNG51V1dHd2U4b3ZONDJ2TDJzN2dfRVZQakZhZDZPZVNPT1dTcnR0R2JwRGtKM0kxbjEzcUst?oc=5",
+      "published": "Sun, 06 Dec 2026 12:45:16 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is vague and paywalled ('Will they succeed?' about Bank Hapoalim, from a Calcalist-style column), so it may be commentary on a strategy or deal that could matter to the profitability and capital-return thesis, but nothing concrete can be verified from the headline alone.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim: vague Funder headline ('Economic at Rishon: Will they succeed?') with no identifiable news",
+      "summary": "Funder published an item titled 'בנק הפועלים - כלכלית בראשון: יעלה בידם?' ('Bank Hapoalim - economic at Rishon / at first: will they succeed?'). The full article was not read; only the headline is available. The headline names no event, numbers, rate decision, credit loss, dividend, buyback, regulatory change or management change.",
+      "why_it_matters": "Nothing in the headline points to a change in Hapoalim's profitability, capital return, credit quality, regulation or leverage. It reads like a commentary or opinion piece from a fund and market site, not a disclosure or hard news. On the headline alone it is noise. It should only be revisited if the full article turns out to contain a specific development, such as a strategic initiative or a competitive move.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Funder ran a headline on Bank Hapoalim posing an open question about whether 'they' will succeed, with no specific event stated.",
+          "quote": "בנק הפועלים - כלכלית בראשון: יעלה בידם?",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SOVp6RVg2Z0p6QWRtNFRwcDJaMWMtYnJyMDlWU09jOGxjVzRab0JJSFFuekVqTDNVZHg0NkVNWjVHNlNaa0V0Zkk1VWJhblFjTi1LUFY0c2lybVAwRU9nUXBpcGlnRzlfS3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SOVp6RVg2Z0p6QWRtNFRwcDJaMWMtYnJyMDlWU09jOGxjVzRab0JJSFFuekVqTDNVZHg0NkVNWjVHNlNaa0V0Zkk1VWJhblFjTi1LUFY0c2lybVAwRU9nUXBpcGlnRzlfS3c?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SOVp6RVg2Z0p6QWRtNFRwcDJaMWMtYnJyMDlWU09jOGxjVzRab0JJSFFuekVqTDNVZHg0NkVNWjVHNlNaa0V0Zkk1VWJhblFjTi1LUFY0c2lybVAwRU9nUXBpcGlnRzlfS3c?oc=5",
+      "published": "Wed, 02 Dec 2026 14:22:14 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "The item reports that Zeev Hogi, manager of the Bit payments app (a bank-consortium venture) and a 30-year Hapoalim veteran, is leaving; this touches management continuity and digital competition, but it is not the bank's CEO or CFO and is unlikely to change the profitability or capital-return thesis by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Head of Bit payment app, Ze'ev Hogi, leaving Bank Hapoalim after 30 years",
+      "summary": "According to the headline only (the full article was not read), Ze'ev Hogi, manager of Bit, Bank Hapoalim's payments app, is leaving the bank after 30 years there. The headline gives no reason for the departure, no timing and no successor.",
+      "why_it_matters": "Bit is a key part of Hapoalim's retail and payments franchise, where competition is rising. Losing its long-serving head creates some execution and continuity risk. However, this is a divisional departure, not a CEO or CFO change. On its own it is unlikely to change the profitability and capital-return thesis. Rating: worth_a_look.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The manager of Bit, Ze'ev Hogi, is leaving after 30 years at Hapoalim.",
+          "quote": "אחרי 30 שנה בפועלים: מנהל ביט זאב חוגי עוזב",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Why is Ze'ev Hogi leaving, and who will lead Bit going forward?",
+        "Does this departure signal any change in Bit's strategy, monetization plans or structure, such as a spin-off or partnership?",
+        "How is Bit positioned against rising competition in digital payments in Israel?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1786918": {
+    "item": {
+      "id": "maya-1786918",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1786918",
+      "published": "2026-12-06",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE filing about dormant shares and a change in share count, with no company named, so it is probably an administrative notice, but a share count change could signal a capital action affecting the thesis's capital-return story, so it is worth checking the filing.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim: routine TASE notice of a change in the number of dormant shares",
+      "summary": "Only the headline was available; the full filing was not read. TASE published a notice titled 'Dormant shares - change in number of shares' for Bank Hapoalim. The headline gives no figures, direction or reason for the change.",
+      "why_it_matters": "Dormant shares are shares held by the company itself. A change in their number often reflects buyback execution, which ties to the capital return part of the thesis. On its face, though, this is a routine mechanical exchange notice. Nothing in the headline suggests a new or changed buyback programme or dividend policy. Rated noise unless the full filing shows a material change in capital return.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of the bank's dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות (published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the change in dormant shares reflect purchases under the existing buyback programme, and how much of the programme has been executed to date?",
+        "Are there any planned changes to the buyback or dividend payout policy?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KMVVCaUFRUVVzSUpLTkJFdXRLVnk2MVl5b0VkTllqVENHYzdlYVR1S0hMVXpkMkdIQWt1VDlSdmNOZk1UMFhteC1GR2JqQWhKdUZuNGxrMVlPVlE5eTFsVmVxZlZhU1pkR0dRbUE1UDNFSU8zc0dUeXN3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KMVVCaUFRUVVzSUpLTkJFdXRLVnk2MVl5b0VkTllqVENHYzdlYVR1S0hMVXpkMkdIQWt1VDlSdmNOZk1UMFhteC1GR2JqQWhKdUZuNGxrMVlPVlE5eTFsVmVxZlZhU1pkR0dRbUE1UDNFSU8zc0dUeXN3?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Enlight Renewable Energy (ENLT) Institutional Ownership 2026 $ENLT - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KMVVCaUFRUVVzSUpLTkJFdXRLVnk2MVl5b0VkTllqVENHYzdlYVR1S0hMVXpkMkdIQWt1VDlSdmNOZk1UMFhteC1GR2JqQWhKdUZuNGxrMVlPVlE5eTFsVmVxZlZhU1pkR0dRbUE1UDNFSU8zc0dUeXN3?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a MarketBeat institutional ownership listing, a routine 13F-style filing summary with no new fact about Enlight's projects, financing, guidance, or policy exposure that would change the thesis of growth from its Israel, Europe and US renewable pipeline.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mOXFaOERTVjE1S0pjcE9PZUtGYWp3c0RvOU44QzcxZ3NMaE9jbXpmNE5DZnRxOUMyOWk4Z1R1enRzZUUtVWJVR29KUmNEcDFI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mOXFaOERTVjE1S0pjcE9PZUtGYWp3c0RvOU44QzcxZ3NMaE9jbXpmNE5DZnRxOUMyOWk4Z1R1enRzZUUtVWJVR29KUmNEcDFI?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "אנלייט ושמיר אנרגיה חתמו על הסכם רכישת חשמל - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mOXFaOERTVjE1S0pjcE9PZUtGYWp3c0RvOU44QzcxZ3NMaE9jbXpmNE5DZnRxOUMyOWk4Z1R1enRzZUUtVWJVR29KUmNEcDFI?oc=5",
+      "published": "Sun, 06 Dec 2026 07:25:13 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Enlight signing a power purchase agreement with Shamir Energy is a contract that could support revenue from its Israeli renewable pipeline, but the headline gives no size, tenor, or pricing, so it is unlikely to change the thesis by itself until the terms are known.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Enlight signs power purchase agreement with Shamir Energy (headline only)",
+      "summary": "According to a Funder headline, Enlight and Shamir Energy have signed a power purchase agreement (PPA). Only the headline was available and the full article was not read. The volume, price, duration, and which Enlight projects the PPA covers are unknown.",
+      "why_it_matters": "PPAs give revenue visibility and support project financing, which fits the thesis of growth from the project pipeline, including in Israel. Without the size or terms, we cannot tell whether this is a major contract or a routine commercial deal. The counterparty appears to be a smaller Israeli energy player, so it is unlikely to change the case by itself. Rated worth_a_look, not material, unless the full details show a large volume or a link to a key project.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Enlight and Shamir Energy signed a power purchase agreement.",
+          "quote": "אנלייט ושמיר אנרגיה חתמו על הסכם רכישת חשמל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the contracted volume (MW/GWh), term, and pricing structure of the Shamir Energy PPA?",
+        "Which projects does the PPA cover, and does it enable financing or commercial operation of any pipeline assets?",
+        "How large is Shamir Energy's credit exposure, and what credit support backs the agreement?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The brief calls Shamir Energy 'a smaller Israeli energy player'. The headline does not say this. It is hedged ('appears') but is still an outside assumption."
+      ],
+      "explanation": "The source is only a Funder headline saying that Enlight and Shamir Energy signed a power purchase agreement. It gives no volume, term, price or project, so nothing shows this is a major contract that would change the pipeline-growth thesis. PPAs are a routine part of Enlight's business. Without size or strategic significance, this is relevant context (worth_a_look), not material. Agent A's brief matches the headline, quotes it accurately and clearly says the details are unknown. Its one weakness is the unsupported description of the counterparty's size."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE5Cb3ZUNzVReDVoRFlIZnJZTW11VjFuc3RieU9NN1hhcnB1UHdjd0cxMmNnZ0NrX0JLRGlDTXZObnR5bndmQVBEcTNLZDBUZDZFZElEQkNXYjEzTjUyT3FfeGNwdzh6TlZORnR0cU1VSjE5dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Cb3ZUNzVReDVoRFlIZnJZTW11VjFuc3RieU9NN1hhcnB1UHdjd0cxMmNnZ0NrX0JLRGlDTXZObnR5bndmQVBEcTNLZDBUZDZFZElEQkNXYjEzTjUyT3FfeGNwdzh6TlZORnR0cU1VSjE5dw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "מקור ראשון",
+      "title": "״שורשי יפתח״: תפוחי אדמה מהעוטף לזכר סרן יפתח יעבץ - מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Cb3ZUNzVReDVoRFlIZnJZTW11VjFuc3RieU9NN1hhcnB1UHdjd0cxMmNnZ0NrX0JLRGlDTXZObnR5bndmQVBEcTNLZDBUZDZFZElEQkNXYjEzTjUyT3FfeGNwdzh6TlZORnR0cU1VSjE5dw?oc=5",
+      "published": "Sun, 06 Dec 2026 09:38:06 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a potato-growing story in the Gaza envelope honoring a fallen soldier and has no connection to Enlight Renewable Energy, its renewable project pipeline, financing, or the tax-credit and subsidy policies the fund is watching.",
+    "headline_only": true
   }
 }
