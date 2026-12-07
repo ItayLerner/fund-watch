@@ -24326,5 +24326,384 @@
     "tier": "noise",
     "reason": "The headline is about a potato-growing story in the Gaza envelope honoring a fallen soldier and has no connection to Enlight Renewable Energy, its renewable project pipeline, financing, or the tax-credit and subsidy policies the fund is watching.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZFlpXzZHUVZrYkpJbWxTVTcxdkhia0tsdlRUTDFEbEZ0TXFaOEZzaDNGV3BhZXM5M0VzR3ludG1BdENOMHF1bGg4ZTRZc3ljdXMxaHppYjNNaEZheDFUcWZ3aXdYUVZ4UUwwdVp6M2lJY1E2WlA5U2pVQVI5a1pOeVZB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZFlpXzZHUVZrYkpJbWxTVTcxdkhia0tsdlRUTDFEbEZ0TXFaOEZzaDNGV3BhZXM5M0VzR3ludG1BdENOMHF1bGg4ZTRZc3ljdXMxaHppYjNNaEZheDFUcWZ3aXdYUVZ4UUwwdVp6M2lJY1E2WlA5U2pVQVI5a1pOeVZB?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Wisevoter",
+      "title": "Argentina Moves to Sanction Subsea 7 Over Sea Lion Project - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZFlpXzZHUVZrYkpJbWxTVTcxdkhia0tsdlRUTDFEbEZ0TXFaOEZzaDNGV3BhZXM5M0VzR3ludG1BdENOMHF1bGg4ZTRZc3ljdXMxaHppYjNNaEZheDFUcWZ3aXdYUVZ4UUwwdVp6M2lJY1E2WlA5U2pVQVI5a1pOeVZB?oc=5",
+      "published": "Mon, 07 Dec 2026 07:15:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentine government moves to sanction Subsea 7 over the Sea Lion project, a legal/regulatory challenge that could affect the Falklands development thesis via contractor disruption, cost, and timing risk for Navitas's Sea Lion development.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina moves to sanction Subsea 7 over its work on Sea Lion",
+      "summary": "A Wisevoter headline reports that Argentina is moving to sanction Subsea 7 over the Sea Lion project in the Falklands, which Navitas is developing. Only the headline was available; the full article was not read. The headline does not give the scope, timing or legal basis of the sanctions, and does not say whether Navitas or other partners are named.",
+      "why_it_matters": "Sea Lion development is half of the fund's thesis, and legal challenges to the project are on our watch list. Argentine sanctions against a service contractor tied to Sea Lion could raise execution risk in three ways. They could deter contractors, add cost or delay, or complicate project financing if lenders or suppliers avoid sanctions exposure. Argentina's sovereignty dispute over the Falklands makes this a recurring risk rather than a one-off. Because it is a government action aimed directly at the company's key development project, I rate it material, but the practical impact is unclear. The source is a low-profile outlet and the details are unknown, so this needs confirmation from primary sources before we draw conclusions.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina is moving to sanction Subsea 7 in connection with the Sea Lion project.",
+          "quote": "Argentina Moves to Sanction Subsea 7 Over Sea Lion Project",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is Subsea 7's role on Sea Lion, and would Argentine sanctions affect its ability or willingness to perform under its contract?",
+        "Could the sanctions delay the Sea Lion schedule or raise its cost, and are alternative contractors available if needed?",
+        "Do the Argentine measures extend, or could they extend, to Navitas, its partners or Sea Lion lenders, and how might this affect the project financing?",
+        "What legal and diplomatic protections (UK government support, contract clauses) does the project have against Argentine sanctions?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor: the brief says legal challenges to the project are 'on our watch list'. That is not in the source or the thesis given and is unsupported framing.",
+        "Minor: the brief's headline paraphrases the source as 'over its work on Sea Lion'. The source says only 'Over Sea Lion Project' and does not describe Subsea 7's role."
+      ],
+      "explanation": "The source is only a headline: Argentina is moving to sanction Subsea 7 over the Sea Lion project. Sea Lion is half of the thesis. A government sanction aimed at a contractor working on that project directly affects the company's key development asset, and it could raise execution, cost or financing risk. That fits the material category of a government or regulatory action that directly affects the company, though the practical impact is uncertain and Argentina has a history of largely symbolic measures. Agent A states clearly that only the headline was available and that scope and details are unknown. Its one key fact is quoted accurately. Its analysis of risk channels is presented as conditional reasoning, not as claims from the source. Apart from the minor framing points listed, the brief is faithful."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWU9PcjdLcHpDQUlOa0VBc0p1RkRJLWsxbWY0VWdUb3hrYXR4bWloVkRDcDgybWhJZjdna1V2cXhjdlE3V3BhT1lGU2FnZnd1RklBQ1hQTXpBTHNmNWZ5ZzdiSzU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWU9PcjdLcHpDQUlOa0VBc0p1RkRJLWsxbWY0VWdUb3hrYXR4bWloVkRDcDgybWhJZjdna1V2cXhjdlE3V3BhT1lGU2FnZnd1RklBQ1hQTXpBTHNmNWZ5ZzdiSzU?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "מנדי הניג - כל הכתבות והמידע הקשורים למנדי הניג - עמוד 57 - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RWU9PcjdLcHpDQUlOa0VBc0p1RkRJLWsxbWY0VWdUb3hrYXR4bWloVkRDcDgybWhJZjdna1V2cXhjdlE3V3BhT1lGU2FnZnd1RklBQ1hQTXpBTHNmNWZ5ZzdiSzU?oc=5",
+      "published": "Sat, 05 Dec 2026 17:26:56 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew-language author index page for Mendy Haniga's articles on BizPortal and does not concern Navitas Petroleum, Shenandoah, Sea Lion, or any of the watched oil supply, debt, or outage factors.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wazNvOHVxUTVveXN5UEJpcFVrS2pxdlBaS2hTWEpDcEFtU2N0ZVF3MXZsMjRMelFPeXdaQkVLVlRHdWl5OFloNDVCRGtKeW9WbzNXU2tn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wazNvOHVxUTVveXN5UEJpcFVrS2pxdlBaS2hTWEpDcEFtU2N0ZVF3MXZsMjRMelFPeXdaQkVLVlRHdWl5OFloNDVCRGtKeW9WbzNXU2tn?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "פואנטה",
+      "title": "שופרסל - פואנטה",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wazNvOHVxUTVveXN5UEJpcFVrS2pxdlBaS2hTWEpDcEFtU2N0ZVF3MXZsMjRMelFPeXdaQkVLVlRHdWl5OFloNDVCRGtKeW9WbzNXU2tn?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is only a source tag ('Shufersal - Puenta', published by Puenta) with no visible content indicating a material event for the margin and online-growth thesis, so it cannot be judged as material from the headline alone.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1faXQ2Ym9yWUhDRDQ0LWczMGl3MGd0VDR1N21UTFBERG5RTTY2eHBERHB6eDhtc1RWSkhXN1lZbUtfN3AxRVUtVWxpRVM5ZFlTVF9oclpnODZaTU8tRVdNNGdRZ3NHYzg5Q2VmRXQzeEhIR1VIdERJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1faXQ2Ym9yWUhDRDQ0LWczMGl3MGd0VDR1N21UTFBERG5RTTY2eHBERHB6eDhtc1RWSkhXN1lZbUtfN3AxRVUtVWxpRVM5ZFlTVF9oclpnODZaTU8tRVdNNGdRZ3NHYzg5Q2VmRXQzeEhIR1VIdERJ?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "רשת 13",
+      "title": "שופרסל: המחירים עולים, הרווחים צונחים: האם הישראלים מצביעים בעגלה? - רשת 13",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1faXQ2Ym9yWUhDRDQ0LWczMGl3MGd0VDR1N21UTFBERG5RTTY2eHBERHB6eDhtc1RWSkhXN1lZbUtfN3AxRVUtVWxpRVM5ZFlTVF9oclpnODZaTU8tRVdNNGdRZ3NHYzg5Q2VmRXQzeEhIR1VIdERJ?oc=5",
+      "published": "Sun, 06 Dec 2026 10:50:36 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline suggests Shufersal's profits are falling amid rising prices, touching the margin thesis, but it reads as a consumer-sentiment feature from a TV outlet rather than a company-specific filing or earnings release, so it warrants a check of the actual numbers rather than immediate action.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Israeli TV feature says Shufersal prices are rising while profits fall and asks if shoppers are pulling back",
+      "summary": "Based on the headline only; the full article was not read. Reshet 13 reports that at Shufersal prices are rising while profits are falling sharply. It asks whether Israelis are \"voting with their cart\", meaning switching stores or cutting spending in protest. The headline gives no figures, no period and no source for the profit claim.",
+      "why_it_matters": "This goes to the core of the thesis on margins and to consumer spending and competition. Falling profits alongside higher prices point to margin pressure, and shoppers moving to cheaper rivals would mean rising competition. It is rated worth_a_look rather than material for two reasons. It reads as a consumer or media feature, not a company disclosure. It also likely repeats already-published results, though that is unconfirmed. Check it against Shufersal's latest reported results and any signs of customer loss to discounters or political pressure on prices.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "The headline says Shufersal's prices are rising while its profits are falling sharply.",
+          "quote": "שופרסל: המחירים עולים, הרווחים צונחים",
+          "verified": true
+        },
+        {
+          "claim": "The piece asks whether Israeli consumers are reacting through their shopping choices, a possible sign of customer loss or a boycott.",
+          "quote": "האם הישראלים מצביעים בעגלה?",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much of the recent profit decline comes from gross margin pressure versus operating costs, and what is the plan to restore margins?",
+        "Are you seeing measurable loss of basket share or traffic to discount competitors, and how is online sales growth holding up?",
+        "Is there any new regulatory or political pressure on food pricing linked to recent price increases?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZSFFpYUlneXlHanBhajN1NVNoLXdDTm8wc1NrQlhXbmlRM1hpZEVyX3FWaUV5LUFTa0ltaVdWYjBRXzIzbmZpbkxFY21pSFVKekdjNkM3LW9sY3c4T29iS0s4bWtkQ0tDTW1hc2hYNTE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZSFFpYUlneXlHanBhajN1NVNoLXdDTm8wc1NrQlhXbmlRM1hpZEVyX3FWaUV5LUFTa0ltaVdWYjBRXzIzbmZpbkxFY21pSFVKekdjNkM3LW9sY3c4T29iS0s4bWtkQ0tDTW1hc2hYNTE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "פאלו אלטו צפויה לזנק 7% בפתיחה בתל אביב - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZSFFpYUlneXlHanBhajN1NVNoLXdDTm8wc1NrQlhXbmlRM1hpZEVyX3FWaUV5LUFTa0ltaVdWYjBRXzIzbmZpbkxFY21pSFVKekdjNkM3LW9sY3c4T29iS0s4bWtkQ0tDTW1hc2hYNTE?oc=5",
+      "published": "Sun, 06 Dec 2026 22:33:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Palo Alto Networks, a cybersecurity company, expected to jump 7% at the Tel Aviv open; it is not about Nova or semiconductor process-control demand, so it is a daily price-move story with no bearing on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DMHhCa1BEVXFxMGpubUpBSkVTTmVpbjNNUFpOdlNPTUhNQ1VKNVRISzBQcmc4akVmZUZUZVVCZ1poQ1F2clZnVUpGemg1cUhL?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DMHhCa1BEVXFxMGpubUpBSkVTTmVpbjNNUFpOdlNPTUhNQ1VKNVRISzBQcmc4akVmZUZUZVVCZ1poQ1F2clZnVUpGemg1cUhL?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Stock Titan",
+      "title": "Camtek (CAMT) Stock Chart - Stock Titan",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1DMHhCa1BEVXFxMGpubUpBSkVTTmVpbjNNUFpOdlNPTUhNQ1VKNVRISzBQcmc4akVmZUZUZVVCZ1poQ1F2clZnVUpGemg1cUhL?oc=5",
+      "published": "Mon, 07 Dec 2026 04:33:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a stock price chart page for Camtek (CAMT) with no company-specific news, so it reveals nothing about AI-driven advanced packaging inspection demand, guidance, orders, export restrictions, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE96SVZ4LVdub3FWdDNrMEZIQXpjVUMyVTYzZWg5aE9lY1prdWh6UUVvUF83V1BfR0NCMVM4Q0pJVTM3UGtuVGJOTi1rbUt2RjRkSUtFOUxKX2FWblpiTmZDYTRHVGNWMGZKUV9zS09PUzdtc3JvZWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96SVZ4LVdub3FWdDNrMEZIQXpjVUMyVTYzZWg5aE9lY1prdWh6UUVvUF83V1BfR0NCMVM4Q0pJVTM3UGtuVGJOTi1rbUt2RjRkSUtFOUxKX2FWblpiTmZDYTRHVGNWMGZKUV9zS09PUzdtc3JvZWc?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Jan 2027 125.000 call (CAMT270115C00125000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96SVZ4LVdub3FWdDNrMEZIQXpjVUMyVTYzZWg5aE9lY1prdWh6UUVvUF83V1BfR0NCMVM4Q0pJVTM3UGtuVGJOTi1rbUt2RjRkSUtFOUxKX2FWblpiTmZDYTRHVGNWMGZKUV9zS09PUzdtc3JvZWc?oc=5",
+      "published": "Sun, 06 Dec 2026 09:27:07 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for a Camtek options contract, a routine price-derived item with no news on Camtek's AI advanced-packaging inspection demand, guidance, customers, export controls, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12SnY4Tm50SU9DbnZINGV1Ump6N05BVFp1SkZkbjM2UENINm9mV1kwbFZjUURDbXdLQWZESUJIcEJRX0tTOHBtSVR3OE1LWS1LRDZkQVVXWTM1NHlyeG02VUotZVR0dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12SnY4Tm50SU9DbnZINGV1Ump6N05BVFp1SkZkbjM2UENINm9mV1kwbFZjUURDbXdLQWZESUJIcEJRX0tTOHBtSVR3OE1LWS1LRDZkQVVXWTM1NHlyeG02VUotZVR0dw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Jan 2027 185.000 put (CAMT270115P00185000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12SnY4Tm50SU9DbnZINGV1Ump6N05BVFp1SkZkbjM2UENINm9mV1kwbFZjUURDbXdLQWZESUJIcEJRX0tTOHBtSVR3OE1LWS1LRDZkQVVXWTM1NHlyeG02VUotZVR0dw?oc=5",
+      "published": "Mon, 07 Dec 2026 02:30:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek put option contract, a price and quote listing with no news about Camtek's AI-driven inspection demand, guidance, customers, export rules, or competition, so it does not affect the advanced packaging thesis.",
+    "headline_only": true
+  },
+  "maya-1787018": {
+    "item": {
+      "id": "maya-1787018",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1787018",
+      "published": "2026-12-07",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE notice of a change in share count, which could touch the capital decisions and dilution the thesis watches, but it names no company and 'dormant shares' sounds routine, so confirm it is Menif and whether it is a real issuance before acting.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Menif: routine TASE notice of a change in its dormant (treasury) share count",
+      "summary": "Maya carried a TASE-published notice titled \"מניות רדומות-שינוי במספר המניות\" (\"Dormant shares – change in the number of shares\"). Only the headline was available. The full filing was not read, so the size and cause of the change are unknown.",
+      "why_it_matters": "Dormant shares are shares the company itself holds. Notices about changes in their number are routine administrative filings. They usually reflect buyback execution or treasury shares used for employee equity. The headline gives no amount and no sign of a new buyback program, capital raise or policy change. It also has no bearing on loan book growth, credit losses or funding costs. On its own it does not affect the thesis, so it is rated noise. If the filing turns out to show a new or enlarged buyback, it would be re-rated as a capital-allocation item.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of Menif's dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What caused the change in dormant shares: execution of a buyback, or use of treasury shares for employee equity?",
+        "If buybacks are under way, how do they fit with capital needs for loan book growth and regulatory or covenant capital buffers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uRFBORHZMelBHQWFwY0RfSkhsblZQY1Y4djNCSlBVYWlNdk5lVE5ma040Tm51WDRhUlNua285d2padUZBOG5MXzBsRUFMS3NnMm1BNGVlVXQxeXNLYU1zOTExcFFVc0k?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uRFBORHZMelBHQWFwY0RfSkhsblZQY1Y4djNCSlBVYWlNdk5lVE5ma040Tm51WDRhUlNua285d2padUZBOG5MXzBsRUFMS3NnMm1BNGVlVXQxeXNLYU1zOTExcFFVc0k?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "www.calcalistech.com",
+      "title": "\"The organizations that will lead will be those that know how to adopt technology, and do so securely\" - www.calcalistech.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uRFBORHZMelBHQWFwY0RfSkhsblZQY1Y4djNCSlBVYWlNdk5lVE5ma040Tm51WDRhUlNua285d2padUZBOG5MXzBsRUFMS3NnMm1BNGVlVXQxeXNLYU1zOTExcFFVc0k?oc=5",
+      "published": "Mon, 07 Dec 2026 09:54:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic quote about technology adoption and security from a tech publication; it is not really about Bank Leumi and does not touch its profitability, capital return, credit losses, regulation, or Israel's credit and security outlook.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4aHViVHNpYmtsZFc5VXg3MHljVVIxZDdEaG9zYnFsTDdSVHdvMW03RElsT3FGY2NDOWtBNGlRNHJDYmtoMnJWRU5ucmtLalpPbjgtMjRBQloweEZRMTkxLXlnNXpFamlBSWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4aHViVHNpYmtsZFc5VXg3MHljVVIxZDdEaG9zYnFsTDdSVHdvMW03RElsT3FGY2NDOWtBNGlRNHJDYmtoMnJWRU5ucmtLalpPbjgtMjRBQloweEZRMTkxLXlnNXpFamlBSWc?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "\"הארגונים שיובילו יהיו אלה שיטמיעו AI בקנה מידה רחב - בצורה בטוחה\" - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4aHViVHNpYmtsZFc5VXg3MHljVVIxZDdEaG9zYnFsTDdSVHdvMW03RElsT3FGY2NDOWtBNGlRNHJDYmtoMnJWRU5ucmtLalpPbjgtMjRBQloweEZRMTkxLXlnNXpFamlBSWc?oc=5",
+      "published": "Mon, 07 Dec 2026 08:52:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Calcalist commentary that organizations should adopt AI at scale safely; it is not about Bank Leumi or any specific Leumi event (dividends, buybacks, credit losses, regulation, or rates), so it does not bear on the thesis of strong profitability and capital return.",
+    "headline_only": true
+  },
+  "maya-1787026": {
+    "item": {
+      "id": "maya-1787026",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "פדיון מוקדם מנדטורי חלקי של אג\"ח צמודות אשראי סדרה 2-5 ב-24.12.26",
+      "url": "https://maya.tase.co.il/he/reports/1787026",
+      "published": "2026-12-07",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "A partial mandatory early redemption of CPI-linked credit bonds touches the balance sheet and capital decisions the thesis depends on, but the headline does not name Bank Leumi and the amount is not stated, so it is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TASE notice: mandatory partial early redemption of credit-linked bonds, Series 2-5, on 24.12.26",
+      "summary": "TASE published a Maya notice of a mandatory partial early redemption of credit-linked bonds, Series 2-5, scheduled for 24.12.26. Only the headline was available; the full article was not read. The headline does not name the issuer, the amount redeemed, or what triggered the redemption. It also does not confirm that these are Bank Leumi's own securities.",
+      "why_it_matters": "Rated noise. This looks like a routine debt-servicing or technical notice on a credit-linked note series, and the headline does not tie it to Leumi. If these are Leumi's notes, a partial redemption shrinks liabilities rather than adding leverage. Nothing here touches profitability, capital return, credit losses, regulation or Israel's rating. One caveat: credit-linked notes can be redeemed early because of a credit event at a reference entity, so it is worth confirming the trigger, issuer and size.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "A mandatory partial early redemption of credit-linked bonds, Series 2-5, is scheduled for 24.12.26, per a notice published by TASE.",
+          "quote": "פדיון מוקדם מנדטורי חלקי של אג\"ח צמודות אשראי סדרה 2-5 ב-24.12.26 (published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are the Series 2-5 credit-linked bonds issued by Leumi or a Leumi entity, and what principal amount is being redeemed?",
+        "What triggered the mandatory partial early redemption? Was it a credit event at a reference entity or a scheduled contractual feature?",
+        "Does the redemption have any effect on Leumi's funding mix, capital ratios or credit exposures?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1787020": {
+    "item": {
+      "id": "maya-1787020",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1787020",
+      "published": "2026-12-07",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE notice on dormant shares and a share-count change that doesn't name Bank Leumi, so it is likely routine; confirm it concerns Leumi's capital structure, since any real change in share count touches the thesis's capital-return and dilution watch items.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Leumi: TASE notice of a change in the number of dormant shares",
+      "summary": "Only the headline was available; the full article was not read. TASE published a notice titled 'מניות רדומות-שינוי במספר המניות' (Dormant shares – change in the number of shares) for Bank Leumi. Dormant shares in Israel are typically shares a company holds after buying them back. The headline gives no figures and does not say what caused the change.",
+      "why_it_matters": "This looks like a routine exchange filing that updates the dormant (treasury) share count. Such updates usually reflect ongoing buyback execution, not a new or changed capital return policy. It is relevant to the capital return thesis, but it signals no change in buyback size, dividend policy, capital or leverage. Rated noise unless the full filing shows a new or enlarged buyback program or a cancellation of shares tied to a policy change.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of Bank Leumi's dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the change in dormant shares reflect purchases under the existing buyback program, and how much of the program has been used to date?",
+        "Are there plans to cancel the dormant shares or to expand the buyback?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWl96R2NSS29lQWtfU0ZEekhRbGM0R25qeGVqdzZfUWxNSDhRUmtmZVRHaGNmTHhiUmdKTTNVUkYwZ0liNXhlRlczUlZndlZDdkNsaV9VQ3ZuSnM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWl96R2NSS29lQWtfU0ZEekhRbGM0R25qeGVqdzZfUWxNSDhRUmtmZVRHaGNmTHhiUmdKTTNVUkYwZ0liNXhlRlczUlZndlZDdkNsaV9VQ3ZuSnM?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "מה בודקים כשמשווים בין תוכניות חיסכון בבנק - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xWl96R2NSS29lQWtfU0ZEekhRbGM0R25qeGVqdzZfUWxNSDhRUmtmZVRHaGNmTHhiUmdKTTNVUkYwZ0liNXhlRlczUlZndlZDdkNsaV9VQ3ZuSnM?oc=5",
+      "published": "Mon, 07 Dec 2026 09:58:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Generic Calcalist explainer on comparing bank savings programs; it is not specifically about Bank Hapoalim, its earnings, capital return, credit losses, or any thesis item, so it has no bearing on the investment case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE9IQWtUMEtHeklORFB6NVpHV0lVQUhiaDlVRGthRk44aFhvaVVqeGVPa0U5YzBYZ2UwSjlpTHEyRUJoUjFsZGhBdV9McmxSS2pqUmxyT0p0eEtmZEUydGZwTWNVaDhYY19nTm5WbzlXeWVLZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IQWtUMEtHeklORFB6NVpHV0lVQUhiaDlVRGthRk44aFhvaVVqeGVPa0U5YzBYZ2UwSjlpTHEyRUJoUjFsZGhBdV9McmxSS2pqUmxyT0p0eEtmZEUydGZwTWNVaDhYY19nTm5WbzlXeWVLZw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "מקור ראשון",
+      "title": "10 מוצרים ומתנות חדשים לחנוכה: מתפוחי אדמה סולאריים ועד קינוח גולדה - מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IQWtUMEtHeklORFB6NVpHV0lVQUhiaDlVRGthRk44aFhvaVVqeGVPa0U5YzBYZ2UwSjlpTHEyRUJoUjFsZGhBdV9McmxSS2pqUmxyT0p0eEtmZEUydGZwTWNVaDhYY19nTm5WbzlXeWVLZw?oc=5",
+      "published": "Mon, 07 Dec 2026 04:52:07 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hanukkah consumer-products listicle (solar potatoes, Golda dessert) from a general news site and does not concern Enlight Renewable Energy's project pipeline, financing, or renewable policy.",
+    "headline_only": true
   }
 }
