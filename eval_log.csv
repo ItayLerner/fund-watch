@@ -361,3 +361,5 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-07T10:18:52+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
 2026-12-07T10:18:53+00:00,Bank Leumi,Maya,"פדיון מוקדם מנדטורי חלקי של אג""ח צמודות אשראי סדרה 2-5 ב-24.12.26",noise,noise,0,False,noise,True
 2026-12-07T10:18:55+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-07T14:30:22+00:00,Navitas Petroleum,Google News,"Argentina Targets Subsea 7, Navitas Investors in Sea Lion Sanctions - News and Statistics - IndexBox",material,worth_a_look,1,True,material,True
+2026-12-07T14:30:24+00:00,Shufersal,Google News,נלחמים ביוקר המחיה: שופרסל משיקה מותגי דגני בוקר חדשים מאירופה - מעריב,noise,noise,0,False,noise,True

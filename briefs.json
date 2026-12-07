@@ -24705,5 +24705,209 @@
     "tier": "noise",
     "reason": "The headline is a Hanukkah consumer-products listicle (solar potatoes, Golda dessert) from a general news site and does not concern Enlight Renewable Energy's project pipeline, financing, or renewable policy.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR28wc05MY1FwRDIzVE92QlRaQVVadTZQYldpNFc1QlctMENMMEtraVNrT0RnUERNaURmbzJTZm01S1U2bWJUcjQwWFVIZXI1TTVWaUZTWGJJR2hiZVRtX3hib3pkeThtbm43c0Z1S3dReTVTR1F5MGFJdkpjdGgyREhodDFhQll6a3BYZWdnVFNWMzdPM0F2YmN2cko0NjJyLTg5OWFZYjNpVFJmZk9wNDRiUDVCQ1dvU0huV0RKOGZ0ZFVXTVF5SV9lc21JY2cwWXo4Rg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR28wc05MY1FwRDIzVE92QlRaQVVadTZQYldpNFc1QlctMENMMEtraVNrT0RnUERNaURmbzJTZm01S1U2bWJUcjQwWFVIZXI1TTVWaUZTWGJJR2hiZVRtX3hib3pkeThtbm43c0Z1S3dReTVTR1F5MGFJdkpjdGgyREhodDFhQll6a3BYZWdnVFNWMzdPM0F2YmN2cko0NjJyLTg5OWFZYjNpVFJmZk9wNDRiUDVCQ1dvU0huV0RKOGZ0ZFVXTVF5SV9lc21JY2cwWXo4Rg?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "IndexBox",
+      "title": "Argentina Targets Subsea 7, Navitas Investors in Sea Lion Sanctions - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOR28wc05MY1FwRDIzVE92QlRaQVVadTZQYldpNFc1QlctMENMMEtraVNrT0RnUERNaURmbzJTZm01S1U2bWJUcjQwWFVIZXI1TTVWaUZTWGJJR2hiZVRtX3hib3pkeThtbm43c0Z1S3dReTVTR1F5MGFJdkpjdGgyREhodDFhQll6a3BYZWdnVFNWMzdPM0F2YmN2cko0NjJyLTg5OWFZYjNpVFJmZk9wNDRiUDVCQ1dvU0huV0RKOGZ0ZFVXTVF5SV9lc21JY2cwWXo4Rg?oc=5",
+      "published": "Mon, 07 Dec 2026 10:22:05 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline says Argentina is targeting Navitas investors and Subsea 7 over Sea Lion sanctions, which bears directly on the Sea Lion development thesis and raises legal/sanctions risk for the project.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina reportedly targets Subsea 7 and Navitas investors with sanctions over Sea Lion",
+      "summary": "Based only on the headline (the full article was not read), Argentina appears to be targeting Subsea 7, a contractor, and investors in Navitas Petroleum with sanctions over the Sea Lion project in the Falklands. The headline gives no detail on what the sanctions are, who exactly is named, or when they take effect.",
+      "why_it_matters": "Sea Lion is one of the two pillars of the thesis, and Sea Lion financing and legal challenges are on the watch list. Argentine sanctions aimed at a key subsea contractor and at Navitas investors could raise execution and financing risk. They could deter lenders, equity partners or service providers, and push up costs or delay the project. Regulatory action that names the project and the company's investors directly is material under our rubric. The actual impact depends on how far Argentina's sanctions reach. Past Argentine measures against Falklands operators have mostly been symbolic outside Argentina. The full article should be read to confirm scope.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina is targeting Subsea 7 and Navitas investors with sanctions related to the Sea Lion project.",
+          "quote": "Argentina Targets Subsea 7, Navitas Investors in Sea Lion Sanctions",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which entities and individuals do the Argentine sanctions name, and what penalties or restrictions do they carry?",
+        "Does this affect Subsea 7's contract or ability to perform on Sea Lion, and are alternative contractors available?",
+        "Have any lenders, financing partners or equity investors in Sea Lion raised concerns or changed terms because of the sanctions?",
+        "Does the company expect any delay or cost impact on the Sea Lion development schedule or final investment decision?",
+        "What legal or diplomatic steps, including UK government support, is the company taking in response?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The brief says 'Past Argentine measures against Falklands operators have mostly been symbolic outside Argentina.' That is background knowledge, not something in the source, which is only a headline.",
+        "The brief calls Subsea 7 'a contractor' and 'a key subsea contractor' on Sea Lion. The headline does not state Subsea 7's role."
+      ],
+      "explanation": "The source is only a headline. It says Argentina is targeting Subsea 7 and Navitas investors with sanctions over Sea Lion, which is one of the two pillars of the thesis. Government sanctions that name the company's investors and a project counterparty count as a new regulatory action that directly affects the company. That fits the rubric's material tier, and it could raise Sea Lion financing and execution risk, so material is correct over B's worth_a_look. Agent A's brief is largely faithful. It openly says only the headline was available, does not invent specific numbers or terms, and its key fact matches the headline exactly. It does add two unsupported points: Subsea 7's contractor role and a historical claim that Argentine measures have been symbolic. These should be flagged as outside the source, but they do not misstate the core fact."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DUV9iN2lnNkNCNWpOZldmakF0ZjhUZ01WWUNTNG1CZjZmYXB6cmVoaWdwVVlPVUVDN1h5VTZIMVRhbFIwQWdPUXNQdHNXUzFYTnZSN1BwbUtBb184UmJCRFBsU0Y?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DUV9iN2lnNkNCNWpOZldmakF0ZjhUZ01WWUNTNG1CZjZmYXB6cmVoaWdwVVlPVUVDN1h5VTZIMVRhbFIwQWdPUXNQdHNXUzFYTnZSN1BwbUtBb184UmJCRFBsU0Y?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "נלחמים ביוקר המחיה: שופרסל משיקה מותגי דגני בוקר חדשים מאירופה - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DUV9iN2lnNkNCNWpOZldmakF0ZjhUZ01WWUNTNG1CZjZmYXB6cmVoaWdwVVlPVUVDN1h5VTZIMVRhbFIwQWdPUXNQdHNXUzFYTnZSN1BwbUtBb184UmJCRFBsU0Y?oc=5",
+      "published": "Sun, 06 Dec 2026 11:46:56 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline says Shufersal is launching new breakfast cereal brands imported from Europe, framed as a response to cost of living; this touches private-label or product-range competition and import costs, but is a product launch unlikely to move margins or the online-growth thesis by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal launches new European breakfast cereal brands, framed as a cost-of-living move",
+      "summary": "Only the headline was available; the full article was not read. Maariv reports that Shufersal is launching new breakfast cereal brands imported from Europe, presented as part of the fight against Israel's high cost of living. The headline gives no figures, such as the number of products, prices, margins or expected sales.",
+      "why_it_matters": "This reads as a routine product launch with promotional framing. It loosely connects to the watch items on import costs, price competition and Israel's cost-of-living debate, and may fit a push toward direct imports or own-brand products. One cereal line is unlikely to move Shufersal's margins, online growth or competitive position. Rated noise. If it is part of a wider import or private-label strategy, that would be worth tracking separately.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shufersal is launching new breakfast cereal brands sourced from Europe.",
+          "quote": "שופרסל משיקה מותגי דגני בוקר חדשים מאירופה",
+          "verified": true
+        },
+        {
+          "claim": "The launch is framed as part of the fight against the cost of living.",
+          "quote": "נלחמים ביוקר המחיה",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are these European cereal brands direct imports or private label, and how do their gross margins compare with the existing cereal range?",
+        "Is this launch part of a broader direct-import strategy tied to Israel's import reforms, and what share of sales could such products reach?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "ASML reports transactions under its current share buyback program - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONWkxWncweXlzdnc2U3E0OXlrb1AtNnVJLTRGTldGVEJIak1GLUNDOGJhbjc3Rl9iUkRmbmdhQVl3MTc0TVBkdkJPM2lXdHJzRkdBYVdxbW8wRnEwajczNE54aGJNcGo1SWk1blVjNG5lV0xUTExzdC1BUE8xSU9LT0pZOVZNeUc3QUJELVFVNlFHTVBxWk5nanpiWndfaTZsLUhBejExNF9RMjZQ?oc=5",
+      "published": "Mon, 07 Dec 2026 13:34:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about ASML's routine buyback transaction reports, not Nova, so it is not about the company; ASML is a competitor-adjacent name only in the broader process-control sector and this routine filing does not affect Nova's AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByVWs4dWoxZm5fa0o1S3NDTmF0UlRlVXZPMVVTeTJjUlM1dVdLejYzTU5qTFVXQmtkVWx2eXI3TnhacngwWEotQkZYdGlBMjNBbGFMdWtvamp1eUpZWTFBQVo1cGwtQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByVWs4dWoxZm5fa0o1S3NDTmF0UlRlVXZPMVVTeTJjUlM1dVdLejYzTU5qTFVXQmtkVWx2eXI3TnhacngwWEotQkZYdGlBMjNBbGFMdWtvamp1eUpZWTFBQVo1cGwtQQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "CAMT Feb 2027 195.000 call (CAMT270219C00195000) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByVWs4dWoxZm5fa0o1S3NDTmF0UlRlVXZPMVVTeTJjUlM1dVdLejYzTU5qTFVXQmtkVWx2eXI3TnhacngwWEotQkZYdGlBMjNBbGFMdWtvamp1eUpZWTFBQVo1cGwtQQ?oc=5",
+      "published": "Sun, 06 Dec 2026 01:39:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract, a price and trading listing with no company news, so it has no bearing on the thesis of AI-driven advanced packaging inspection demand, guidance, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUXNyaUlrSjl1SDlVV2F3VHlFLVRCbVBlVVBzakYwQ3R6R0c1ODB6LVRyOXFpa3QwVldKMmYxUUt6RnhFdHA1LTF3UW9MZkY1ckZsMWtfZktvVHg0ZHJMTUVnX1pyWmxkZng4VGxkX2c4b21hVUE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUXNyaUlrSjl1SDlVV2F3VHlFLVRCbVBlVVBzakYwQ3R6R0c1ODB6LVRyOXFpa3QwVldKMmYxUUt6RnhFdHA1LTF3UW9MZkY1ckZsMWtfZktvVHg0ZHJMTUVnX1pyWmxkZng4VGxkX2c4b21hVUE?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "CAMT Dec 2027 75.000 call (CAMT271217C00075000) Seasonal returns chart - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUXNyaUlrSjl1SDlVV2F3VHlFLVRCbVBlVVBzakYwQ3R6R0c1ODB6LVRyOXFpa3QwVldKMmYxUUt6RnhFdHA1LTF3UW9MZkY1ckZsMWtfZktvVHg0ZHJMTUVnX1pyWmxkZng4VGxkX2c4b21hVUE?oc=5",
+      "published": "Sun, 06 Dec 2026 04:28:15 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for a Camtek options contract, a generic price-based stock item with no news on AI-driven inspection demand, advanced packaging orders, guidance, export rules, or competition, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42SFY1Ti03X0syS005M1ZiaGdqS3A2cE9RQUdlQk1DYTBVdlBXc2hqa3FncXE5czBPUUU0QTlFU01EVkNsMEY4N3Bhc0hDMWVBajJQNFlXbGtsclVQYTd6SWF5eVhmdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42SFY1Ti03X0syS005M1ZiaGdqS3A2cE9RQUdlQk1DYTBVdlBXc2hqa3FncXE5czBPUUU0QTlFU01EVkNsMEY4N3Bhc0hDMWVBajJQNFlXbGtsclVQYTd6SWF5eVhmdw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "העולות והיורדות בת”א: חברת החלום שצללה 50% השנה, והמניה שנהנית מהמלצה - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42SFY1Ti03X0syS005M1ZiaGdqS3A2cE9RQUdlQk1DYTBVdlBXc2hqa3FncXE5czBPUUU0QTlFU01EVkNsMEY4N3Bhc0hDMWVBajJQNFlXbGtsclVQYTd6SWF5eVhmdw?oc=5",
+      "published": "Mon, 07 Dec 2026 12:00:40 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Tel Aviv market movers roundup about a dream company down 50% this year and a stock with an analyst recommendation; it is a daily price-move story, not specific to Camtek, and gives no information on AI packaging inspection demand, guidance, orders, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUpLcXNLcF8xWWRwZ1ozWFhRQVNQOGhnSFVMYjBQa3Z6VnI3WjAwUk16WWZZckZRZnE5VnNZZjh5RnVLbnVCa2pDWWRGamRoUnhRVE42UFhpUGZZeE9vMU5zalBuOUwteDNKc0RmM25vd1JiNGNYUEF2UG4wSkh3Wkl1Z2pscS1Od3lIeDlYYVVjSUdwNmJiVXNCbw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUpLcXNLcF8xWWRwZ1ozWFhRQVNQOGhnSFVMYjBQa3Z6VnI3WjAwUk16WWZZckZRZnE5VnNZZjh5RnVLbnVCa2pDWWRGamRoUnhRVE42UFhpUGZZeE9vMU5zalBuOUwteDNKc0RmM25vd1JiNGNYUEF2UG4wSkh3Wkl1Z2pscS1Od3lIeDlYYVVjSUdwNmJiVXNCbw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "PEI PERE",
+      "title": "Delancey’s AlbionArc backs £55m London hotel scheme - PEI PERE",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTUpLcXNLcF8xWWRwZ1ozWFhRQVNQOGhnSFVMYjBQa3Z6VnI3WjAwUk16WWZZckZRZnE5VnNZZjh5RnVLbnVCa2pDWWRGamRoUnhRVE42UFhpUGZZeE9vMU5zalBuOUwteDNKc0RmM25vd1JiNGNYUEF2UG4wSkh3Wkl1Z2pscS1Od3lIeDlYYVVjSUdwNmJiVXNCbw?oc=5",
+      "published": "Fri, 04 Dec 2026 11:21:38 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Delancey's AlbionArc backing a £55m London hotel scheme, which is not about Bank Hapoalim, so it has no bearing on the bank's profitability, capital return, credit losses, or Israeli regulation and credit rating.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wSnF0bWVCWVhZb3NIUk5qNHg2STZhWUJmZ05iU1ZRQ29falBYcGhEQjFPWjV0dmdmQXNONE5GNWowTnNOUExBMWt6ZTIxRTdZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wSnF0bWVCWVhZb3NIUk5qNHg2STZhWUJmZ05iU1ZRQ29falBYcGhEQjFPWjV0dmdmQXNONE5GNWowTnNOUExBMWt6ZTIxRTdZ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "בנק הפועלים זכה בפרס בינלאומי על הבנקאית מבוססת ה-AI: \"דנית\" - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wSnF0bWVCWVhZb3NIUk5qNHg2STZhWUJmZ05iU1ZRQ29falBYcGhEQjFPWjV0dmdmQXNONE5GNWowTnNOUExBMWt6ZTIxRTdZ?oc=5",
+      "published": "Mon, 07 Dec 2026 11:13:39 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "A product award for Hapoalim's AI banking app \"Danit\" is PR-style recognition that does not change profitability, capital return, credit losses, or the balance sheet central to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zaF9mazdyc0R3N1lBVGpueHlkVVZuQnRBWE5PN19WSUlETVNyNzBlYnhBSVVHYWZMaW5DdE95YmF3MTF4QzR5bXJTQ3ZaX21jcGRQTnRTS3llUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zaF9mazdyc0R3N1lBVGpueHlkVVZuQnRBWE5PN19WSUlETVNyNzBlYnhBSVVHYWZMaW5DdE95YmF3MTF4QzR5bXJTQ3ZaX21jcGRQTnRTS3llUQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "מי משלם יותר על פיקדון - כך משווים ריבית בין הבנקים - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zaF9mazdyc0R3N1lBVGpueHlkVVZuQnRBWE5PN19WSUlETVNyNzBlYnhBSVVHYWZMaW5DdE95YmF3MTF4QzR5bXJTQ3ZaX21jcGRQTnRTS3llUQ?oc=5",
+      "published": "Mon, 07 Dec 2026 11:56:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic comparison of deposit rates across Israeli banks, not a Hapoalim-specific event; it does not touch its dividends, capital, credit losses, or rate-decision exposure in a way that would change the thesis.",
+    "headline_only": true
   }
 }
