@@ -388,3 +388,10 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-08T05:07:56+00:00,Bank Leumi,Google News,"בנק לאומי מתקרב לתנובה - ויש פרט אחד שצריך להטריד את הצרכנים | ד""ר חזי גור מזרחי - מעריב",worth_a_look,noise,1,True,worth_a_look,True
 2026-12-08T05:08:06+00:00,Bank Leumi,Google News,"מנכ""ל בנק לאומי הציג את הבשורה, הלקוחות תקפו: ""לא תחרותיים"" - אייס",worth_a_look,noise,1,True,worth_a_look,True
 2026-12-08T05:08:08+00:00,Bank Leumi,Google News,לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - TradingView,material,material,0,False,material,True
+2026-12-08T10:10:36+00:00,TSMC,Google News,Trump celebrates expansion of Phoenix semiconductor manufacturing company - Arizona Capitol Times,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-08T10:10:37+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-08T10:10:48+00:00,Bank Leumi,Google News,Leumi Partners signs memorandum of understanding to acquire 10% of Tnuva shares for NIS 1.2 billion ,material,worth_a_look,1,True,worth_a_look,True
+2026-12-08T10:10:50+00:00,Bank Leumi,Google News,Bank Leumi stock: Leumi Partners signs NIS 1.2 billion Tnuva MOU - ad-hoc-news.de,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-08T10:10:53+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-08T10:10:55+00:00,Bank Hapoalim,Google News,Bank Hapoalim’s AI banker wins international award as customer calls top 1 million - Ynetnews,noise,noise,0,False,noise,True
+2026-12-08T10:10:56+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True

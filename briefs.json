@@ -26386,5 +26386,481 @@
     "tier": "noise",
     "reason": "The headline is about a family foundation's charity call for nonprofits (a ~NIS 3 million donation), which is not about Enlight Renewable Energy or its renewable project pipeline, financing, or policy watch items.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iLVNpSEJDak5Zc2djQUxpZUZPS0ZqcjNxTHJoSnUtbEhTNURpR3ZxbFduUVR3TVVrVDY2YUE1YzBsbGV6TkNlckFpeWVUUEVsekNpWDFNUHowY0Z5QWtQSldQd3M2aGk4bkNKT1dB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iLVNpSEJDak5Zc2djQUxpZUZPS0ZqcjNxTHJoSnUtbEhTNURpR3ZxbFduUVR3TVVrVDY2YUE1YzBsbGV6TkNlckFpeWVUUEVsekNpWDFNUHowY0Z5QWtQSldQd3M2aGk4bkNKT1dB?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 700.000 call (NVMI270219C00700000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iLVNpSEJDak5Zc2djQUxpZUZPS0ZqcjNxTHJoSnUtbEhTNURpR3ZxbFduUVR3TVVrVDY2YUE1YzBsbGV6TkNlckFpeWVUUEVsekNpWDFNUHowY0Z5QWtQSldQd3M2aGk4bkNKT1dB?oc=5",
+      "published": "Mon, 07 Dec 2026 10:20:34 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options contract price page for an NVMI Feb 2027 call, not company news, so it carries no information about Nova's AI process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aRkkyZ2IyU3lJcFo4OHlVUjJrM0Y2OFgxcUx6Mm9ZZjJ0WUdwUGFoUm5WbnlNSG8wbWk4eDB2YUNNOWo5ekkzTTR5Z1JUSXlmdTl6NFFOWThkd3ZudTBzSWY0NEd2UQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aRkkyZ2IyU3lJcFo4OHlVUjJrM0Y2OFgxcUx6Mm9ZZjJ0WUdwUGFoUm5WbnlNSG8wbWk4eDB2YUNNOWo5ekkzTTR5Z1JUSXlmdTl6NFFOWThkd3ZudTBzSWY0NEd2UQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI May 2027 350.000 put (NVMI270521P00350000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aRkkyZ2IyU3lJcFo4OHlVUjJrM0Y2OFgxcUx6Mm9ZZjJ0WUdwUGFoUm5WbnlNSG8wbWk4eDB2YUNNOWo5ekkzTTR5Z1JUSXlmdTl6NFFOWThkd3ZudTBzSWY0NEd2UQ?oc=5",
+      "published": "Tue, 08 Dec 2026 00:24:23 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI May 2027 put option, a routine price and quote listing with no news on Nova's AI-driven process-control demand, guidance, customer orders, export restrictions, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4Tk00S1EtVGRtel9IZkM4ZnMxVkJzaWRHUldvd29KVE5qNDZLbWVRWmNWZDN6TEx6UngyVzNYN0hVRlozT0FqWGFCbGxDd21JLVF4NEV2S3ZMam1OZk9ZMlpPdVRrQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4Tk00S1EtVGRtel9IZkM4ZnMxVkJzaWRHUldvd29KVE5qNDZLbWVRWmNWZDN6TEx6UngyVzNYN0hVRlozT0FqWGFCbGxDd21JLVF4NEV2S3ZMam1OZk9ZMlpPdVRrQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 220.000 call (NVMI270219C00220000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4Tk00S1EtVGRtel9IZkM4ZnMxVkJzaWRHUldvd29KVE5qNDZLbWVRWmNWZDN6TEx6UngyVzNYN0hVRlozT0FqWGFCbGxDd21JLVF4NEV2S3ZMam1OZk9ZMlpPdVRrQQ?oc=5",
+      "published": "Sat, 05 Dec 2026 11:10:45 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price and quote listing with no news about Nova's guidance, customer orders, export rules, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bXB6bmJxS2NwM1A5UzVSUExnVHcxWTVONWpQV0V4TkFVUjhNLU0tdGhYMzBhNGJGd0o5TXd3amFxZUhlV1c5VXA5a2k1YVRVTURFZmR3NGFxaW9k?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bXB6bmJxS2NwM1A5UzVSUExnVHcxWTVONWpQV0V4TkFVUjhNLU0tdGhYMzBhNGJGd0o5TXd3amFxZUhlV1c5VXA5a2k1YVRVTURFZmR3NGFxaW9k?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "וואלה",
+      "title": "מהנדסי השבבים הישראלים מצאו דרך לאפשר ליותר ילדים לשחק - וואלה",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bXB6bmJxS2NwM1A5UzVSUExnVHcxWTVONWpQV0V4TkFVUjhNLU0tdGhYMzBhNGJGd0o5TXd3amFxZUhlV1c5VXA5a2k1YVRVTURFZmR3NGFxaW9k?oc=5",
+      "published": "Thu, 03 Dec 2026 05:14:29 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The Hebrew headline (roughly 'Israeli chip engineers found a way to let more children play') is consumer or PR-style fluff about a gaming or accessibility story, not about Nova's process-control equipment, AI demand, guidance, customers, export controls or competition, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE05S01SbVd6dVVDRUVyTUlCOGxybFp5a0Jmejdic3dzN0doRzZEOV9weVBWODk5MFB1RXltb2lvYVpudDFXc2Z2OWh5cDJjTkY3a3F6UVVCODdxNWdFR1h4c1AwRGJFVU1UdFE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05S01SbVd6dVVDRUVyTUlCOGxybFp5a0Jmejdic3dzN0doRzZEOV9weVBWODk5MFB1RXltb2lvYVpudDFXc2Z2OWh5cDJjTkY3a3F6UVVCODdxNWdFR1h4c1AwRGJFVU1UdFE?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "CAMT Dec 2026 100.000 put (CAMT261218P00100000) Interactive Stock Chart - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05S01SbVd6dVVDRUVyTUlCOGxybFp5a0Jmejdic3dzN0doRzZEOV9weVBWODk5MFB1RXltb2lvYVpudDFXc2Z2OWh5cDJjTkY3a3F6UVVCODdxNWdFR1h4c1AwRGJFVU1UdFE?oc=5",
+      "published": "Tue, 08 Dec 2026 05:26:23 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options price page for a Camtek put contract, a daily market-data item with no new company information, so it has no bearing on the thesis of AI-driven advanced packaging inspection demand, guidance, orders, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nZFdnQjN3Rk1oZnZhZGpiRHNuT2U4UllFRFMzRU5xZ1hlaWFHMmJIYVI0RmJDV1llNktSaE1JYmEwYTBEWHdNUklKMU16ajQ0ZlNmekxSNTYzZ3l6aE5MQWNFZmpQQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nZFdnQjN3Rk1oZnZhZGpiRHNuT2U4UllFRFMzRU5xZ1hlaWFHMmJIYVI0RmJDV1llNktSaE1JYmEwYTBEWHdNUklKMU16ajQ0ZlNmekxSNTYzZ3l6aE5MQWNFZmpQQQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT May 2027 115.000 call (CAMT270521C00115000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nZFdnQjN3Rk1oZnZhZGpiRHNuT2U4UllFRFMzRU5xZ1hlaWFHMmJIYVI0RmJDV1llNktSaE1JYmEwYTBEWHdNUklKMU16ajQ0ZlNmekxSNTYzZ3l6aE5MQWNFZmpQQQ?oc=5",
+      "published": "Mon, 07 Dec 2026 16:31:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract (May 2027 $115 call), a price-quote listing with no company news, so it has no bearing on Camtek's AI packaging inspection thesis, guidance, customer orders, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2ZuUndkbWtTSTYwNThsNUVua1pSWG9HX2RHbUZxalZZOGg3NVJOQmNBRE1FSktNQUxndGE2NFp3Si1WaXBMQzFtMzdXa3d5YmxYQnU0SU1qVUVOdTBEVmxMSjVpYm1aZ1JDd0prWEt2U0Vackw1V0puNzJmOTdxTXNuM29LRG8?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2ZuUndkbWtTSTYwNThsNUVua1pSWG9HX2RHbUZxalZZOGg3NVJOQmNBRE1FSktNQUxndGE2NFp3Si1WaXBMQzFtMzdXa3d5YmxYQnU0SU1qVUVOdTBEVmxMSjVpYm1aZ1JDd0prWEt2U0Vackw1V0puNzJmOTdxTXNuM29LRG8?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "🔴LIVE: TSMC town hall at College Station High School - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOT2ZuUndkbWtTSTYwNThsNUVua1pSWG9HX2RHbUZxalZZOGg3NVJOQmNBRE1FSktNQUxndGE2NFp3Si1WaXBMQzFtMzdXa3d5YmxYQnU0SU1qVUVOdTBEVmxMSjVpYm1aZ1JDd0prWEt2U0Vackw1V0puNzJmOTdxTXNuM29LRG8?oc=5",
+      "published": "Tue, 08 Dec 2026 02:17:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a local town hall at a Texas high school (KBTX), not a TSMC corporate event, and it has no bearing on the thesis of TSMC as the leading AI chip manufacturer or on its monthly revenue, capex, node, packaging, geopolitics, tariff, or export-limit watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ta29FY2RGUGp2cGVCeUlDSml5UXBWdHJMQk43a2dSOGE1V2dUdFZzV3dPczNidDhxbzExSGdsZ2JWNWdSLWlncUpfVFlwWmlnWXJobnhDdDdYN3BaTTBwSzhrZWtBQjA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ta29FY2RGUGp2cGVCeUlDSml5UXBWdHJMQk43a2dSOGE1V2dUdFZzV3dPczNidDhxbzExSGdsZ2JWNWdSLWlncUpfVFlwWmlnWXJobnhDdDdYN3BaTTBwSzhrZWtBQjA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Business Insider",
+      "title": "Taiwan Semiconductor Manufacturing Company Ltd. (TSM) Stock Price and Data - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0ta29FY2RGUGp2cGVCeUlDSml5UXBWdHJMQk43a2dSOGE1V2dUdFZzV3dPczNidDhxbzExSGdsZ2JWNWdSLWlncUpfVFlwWmlnWXJobnhDdDdYN3BaTTBwSzhrZWtBQjA?oc=5",
+      "published": "Tue, 08 Dec 2026 01:26:51 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock price and data page for TSM with no news content, so it signals no change to TSMC's advanced-node leadership, capex, or Taiwan risk thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHNhRDJETTVMNXp0aVdPS0phSk12eHBBY282aW11SFJoZEREdEVlTnZSM3VBOC1KREwxMXc0ZXFHamhBU3RWem1qSndBOFhycUVSUjNQTkhFRDBQdG1wdUJrajJWVVBpLU9jWEtfU1BHZE1CaGUwQ0hMWGYwUW1QTGxtdUozeTIxdmx0X0dXTEVScHl4WW1jd3BDcm92QUZpZDRMVDA1VWQ0VE11M3JYeDJpMWZOZmR4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHNhRDJETTVMNXp0aVdPS0phSk12eHBBY282aW11SFJoZEREdEVlTnZSM3VBOC1KREwxMXc0ZXFHamhBU3RWem1qSndBOFhycUVSUjNQTkhFRDBQdG1wdUJrajJWVVBpLU9jWEtfU1BHZE1CaGUwQ0hMWGYwUW1QTGxtdUozeTIxdmx0X0dXTEVScHl4WW1jd3BDcm92QUZpZDRMVDA1VWQ0VE11M3JYeDJpMWZOZmR4?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Arizona Capitol Times",
+      "title": "Trump celebrates expansion of Phoenix semiconductor manufacturing company - Arizona Capitol Times",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHNhRDJETTVMNXp0aVdPS0phSk12eHBBY282aW11SFJoZEREdEVlTnZSM3VBOC1KREwxMXc0ZXFHamhBU3RWem1qSndBOFhycUVSUjNQTkhFRDBQdG1wdUJrajJWVVBpLU9jWEtfU1BHZE1CaGUwQ0hMWGYwUW1QTGxtdUozeTIxdmx0X0dXTEVScHl4WW1jd3BDcm92QUZpZDRMVDA1VWQ0VE11M3JYeDJpMWZOZmR4?oc=5",
+      "published": "Fri, 04 Dec 2026 22:39:13 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline concerns the Phoenix, Arizona semiconductor manufacturing expansion, which is likely TSMC's US fab build-out relevant to its advanced-node capacity and US tariff/geopolitical exposure, but the paywalled headline gives no detail on capex, timing, or new financial impact, so it is context rather than a clear change to the thesis.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump celebrates expansion of an unnamed Phoenix chipmaker, possibly but not confirmed to be TSMC Arizona",
+      "summary": "Only the headline was available; the full article was not read. An Arizona Capitol Times headline says President Trump celebrated the expansion of a 'Phoenix semiconductor manufacturing company.' The headline does not name the company. It also gives no scale, timing, capex figure or tariff detail. TSMC runs its Arizona fabs in north Phoenix, so it is a plausible subject, but this cannot be confirmed from the headline.",
+      "why_it_matters": "Rated worth_a_look. If the company is TSMC, this ties to two watch items: US tariffs and capex plans. Public presidential backing of a US expansion can signal reduced tariff or political risk for TSMC's US operations. It can also mean more capital going to higher-cost US capacity, which could weigh on margins. However, the headline does not name TSMC and contains no new figures. It may be a ceremonial event around expansion already announced. Nothing here changes the thesis until the subject, scope and any new capex commitment are confirmed.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Trump publicly celebrated the expansion of a Phoenix-based semiconductor manufacturer; the company is not named in the headline.",
+          "quote": "Trump celebrates expansion of Phoenix semiconductor manufacturing company",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is this event about TSMC Arizona? If so, does it involve new capex or fabs beyond the previously announced US investment plan?",
+        "Did any tariff relief or exemption, or any other government commitment, come with the expansion?",
+        "How will further Arizona expansion affect group gross margins and the timing of advanced-node and advanced-packaging capacity in the US?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1787391": {
+    "item": {
+      "id": "maya-1787391",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1787391",
+      "published": "2026-12-08",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE notice of a change in share count, but it does not name Menif, so it may not concern the company; if it does, a share count change could signal dilution or a capital raise, which bears on the thesis's capital decisions and balance sheet.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Menif: TASE notice of a change in the number of dormant shares, a likely routine filing",
+      "summary": "TASE published a notice titled 'מניות רדומות-שינוי במספר המניות' (dormant shares – change in number of shares) for Menif Financial Services. Only the headline was available. The full filing was not read, so the size and direction of the change and its cause are unknown.",
+      "why_it_matters": "Dormant shares are shares the company holds itself (treasury shares). A change in their number usually comes from buyback purchases or from shares used for employee equity, so this is most likely a routine technical update. Nothing in the headline points to a change in loan book growth, credit losses, funding costs, capital raises or leverage. If the change reflects a new or expanded buyback, that would be a capital-allocation signal worth checking. On the headline alone, this is rated noise.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of Menif's dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות (published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What caused the change in dormant shares: buyback purchases, equity compensation, or something else?",
+        "Is there an active or planned share buyback, and how does it fit with capital needs for loan book growth?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUlBS0c0d2lxTkV6TUNLOVBENkltXzRTdzE5X3ZYU3VkZmZSdHZXdlVFbkNWRE5TdkI4U2xpZDJQaDJ4UGd2QmFtSXZMVEZ2OWpVRXZENS11dVE0VklkM2JGazlvRV9rNWl1cFc3S0hjNzhCSXJFM2ZSYzRvUFBWNlM1bUxhNDQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUlBS0c0d2lxTkV6TUNLOVBENkltXzRTdzE5X3ZYU3VkZmZSdHZXdlVFbkNWRE5TdkI4U2xpZDJQaDJ4UGd2QmFtSXZMVEZ2OWpVRXZENS11dVE0VklkM2JGazlvRV9rNWl1cFc3S0hjNzhCSXJFM2ZSYzRvUFBWNlM1bUxhNDQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "The Jerusalem Post",
+      "title": "Leumi Partners signs memorandum of understanding to acquire 10% of Tnuva shares for NIS 1.2 billion - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUlBS0c0d2lxTkV6TUNLOVBENkltXzRTdzE5X3ZYU3VkZmZSdHZXdlVFbkNWRE5TdkI4U2xpZDJQaDJ4UGd2QmFtSXZMVEZ2OWpVRXZENS11dVE0VklkM2JGazlvRV9rNWl1cFc3S0hjNzhCSXJFM2ZSYzRvUFBWNlM1bUxhNDQ?oc=5",
+      "published": "Tue, 08 Dec 2026 09:10:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Leumi Partners (Bank Leumi's investment arm) signing an MOU for a 10% stake in Tnuva for NIS 1.2 billion is a non-core equity investment that could draw on capital, but it is only an MOU and the amount is small relative to Leumi's capital base, so it is unlikely to change the banking thesis of strong profitability and capital return by itself; worth tracking for any follow-through and capital impact.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners signs MOU to buy 10% of Tnuva for NIS 1.2 billion",
+      "summary": "Based on the headline only (the full article was not read): Leumi Partners, Bank Leumi's investment arm, has signed a memorandum of understanding to acquire 10% of Tnuva's shares for NIS 1.2 billion. The headline does not give the terms, the seller, the timing, regulatory approvals, or whether the deal is binding beyond the MOU stage.",
+      "why_it_matters": "This is a capital-allocation decision by the bank's group: NIS 1.2 billion going into a minority equity stake in a non-financial company. That capital could otherwise support dividends and buybacks, which are central to our thesis. The rubric counts M&A involving the company as material, so this is rated material, even though the stake is a minority one and an MOU is not a closed deal. The relevant points are the capital the stake will consume, the expected return compared with returning the capital to shareholders, and any regulatory limits on banks holding non-financial companies. The headline gives no sign of credit stress or rising leverage.",
+      "tier": "material",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners has signed a memorandum of understanding to acquire a 10% stake in Tnuva.",
+          "quote": "Leumi Partners signs memorandum of understanding to acquire 10% of Tnuva shares",
+          "verified": true
+        },
+        {
+          "claim": "The deal is valued at NIS 1.2 billion.",
+          "quote": "for NIS 1.2 billion",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much capital will the Tnuva stake consume in the CET1 ratio, and does it affect planned dividends or buybacks?",
+        "What return do you expect on this investment, compared with returning the capital to shareholders?",
+        "What approvals are needed (Bank of Israel, competition authority, concentration rules), and when do you expect a binding agreement and closing?",
+        "Is the stake held as a financial investment with a planned exit, or as a long-term strategic holding?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Tier overstated: a non-binding MOU for a 10% minority stake by the bank's private-equity arm is not M&A of the company and does not change the thesis on its own.",
+        "Minor: 'Bank Leumi's investment arm' is background knowledge, not stated in the source. It is accurate and is not a factual error."
+      ],
+      "explanation": "The source is only a headline: Leumi Partners signed an MOU to buy 10% of Tnuva for NIS 1.2 billion. Agent A's facts match it exactly. Agent A openly says it read only the headline and flags the open questions (binding status, approvals, timing). Its analysis does not invent figures, so the brief is faithful. On tier, the rubric's 'M&A involving the company' is aimed at deals that change the company itself, such as acquisitions of meaningful scale or a change of control. This is a minority financial investment by the bank's investment arm, and it is still a non-binding MOU. NIS 1.2 billion is small next to a leading Israeli bank's equity base and earnings. It is unlikely to dent capital return or change long-term earnings power or leverage. It is worth watching as a capital-allocation signal, but not material by itself. Agent B's worth_a_look is correct."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2xLR3Z4c1dLV3RnQ3Y4UEZ6SmNteC13bTZZSXZkUURhOWJGRWg4WV9JY2FITFV1VkR0S2JwbDB6RXBwamNPM3NwQi1aRWY4U2dLLXhLUU53MFpKOHJVU0ZlQlgwampwVy1jWU9RQmFyMlpPVTlhc1hxNDNkTFZuMU5EMVJpWmRod0RzMUtjVV9KdXN3SjdFaVlGd3RtckFoSHp4eTUxZGxiSkNmZDMzQ29NNkFVNUhiV1NEUmdDZ1VnTjJG?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2xLR3Z4c1dLV3RnQ3Y4UEZ6SmNteC13bTZZSXZkUURhOWJGRWg4WV9JY2FITFV1VkR0S2JwbDB6RXBwamNPM3NwQi1aRWY4U2dLLXhLUU53MFpKOHJVU0ZlQlgwampwVy1jWU9RQmFyMlpPVTlhc1hxNDNkTFZuMU5EMVJpWmRod0RzMUtjVV9KdXN3SjdFaVlGd3RtckFoSHp4eTUxZGxiSkNmZDMzQ29NNkFVNUhiV1NEUmdDZ1VnTjJG?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "ad-hoc-news.de",
+      "title": "Bank Leumi stock: Leumi Partners signs NIS 1.2 billion Tnuva MOU - ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb2xLR3Z4c1dLV3RnQ3Y4UEZ6SmNteC13bTZZSXZkUURhOWJGRWg4WV9JY2FITFV1VkR0S2JwbDB6RXBwamNPM3NwQi1aRWY4U2dLLXhLUU53MFpKOHJVU0ZlQlgwampwVy1jWU9RQmFyMlpPVTlhc1hxNDNkTFZuMU5EMVJpWmRod0RzMUtjVV9KdXN3SjdFaVlGd3RtckFoSHp4eTUxZGxiSkNmZDMzQ29NNkFVNUhiV1NEUmdDZ1VnTjJG?oc=5",
+      "published": "Tue, 08 Dec 2026 09:44:27 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi Partners (Bank Leumi's investment arm) signing a NIS 1.2 billion MOU with Tnuva is a deal-flow item of uncertain size and non-binding status, so it is relevant context for the thesis but unlikely to change the capital-return or balance-sheet case on its own.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners signs NIS 1.2 billion MOU involving Tnuva",
+      "summary": "Only the headline was available; the full article was not read. It says Leumi Partners, Bank Leumi's investment arm, signed a memorandum of understanding (MOU) with Tnuva valued at NIS 1.2 billion. The headline does not give the deal structure (equity stake, financing or other), the terms, or the timing. The source is a secondary aggregator (ad-hoc-news.de).",
+      "why_it_matters": "This is a capital-allocation decision by a Bank Leumi unit, which bears on the thesis of disciplined capital use and capital return. However, an MOU is typically non-binding, and NIS 1.2 billion is likely modest relative to the bank's overall capital base. On its own it is unlikely to change the investment case, so it rates worth_a_look rather than material. It is worth confirming whether this is a direct equity investment, which would add non-banking risk and could compete with dividends or buybacks for capital, or a financing deal. Nothing in the headline points to rising leverage or competitive pressure.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners signed an MOU with Tnuva valued at NIS 1.2 billion.",
+          "quote": "Leumi Partners signs NIS 1.2 billion Tnuva MOU",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the NIS 1.2 billion Tnuva deal an equity investment by Leumi Partners, a financing arrangement, or a consortium deal, and how much of it is Leumi's own balance-sheet exposure?",
+        "What is the expected capital impact (CET1) of the deal, and does it affect planned dividends or buybacks?",
+        "What conditions and regulatory approvals remain before the MOU becomes binding, and what is the expected timeline?",
+        "What return hurdle does Leumi Partners apply to investments of this size, and how does it compare with returning capital to shareholders?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1787338": {
+    "item": {
+      "id": "maya-1787338",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1787338",
+      "published": "2026-12-08",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is an ambiguous TASE notice about a change in share count, which may be routine dormant-account administration or could reflect buyback cancellations that bear on the thesis's capital return, so it needs checking against the filing before acting.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TASE notice: change in the number of Bank Leumi's dormant (treasury) shares",
+      "summary": "TASE published a notice on Maya headed \"מניות רדומות-שינוי במספר המניות\" (dormant shares, change in the number of shares). Only the headline was available; the full article was not read. Dormant shares are shares the company holds in treasury, usually after buying them back. A change in their number most likely reflects routine execution of an existing buyback or a cancellation of shares. The headline gives no figures.",
+      "why_it_matters": "This looks like a mechanical, routine filing rather than a new capital-return decision. Nothing in the headline points to a new, enlarged or halted buyback program, so it does not change the thesis on profitability and capital return. Buybacks are on our watch list, though, so it is worth checking the filing for the share count and whether it reflects purchases or a cancellation. That would confirm the pace of capital return. Rated noise unless the details show a change in buyback policy.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE published a notice of a change in the number of dormant shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות (published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the change in dormant shares reflect ongoing purchases under the current buyback program, or a cancellation of treasury shares?",
+        "How much of the current buyback authorization has been used, and is the pace on track with the stated capital-return plan?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE44THBMQzducjV1Z3UwUG5RZm9EaEpzYnQ3UUVFQmIxekxGZjZVSUR5eWZxSEx1U0t4M2gtSzFlaG10T2I5VTVwT0EwTmR1YkxlTlVVU3VNLVQ3TTR5cmtYUWUwY2t0VGN6TUI2VQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44THBMQzducjV1Z3UwUG5RZm9EaEpzYnQ3UUVFQmIxekxGZjZVSUR5eWZxSEx1U0t4M2gtSzFlaG10T2I5VTVwT0EwTmR1YkxlTlVVU3VNLVQ3TTR5cmtYUWUwY2t0VGN6TUI2VQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Ynetnews",
+      "title": "Bank Hapoalim’s AI banker wins international award as customer calls top 1 million - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44THBMQzducjV1Z3UwUG5RZm9EaEpzYnQ3UUVFQmIxekxGZjZVSUR5eWZxSEx1U0t4M2gtSzFlaG10T2I5VTVwT0EwTmR1YkxlTlVVU3VNLVQ3TTR5cmtYUWUwY2t0VGN6TUI2VQ?oc=5",
+      "published": "Tue, 08 Dec 2026 09:43:06 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Award and customer-milestone PR for Hapoalim's AI banker suggests digital-channel strength supporting its competitive position, but it is fluff-like and unlikely to change the profitability, capital return, or leverage thesis by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim's AI banker wins international award; customer calls top 1 million",
+      "summary": "Based on the headline only (full article not read): Bank Hapoalim's AI banker has won an international award, and customer calls handled reportedly exceed 1 million.",
+      "why_it_matters": "This is mainly PR. An award and a usage milestone for an AI service tool do not move the thesis on profitability and capital return. It could hint at future cost efficiency or digital competitiveness, but the headline gives no figures on savings, revenue or competitive impact. None of the watch items are touched: rates, credit losses, dividends or buybacks, regulation or bank taxes, Israel's rating, or security. Rated noise.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Bank Hapoalim's AI banker won an international award.",
+          "quote": "Bank Hapoalim’s AI banker wins international award",
+          "verified": true
+        },
+        {
+          "claim": "Customer calls with the AI banker have passed 1 million.",
+          "quote": "customer calls top 1 million",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What measurable cost savings or efficiency gains has the AI banker delivered, and how does it affect the cost-to-income outlook?",
+        "How does Hapoalim's digital and AI offering compare with peers such as Leumi and with digital entrants competing for retail customers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbWhNdnlEd3V0dUZNWWlPNkdQd2o4ZHBBSFNOLXM1cWxfVWZIRXRiY01XTzVZWGJhdVJPU0NpZnNNeS1YS0lSb0wxRkhHU2ZaNzRYRHRYa1UzQVhkZUJUbEdqNmlLZEZLbThRTmJSaEtOazNYNG9JTElyWUVhTUNsRQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbWhNdnlEd3V0dUZNWWlPNkdQd2o4ZHBBSFNOLXM1cWxfVWZIRXRiY01XTzVZWGJhdVJPU0NpZnNNeS1YS0lSb0wxRkhHU2ZaNzRYRHRYa1UzQVhkZUJUbEdqNmlLZEZLbThRTmJSaEtOazNYNG9JTElyWUVhTUNsRQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Wisevoter",
+      "title": "Bank Hapoalim Wins Banking Tech Award for AI Use - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbWhNdnlEd3V0dUZNWWlPNkdQd2o4ZHBBSFNOLXM1cWxfVWZIRXRiY01XTzVZWGJhdVJPU0NpZnNNeS1YS0lSb0wxRkhHU2ZaNzRYRHRYa1UzQVhkZUJUbEdqNmlLZEZLbThRTmJSaEtOazNYNG9JTElyWUVhTUNsRQ?oc=5",
+      "published": "Tue, 08 Dec 2026 10:04:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A tech award for AI use is PR-style recognition that doesn't change Hapoalim's profitability, capital return, leverage, or competitive advantage in any meaningful way, so it doesn't bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01OWFlWi1yb2J1NURfbTlCWGwyMWo2OVFCaWJyVDZzQkFac2VlNzliZk5IY2U4MWd2ZHBpSVRVZzZzZTFIWS1QUHZBaUt4U2JJanQ0cVBfOEJieHdVYjQ1NUZWSjctcm4z?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01OWFlWi1yb2J1NURfbTlCWGwyMWo2OVFCaWJyVDZzQkFac2VlNzliZk5IY2U4MWd2ZHBpSVRVZzZzZTFIWS1QUHZBaUt4U2JJanQ0cVBfOEJieHdVYjQ1NUZWSjctcm4z?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הרווח של חברת OPC זינק. איך הגיבה המניה? - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01OWFlWi1yb2J1NURfbTlCWGwyMWo2OVFCaWJyVDZzQkFac2VlNzliZk5IY2U4MWd2ZHBpSVRVZzZzZTFIWS1QUHZBaUt4U2JJanQ0cVBfOEJieHdVYjQ1NUZWSjctcm4z?oc=5",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about OPC, an unrelated energy company's earnings and share price reaction, not Bank Hapoalim, so it does not affect the bank's profitability, capital return, or the other watch items.",
+    "headline_only": true
+  },
+  "maya-1787339": {
+    "item": {
+      "id": "maya-1787339",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1787339",
+      "published": "2026-12-08",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The Hebrew headline (dormant shares, change in number of shares, from TASE) doesn't name Bank Hapoalim, so it may not be about the company; if it is, a share-count change could reflect buybacks or dilution relevant to the capital return thesis, so verify before acting.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Hapoalim: TASE filing on a change in its dormant (treasury) share count",
+      "summary": "Bank Hapoalim filed a routine notice on Maya, published by TASE, titled 'Dormant shares – change in the number of shares.' Only the headline was available. The full filing was not read, so the size and cause of the change are unknown.",
+      "why_it_matters": "Dormant shares are shares the company holds in treasury. A change in their number usually reflects routine execution of an existing buyback or an internal allocation. That is a mechanical update, not a change in buyback or capital return policy. Without the filing text there is no sign of a new or changed buyback, dilution, or leverage shift. It is noise for the thesis on profitability and capital return. Capital return is on the watch list, so the share count is worth tracking against the announced buyback program.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The filing reports a change in the number of the bank's dormant (treasury) shares.",
+          "quote": "מניות רדומות-שינוי במספר המניות",
+          "verified": true
+        },
+        {
+          "claim": "The notice was published through TASE.",
+          "quote": "(published by TASE)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the change in dormant shares reflect purchases under the current buyback program, and how much of the authorized program has been used to date?",
+        "Is any part of the change due to share allocation (e.g., employee equity plans) rather than repurchases?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
   }
 }
