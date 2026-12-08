@@ -26862,5 +26862,227 @@
       "problems": [],
       "explanation": "A and B agree"
     }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fc000VUFtVUhYR3RVYUxZcnl3MEEwUjdfenR3Z3NWZ0ktaDR3UFV2WFVoNi0wQUZxbTc1NkFpcVIwVllkd3VST3dyU0FsanhNczM1ZkpJaU1aNWQzbnFKSjdBeXl1Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fc000VUFtVUhYR3RVYUxZcnl3MEEwUjdfenR3Z3NWZ0ktaDR3UFV2WFVoNi0wQUZxbTc1NkFpcVIwVllkd3VST3dyU0FsanhNczM1ZkpJaU1aNWQzbnFKSjdBeXl1Zw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 270.000 put (NVMI271217P00270000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fc000VUFtVUhYR3RVYUxZcnl3MEEwUjdfenR3Z3NWZ0ktaDR3UFV2WFVoNi0wQUZxbTc1NkFpcVIwVllkd3VST3dyU0FsanhNczM1ZkpJaU1aNWQzbnFKSjdBeXl1Zw?oc=5",
+      "published": "Mon, 07 Dec 2026 04:00:18 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price and derivatives listing with no company news, guidance, orders, export or competition developments, so it says nothing about Nova's AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PMjN4SWd1MDZfTVZFdjdWZUpvS091M2J6YjhyYzJ1Rkhzek1VeFd3anYxXzBic2dnRlB1ZjZTSlY2QkpJVUVOMUVHQTF2RVA2eTZoX2RoR19KOG82eVNCZndacnY2Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PMjN4SWd1MDZfTVZFdjdWZUpvS091M2J6YjhyYzJ1Rkhzek1VeFd3anYxXzBic2dnRlB1ZjZTSlY2QkpJVUVOMUVHQTF2RVA2eTZoX2RoR19KOG82eVNCZndacnY2Zw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Jan 2027 195.000 put (NVMI270115P00195000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PMjN4SWd1MDZfTVZFdjdWZUpvS091M2J6YjhyYzJ1Rkhzek1VeFd3anYxXzBic2dnRlB1ZjZTSlY2QkpJVUVOMUVHQTF2RVA2eTZoX2RoR19KOG82eVNCZndacnY2Zw?oc=5",
+      "published": "Tue, 08 Dec 2026 04:45:28 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price/trading listing with no new information on Nova's AI process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zU2VjMWRtVUprdnFHbVRkWHFQMTZZRy1US2NDcDVibHRIZkg0UzhWR2M0U3p3U2V0NUMxQUhEU3hhZGRfMWtBZjhZRFFEQkxBb1FiT1pWc3NqZGV6MFlHaWU5WE1sZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zU2VjMWRtVUprdnFHbVRkWHFQMTZZRy1US2NDcDVibHRIZkg0UzhWR2M0U3p3U2V0NUMxQUhEU3hhZGRfMWtBZjhZRFFEQkxBb1FiT1pWc3NqZGV6MFlHaWU5WE1sZw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 700.000 put (NVMI261218P00700000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zU2VjMWRtVUprdnFHbVRkWHFQMTZZRy1US2NDcDVibHRIZkg0UzhWR2M0U3p3U2V0NUMxQUhEU3hhZGRfMWtBZjhZRFFEQkxBb1FiT1pWc3NqZGV6MFlHaWU5WE1sZw?oc=5",
+      "published": "Mon, 07 Dec 2026 10:41:15 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for an NVMI put contract, a price and trading-data listing with no news about Nova's guidance, orders, export controls, China exposure, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbDFPOElSVmVXZDFwbVRDTmNoMjlvNHBLU2RUaHJIUEQzX0R0TG1mTnNBZTFaXzNlWDZoMGRxb1g3aWZrdWx6aDZEcDZneEpZN1FHTw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbDFPOElSVmVXZDFwbVRDTmNoMjlvNHBLU2RUaHJIUEQzX0R0TG1mTnNBZTFaXzNlWDZoMGRxb1g3aWZrdWx6aDZEcDZneEpZN1FHTw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Israel Defense",
+      "title": "פרשנות | פרדוקס אנבידיה: הבורסה חגגה בזמן שהקונגרס חקר - Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbDFPOElSVmVXZDFwbVRDTmNoMjlvNHBLU2RUaHJIUEQzX0R0TG1mTnNBZTFaXzNlWDZoMGRxb1g3aWZrdWx6aDZEcDZneEpZN1FHTw?oc=5",
+      "published": "Wed, 02 Dec 2026 15:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a market commentary about Nvidia and the stock exchange reacting to Congress, not about Nova; it does not bear on Nova's process-control thesis, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxOempUMl9rVnUya2NBQjMwWUNjcmZzTEtxNUtlUmoxellSNk5zeXhVUE8tSHBvVk92by0xblZoUW1NUlF0cmVpbEVRYnEyaS1jb052TE1odWdGMEpSWEpkZ1Nud2dFNmtvYVRHai13ZXBRTThsOENaN0hwUmpZbFdUUWU1YnBtMDlwV3RhZ1BWS0N5cUV5ZXBGNW9sTk0xU0Y2ZXVYWnBpckhBVExDcWVQZDBUMmtuMzNjZFVseTAtT2c1NzVPTWpOS09sY0M?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOempUMl9rVnUya2NBQjMwWUNjcmZzTEtxNUtlUmoxellSNk5zeXhVUE8tSHBvVk92by0xblZoUW1NUlF0cmVpbEVRYnEyaS1jb052TE1odWdGMEpSWEpkZ1Nud2dFNmtvYVRHai13ZXBRTThsOENaN0hwUmpZbFdUUWU1YnBtMDlwV3RhZ1BWS0N5cUV5ZXBGNW9sTk0xU0Y2ZXVYWnBpckhBVExDcWVQZDBUMmtuMzNjZFVseTAtT2c1NzVPTWpOS09sY0M?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Letem světem Applem",
+      "title": "Apple הכריזה על תאריך הבכורה של העונה האחרונה של אחת הסדרות האייקוניות ביותר שלה - Letem světem Applem",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOempUMl9rVnUya2NBQjMwWUNjcmZzTEtxNUtlUmoxellSNk5zeXhVUE8tSHBvVk92by0xblZoUW1NUlF0cmVpbEVRYnEyaS1jb052TE1odWdGMEpSWEpkZ1Nud2dFNmtvYVRHai13ZXBRTThsOENaN0hwUmpZbFdUUWU1YnBtMDlwV3RhZ1BWS0N5cUV5ZXBGNW9sTk0xU0Y2ZXVYWnBpckhBVExDcWVQZDBUMmtuMzNjZFVseTAtT2c1NzVPTWpOS09sY0M?oc=5",
+      "published": "Fri, 04 Dec 2026 10:04:06 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Apple announcing a TV series premiere date, which has nothing to do with Nova or semiconductor process-control equipment, so it does not bear on the AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpZTZFOHQyY2xNR3J4OU1YcXFTUzZBbE1TWmNwbDNPZ0ZvNE1vR05pMUVUcE04UzZOWVVfdWJXVnVVM0hSRlZBYVdYNWdvbnBfeTFqRlowWjEybFJpVml3eHp0dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpZTZFOHQyY2xNR3J4OU1YcXFTUzZBbE1TWmNwbDNPZ0ZvNE1vR05pMUVUcE04UzZOWVVfdWJXVnVVM0hSRlZBYVdYNWdvbnBfeTFqRlowWjEybFJpVml3eHp0dw?oc=5",
+      "company": "Menif Financial Services",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "מניף לוחצת על הבלמים בהלוואות לנדל\"ן: \"אנחנו בסערה, לא צריך לחלק כסף בכוח\" - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpZTZFOHQyY2xNR3J4OU1YcXFTUzZBbE1TWmNwbDNPZ0ZvNE1vR05pMUVUcE04UzZOWVVfdWJXVnVVM0hSRlZBYVdYNWdvbnBfeTFqRlowWjEybFJpVml3eHp0dw?oc=5",
+      "published": "Tue, 08 Dec 2026 05:46:07 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Menif is braking real estate lending because it is in a 'storm' and should not push money out forcibly, signalling a slowdown in loan book growth, the core of the non-bank lender thesis, and possibly tighter credit standards.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Menif says it is braking on real estate lending, citing a 'storm' (headline only)",
+      "summary": "Calcalist reports that Menif is 'pressing the brakes' on real estate loans. Management is quoted as saying 'we are in a storm, there is no need to hand out money by force.' Only the headline was available; the full article was not read. Figures, timing and the reasons behind the slowdown are unknown.",
+      "why_it_matters": "Tier: material. Our thesis rests on loan book growth at a non-bank lender, and real estate lending appears to be a core segment. A deliberate slowdown there would directly hit near-term book growth and earnings power. The 'storm' language also suggests management sees rising credit risk or tighter funding conditions, possibly tied to the real estate market, the security situation or the macro environment. Credit discipline would support the quality case and could limit future credit losses, so the read is mixed. We need the full article to size the impact.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Menif is slowing its real estate lending.",
+          "quote": "מניף לוחצת על הבלמים בהלוואות לנדל\"ן",
+          "verified": true
+        },
+        {
+          "claim": "Management describes conditions as a storm and says it will not push lending.",
+          "quote": "\"אנחנו בסערה, לא צריך לחלק כסף בכוח\"",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much will real estate loan origination slow, and what share of the total loan book does real estate represent?",
+        "What does the 'storm' refer to: real estate market weakness, credit quality deterioration, funding costs, or the security situation?",
+        "Are you seeing rising arrears or credit losses in the real estate book, and how are provisions changing?",
+        "Does the slowdown change your overall loan book growth targets, and will you redirect capital to other segments?",
+        "Is the decision driven partly by funding availability or cost, or by capital constraints?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline, but it carries a direct statement from the company. Menif is deliberately slowing real estate lending and describes conditions as a 'storm'. For a thesis built on loan book growth at a non-bank lender, a management decision to pull back in a lending segment is effectively a change in growth outlook and capital deployment. It bears directly on long-term earnings power and on credit risk, so it is material rather than mere context. Agent A's brief accurately reflects the headline and both quotes. It clearly says only the headline was available. Its speculative points (real estate as a core segment; credit, funding or security causes) are hedged and framed as questions, not presented as facts."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IMzl6Rjh3d09kSjlzT25KaWhVZ2ZNQVQyWFNqRGYtbE5QeVpabUpjN29OVjRfdm1JMDIxS1NZZXcxaEJRLTMzT0Y2RmR6UG5wMm45T1JzSGZTdVEyV0JpcWk5MTlsVTg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IMzl6Rjh3d09kSjlzT25KaWhVZ2ZNQVQyWFNqRGYtbE5QeVpabUpjN29OVjRfdm1JMDIxS1NZZXcxaEJRLTMzT0Y2RmR6UG5wMm45T1JzSGZTdVEyV0JpcWk5MTlsVTg?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "CTech",
+      "title": "Team8 shuts down fintech division led by former Bank Leumi CEO Rakefet Russak-Aminoach - CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IMzl6Rjh3d09kSjlzT25KaWhVZ2ZNQVQyWFNqRGYtbE5QeVpabUpjN29OVjRfdm1JMDIxS1NZZXcxaEJRLTMzT0Y2RmR6UG5wMm45T1JzSGZTdVEyV0JpcWk5MTlsVTg?oc=5",
+      "published": "Tue, 08 Dec 2026 11:11:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The item concerns Team8's fintech division shutdown and only mentions Rakefet Russak-Aminoach as a former Bank Leumi CEO; it is not about Bank Leumi's profitability, capital return, or balance sheet, so it does not affect the thesis.",
+    "headline_only": true
+  },
+  "maya-1787476": {
+    "item": {
+      "id": "maya-1787476",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "חברת הדירוג Moody's הודיעה על אישור דירוג הבנק לטווח ארוך (Baa1) באופק stable ודירוג הבנק לטווח קצר (P-2). דירוג ה-BCA של הבנק אושר ונותר ללא שינוי על Baa2",
+      "url": "https://maya.tase.co.il/he/reports/1787476",
+      "published": "2026-12-08",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Moody's affirmed Leumi's long-term Baa1 rating with stable outlook and unchanged BCA of Baa2, so there is no change to the balance sheet or sovereign-linked risk thesis; per the rules an affirmed, unchanged rating is worth_a_look, not material.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Moody's affirms Bank Leumi at Baa1 long-term, stable outlook; P-2 short-term and Baa2 BCA unchanged",
+      "summary": "According to a TASE/Maya filing headline, Moody's affirmed Bank Leumi's long-term rating at Baa1 with a stable outlook and its short-term rating at P-2. The bank's Baseline Credit Assessment (BCA) was also affirmed and stays at Baa2. Only the headline was available. The full article and Moody's rationale were not read.",
+      "why_it_matters": "An affirmed, unchanged rating with a stable outlook confirms the status quo. It does not point to any change in Leumi's balance sheet, funding costs or capital-return capacity. Under the fund's rubric, an affirmed rating is worth_a_look, not material. It is useful context on how a rating agency views Israeli bank credit and the sovereign and security backdrop, but it does not move the thesis. The gap between the Baa2 standalone BCA and the Baa1 final rating suggests some assumed external (likely sovereign) support. That is worth tracking given the watch item on Israel's credit rating, though the headline does not state this.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Moody's affirmed the bank's long-term rating at Baa1 with a stable outlook and its short-term rating at P-2.",
+          "quote": "חברת הדירוג Moody's הודיעה על אישור דירוג הבנק לטווח ארוך (Baa1) באופק stable ודירוג הבנק לטווח קצר (P-2)",
+          "verified": true
+        },
+        {
+          "claim": "The bank's BCA was affirmed and remains unchanged at Baa2.",
+          "quote": "דירוג ה-BCA של הבנק אושר ונותר ללא שינוי על Baa2",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Did Moody's flag any specific risks in its rationale, such as asset quality, credit losses, the sovereign rating link or the security situation, that could pressure the rating?",
+        "How much of the one-notch uplift from the Baa2 BCA to the Baa1 rating depends on Israel's sovereign rating, and what would a sovereign downgrade mean for Leumi's ratings and funding costs?",
+        "Do current capital-return plans (dividends and buybacks) factor in any rating-agency capital expectations?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vVXpFQU5ETElkVmgwemVXaW9Vank5Q09Gc0kweGZBNWlpMW1YbEYwU2cxVjM1UVUzcFdaX29nUmQ3SzhSelk0cUVhYjYtSlk1RDIwRTNqS0w2QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vVXpFQU5ETElkVmgwemVXaW9Vank5Q09Gc0kweGZBNWlpMW1YbEYwU2cxVjM1UVUzcFdaX29nUmQ3SzhSelk0cUVhYjYtSlk1RDIwRTNqS0w2QQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "תיק ההשקעות יורד? 5 דברים שכדאי להביא בחשבון - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vVXpFQU5ETElkVmgwemVXaW9Vank5Q09Gc0kweGZBNWlpMW1YbEYwU2cxVjM1UVUzcFdaX29nUmQ3SzhSelk0cUVhYjYtSlk1RDIwRTNqS0w2QQ?oc=5",
+      "published": "Tue, 08 Dec 2026 10:51:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Calcalist personal-finance piece ('Is your investment portfolio falling? 5 things to consider') and is not specifically about Bank Hapoalim, so it does not bear on its profitability, capital return, credit losses, or regulation thesis points.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjlJdXF4YkRIbnhEMUkxUlNBa3hUUllxWWhMdWhjR3pTdEd3QVc5UG9IS25VWHV4MEhvOWFhc0drbU05TkloS054VFdoMnpVN2duR1J2eHE0dHB5WFFFZHZBbjc1LXVOb3B5enhwRmxRX0M5YkVFdFYwSEY5SE1mZWhyUk01dVlCWnhOcllXd2lHWkE0Wnlreg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjlJdXF4YkRIbnhEMUkxUlNBa3hUUllxWWhMdWhjR3pTdEd3QVc5UG9IS25VWHV4MEhvOWFhc0drbU05TkloS054VFdoMnpVN2duR1J2eHE0dHB5WFFFZHZBbjc1LXVOb3B5enhwRmxRX0M5YkVFdFYwSEY5SE1mZWhyUk01dVlCWnhOcllXd2lHWkE0Wnlreg?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Mon: TASE opens week sharply lower as banks fall - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcjlJdXF4YkRIbnhEMUkxUlNBa3hUUllxWWhMdWhjR3pTdEd3QVc5UG9IS25VWHV4MEhvOWFhc0drbU05TkloS054VFdoMnpVN2duR1J2eHE0dHB5WFFFZHZBbjc1LXVOb3B5enhwRmxRX0M5YkVFdFYwSEY5SE1mZWhyUk01dVlCWnhOcllXd2lHWkE0Wnlreg?oc=5",
+      "published": "Mon, 07 Dec 2026 17:34:28 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a general market-open wrap on the Tel Aviv exchange driven by bank stocks, not news specific to Enlight Renewable Energy or its project pipeline, so it does not bear on the thesis except as a loose macro backdrop.",
+    "headline_only": true
   }
 }
