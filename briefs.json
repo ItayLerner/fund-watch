@@ -25814,5 +25814,577 @@
       "problems": [],
       "explanation": "A and B agree"
     }
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSMllqOHBtaUwzZDFCQjZESFJDZjdDaDlKWkFoR05pN09VelI3dWpfeTgtSjAyekJQTU5Cb2FtbXJzM1ZMZ2hybTBJQlNKeVpTM2c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSMllqOHBtaUwzZDFCQjZESFJDZjdDaDlKWkFoR05pN09VelI3dWpfeTgtSjAyekJQTU5Cb2FtbXJzM1ZMZ2hybTBJQlNKeVpTM2c?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "www.tmnotizie.com",
+      "title": "Store Nike Tuned 1 - Importance Of Lighting In Retail Full Guide 2025 Modern.Place - www.tmnotizie.com",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSMllqOHBtaUwzZDFCQjZESFJDZjdDaDlKWkFoR05pN09VelI3dWpfeTgtSjAyekJQTU5Cb2FtbXJzM1ZMZ2hybTBJQlNKeVpTM2c?oc=5",
+      "published": "Mon, 07 Dec 2026 22:50:06 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic retail lighting guide with no mention of Shufersal, so it is not about the company and has no bearing on its margins, online growth, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cmZFT3FUVVZkTDI5eHBFbGJMS3R4NWRKdWhzUldicV9fRDR3QWp2LUU1RDM3V1ZNN24zMHY3WlMtOTNwQktlUDFVd3NqbFZWOXNhTWJQaUVvSmM2NFdrQXJ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cmZFT3FUVVZkTDI5eHBFbGJMS3R4NWRKdWhzUldicV9fRDR3QWp2LUU1RDM3V1ZNN24zMHY3WlMtOTNwQktlUDFVd3NqbFZWOXNhTWJQaUVvSmM2NFdrQXJ3?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "News1 מחלקה ראשונה",
+      "title": "שופרסל מרחיבה את יבוא דגני הבוקר: שתי אריזות ב-25 שקל - News1 מחלקה ראשונה",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cmZFT3FUVVZkTDI5eHBFbGJMS3R4NWRKdWhzUldicV9fRDR3QWp2LUU1RDM3V1ZNN24zMHY3WlMtOTNwQktlUDFVd3NqbFZWOXNhTWJQaUVvSmM2NFdrQXJ3?oc=5",
+      "published": "Mon, 07 Dec 2026 09:12:53 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline says Shufersal is expanding imports of breakfast cereals with two-pack offers at 25 shekels, a price-positioning move touching food price inflation and import costs; it is a product/pricing tactic that is relevant context but unlikely to change the margin or online-growth case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Shufersal expands breakfast cereal imports with a two-for-25-shekel offer",
+      "summary": "Based only on the headline (the full article was not read), Shufersal is expanding its imports of breakfast cereals and offering two packs for 25 shekels.",
+      "why_it_matters": "This looks like a single-category product and pricing promotion. It loosely touches import costs and pricing competition, but nothing in the headline suggests an effect on margins, online growth or the broader investment case. Rated noise. It is only worth tracking if it turns out to be part of a wider direct-import push that changes gross margin or supplier bargaining power.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shufersal is expanding breakfast cereal imports.",
+          "quote": "שופרסל מרחיבה את יבוא דגני הבוקר",
+          "verified": true
+        },
+        {
+          "claim": "The offer is two packs for 25 shekels.",
+          "quote": "שתי אריזות ב-25 שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the cereal import expansion part of a broader direct-import strategy, and how do directly imported products' gross margins compare with locally supplied brands?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Zd1pqU3hMTGtiOEtvMkFMOGxadVBpbVhjamFfbkotdVltSE5fSjgzSTVic3NwaHY5R2MtalVacS02Rm9CalJlZ3lGWmd1Q3pOV21JZ1dxLW81OWJSak1v?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Zd1pqU3hMTGtiOEtvMkFMOGxadVBpbVhjamFfbkotdVltSE5fSjgzSTVic3NwaHY5R2MtalVacS02Rm9CalJlZ3lGWmd1Q3pOV21JZ1dxLW81OWJSak1v?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "רשתות השיווק בנובמבר: קסטרו ראשונה, שופרסל אחרונה - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Zd1pqU3hMTGtiOEtvMkFMOGxadVBpbVhjamFfbkotdVltSE5fSjgzSTVic3NwaHY5R2MtalVacS02Rm9CalJlZ3lGWmd1Q3pOV21JZ1dxLW81OWJSak1v?oc=5",
+      "published": "Mon, 07 Dec 2026 11:53:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline suggests a monthly Israeli retail sales ranking in which Shufersal placed last against Castro, a competitor; this is relevant competitive context for the margin and market-share thesis but, based on the headline alone, unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Ice monthly retail roundup: Shufersal ranked last among retail chains in November, Castro first",
+      "summary": "Only the headline was available; the full article was not read. The Hebrew headline (\"Retail chains in November: Castro first, Shufersal last\") ranks Israeli retail chains for November, with fashion retailer Castro first and Shufersal last. The headline does not say what the ranking measures. It is most likely monthly share-price performance, but that is an inference, not a fact from the source.",
+      "why_it_matters": "Rated noise. This looks like a monthly price-performance ranking. A short-term share-price move on its own does not affect Shufersal's margins, online growth, balance sheet or competitive position. The ranking also mixes in non-grocery retailers such as Castro, so it says little about grocery competition. It would only matter if the article ties the poor showing to something fundamental, such as margin pressure, falling sales, price regulation or a management issue, and the headline does not show that. Worth checking whether the last-place ranking reflects a fundamental driver.",
+      "tier": "noise",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "An Ice monthly roundup of retail chains ranked Castro first and Shufersal last for November; the metric is not stated in the headline.",
+          "quote": "רשתות השיווק בנובמבר: קסטרו ראשונה, שופרסל אחרונה",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Was there any company-specific reason, such as margins, sales trends or regulation, behind Shufersal's weak November relative to other listed retailers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Minor: the headline calls it a 'monthly retail roundup', but the source does not say the ranking is a recurring monthly feature. It only says 'in November'. This is a small inference, not a material error."
+      ],
+      "explanation": "The source is only a headline: retail chains in November, Castro first, Shufersal last, published by Ice. It gives no metric, no figures and no fundamental driver. A ranking that mixes a fashion retailer with a grocer is almost certainly a monthly share-price performance league table, which falls under daily or short-term price-move stories and is noise. Nothing in the source touches Shufersal's margins, online growth, leverage, management or competitive position. Agent B's worth_a_look tier is not supported by any content beyond the ranking itself. Agent A's brief is faithful. It clearly says only the headline was available, labels its share-price interpretation as an inference, quotes the headline correctly, and does not invent numbers or causes."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BcmNQbVdfMUhnRHp1bUIwTnNLME9BUncwdVg0cTBKSUJJUjVlT0NEdU9waTFEcTFBWndCRHlrekx3T3RmR2liemFyXzByTHc3UnhrMEZ4NmxEbVBERzlmQnBiM2U?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BcmNQbVdfMUhnRHp1bUIwTnNLME9BUncwdVg0cTBKSUJJUjVlT0NEdU9waTFEcTFBWndCRHlrekx3T3RmR2liemFyXzByTHc3UnhrMEZ4NmxEbVBERzlmQnBiM2U?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "אושר עד, שופרסל ויוחננוף יגיבו? הרשת שמוכרת בשר במאות שקלים פחות - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BcmNQbVdfMUhnRHp1bUIwTnNLME9BUncwdVg0cTBKSUJJUjVlT0NEdU9waTFEcTFBWndCRHlrekx3T3RmR2liemFyXzByTHc3UnhrMEZ4NmxEbVBERzlmQnBiM2U?oc=5",
+      "published": "Mon, 07 Dec 2026 07:22:37 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "This is a competitor pricing move (Osher Ad selling meat hundreds of shekels cheaper) that raises a possible price-competition question for Shufersal's margin thesis, but it is a single, promotional-sounding headline from Ice and unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Unnamed rival chain undercuts Shufersal and peers on meat prices, per Ice headline",
+      "summary": "Only the headline was available; the full article was not read. The Israeli business site Ice reports that an unnamed supermarket chain sells meat for hundreds of shekels less. The headline asks whether Osher Ad, Shufersal and Yochananof will respond. The headline does not say which chain, which products, how long the pricing will last, or whether any competitor has reacted.",
+      "why_it_matters": "Worth a look, not material. This is a competitor pricing move in one category, and the headline gives no sign of a response from Shufersal. It does touch the margin thesis and our watch item on rising competition. Aggressive price cuts in a high-ticket category like meat could pressure Shufersal's pricing or margins if the move spreads or Shufersal feels forced to match. On its own it is unlikely to change the investment case. Watch for repeated price-war signals.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "A rival chain is selling meat at prices far below competitors.",
+          "quote": "הרשת שמוכרת בשר במאות שקלים פחות",
+          "verified": true
+        },
+        {
+          "claim": "Shufersal is named, alongside Osher Ad and Yochananof, as a chain that may need to respond.",
+          "quote": "אושר עד, שופרסל ויוחננוף יגיבו?",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Shufersal seeing share loss in meat or other fresh categories to discount competitors, and does it plan to match prices?",
+        "How much margin room does Shufersal have in fresh and meat categories if price competition intensifies?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tbEpoNnBjV3FBSFJjdjBRaFRMSzAteHB0NE0xaURrdDUxYVBVbG56QlNhclZnRjJwOWhEZEJIdHpDTmFScEZXXy1xTHVnR2FPMDBObi1TcGxsNGxRRmpNc2ZhZThTZDhWVWlHOVA3LUhxN3lZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tbEpoNnBjV3FBSFJjdjBRaFRMSzAteHB0NE0xaURrdDUxYVBVbG56QlNhclZnRjJwOWhEZEJIdHpDTmFScEZXXy1xTHVnR2FPMDBObi1TcGxsNGxRRmpNc2ZhZThTZDhWVWlHOVA3LUhxN3lZ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "מקור ראשון",
+      "title": "Nova Heaven: מיצג לזכר 413 נרצחי הנובה יוצג בברנינג מן 2026 - מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tbEpoNnBjV3FBSFJjdjBRaFRMSzAteHB0NE0xaURrdDUxYVBVbG56QlNhclZnRjJwOWhEZEJIdHpDTmFScEZXXy1xTHVnR2FPMDBObi1TcGxsNGxRRmpNc2ZhZThTZDhWVWlHOVA3LUhxN3lZ?oc=5",
+      "published": "Mon, 07 Dec 2026 21:17:02 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline refers to 'Nova Heaven,' an art installation commemorating victims of the Nova music festival massacre, and has nothing to do with Nova Ltd. (semiconductor process-control equipment), so it is not about the company or its AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YUl9PeVNyeDNrSGh1eTlwd3hmaVgyUFhJR0dUMWtfbXZheWlxRHpGbzhwczJMTXRPSnNYQm14NEQ2Z0FhdWJNZ2hhdUdwd3FxalBxWHNXUTROc3FOQVBEZkRuSUFvbUFM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YUl9PeVNyeDNrSGh1eTlwd3hmaVgyUFhJR0dUMWtfbXZheWlxRHpGbzhwczJMTXRPSnNYQm14NEQ2Z0FhdWJNZ2hhdUdwd3FxalBxWHNXUTROc3FOQVBEZkRuSUFvbUFM?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הבורסה ננעלה בירידות חדות; ת\"א 90 צנח בקרוב ל-3%, הדולר התחזק - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YUl9PeVNyeDNrSGh1eTlwd3hmaVgyUFhJR0dUMWtfbXZheWlxRHpGbzhwczJMTXRPSnNYQm14NEQ2Z0FhdWJNZ2hhdUdwd3FxalBxWHNXUTROc3FOQVBEZkRuSUFvbUFM?oc=5",
+      "published": "Mon, 07 Dec 2026 16:50:53 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a Tel Aviv market wrap about a broad index drop and the dollar, not a Camtek-specific development, so it has no bearing on the AI advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16QXlVR3VqSXU0aEpxVU4wdFdEc2NJYXhCMzFHUGJJbzg1cnVSRzUzUE5PZEw3SUdMX29aRDFsNEI0VnlhOG00V1h6TjhEOUwwSXB1SFVEVQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16QXlVR3VqSXU0aEpxVU4wdFdEc2NJYXhCMzFHUGJJbzg1cnVSRzUzUE5PZEw3SUdMX29aRDFsNEI0VnlhOG00V1h6TjhEOUwwSXB1SFVEVQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Focus Taiwan",
+      "title": "TSMC clarifies U.S. investment remains at US$265 billion - Focus Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16QXlVR3VqSXU0aEpxVU4wdFdEc2NJYXhCMzFHUGJJbzg1cnVSRzUzUE5PZEw3SUdMX29aRDFsNEI0VnlhOG00V1h6TjhEOUwwSXB1SFVEVQ?oc=5",
+      "published": "Sat, 05 Dec 2026 02:33:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "TSMC clarifying that its US investment stays at US$265 billion is relevant to the thesis on capex plans and US tariff exposure, but a reaffirmed figure rather than a new commitment is unlikely to change the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "TSMC says its U.S. investment remains at US$265 billion",
+      "summary": "Per a Focus Taiwan headline, TSMC has clarified that its U.S. investment remains at US$265 billion. Only the headline was available; the full article was not read. The headline does not say what prompted the clarification, such as reports of a larger commitment.",
+      "why_it_matters": "U.S. capex is a key watch item. It bears on capital allocation, overseas margin dilution and TSMC's standing on U.S. tariffs. A clarification that the figure is unchanged signals no new capital commitment, so it is relevant context rather than a change to the investment case. The context behind the clarification, possibly speculation tied to tariff or political pressure, is unknown without the full article. Tier: worth_a_look.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TSMC clarified that its planned U.S. investment is unchanged at US$265 billion.",
+          "quote": "TSMC clarifies U.S. investment remains at US$265 billion",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What prompted the clarification? Were there reports or U.S. government expectations of a larger commitment?",
+        "Does the US$265 billion plan include advanced packaging capacity in the U.S., and over what timeline?",
+        "How does the U.S. investment affect long-term gross margin and group capex guidance?",
+        "Is the commitment tied to any tariff exemptions or trade arrangements with the U.S.?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDdqNkRKeC1haWFIWXRPVDc2UTY3UXM3VXZDaTZTT2NtNXJiZkUzLW9GUzR5bS0zc0lyUE43aDh1dnFOR25GN2owZlBydUptcUl6eDdPVFQ0YW1ZNzc4VjFlczRsdWZwOHVqdVhGU3VJX2hEb2Z0YXk3cjg5ZVN4OXhXbXIxZjBEbG8wT2tOTkZNTjBPMWVTQmhCYlRjRzBuWTVBREwwWmtUUXRD?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDdqNkRKeC1haWFIWXRPVDc2UTY3UXM3VXZDaTZTT2NtNXJiZkUzLW9GUzR5bS0zc0lyUE43aDh1dnFOR25GN2owZlBydUptcUl6eDdPVFQ0YW1ZNzc4VjFlczRsdWZwOHVqdVhGU3VJX2hEb2Z0YXk3cjg5ZVN4OXhXbXIxZjBEbG8wT2tOTkZNTjBPMWVTQmhCYlRjRzBuWTVBREwwWmtUUXRD?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "City of Phoenix (.gov)",
+      "title": "City of Phoenix Celebrates TSMC Arizona’s Continued Expansion - City of Phoenix (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDdqNkRKeC1haWFIWXRPVDc2UTY3UXM3VXZDaTZTT2NtNXJiZkUzLW9GUzR5bS0zc0lyUE43aDh1dnFOR25GN2owZlBydUptcUl6eDdPVFQ0YW1ZNzc4VjFlczRsdWZwOHVqdVhGU3VJX2hEb2Z0YXk3cjg5ZVN4OXhXbXIxZjBEbG8wT2tOTkZNTjBPMWVTQmhCYlRjRzBuWTVBREwwWmtUUXRD?oc=5",
+      "published": "Mon, 07 Dec 2026 21:31:02 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "City of Phoenix celebrating TSMC Arizona's continued expansion is mostly civic PR, but it touches the thesis's US advanced-node capacity build-out; it is not a concrete capex, milestone, or contract change, so it is unlikely to move the case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "City of Phoenix celebrates TSMC Arizona's 'continued expansion'; headline only, no new figures",
+      "summary": "A City of Phoenix release headline celebrates TSMC Arizona's continued expansion. We read only the headline, not the full article. It gives no capex amounts, fab or node details, timelines or customer information. It appears to be a municipal celebration of a project already underway.",
+      "why_it_matters": "TSMC's Arizona build-out bears on the thesis. It is the main hedge against US tariffs and Taiwan geopolitical risk, and it is a large part of capex. Overseas fabs also carry higher costs that could weigh on margins. This headline is a city government statement and does not show a new commitment, a change in capex or a milestone. On its own it does not change the case. Rated worth_a_look as context on the US footprint. It would move to material only if the full release shows a new fab, a capex increase or a production milestone.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The City of Phoenix publicly celebrated the ongoing expansion of TSMC's Arizona operations.",
+          "quote": "City of Phoenix Celebrates TSMC Arizona’s Continued Expansion",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the Arizona expansion celebrated by Phoenix involve any new fab phase, advanced packaging capacity or capex beyond what was already announced?",
+        "What is the current timeline and node roadmap for each Arizona fab, and how does the cost gap versus Taiwan affect long-term gross margins?",
+        "How much does the US capacity reduce exposure to US tariffs on Taiwan-made chips?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Tier too high: by Agent A's own reading the headline has no new commitment, capex figure, milestone or customer detail. A municipal celebration release is PR fluff, which fits noise rather than worth_a_look.",
+        "The why_it_matters section adds background (tariff hedge, higher overseas costs, share of capex) that is not in the source. It is framed as context rather than as sourced fact, so it is not a factual error."
+      ],
+      "explanation": "The source is a single headline from the City of Phoenix celebrating TSMC Arizona's 'continued expansion'. It gives no figures, fab phase, node, timeline or capex change, so it adds nothing to the view on TSMC's competitive position, capital decisions, balance sheet or earnings power. A local government celebration of a known project is PR fluff and should be rated noise. Agent A's brief is faithful: it says it saw only the headline, makes no unsupported numeric claims, and its one key fact quotes the headline correctly. Its tier is one notch too high."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNZlcyM3VTSmJ5dHRmUThNNHp0U3RnU28tQ2tKU1FjU1A0UDVSR0ROWGNBZWd3Qlg1VW1QdjZ5X3liVXNwNllacHJTbWVIWWtJZzJ3dmk3Vmc5RjlmalotYXdRcG9BaFRrMnRHQ0RtLXROdk9Tb0RVYU9fcnFrbGhKbVZBZzdHLWllRWhMU1B1U0VmbENudzZoVkE3RkRMQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZlcyM3VTSmJ5dHRmUThNNHp0U3RnU28tQ2tKU1FjU1A0UDVSR0ROWGNBZWd3Qlg1VW1QdjZ5X3liVXNwNllacHJTbWVIWWtJZzJ3dmk3Vmc5RjlmalotYXdRcG9BaFRrMnRHQ0RtLXROdk9Tb0RVYU9fcnFrbGhKbVZBZzdHLWllRWhMU1B1U0VmbENudzZoVkE3RkRMQQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Dealroom",
+      "title": "Leumi buys 10% of Tnuva for NIS 1.2B, valuing dairy giant at $3.7B - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZlcyM3VTSmJ5dHRmUThNNHp0U3RnU28tQ2tKU1FjU1A0UDVSR0ROWGNBZWd3Qlg1VW1QdjZ5X3liVXNwNllacHJTbWVIWWtJZzJ3dmk3Vmc5RjlmalotYXdRcG9BaFRrMnRHQ0RtLXROdk9Tb0RVYU9fcnFrbGhKbVZBZzdHLWllRWhMU1B1U0VmbENudzZoVkE3RkRMQQ?oc=5",
+      "published": "Mon, 07 Dec 2026 20:34:38 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Leumi acquiring a 10% stake in Tnuva for NIS 1.2B is a sizable non-core capital deployment that affects the bank's capital allocation and balance sheet, which the thesis monitors closely; it is a notable capital decision even though it is not a core banking event.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi reportedly buys 10% of Tnuva for NIS 1.2B, a capital allocation move outside core banking",
+      "summary": "According to a Dealroom headline, Bank Leumi is buying 10% of Tnuva, Israel's dairy giant, for NIS 1.2B. The deal values Tnuva at $3.7B. Only the headline was available, so the full article was not read. The buyer entity (bank balance sheet or an investment arm), the seller, deal terms and timing are unknown.",
+      "why_it_matters": "Rated material because this is an M&A and capital decision by Leumi itself. NIS 1.2B committed to an equity stake in a non-financial company is capital that could otherwise fund dividends or buybacks, which is central to our capital-return thesis. It also raises questions about management's capital discipline and regulatory capital treatment. The stake is probably modest relative to Leumi's capital base, and a dairy business is not a credit-loss or rate story, so the verdict is mixed rather than negative. The source is a secondary aggregator, so the details need confirming against company filings.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Leumi is buying a 10% stake in Tnuva for NIS 1.2B.",
+          "quote": "Leumi buys 10% of Tnuva for NIS 1.2B",
+          "verified": true
+        },
+        {
+          "claim": "The deal values Tnuva at $3.7B.",
+          "quote": "valuing dairy giant at $3.7B",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the stake held on the bank's balance sheet or through an investment arm such as Leumi Partners, and what is the impact on CET1?",
+        "Does this investment change planned dividends or buybacks?",
+        "How does the stake fit within regulatory limits on bank holdings in non-financial companies, and was regulatory approval required?",
+        "What return target and exit horizon justify this investment versus returning the capital to shareholders?",
+        "Who is the seller, and are there governance rights or follow-on commitments attached to the stake?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE43WGpGSGNKYXEwMGwySUd1NXpfWWlNcTB2anlIeTVjQzNWVnpWT0c5M0JpY0FJU1gxdHpwLWxhQ2daR1dFamlkMUdhUC1iT2xna3FzWk05c2Q1UlNtc3Zidzc1LVJFbXlfNE1kNQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43WGpGSGNKYXEwMGwySUd1NXpfWWlNcTB2anlIeTVjQzNWVnpWT0c5M0JpY0FJU1gxdHpwLWxhQ2daR1dFamlkMUdhUC1iT2xna3FzWk05c2Q1UlNtc3Zidzc1LVJFbXlfNE1kNQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "בנק לאומי מתקרב לתנובה - ויש פרט אחד שצריך להטריד את הצרכנים | ד\"ר חזי גור מזרחי - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43WGpGSGNKYXEwMGwySUd1NXpfWWlNcTB2anlIeTVjQzNWVnpWT0c5M0JpY0FJU1gxdHpwLWxhQ2daR1dFamlkMUdhUC1iT2xna3FzWk05c2Q1UlNtc3Zidzc1LVJFbXlfNE1kNQ?oc=5",
+      "published": "Mon, 07 Dec 2026 20:10:24 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "This is an opinion column whose paywalled headline suggests Leumi is moving toward control of or a large stake in Tnuva, which could touch the thesis through credit exposure, capital allocation and possible consumer regulation, but the headline doesn't confirm a completed deal, so it's context to verify rather than a clear change to the case yet.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Maariv op-ed says Bank Leumi is 'approaching Tnuva' and flags a consumer concern; headline only, details unclear",
+      "summary": "An opinion column in Maariv by Dr. Hezi Gur Mizrahi is headlined 'Bank Leumi is approaching Tnuva – and there is one detail that should bother consumers.' Only the headline was available; the full article was not read. The headline does not say what 'approaching' means. It could be a possible deal or investment involving Tnuva, Israel's large food and dairy group, or a comparison of Leumi to a dominant, price-setting company. It also does not say what the consumer concern is.",
+      "why_it_matters": "Rated worth_a_look. This is a commentary piece, not a company announcement, and the headline is too ambiguous to act on. It deserves a check for two reasons. First, if Leumi or an affiliate is pursuing a stake in or financing of Tnuva, that would be a capital-allocation decision relevant to the capital-return thesis and would move this to material. Second, if the comparison is about market power and consumer pricing, it points to the kind of public and political pressure that tends to come before bank regulation, fee curbs or bank taxes, which are on our watch list. Neither reading is confirmed by the headline.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "A Maariv opinion column links Bank Leumi to Tnuva and says one detail should concern consumers.",
+          "quote": "בנק לאומי מתקרב לתנובה - ויש פרט אחד שצריך להטריד את הצרכנים",
+          "verified": true
+        },
+        {
+          "claim": "The piece is authored commentary by Dr. Hezi Gur Mizrahi, published by Maariv.",
+          "quote": "ד\"ר חזי גור מזרחי - מעריב",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Leumi, Leumi Partners or any affiliate considering an investment in, acquisition of, or major financing for Tnuva? If so, what size, and how does it fit with the dividend and buyback policy?",
+        "Are regulators or politicians raising concerns about Leumi's market power, fees or consumer pricing that could lead to new regulation or bank-specific taxes?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a Maariv opinion-column headline: 'Bank Leumi is approaching Tnuva – and there is one detail that should bother consumers.' It is commentary, not a company disclosure, and it gives no transaction, figures or regulatory action, so it is not material. It is directly about Leumi, though. The most likely reading compares Leumi to Tnuva, a dominant, price-setting company, and raises a consumer concern. That points to public pressure over bank market power and consumer pricing, which can come before fee or tax measures aimed at Israeli banks. That touches the profitability and capital-return thesis enough to deserve a check, so worth_a_look fits better than noise. Agent A's brief is faithful. It says plainly that only the headline was available and that the meaning is ambiguous. It presents the deal reading and the market-power reading as hypotheses, not facts. Its quotes and attribution match the source. Agent B's facts are accurate, but its noise tier undervalues a Leumi-specific piece about consumer concern."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iT0FxTkFXUjdoQ0kwQm9zTlZwdUE4UkhsVTY4N0FZT2xodjBicUlKWWtPRmtZOXNtRTJUdUNWLXJObWswdGtsYTYzMU1ZZ1JlYzJ1U0wyYzZLWTZwdnVR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iT0FxTkFXUjdoQ0kwQm9zTlZwdUE4UkhsVTY4N0FZT2xodjBicUlKWWtPRmtZOXNtRTJUdUNWLXJObWswdGtsYTYzMU1ZZ1JlYzJ1U0wyYzZLWTZwdnVR?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "מנכ\"ל בנק לאומי הציג את הבשורה, הלקוחות תקפו: \"לא תחרותיים\" - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iT0FxTkFXUjdoQ0kwQm9zTlZwdUE4UkhsVTY4N0FZT2xodjBicUlKWWtPRmtZOXNtRTJUdUNWLXJObWswdGtsYTYzMU1ZZ1JlYzJ1U0wyYzZLWTZwdnVR?oc=5",
+      "published": "Tue, 08 Dec 2026 04:02:23 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says Leumi's CEO unveiled a new offering that customers attacked as 'not competitive' (Ice/Ice.co.il), which hints at possible pricing or competitive pressure on the bank's retail franchise, but the paywalled content and lack of detail mean it is unlikely to change the profitability thesis by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi CEO presents a new offering; customers push back that it is 'not competitive' (Ice)",
+      "summary": "Based on the headline only (the full article was not read): Bank Leumi's CEO presented an unspecified announcement or offering, and customers criticized it as 'not competitive.' The headline does not say what the offering was, what terms were involved, or how widespread the criticism was.",
+      "why_it_matters": "Customer pushback on pricing ties into competition in Israeli retail banking and into political pressure on bank fees and deposit rates. That pressure feeds the risk of regulation and bank taxes, which is on our watch list. On its own, a customer backlash story is unlikely to change the profitability and capital-return thesis, so this is worth_a_look rather than material. It is worth tracking if it reflects pricing pressure, for example on deposit rates, or adds to regulatory momentum.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Leumi's CEO presented a new announcement or offering.",
+          "quote": "מנכ\"ל בנק לאומי הציג את הבשורה",
+          "verified": true
+        },
+        {
+          "claim": "Customers criticized it as not competitive.",
+          "quote": "הלקוחות תקפו: \"לא תחרותיים\"",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What exactly did the CEO announce, and what are its terms, for example on deposit rates, fees or digital products?",
+        "How do the offering's terms compare with competing banks and new digital entrants?",
+        "Do you see rising pressure on deposit pricing or fees, and what margin impact would matching competitors have?",
+        "Is the public criticism increasing regulatory or political pressure on bank pricing or bank taxes?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Minor: A's headline calls it a 'new offering', but the source says only 'הבשורה' (the announcement/news). A's summary does hedge with 'announcement or offering'.",
+        "The why_it_matters links to political pressure, bank taxes and deposit rates. That is A's interpretation, not something the source says, though it is framed as context rather than fact."
+      ],
+      "explanation": "The source is a single Ice headline. Leumi's CEO presented an announcement, and customers attacked it as 'not competitive'. There are no figures or details. Still, customers publicly calling a leading bank's offering uncompetitive is a direct, if weak, signal of competitive and pricing pressure. The fund asks to flag any sign of rising competition. By itself it does not change the profitability and capital-return thesis, so worth_a_look is right rather than noise. A's brief correctly says it is based on the headline only and does not invent facts. Its quotes match the source. The only overreach is calling the announcement an 'offering' in the headline, and the summary hedges that."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxYjlJQlZLZ2hvOFl3b2xnZ1JqZEp4alRMSzNjQUN1Ymh0M2hJT1FKQ0dtWjI0SHRCcVA3WWNMS0tMako2VVB2ZnVrZkN6cU16ZWtJM0ZTVXlud191TjVqUGMwWmYzeHhVX0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxYjlJQlZLZ2hvOFl3b2xnZ1JqZEp4alRMSzNjQUN1Ymh0M2hJT1FKQ0dtWjI0SHRCcVA3WWNMS0tMako2VVB2ZnVrZkN6cU16ZWtJM0ZTVXlud191TjVqUGMwWmYzeHhVX0E?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxYjlJQlZLZ2hvOFl3b2xnZ1JqZEp4alRMSzNjQUN1Ymh0M2hJT1FKQ0dtWjI0SHRCcVA3WWNMS0tMako2VVB2ZnVrZkN6cU16ZWtJM0ZTVXlud191TjVqUGMwWmYzeHhVX0E?oc=5",
+      "published": "Mon, 07 Dec 2026 15:12:43 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Leumi is buying a 10% stake in Tnuva for NIS 1.2 billion, a sizeable capital deployment and possible strategic investment that bears on the capital decisions and balance sheet central to the thesis.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi to buy 10% of Tnuva for NIS 1.2 billion (headline only)",
+      "summary": "A TradingView headline says Bank Leumi is buying 10% of Tnuva, Israel's large food and dairy company, for NIS 1.2 billion. Only the headline was available and the full article was not read. Deal structure, timing, the buying entity (the bank or an investment arm) and any regulatory approvals are unknown.",
+      "why_it_matters": "Rated material. This is a sizable capital decision by Leumi, a NIS 1.2 billion investment in a non-banking company, and it bears directly on the thesis of strong profitability and capital return. Capital spent on an equity stake is capital not available for dividends or buybacks. The stake would also add equity-market and single-name exposure to the balance sheet. It could make sense as a financial investment, but it raises questions about capital discipline and strategic focus. The verdict is mixed until the terms, the capital impact and management's rationale are known.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Leumi is buying a 10% stake in Tnuva for NIS 1.2 billion.",
+          "quote": "לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the buyer the bank itself or an investment arm such as Leumi Partners, and how is the stake accounted for?",
+        "What is the impact on the CET1 ratio, and does this investment change planned dividends or buybacks?",
+        "What is the strategic or financial rationale for holding a stake in a food company, and what returns and exit horizon are targeted?",
+        "Does the deal need approval from the Bank of Israel Banking Supervision Department or other regulators, given limits on banks' holdings in non-financial companies?",
+        "Is the purchase price fixed, and are there options or commitments to raise the stake later?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3ZyRE9heFBSYXhyRWc0bXlxWkoxa0I2TW9oSnNCcDJiYkI4dC1tRW5rZ0JTLUI0aXNjRUZZZy1rRktUSWVEQm5sVVhZbEFXUURlZzBrOUZZendsRllVbzhoSWl4QjVtUmFLNjY1SS1YaGk5S0FpWU56Uk1aNHN2NVc1bkZWRVU2UXU4d1dicy1pWnhwNERnUGQ3YVVzOHRJdmRwZmt4T3JjMmc4NGFtdlBQcmstcGpOZlotR2tYZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3ZyRE9heFBSYXhyRWc0bXlxWkoxa0I2TW9oSnNCcDJiYkI4dC1tRW5rZ0JTLUI0aXNjRUZZZy1rRktUSWVEQm5sVVhZbEFXUURlZzBrOUZZendsRllVbzhoSWl4QjVtUmFLNjY1SS1YaGk5S0FpWU56Uk1aNHN2NVc1bkZWRVU2UXU4d1dicy1pWnhwNERnUGQ3YVVzOHRJdmRwZmt4T3JjMmc4NGFtdlBQcmstcGpOZlotR2tYZw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Bisnow",
+      "title": "Adam Neumann Takes Full Control Of Biscayne 85 - Bisnow",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3ZyRE9heFBSYXhyRWc0bXlxWkoxa0I2TW9oSnNCcDJiYkI4dC1tRW5rZ0JTLUI0aXNjRUZZZy1rRktUSWVEQm5sVVhZbEFXUURlZzBrOUZZendsRllVbzhoSWl4QjVtUmFLNjY1SS1YaGk5S0FpWU56Uk1aNHN2NVc1bkZWRVU2UXU4d1dicy1pWnhwNERnUGQ3YVVzOHRJdmRwZmt4T3JjMmc4NGFtdlBQcmstcGpOZlotR2tYZw?oc=5",
+      "published": "Tue, 08 Dec 2026 01:19:48 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Adam Neumann and a real estate property (Biscayne 85), not Bank Hapoalim, so it has no bearing on the bank's profitability, capital return, credit losses, or Israeli regulatory and security risks in the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvejRWT2d0djlRSDdmNkVLLWJmY29FTTA2elRrR1I4SWNySTB1d2dwMnhYMXpjMjgzOTctNkJIMDRFSUhtV2loOExoY3JKaDZ3UWRvSFR6VUZkQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvejRWT2d0djlRSDdmNkVLLWJmY29FTTA2elRrR1I4SWNySTB1d2dwMnhYMXpjMjgzOTctNkJIMDRFSUhtV2loOExoY3JKaDZ3UWRvSFR6VUZkQQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "פיקדון או קרן כספית - מה מתאים לכסף שיידרש בקרוב - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvejRWT2d0djlRSDdmNkVLLWJmY29FTTA2elRrR1I4SWNySTB1d2dwMnhYMXpjMjgzOTctNkJIMDRFSUhtV2loOExoY3JKaDZ3UWRvSFR6VUZkQQ?oc=5",
+      "published": "Mon, 07 Dec 2026 12:04:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic personal-finance piece on deposits versus money market funds for short-term cash; it is not about Bank Hapoalim's profitability, capital return, credit losses, or any other thesis item.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NSkE4S3dyY2pOZXI2bXg0S1IzRkdBRzhfTTY3d3lCeldLemF2XzZvTmlTTWVKNmFQU2llQk5QUGZwcGRMLUhuOGNfNjZrZ3J6U25WVg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NSkE4S3dyY2pOZXI2bXg0S1IzRkdBRzhfTTY3d3lCeldLemF2XzZvTmlTTWVKNmFQU2llQk5QUGZwcGRMLUhuOGNfNjZrZ3J6U25WVg?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "ועידת ישראל לעסקים ה-33 - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NSkE4S3dyY2pOZXI2bXg0S1IzRkdBRzhfTTY3d3lCeldLemF2XzZvTmlTTWVKNmFQU2llQk5QUGZwcGRMLUhuOGNfNjZrZ3J6U25WVg?oc=5",
+      "published": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline refers to the 33rd Israel Business Conference, a generic conference-attendance item that does not reveal any change to Bank Hapoalim's profitability, capital returns, leverage, or the watch-list items in the thesis, and it is not clearly about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleVlZYlZ2VFdOY3oxN2JvY1RrLVAwWk9nV2lBY3ZjNTZvcDNiV28tY0VyOVVtSmFHTHlmRGl3WkNYaDNpcVpEM05PZC1MZjl1bFZkV2lNTGFtZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleVlZYlZ2VFdOY3oxN2JvY1RrLVAwWk9nV2lBY3ZjNTZvcDNiV28tY0VyOVVtSmFHTHlmRGl3WkNYaDNpcVpEM05PZC1MZjl1bFZkV2lNTGFtZw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "חיסכון לטווח ארוך - איפה הרווח פטור ממס ומתי הכסף זמין - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBleVlZYlZ2VFdOY3oxN2JvY1RrLVAwWk9nV2lBY3ZjNTZvcDNiV28tY0VyOVVtSmFHTHlmRGl3WkNYaDNpcVpEM05PZC1MZjl1bFZkV2lNTGFtZw?oc=5",
+      "published": "Mon, 07 Dec 2026 10:51:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic consumer article on long-term savings and tax-exempt returns in Hebrew, not about Bank Hapoalim specifically or any change to its dividends, buybacks, capital, or regulation affecting the bank, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMkdTTHZPaXlja1FZZ2p1Zm1vd1ZMYXBSbnlxazNfa1pqX0UzZFlTMzA0d0QzYW5WSkgyY0V5RkdMYmNnelJtZnk3cEJuRWJSQi1sa2llVnJXb004a1p0ZjE2dFNGWTJmdzcxWjVVUWNLSkUzaEhHcnQ3aHhJV2JQU05KQ055S3A0SGtMUVk4a3NHX0l3VTRUNE52c3BpdmJ3WlhaXzVEUVRWbHZlZXM2ZHpCMGU1engxTFBXX2VpTTU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMkdTTHZPaXlja1FZZ2p1Zm1vd1ZMYXBSbnlxazNfa1pqX0UzZFlTMzA0d0QzYW5WSkgyY0V5RkdMYmNnelJtZnk3cEJuRWJSQi1sa2llVnJXb004a1p0ZjE2dFNGWTJmdzcxWjVVUWNLSkUzaEhHcnQ3aHhJV2JQU05KQ055S3A0SGtMUVk4a3NHX0l3VTRUNE52c3BpdmJ3WlhaXzVEUVRWbHZlZXM2ZHpCMGU1engxTFBXX2VpTTU?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "Enlight Renewable Energy Ltd (ENLT) Shares Fall 3.6% -- What GF Score of 67 Tells Investors - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMkdTTHZPaXlja1FZZ2p1Zm1vd1ZMYXBSbnlxazNfa1pqX0UzZFlTMzA0d0QzYW5WSkgyY0V5RkdMYmNnelJtZnk3cEJuRWJSQi1sa2llVnJXb004a1p0ZjE2dFNGWTJmdzcxWjVVUWNLSkUzaEhHcnQ3aHhJV2JQU05KQ055S3A0SGtMUVk4a3NHX0l3VTRUNE52c3BpdmJ3WlhaXzVEUVRWbHZlZXM2ZHpCMGU1engxTFBXX2VpTTU?oc=5",
+      "published": "Tue, 08 Dec 2026 00:32:31 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move story (shares down 3.6%) with a generic GuruFocus GF Score mention and no new project, financing, guidance, or policy development bearing on Enlight's pipeline growth thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pYTI3NUxodVRXOENwanVRWkVDcVVjdHdDQkNaOFYzR0Y1QWxEOHh6R3RXb2djdGhXWVVNWUhVRkk2SzBhSHVfbUllNjNrZ2pJT1FyLTRpbkFEaEpyaXdjdWM3UE00RzJV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pYTI3NUxodVRXOENwanVRWkVDcVVjdHdDQkNaOFYzR0Y1QWxEOHh6R3RXb2djdGhXWVVNWUhVRkk2SzBhSHVfbUllNjNrZ2pJT1FyLTRpbkFEaEpyaXdjdWM3UE00RzJV?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "קרן משפחת שעשוע בקול קורא לעמותות: תתרום כ-3 מיליון שקל - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pYTI3NUxodVRXOENwanVRWkVDcVVjdHdDQkNaOFYzR0Y1QWxEOHh6R3RXb2djdGhXWVVNWUhVRkk2SzBhSHVfbUllNjNrZ2pJT1FyLTRpbkFEaEpyaXdjdWM3UE00RzJV?oc=5",
+      "published": "Wed, 02 Dec 2026 16:48:20 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a family foundation's charity call for nonprofits (a ~NIS 3 million donation), which is not about Enlight Renewable Energy or its renewable project pipeline, financing, or policy watch items.",
+    "headline_only": true
   }
 }

@@ -379,3 +379,12 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-07T20:36:26+00:00,Bank Leumi,Google News,טלטלה בשוק מוצרי החלב בישראל: עסקת הענק של תנובה ובנק לאומי - מעריב,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-07T20:36:28+00:00,Bank Leumi,Google News,לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - כלכליסט,material,material,0,False,material,True
 2026-12-07T20:36:30+00:00,Bank Leumi,Google News,בנק לאומי נכנס לתנובה: ירכוש 10% מהמניות תמורת 1.2 מיליארד שקל - אייס,material,material,0,False,material,True
+2026-12-08T05:07:21+00:00,Shufersal,Google News,שופרסל מרחיבה את יבוא דגני הבוקר: שתי אריזות ב-25 שקל - News1 מחלקה ראשונה,noise,noise,0,False,noise,True
+2026-12-08T05:07:31+00:00,Shufersal,Google News,"רשתות השיווק בנובמבר: קסטרו ראשונה, שופרסל אחרונה - אייס",noise,worth_a_look,1,True,noise,True
+2026-12-08T05:07:33+00:00,Shufersal,Google News,"אושר עד, שופרסל ויוחננוף יגיבו? הרשת שמוכרת בשר במאות שקלים פחות - אייס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-08T05:07:35+00:00,TSMC,Google News,TSMC clarifies U.S. investment remains at US$265 billion - Focus Taiwan,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-08T05:07:43+00:00,TSMC,Google News,City of Phoenix Celebrates TSMC Arizona’s Continued Expansion - City of Phoenix (.gov),worth_a_look,noise,1,True,noise,True
+2026-12-08T05:07:45+00:00,Bank Leumi,Google News,"Leumi buys 10% of Tnuva for NIS 1.2B, valuing dairy giant at $3.7B - Dealroom",material,material,0,False,material,True
+2026-12-08T05:07:56+00:00,Bank Leumi,Google News,"בנק לאומי מתקרב לתנובה - ויש פרט אחד שצריך להטריד את הצרכנים | ד""ר חזי גור מזרחי - מעריב",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-08T05:08:06+00:00,Bank Leumi,Google News,"מנכ""ל בנק לאומי הציג את הבשורה, הלקוחות תקפו: ""לא תחרותיים"" - אייס",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-08T05:08:08+00:00,Bank Leumi,Google News,לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - TradingView,material,material,0,False,material,True
