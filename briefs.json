@@ -27084,5 +27084,334 @@
     "tier": "noise",
     "reason": "This is a general market-open wrap on the Tel Aviv exchange driven by bank stocks, not news specific to Enlight Renewable Energy or its project pipeline, so it does not bear on the thesis except as a loose macro backdrop.",
     "headline_only": true
+  },
+  "maya-1787626": {
+    "item": {
+      "id": "maya-1787626",
+      "company": "Navitas Petroleum",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",
+      "url": "https://maya.tase.co.il/he/reports/1787626",
+      "published": "2026-12-08",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Conversion of Series D bonds into participation units changes Navitas Petroleum's capital structure, cutting debt while adding units outstanding, which bears on the balance sheet, leverage and dilution that the thesis depends on to fund Shenandoah and Sea Lion.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Navitas Petroleum files register update on conversion of Series D bonds into participation units",
+      "summary": "Navitas Petroleum filed a TASE notice updating its holder register and capital status after some Series D bonds were converted into participation units. Only the headline was available; the full filing was not read. The number of bonds converted, the units issued and the resulting change in outstanding units are not given.",
+      "why_it_matters": "Rated worth_a_look. Bond conversions slightly cut debt and add units, so they touch both leverage and dilution, which are on the watch list. Filings like this are usually routine, mechanical updates triggered by individual bondholders converting, and are unlikely to change the Shenandoah/Sea Lion thesis by themselves. The size is unknown from the headline. It would only become material if conversions were large enough to meaningfully dilute holders or change the debt profile.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The filing concerns changes to the holder register and capital status due to conversion of Series D bonds into participation units.",
+          "quote": "מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How many Series D bonds were converted, and how many participation units were issued as a result?",
+        "How much Series D principal remains outstanding, and what are the conversion terms?",
+        "Do you expect further conversions to cause meaningful dilution, and how do they fit with plans to fund Sea Lion and refinance debt?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdURtZmhGalNJcU1DdUZtQ0NPSDdFOUozQlJfVFNyaGtFanhkd1c0NmhWVU03eTVmY3piWkZkaTZVOEQxbDFlR1UxOUh3S2V0R3Nvd05jV2F5YmllN3U2TDQ0VDd2OEFJSmRPejFFaDlVeWFVYWpYbER1NEdUczNEYzJ0a01wYzh2TkVhNXRfakpiZFI1ZXZ0RWxBR2lDd1J1WTNIc1h4aFNRdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdURtZmhGalNJcU1DdUZtQ0NPSDdFOUozQlJfVFNyaGtFanhkd1c0NmhWVU03eTVmY3piWkZkaTZVOEQxbDFlR1UxOUh3S2V0R3Nvd05jV2F5YmllN3U2TDQ0VDd2OEFJSmRPejFFaDlVeWFVYWpYbER1NEdUczNEYzJ0a01wYzh2TkVhNXRfakpiZFI1ZXZ0RWxBR2lDd1J1WTNIc1h4aFNRdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "Wasatch Frontier Emerging Small Countries Fund Q3 2026 Commentary (WAFMX) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdURtZmhGalNJcU1DdUZtQ0NPSDdFOUozQlJfVFNyaGtFanhkd1c0NmhWVU03eTVmY3piWkZkaTZVOEQxbDFlR1UxOUh3S2V0R3Nvd05jV2F5YmllN3U2TDQ0VDd2OEFJSmRPejFFaDlVeWFVYWpYbER1NEdUczNEYzJ0a01wYzh2TkVhNXRfakpiZFI1ZXZ0RWxBR2lDd1J1WTNIc1h4aFNRdw?oc=5",
+      "published": "Tue, 08 Dec 2026 18:41:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a mutual fund's quarterly commentary about emerging small-country equities and does not appear to be about Nova or its process-control semiconductor business, so it has no bearing on the AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jZE4tR3BVZHN0aE1JV0F2RU9YQjMzNjZ4d19QSkgzX01CTHFqNjRuQWhTZDRWb2ZOMjhTbFdGTVk5RVQyT21JVHNBRzMzVDVTaUc4bHdPbldndWRCZ2c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jZE4tR3BVZHN0aE1JV0F2RU9YQjMzNjZ4d19QSkgzX01CTHFqNjRuQWhTZDRWb2ZOMjhTbFdGTVk5RVQyT21JVHNBRzMzVDVTaUc4bHdPbldndWRCZ2c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Qnity Electronics, Inc. (Q) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jZE4tR3BVZHN0aE1JV0F2RU9YQjMzNjZ4d19QSkgzX01CTHFqNjRuQWhTZDRWb2ZOMjhTbFdGTVk5RVQyT21JVHNBRzMzVDVTaUc4bHdPbldndWRCZ2c?oc=5",
+      "published": "Sun, 06 Dec 2026 04:16:30 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is a seasonal returns chart for Qnity Electronics (ticker Q), not Nova, and a price-pattern page carries no guidance, orders, export, or competitive information relevant to Nova's AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWk9MN1FoNm1lZHFfOXdzRVlRM0pWRkNCaUE1eV9hS25tSjdLMUg5aVVoNFQ0cTFnM0g5eHZNMVg2TUtJSlgwZWF6R2NHWnlKMVNiUm1LM0JVdkNJUktGd3ZjbGRXMy15SUU4cGZkcHhWSVZyR3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWk9MN1FoNm1lZHFfOXdzRVlRM0pWRkNCaUE1eV9hS25tSjdLMUg5aVVoNFQ0cTFnM0g5eHZNMVg2TUtJSlgwZWF6R2NHWnlKMVNiUm1LM0JVdkNJUktGd3ZjbGRXMy15SUU4cGZkcHhWSVZyR3c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 480.000 call (NVMI271217C00480000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xWk9MN1FoNm1lZHFfOXdzRVlRM0pWRkNCaUE1eV9hS25tSjdLMUg5aVVoNFQ0cTFnM0g5eHZNMVg2TUtJSlgwZWF6R2NHWnlKMVNiUm1LM0JVdkNJUktGd3ZjbGRXMy15SUU4cGZkcHhWSVZyR3c?oc=5",
+      "published": "Tue, 08 Dec 2026 10:15:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is a Yahoo Finance options-contract page for an NVMI Dec 2027 call with a seasonal returns chart, which is a price/options quote item with no news on Nova's AI process-control demand, guidance, customers, export controls, or competition, so it does not affect the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrejlzOUVwNlRRdTJBa0JfbDBiYzV3eGFMVkttNzlDYlIyTUgzYlZtenNPMEtfbERKd3pWUFJpTERMY3NJZ1pqREtmM3R2R3ktalpUMk96dFJKSlNnZUhyWGs1ZEQ2OEZoNTJtZUNYdzk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrejlzOUVwNlRRdTJBa0JfbDBiYzV3eGFMVkttNzlDYlIyTUgzYlZtenNPMEtfbERKd3pWUFJpTERMY3NJZ1pqREtmM3R2R3ktalpUMk96dFJKSlNnZUhyWGs1ZEQ2OEZoNTJtZUNYdzk?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI May 2027 350.000 put (NVMI270521P00350000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrejlzOUVwNlRRdTJBa0JfbDBiYzV3eGFMVkttNzlDYlIyTUgzYlZtenNPMEtfbERKd3pWUFJpTERMY3NJZ1pqREtmM3R2R3ktalpUMk96dFJKSlNnZUhyWGs1ZEQ2OEZoNTJtZUNYdzk?oc=5",
+      "published": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options price-history page for a May 2027 put on NVMI, a data listing with no company news, so it carries no information about Nova's AI process-control demand, guidance, customers, export or China exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxS2dNWDU1QXN6MktrWGFTa0V5TU5rRklsXzJjRjdoTXRwRUVKa2FGcGdmVjVHUjVCamJCdXdQRlNZeFVIQVFHSDNDRUEzYWNTUEdCcFJTUnlwOHVYYlpJTHdtNkVOUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxS2dNWDU1QXN6MktrWGFTa0V5TU5rRklsXzJjRjdoTXRwRUVKa2FGcGdmVjVHUjVCamJCdXdQRlNZeFVIQVFHSDNDRUEzYWNTUEdCcFJTUnlwOHVYYlpJTHdtNkVOUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 470.000 call (NVMI271217C00470000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxS2dNWDU1QXN6MktrWGFTa0V5TU5rRklsXzJjRjdoTXRwRUVKa2FGcGdmVjVHUjVCamJCdXdQRlNZeFVIQVFHSDNDRUEzYWNTUEdCcFJTUnlwOHVYYlpJTHdtNkVOUQ?oc=5",
+      "published": "Tue, 08 Dec 2026 11:10:46 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI December 2027 call option, a price and quote listing with no new company information; it gives no guidance, customer order, export, competition, or balance-sheet news bearing on Nova's AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUNiX1owWUM0VE1sZnRDaEsyQ3I3OElLNi1rOHVkXzJObDVGVEpWcHZlWTlQZ3ZORkNkbU0zZ0sxZ2VyWkdKZV9QTGxqUk5QVnRvek5rekRVTUZKUGI4REd3MnVNd0t4WXpLSFJwdFdiZUdweWJHUlVpQU5NeENaUF9fS3IwWW9UWDVINlNwSWFaN1hTSUpEQjlGMHlrZDhoa2xDRUNpY2FMWWFz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUNiX1owWUM0VE1sZnRDaEsyQ3I3OElLNi1rOHVkXzJObDVGVEpWcHZlWTlQZ3ZORkNkbU0zZ0sxZ2VyWkdKZV9QTGxqUk5QVnRvek5rekRVTUZKUGI4REd3MnVNd0t4WXpLSFJwdFdiZUdweWJHUlVpQU5NeENaUF9fS3IwWW9UWDVINlNwSWFaN1hTSUpEQjlGMHlrZDhoa2xDRUNpY2FMWWFz?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "הארץ",
+      "title": "אמון הישראלים במשטרה בשפל חסר תקדים, רובם סבורים שהיא מוטה פוליטית - הארץ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUNiX1owWUM0VE1sZnRDaEsyQ3I3OElLNi1rOHVkXzJObDVGVEpWcHZlWTlQZ3ZORkNkbU0zZ0sxZ2VyWkdKZV9QTGxqUk5QVnRvek5rekRVTUZKUGI4REd3MnVNd0t4WXpLSFJwdFdiZUdweWJHUlVpQU5NeENaUF9fS3IwWW9UWDVINlNwSWFaN1hTSUpEQjlGMHlrZDhoa2xDRUNpY2FMWWFz?oc=5",
+      "published": "Sun, 06 Dec 2026 04:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Israeli public trust in the police, not about Nova (Semiconductors), so it has no bearing on the company's AI process-control thesis, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE82LXk4b0VrNHRyZWFUM001bXBMbk9jMG9MUUVpaDBMR1N5RlN4bnNwY2J5UzRWTWtTSkpBbWxmQXkxT0VYVzFmNWRCYV9HR1dCT08xQkg3U3k3YTBRamxxTTJBZ3JaUm44T09Namt3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82LXk4b0VrNHRyZWFUM001bXBMbk9jMG9MUUVpaDBMR1N5RlN4bnNwY2J5UzRWTWtTSkpBbWxmQXkxT0VYVzFmNWRCYV9HR1dCT08xQkg3U3k3YTBRamxxTTJBZ3JaUm44T09Namt3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Jan 2027 210.000 call (CAMT270115C00210000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82LXk4b0VrNHRyZWFUM001bXBMbk9jMG9MUUVpaDBMR1N5RlN4bnNwY2J5UzRWTWtTSkpBbWxmQXkxT0VYVzFmNWRCYV9HR1dCT08xQkg3U3k3YTBRamxxTTJBZ3JaUm44T09Namt3?oc=5",
+      "published": "Tue, 08 Dec 2026 06:15:30 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract price chart page for a Camtek January 2027 call, not company news; it reveals no change in Camtek's advantage in AI advanced-packaging inspection, guidance, customer orders, China exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCTjkzWndpQ0hnejZrU3o4QWxSYzZEV2E3aUdXM3RNQ0F1NUNxMExabWd6WjRjSWEtSjFLVGZNc244ZTRwZGdJTWJrZjA1UHNQSVBEWHNZWm1YeGdXOURPRGwwOXA0NVdEVEpZV2pZcEhzRHpxVXp2YmxzYUzSAYIBQVVfeXFMT0RUam16bV9vaVBIenJQRUdObERFQ3ktR1NycW1SVG80VDZLUy14U19CSFV0M1lTSUZ6N3lpSlVtekllQU9aZjNPYVpvbndna1lza2dTM1ZHUGloRFY4SUZHaTFzWnBTQWY3d0VmcHRwZkJ2VTZlUV9EeHFjajBnZzBkUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCTjkzWndpQ0hnejZrU3o4QWxSYzZEV2E3aUdXM3RNQ0F1NUNxMExabWd6WjRjSWEtSjFLVGZNc244ZTRwZGdJTWJrZjA1UHNQSVBEWHNZWm1YeGdXOURPRGwwOXA0NVdEVEpZV2pZcEhzRHpxVXp2YmxzYUzSAYIBQVVfeXFMT0RUam16bV9vaVBIenJQRUdObERFQ3ktR1NycW1SVG80VDZLUy14U19CSFV0M1lTSUZ6N3lpSlVtekllQU9aZjNPYVpvbndna1lza2dTM1ZHUGloRFY4SUZHaTFzWnBTQWY3d0VmcHRwZkJ2VTZlUV9EeHFjajBnZzBkUQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "FOX 10 Phoenix",
+      "title": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix - FOX 10 Phoenix",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCTjkzWndpQ0hnejZrU3o4QWxSYzZEV2E3aUdXM3RNQ0F1NUNxMExabWd6WjRjSWEtSjFLVGZNc244ZTRwZGdJTWJrZjA1UHNQSVBEWHNZWm1YeGdXOURPRGwwOXA0NVdEVEpZV2pZcEhzRHpxVXp2YmxzYUzSAYIBQVVfeXFMT0RUam16bV9vaVBIenJQRUdObERFQ3ktR1NycW1SVG80VDZLUy14U19CSFV0M1lTSUZ6N3lpSlVtekllQU9aZjNPYVpvbndna1lza2dTM1ZHUGloRFY4SUZHaTFzWnBTQWY3d0VmcHRwZkJ2VTZlUV9EeHFjajBnZzBkUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 13:50:23 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline shows a US presidential appearance at TSMC's Phoenix site, which touches the US tariff and onshoring theme and advanced-node capacity expansion, but a ceremony alone does not change the capex or competitive case without concrete details.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Trump speaks at TSMC groundbreaking ceremony in north Phoenix",
+      "summary": "Based on the headline only (the full article was not read), President Trump spoke at a TSMC groundbreaking ceremony in north Phoenix. This points to construction starting on new TSMC capacity in Arizona. The headline does not say which facility it is, what it will make (fab, advanced packaging or another type), how much it costs, or when it will be finished.",
+      "why_it_matters": "Rated material as a project milestone. A new site in Arizona is part of TSMC's capex plans, and having the President speak there ties the project to US tariff and trade policy. That could help TSMC's standing in Washington and lower its tariff risk. The cost is that more capacity goes into higher-cost US locations, which can weigh on margins and adds to capital spending. We cannot tell from the headline whether this is new capacity or a ceremony for plans already announced. That needs checking before the case changes.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC held a groundbreaking ceremony in north Phoenix.",
+          "quote": "TSMC groundbreaking ceremony in north Phoenix",
+          "verified": true
+        },
+        {
+          "claim": "President Trump spoke at the event.",
+          "quote": "President Trump speaks at TSMC groundbreaking ceremony in north Phoenix",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which facility is being started in north Phoenix (leading-edge fab, advanced packaging, or something else), and is it part of capex already announced or an addition to it?",
+        "What is the expected cost, timeline and node or packaging technology for this site, and how will it affect gross margin and the capex outlook?",
+        "Is this investment linked to any tariff exemptions or other commitments from the US administration?",
+        "Which customers have committed to capacity at this site, particularly for AI chips?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The tier is overstated. The source is a single headline with no detail on facility type, cost, node or timeline. Agent A itself says it cannot tell whether this is new capacity or a ceremony for plans already announced, so material is not justified on this evidence.",
+        "The summary's inference that the ceremony 'points to construction starting on new TSMC capacity' goes slightly beyond the headline. It is hedged, so it is not a factual error.",
+        "The links to tariff risk, standing in Washington and margin dilution are the analyst's own speculation, not in the source. They are reasonably framed as possibilities."
+      ],
+      "explanation": "The source is only a FOX 10 Phoenix headline saying President Trump spoke at a TSMC groundbreaking ceremony in north Phoenix. A groundbreaking is a kind of project milestone, but the headline gives no facts about what is being built, its scale, its cost, or whether it adds to capex already announced. TSMC's Arizona expansion is part of a large program that was already disclosed, so a ceremony for one more site is unlikely by itself to change the long-term case. That case rests on TSMC's lead in advanced chips for AI, its margins and its capital allocation. It is still not noise. It is a real development about TSMC's US build-out and its relationship with the US government, both relevant to capex intensity, margins and tariff exposure, so worth_a_look fits best. Agent A's brief is faithful: both key facts match the headline, it openly says only the headline was read, and it lists what is unknown. Its only real error is rating the item material without enough evidence."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VXVFRjMnE2cTRHWkFpQ1R3LWJ0b1duM1YyZ2tsakZvSXhOVXVIYkhFSHQ0LXJGcDQtdVJ2LXZxb0xwZ1F2VFh2Z2tOOURqN3FGd2Jva2VwMlA0SkJwRUJkWTVKVjluOXV0a0JKcUJQV3JhZlVTZGoyMjVyTVpxZ2YyT3dpNmhNMU96NS1Tc3JmVGNNRkhNMVljbkdtS1JxUGVLeTcxNnJpcXFxSFBOTG5kWktXeHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VXVFRjMnE2cTRHWkFpQ1R3LWJ0b1duM1YyZ2tsakZvSXhOVXVIYkhFSHQ0LXJGcDQtdVJ2LXZxb0xwZ1F2VFh2Z2tOOURqN3FGd2Jva2VwMlA0SkJwRUJkWTVKVjluOXV0a0JKcUJQV3JhZlVTZGoyMjVyTVpxZ2YyT3dpNmhNMU96NS1Tc3JmVGNNRkhNMVljbkdtS1JxUGVLeTcxNnJpcXFxSFBOTG5kWktXeHc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VXVFRjMnE2cTRHWkFpQ1R3LWJ0b1duM1YyZ2tsakZvSXhOVXVIYkhFSHQ0LXJGcDQtdVJ2LXZxb0xwZ1F2VFh2Z2tOOURqN3FGd2Jva2VwMlA0SkJwRUJkWTVKVjluOXV0a0JKcUJQV3JhZlVTZGoyMjVyTVpxZ2YyT3dpNmhNMU96NS1Tc3JmVGNNRkhNMVljbkdtS1JxUGVLeTcxNnJpcXFxSFBOTG5kWktXeHc?oc=5",
+      "published": "Tue, 08 Dec 2026 08:07:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Local opposition at a Texas town hall to a proposed $22.6B TSMC project is a potential sign of permitting or community friction affecting the thesis's capex and US expansion plans, but it is early-stage local news that is unlikely to change the case by itself until a formal approval or denial appears.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Local opposition voiced at Brazos County town hall over proposed $22.6B TSMC project",
+      "summary": "Based on the headline only; the full article was not read. KBTX News 3 reports that hundreds of people voiced opposition at a Brazos County town hall to a proposed TSMC project valued at $22.6 billion. The headline gives no details on what the project is, its timeline, the reasons for the opposition, or whether any approvals are at risk.",
+      "why_it_matters": "This is worth a look, not material. It points to a sizable proposed capex commitment, possibly tied to TSMC's US expansion and tariff hedging, which falls on our watch list. But the news itself is local pushback at a town hall, which by itself is unlikely to change the investment case. It would become material if opposition led to permitting delays, cancellation or changed incentives, or if the $22.6B figure reflects new capex beyond current guidance. It is not a sign of rising competition or leverage.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC has a proposed project valued at $22.6 billion in Brazos County.",
+          "quote": "proposed $22.6 billion TSMC project at Brazos County",
+          "verified": true
+        },
+        {
+          "claim": "Hundreds of people voiced opposition to the project at a town hall.",
+          "quote": "Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the proposed Brazos County project (fab, packaging or other), and is the $22.6 billion already included in announced US capex plans?",
+        "What local permits, zoning or incentive approvals are still needed, and could community opposition delay or change the project?",
+        "How does this project fit with US tariff exposure and the timeline for your existing US sites?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazFhMy1ITVhGVUExdEZGNE1Qb25UanF1U3JsR2pkWDJoREMwZGRtbVZ0cWJ3UkdnWjJiTDB3ZzJIcWd0dVZzdUN3ckxHS1ZqUUIwUE9KakplZzItUldOczZlRFNTMzZzUENfWUVsMFRwV2wxQ1JEMTlPMGdGaEJva0V5N1JVVmtfZkZ5RmQ1c0tZWnE3c0VvNi1icGRKX3NaVjhieXZLekMwcEVORnRDZGQtM2preGNh?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazFhMy1ITVhGVUExdEZGNE1Qb25UanF1U3JsR2pkWDJoREMwZGRtbVZ0cWJ3UkdnWjJiTDB3ZzJIcWd0dVZzdUN3ckxHS1ZqUUIwUE9KakplZzItUldOczZlRFNTMzZzUENfWUVsMFRwV2wxQ1JEMTlPMGdGaEJva0V5N1JVVmtfZkZ5RmQ1c0tZWnE3c0VvNi1icGRKX3NaVjhieXZLekMwcEVORnRDZGQtM2preGNh?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "TIKR.com",
+      "title": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324 - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazFhMy1ITVhGVUExdEZGNE1Qb25UanF1U3JsR2pkWDJoREMwZGRtbVZ0cWJ3UkdnWjJiTDB3ZzJIcWd0dVZzdUN3ckxHS1ZqUUIwUE9KakplZzItUldOczZlRFNTMzZzUENfWUVsMFRwV2wxQ1JEMTlPMGdGaEJva0V5N1JVVmtfZkZ5RmQ1c0tZWnE3c0VvNi1icGRKX3NaVjhieXZLekMwcEVORnRDZGQtM2preGNh?oc=5",
+      "published": "Tue, 08 Dec 2026 17:03:45 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a backward-looking total-return comparison article with no new company fact, so it does not affect TSMC's AI advanced-node leadership, capex, or balance sheet thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY3R4QndUZ1BrMXpVYmFBSkVkUlNuY240ZjIxeHZpVXRBUVFHVGlmZng4RGdiSGI2OEIyclFQOWoxRTM0R0xxSGt5cEMyU0hqR1ZFRjNBOHRKT1RfTWFpVjhMYWFWNXZV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY3R4QndUZ1BrMXpVYmFBSkVkUlNuY240ZjIxeHZpVXRBUVFHVGlmZng4RGdiSGI2OEIyclFQOWoxRTM0R0xxSGt5cEMyU0hqR1ZFRjNBOHRKT1RfTWFpVjhMYWFWNXZV?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "יו\"ר בנק הפועלים: \"החזרת תחושת השייכות לדור הצעיר – משימה לאומית\" - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY3R4QndUZ1BrMXpVYmFBSkVkUlNuY240ZjIxeHZpVXRBUVFHVGlmZng4RGdiSGI2OEIyclFQOWoxRTM0R0xxSGt5cEMyU0hqR1ZFRjNBOHRKT1RfTWFpVjhMYWFWNXZV?oc=5",
+      "published": "Mon, 07 Dec 2026 11:27:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a quote from Bank Hapoalim's chairman about youth belonging as a national mission, which is PR-style commentary with no bearing on the bank's profitability, capital return, credit losses, rates, or regulation in the fund's thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xOTQwRW1oMnFoTno1RjBiemNWaW1fODRhZWwybUtWWEZSMlhpeUFfOXdsZ3F1U29fQ3RjR0VUekMxVHdBc0VZRXJMcHBHWjFyQkJSVTBnbWd4dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xOTQwRW1oMnFoTno1RjBiemNWaW1fODRhZWwybUtWWEZSMlhpeUFfOXdsZ3F1U29fQ3RjR0VUekMxVHdBc0VZRXJMcHBHWjFyQkJSVTBnbWd4dw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "אנשים ומחשבים",
+      "title": "דנית, בנקאית ה-AI של בנק הפועלים, זכתה בפרס בינלאומי - - אנשים ומחשבים",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xOTQwRW1oMnFoTno1RjBiemNWaW1fODRhZWwybUtWWEZSMlhpeUFfOXdsZ3F1U29fQ3RjR0VUekMxVHdBc0VZRXJMcHBHWjFyQkJSVTBnbWd4dw?oc=5",
+      "published": "Tue, 08 Dec 2026 14:06:57 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is PR-style coverage of an award for Bank Hapoalim's AI chatbot 'Danit', with no bearing on the thesis around profitability, capital return, leverage, or credit losses; it is PR fluff and does not change the investment case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3WEY5RHN2TXI0N2FCRkliQ0JaNVNvMTh3NmItd3NvcTFMS205MXhZSElISXlBbklqS1lpYzk2MG5yMU5DeXF2RkhSOW91OUJZOHkzcGI4NlNBTjhGREdudkgxMGdQbEFH?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3WEY5RHN2TXI0N2FCRkliQ0JaNVNvMTh3NmItd3NvcTFMS205MXhZSElISXlBbklqS1lpYzk2MG5yMU5DeXF2RkhSOW91OUJZOHkzcGI4NlNBTjhGREdudkgxMGdQbEFH?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "חברת הנדל\"ן נפלה בעוקץ של 2.2 מיליון שקל - ומאשימה את הבנקים - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3WEY5RHN2TXI0N2FCRkliQ0JaNVNvMTh3NmItd3NvcTFMS205MXhZSElISXlBbklqS1lpYzk2MG5yMU5DeXF2RkhSOW91OUJZOHkzcGI4NlNBTjhGREdudkgxMGdQbEFH?oc=5",
+      "published": "Tue, 08 Dec 2026 17:05:55 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a real estate company that lost 2.2 million shekels in a scam and blames banks; it does not concern Bank Hapoalim specifically, so it is not about the company's thesis, capital returns, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHQyYTdHckR5ZEFSYnVSdzUwU1Zwc0pLNlZYdG9wVmRBQUNRbnhmTEw5Z1BRcGdJZ3BDbDZIYlZWWHRNTXNBUS10V2pyMHdQWkxkVzBnZmpLNzlZVWNvN2hOdExyUXVkanpBaWF2UHRMUjdKZlJfM0g4VFEtUzVDeHJYM0gybVJJdWlPNURobjlrdnhBZWprMklTSHRKWlVaQ2V1MF9MNEdXcXBPTHdROVRzRzlJaDR4eVdFMWd5VkVybjA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHQyYTdHckR5ZEFSYnVSdzUwU1Zwc0pLNlZYdG9wVmRBQUNRbnhmTEw5Z1BRcGdJZ3BDbDZIYlZWWHRNTXNBUS10V2pyMHdQWkxkVzBnZmpLNzlZVWNvN2hOdExyUXVkanpBaWF2UHRMUjdKZlJfM0g4VFEtUzVDeHJYM0gybVJJdWlPNURobjlrdnhBZWprMklTSHRKWlVaQ2V1MF9MNEdXcXBPTHdROVRzRzlJaDR4eVdFMWd5VkVybjA?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Enlight Renewable Energy (NASDAQ:ENLT) Shares Gap Up - Should You Buy? - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbHQyYTdHckR5ZEFSYnVSdzUwU1Zwc0pLNlZYdG9wVmRBQUNRbnhmTEw5Z1BRcGdJZ3BDbDZIYlZWWHRNTXNBUS10V2pyMHdQWkxkVzBnZmpLNzlZVWNvN2hOdExyUXVkanpBaWF2UHRMUjdKZlJfM0g4VFEtUzVDeHJYM0gybVJJdWlPNURobjlrdnhBZWprMklTSHRKWlVaQ2V1MF9MNEdXcXBPTHdROVRzRzlJaDR4eVdFMWd5VkVybjA?oc=5",
+      "published": "Tue, 08 Dec 2026 17:07:03 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A MarketBeat story about a share price gap-up is a daily price-move item with no new information about Enlight's renewable project pipeline, project financing, or policy exposure, so it does not affect the growth thesis.",
+    "headline_only": true
   }
 }

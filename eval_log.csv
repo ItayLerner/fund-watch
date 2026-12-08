@@ -397,3 +397,6 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-08T10:10:56+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
 2026-12-08T14:21:18+00:00,Menif Financial Services,Google News,"מניף לוחצת על הבלמים בהלוואות לנדל""ן: ""אנחנו בסערה, לא צריך לחלק כסף בכוח"" - כלכליסט",material,worth_a_look,1,True,material,True
 2026-12-08T14:21:20+00:00,Bank Leumi,Maya,חברת הדירוג Moody's הודיעה על אישור דירוג הבנק לטווח ארוך (Baa1) באופק stable ודירוג הבנק לטווח קצר ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-08T20:05:41+00:00,Navitas Petroleum,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-08T20:05:54+00:00,TSMC,Google News,President Trump speaks at TSMC groundbreaking ceremony in north Phoenix - FOX 10 Phoenix,material,noise,1,True,worth_a_look,True
+2026-12-08T20:05:57+00:00,TSMC,Google News,Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall - KBTX N,worth_a_look,worth_a_look,0,False,worth_a_look,True
