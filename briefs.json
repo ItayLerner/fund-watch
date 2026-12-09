@@ -27413,5 +27413,257 @@
     "tier": "noise",
     "reason": "A MarketBeat story about a share price gap-up is a daily price-move item with no new information about Enlight's renewable project pipeline, project financing, or policy exposure, so it does not affect the growth thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWmtjQzI0bHo0V1pCNEc5U3drbHlPc09iU1JEdHE4eUpTQjh1RXMyQTEzZjJUZndIaTZROVN3cWRDMWVoX2VlSGw5YXJaWXBkWlRQSTFVQ3ZUMUxTM0xpbENWTExKbE9rQllzM2s4a3k1MlVkTzZWUU9NOW9OQnpYVFZVZzVsV28?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWmtjQzI0bHo0V1pCNEc5U3drbHlPc09iU1JEdHE4eUpTQjh1RXMyQTEzZjJUZndIaTZROVN3cWRDMWVoX2VlSGw5YXJaWXBkWlRQSTFVQ3ZUMUxTM0xpbENWTExKbE9rQllzM2s4a3k1MlVkTzZWUU9NOW9OQnpYVFZVZzVsV28?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Splash247",
+      "title": "Argentina targets Subsea 7 over Falklands oil development - Splash247",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWmtjQzI0bHo0V1pCNEc5U3drbHlPc09iU1JEdHE4eUpTQjh1RXMyQTEzZjJUZndIaTZROVN3cWRDMWVoX2VlSGw5YXJaWXBkWlRQSTFVQ3ZUMUxTM0xpbENWTExKbE9rQllzM2s4a3k1MlVkTzZWUU9NOW9OQnpYVFZVZzVsV28?oc=5",
+      "published": "Mon, 07 Dec 2026 07:04:56 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentina targeting Subsea 7 over the Falklands oil development is a legal/regulatory challenge that could affect Sea Lion development costs and timing, a key part of Navitas's thesis, though the headline does not name Navitas directly and the contractor is Subsea 7 rather than the company itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Argentina targets Subsea 7 over Falklands oil work, a potential execution and legal risk for Sea Lion",
+      "summary": "Only the headline was available; the full article was not read. Splash247 reports that Argentina is targeting Subsea 7, the offshore contractor, over Falklands oil development. Sea Lion is the only major Falklands oil development under way, so the action very likely relates to Navitas's flagship project. The headline does not say what form the targeting takes (sanctions, legal action or something else). It also does not say whether Subsea 7 holds Sea Lion contracts.",
+      "why_it_matters": "Sea Lion development is half of the fund's thesis, and legal challenges are on our watch list. Argentine pressure on a major subsea contractor could have several effects. Contractors may hesitate or demand higher prices to work in the Falklands. Sea Lion schedules or costs could slip if a key supplier is hit. Lenders may grow more cautious on Sea Lion financing. This is government action aimed at the project's supply chain, which could directly affect Sea Lion, so we rate it material. The rating is provisional until we confirm Subsea 7's role and the measures involved.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina is taking action against Subsea 7 in connection with Falklands oil development.",
+          "quote": "Argentina targets Subsea 7 over Falklands oil development",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Subsea 7 contracted on Sea Lion, and for what scope and value?",
+        "What measures has Argentina taken against Subsea 7, and could they extend to Navitas, its partners or other contractors?",
+        "Could this affect the Sea Lion schedule, capex or contractor availability, and are replacement contractors available?",
+        "Have Sea Lion lenders or financing partners raised concerns, and do the financing agreements contain covenants or conditions tied to Argentine political or legal risk?",
+        "What legal or diplomatic protection is the UK or the Falklands government offering to project contractors?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said material, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The claim that Sea Lion is the only major Falklands oil development under way, and so the action 'very likely' relates to Navitas, is background knowledge, not from the source. It is reasonably hedged, but neither Navitas nor Sea Lion is named in the headline.",
+        "The statement that 'legal challenges are on our watch list' does not appear in the thesis provided. The stated thesis covers only Shenandoah production growth and Sea Lion development.",
+        "The speculation about lenders, contractor pricing and schedule slippage goes beyond the source. It is presented as possible effects rather than facts, so it is acceptable but unverified."
+      ],
+      "explanation": "The source is a single headline: Argentina targets Subsea 7 over Falklands oil development. Sea Lion is the Falklands oil development at the core of half of Navitas's thesis. A government action aimed at a major subsea contractor on that development is a legal and regulatory risk that bears directly on the flagship project's execution, cost and financing, not general sector noise. Agent B's 'noise' rating ignores that the action is tied to the very project the thesis depends on. Material is the right tier, provisional until the scope of the measures and Subsea 7's contractual role are confirmed. Agent A's brief is faithful: it clearly says only the headline was available, does not invent details, flags the unknowns (form of the action, whether Subsea 7 holds Sea Lion contracts) and frames the effects as possibilities. The minor issues are inferences beyond the text and a reference to a watch list that is not in the stated thesis."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yaC1Wa3Yxdkhpem9jdVUtN204X3Fhb0xDQ3JDLVE2bHp4XzJQM3JCd1M3NG9sUVJnT25yX3dVYWhXbERSYjJINl81OFpKY3ZQclZVTXA1c2R6Y0JvMUhZMFhvX1BtUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yaC1Wa3Yxdkhpem9jdVUtN204X3Fhb0xDQ3JDLVE2bHp4XzJQM3JCd1M3NG9sUVJnT25yX3dVYWhXbERSYjJINl81OFpKY3ZQclZVTXA1c2R6Y0JvMUhZMFhvX1BtUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Jan 2027 300.000 put (NVMI270115P00300000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yaC1Wa3Yxdkhpem9jdVUtN204X3Fhb0xDQ3JDLVE2bHp4XzJQM3JCd1M3NG9sUVJnT25yX3dVYWhXbERSYjJINl81OFpKY3ZQclZVTXA1c2R6Y0JvMUhZMFhvX1BtUQ?oc=5",
+      "published": "Tue, 08 Dec 2026 12:33:50 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an options contract on NVMI, a price-quote listing with no new company information; it is not a guidance, customer, export, or competition development bearing on Nova's AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwTThKX3JMWEl1SXpnVnVnd2lTOVdaLVNjNzhLLXBSVHJ1eWRTVVRCVlBQVk1IQXpsanQwZGFkM0dPZkx6Y1dxN1dtcU5oUS0tS1ZvSGFJTUVCR2dHYzJKTUpSbTM2UzBhZ0d6Y053?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwTThKX3JMWEl1SXpnVnVnd2lTOVdaLVNjNzhLLXBSVHJ1eWRTVVRCVlBQVk1IQXpsanQwZGFkM0dPZkx6Y1dxN1dtcU5oUS0tS1ZvSGFJTUVCR2dHYzJKTUpSbTM2UzBhZ0d6Y053?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI May 2027 450.000 call (NVMI270521C00450000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwTThKX3JMWEl1SXpnVnVnd2lTOVdaLVNjNzhLLXBSVHJ1eWRTVVRCVlBQVk1IQXpsanQwZGFkM0dPZkx6Y1dxN1dtcU5oUS0tS1ZvSGFJTUVCR2dHYzJKTUpSbTM2UzBhZ0d6Y053?oc=5",
+      "published": "Tue, 08 Dec 2026 02:27:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options contract price page for an NVMI call option, not news about Nova's operations, guidance, orders, export exposure, or competition, so it has no bearing on the AI process-control demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZDZIMUd1M1BQVjNIdHROVlAtNVBxLVhsb1J3RHRFREZIUUZxRHVJbk5wNlZpSTVEUUJEQzVzYVF6UGNrSExHYzE4ZU9jZWVOa05YdVVWY1VrOU5helAxMElGTU9MQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZDZIMUd1M1BQVjNIdHROVlAtNVBxLVhsb1J3RHRFREZIUUZxRHVJbk5wNlZpSTVEUUJEQzVzYVF6UGNrSExHYzE4ZU9jZWVOa05YdVVWY1VrOU5helAxMElGTU9MQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 200.000 put (NVMI270219P00200000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPZDZIMUd1M1BQVjNIdHROVlAtNVBxLVhsb1J3RHRFREZIUUZxRHVJbk5wNlZpSTVEUUJEQzVzYVF6UGNrSExHYzE4ZU9jZWVOa05YdVVWY1VrOU5helAxMElGTU9MQQ?oc=5",
+      "published": "Tue, 08 Dec 2026 13:32:45 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Feb 2027 put option on NVMI (Nova), a derivatives price page with no news about Nova's guidance, customer orders, export controls, China exposure, or competition, so it does not bear on the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rNlBpbzdhUGV3dW5SajUtVWRyYzNJakZtbkpyRTZfUElzOFMzTTNCYmh2OThQb21tU2ZTT3JvM1J1TmcxQmNCZHJtZDc1TEZsZ0l2Tmdfdm10aEFBRnBKNjln?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rNlBpbzdhUGV3dW5SajUtVWRyYzNJakZtbkpyRTZfUElzOFMzTTNCYmh2OThQb21tU2ZTT3JvM1J1TmcxQmNCZHJtZDc1TEZsZ0l2Tmdfdm10aEFBRnBKNjln?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "\"סבא שלי שרד את השואה ולא סיפר\": הקורס החדש של שורדי פסטיבל הנובה - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rNlBpbzdhUGV3dW5SajUtVWRyYzNJakZtbkpyRTZfUElzOFMzTTNCYmh2OThQb21tU2ZTT3JvM1J1TmcxQmNCZHJtZDc1TEZsZ0l2Tmdfdm10aEFBRnBKNjln?oc=5",
+      "published": "Wed, 09 Dec 2026 04:00:44 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns the Nova music festival survivors' course (Hebrew news about Nova festival survivors), not Nova Ltd. the semiconductor process-control company, so it has no bearing on the AI-driven process-control equipment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pLVFOZ1U3WDN6ejZEZXVwZXlMYkg3WElSLUhuRUFrWTUyQlpfaGxIZTRHOUh2YkpMenotUGlhdnBWZ1NodmVZRG1rVFZYaF9aQnYySDdtN2NJSG1PNkM3RF93?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pLVFOZ1U3WDN6ejZEZXVwZXlMYkg3WElSLUhuRUFrWTUyQlpfaGxIZTRHOUh2YkpMenotUGlhdnBWZ1NodmVZRG1rVFZYaF9aQnYySDdtN2NJSG1PNkM3RF93?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "מקור ראשון",
+      "title": "עם הנצח: שלוש שנים אחרי הטבח - ישיבת שדרות ממשיכה לצמוח - מקור ראשון",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pLVFOZ1U3WDN6ejZEZXVwZXlMYkg3WElSLUhuRUFrWTUyQlpfaGxIZTRHOUh2YkpMenotUGlhdnBWZ1NodmVZRG1rVFZYaF9aQnYySDdtN2NJSG1PNkM3RF93?oc=5",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a yeshiva in Sderot marking the anniversary of an attack and its growth, which has nothing to do with Nova's process-control equipment business, AI-driven semiconductor demand, guidance, customers, export rules, or competition, so it is not about the company at all.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13WXhndmhxbFNWQzUyeHZKZTlONEZpcFVuSFdCTmdULU5aVzRCLTJ4TzNnaXdVUlFHSnRXR2ZYOTZteG1hdjVlekZOcTY3Sk1VeVFNdElHcGpyeEVEWW1vSHhnem95QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13WXhndmhxbFNWQzUyeHZKZTlONEZpcFVuSFdCTmdULU5aVzRCLTJ4TzNnaXdVUlFHSnRXR2ZYOTZteG1hdjVlekZOcTY3Sk1VeVFNdElHcGpyeEVEWW1vSHhnem95QQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Jan 2027 130.000 put (CAMT270115P00130000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13WXhndmhxbFNWQzUyeHZKZTlONEZpcFVuSFdCTmdULU5aVzRCLTJ4TzNnaXdVUlFHSnRXR2ZYOTZteG1hdjVlekZOcTY3Sk1VeVFNdElHcGpyeEVEWW1vSHhnem95QQ?oc=5",
+      "published": "Tue, 08 Dec 2026 03:21:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract (January 2027 $130 put), a market data listing with no new information about Camtek's advanced packaging demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ESjBlRGpDQXhyQTFJSTNwY08zMnRrcVpJNTJlUkJpU0twRFF0M0FDT2sxempYcW96azJ0VUEtNkxXUjVOX2pGZ0ZHcnkwak13?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ESjBlRGpDQXhyQTFJSTNwY08zMnRrcVpJNTJlUkJpU0twRFF0M0FDT2sxempYcW96azJ0VUEtNkxXUjVOX2pGZ0ZHcnkwak13?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ESjBlRGpDQXhyQTFJSTNwY08zMnRrcVpJNTJlUkJpU0twRFF0M0FDT2sxempYcW96azJ0VUEtNkxXUjVOX2pGZ0ZHcnkwak13?oc=5",
+      "published": "Tue, 08 Dec 2026 00:47:23 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock quote and price-history landing page with no new company-specific event, so it gives the thesis (advanced AI chip leadership, capex, geopolitics) nothing new to act on.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSHpBdkRBQUk5djNia3BJZGFKblNrUXljM21mVEZwQkt2Z21lMWwyem81bkpQcUtFMFZCeUROM3UtME9JeFBickVXaFNRcnp2dTYtdHlhVHhKcWFWLVFlXzZHUzVmNUFzdXNGeGM3MWowRkZrVWFoQmdyTElESmxIN01VMWhaQ3k4OENnQ3VQMGU0YVZ4M18zWTBKQ2o4czdUSEI4UkhxZGF0UQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSHpBdkRBQUk5djNia3BJZGFKblNrUXljM21mVEZwQkt2Z21lMWwyem81bkpQcUtFMFZCeUROM3UtME9JeFBickVXaFNRcnp2dTYtdHlhVHhKcWFWLVFlXzZHUzVmNUFzdXNGeGM3MWowRkZrVWFoQmdyTElESmxIN01VMWhaQ3k4OENnQ3VQMGU0YVZ4M18zWTBKQ2o4czdUSEI4UkhxZGF0UQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "24/7 Wall St.",
+      "title": "The AI Boom Has a Billion-Dollar Backbone: Taiwan Semiconductor - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSHpBdkRBQUk5djNia3BJZGFKblNrUXljM21mVEZwQkt2Z21lMWwyem81bkpQcUtFMFZCeUROM3UtME9JeFBickVXaFNRcnp2dTYtdHlhVHhKcWFWLVFlXzZHUzVmNUFzdXNGeGM3MWowRkZrVWFoQmdyTElESmxIN01VMWhaQ3k4OENnQ3VQMGU0YVZ4M18zWTBKQ2o4czdUSEI4UkhxZGF0UQ?oc=5",
+      "published": "Tue, 08 Dec 2026 17:33:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic feature piece praising TSMC's role in the AI boom with no new company-specific fact (no revenue, capex, node, packaging, or geopolitical development), so it does not change the case for its advanced-chip-for-AI thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXJ6NFliZ1dVbEdLXzY3NERBT1E4bnpjeGNvSWx5QnFkbmVVWjUzOEJpU2RXUHU4eWZ2bkRhQm8tZXphSmdrVzl6RjFSb3h6NTBsQVQtdWpCQnpxSWdhZ1A0TXNjbTBDQ1VBaVMzaExJazZFNXlQN1JOVzBnQ2FEdzdVdEV1R005Zkt4aHBlMVl1Q1hVcmhBeTFWOGRQSlBldmIzUXhvTDVLaUFrcWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXJ6NFliZ1dVbEdLXzY3NERBT1E4bnpjeGNvSWx5QnFkbmVVWjUzOEJpU2RXUHU4eWZ2bkRhQm8tZXphSmdrVzl6RjFSb3h6NTBsQVQtdWpCQnpxSWdhZ1A0TXNjbTBDQ1VBaVMzaExJazZFNXlQN1JOVzBnQ2FEdzdVdEV1R005Zkt4aHBlMVl1Q1hVcmhBeTFWOGRQSlBldmIzUXhvTDVLaUFrcWc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXJ6NFliZ1dVbEdLXzY3NERBT1E4bnpjeGNvSWx5QnFkbmVVWjUzOEJpU2RXUHU4eWZ2bkRhQm8tZXphSmdrVzl6RjFSb3h6NTBsQVQtdWpCQnpxSWdhZ1A0TXNjbTBDQ1VBaVMzaExJazZFNXlQN1JOVzBnQ2FEdzdVdEV1R005Zkt4aHBlMVl1Q1hVcmhBeTFWOGRQSlBldmIzUXhvTDVLaUFrcWc?oc=5",
+      "published": "Tue, 08 Dec 2026 23:24:18 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic valuation commentary on TSMC's stock price and cash flow multiples, not a company event like earnings, capex, or advanced-node demand, so it does not change the AI-chip leadership thesis and is just price-level opinion.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzZOVlVDRVp0Sy1Od3dERDFxc191eWQwUEptOUxNUk5FYW1DSHpvRzBxOU1GUzFEY0RUak01UU8zaUh2bEdCMDNpWHQ4ME53UjdyUExpOVZtSVpVT2RIUFo2WlBJclFzUlRvOXRMcHhkTXp2Szl4SG1GNHdYbE55V3N5NGN2Y3BETEhlLV96ZkdBMFQ1dlhDNzlRM0dSUkV5X1RR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzZOVlVDRVp0Sy1Od3dERDFxc191eWQwUEptOUxNUk5FYW1DSHpvRzBxOU1GUzFEY0RUak01UU8zaUh2bEdCMDNpWHQ4ME53UjdyUExpOVZtSVpVT2RIUFo2WlBJclFzUlRvOXRMcHhkTXp2Szl4SG1GNHdYbE55V3N5NGN2Y3BETEhlLV96ZkdBMFQ1dlhDNzlRM0dSUkV5X1RR?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "יותר ממיליארד שקל: לאומי פרטנרס תרכוש 10% ממניות תנובה מידי ברייטפוד - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVzZOVlVDRVp0Sy1Od3dERDFxc191eWQwUEptOUxNUk5FYW1DSHpvRzBxOU1GUzFEY0RUak01UU8zaUh2bEdCMDNpWHQ4ME53UjdyUExpOVZtSVpVT2RIUFo2WlBJclFzUlRvOXRMcHhkTXp2Szl4SG1GNHdYbE55V3N5NGN2Y3BETEhlLV96ZkdBMFQ1dlhDNzlRM0dSUkV5X1RR?oc=5",
+      "published": "Mon, 07 Dec 2026 15:29:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi Partners, Bank Leumi's investment arm, buying a 10% stake in Tnuva for over NIS 1 billion is a capital allocation decision, but the amount looks small against the bank's capital base, so it is unlikely to change the thesis of strong profitability and capital return by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi Partners to buy 10% of Tnuva from Bright Food for more than NIS 1 billion",
+      "summary": "Based on the headline only (the full article was not read), Leumi Partners, Bank Leumi's investment arm, will acquire a 10% stake in Tnuva, Israel's largest dairy and food company, from its Chinese owner Bright Food. The headline puts the deal at more than NIS 1 billion. Price, structure, funding and timing are not given in the headline.",
+      "why_it_matters": "This is a capital-allocation decision: a principal equity investment in a non-bank company. It does not change the thesis on its own. A minority stake of about NIS 1 billion is likely small relative to a bank of Leumi's size, though the headline gives no figures on Leumi's capital. It uses capital that could otherwise go to dividends or buybacks, and it adds equity-investment risk and capital consumption. Rated worth_a_look rather than material. It is worth tracking whether Leumi is scaling up principal investments in a way that competes with capital return. Bright Food's partial exit from Tnuva also counts as notable Israeli foreign-investment context.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi Partners will acquire 10% of Tnuva's shares from Bright Food.",
+          "quote": "לאומי פרטנרס תרכוש 10% ממניות תנובה מידי ברייטפוד",
+          "verified": true
+        },
+        {
+          "claim": "The deal value is more than NIS 1 billion.",
+          "quote": "יותר ממיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the exact price and implied valuation for the 10% Tnuva stake, and how is it funded?",
+        "What is the expected capital (CET1) impact of the investment under Israeli bank regulation?",
+        "Does this signal a larger allocation to principal investments through Leumi Partners, and how does that fit with the dividend and buyback policy?",
+        "Are there governance rights, options to raise the stake, or co-investors involved in the deal?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHMmZwaUMzMHk1UW1RVjUyRXVKeXo3S1hKdWk1NThwUUFxVVF3SGhpT1lFZ1hzdDUydW5LV2M5T0lOVEhSWjFXS1VtdWg3OHFfODRxcFM0RmtnbVRfY3E0cjZ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHMmZwaUMzMHk1UW1RVjUyRXVKeXo3S1hKdWk1NThwUUFxVVF3SGhpT1lFZ1hzdDUydW5LV2M5T0lOVEhSWjFXS1VtdWg3OHFfODRxcFM0RmtnbVRfY3E0cjZ3?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "אייל בן חיים מונה לראש חטיבת העסקים ולמשנה למנכ\"ל ישראכרט - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHMmZwaUMzMHk1UW1RVjUyRXVKeXo3S1hKdWk1NThwUUFxVVF3SGhpT1lFZ1hzdDUydW5LV2M5T0lOVEhSWjFXS1VtdWg3OHFfODRxcFM0RmtnbVRfY3E0cjZ3?oc=5",
+      "published": "Wed, 02 Dec 2026 07:53:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns an executive appointment at Isracard, not Bank Leumi, so it is not really about the company and does not touch its profitability, capital return, or the watch items in the thesis.",
+    "headline_only": true
   }
 }
