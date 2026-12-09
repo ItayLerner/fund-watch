@@ -402,3 +402,8 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-08T20:05:57+00:00,TSMC,Google News,Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall - KBTX N,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-09T05:30:27+00:00,Navitas Petroleum,Google News,Argentina targets Subsea 7 over Falklands oil development - Splash247,material,noise,1,True,material,True
 2026-12-09T05:30:29+00:00,Bank Leumi,Google News,יותר ממיליארד שקל: לאומי פרטנרס תרכוש 10% ממניות תנובה מידי ברייטפוד - TheMarker,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T10:48:33+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-09T10:48:35+00:00,Bank Leumi,Google News,Leumi Partners buys 10% Tnuva stake at NIS 12b valuation - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T10:48:37+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-09T10:48:49+00:00,Bank Hapoalim,Google News,הורדת הריבית ומס סמוטריץ' שחקו את רווחי בנק הפועלים | יהודה שרוני - מעריב,material,worth_a_look,1,True,material,True
+2026-12-09T10:48:51+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
