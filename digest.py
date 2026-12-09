@@ -1,4 +1,4 @@
-"""Lesson 5: turn briefs.json into one readable web page, docs/index.html."""
+"""Lessons 5 and 10: turn briefs.json into one web page, docs/index.html: an overview, then one view per company."""
 import hashlib
 import html
 import json
@@ -67,8 +67,6 @@ different languages. Different events stay in separate groups. Every number must
         return [[r] for r in items]
 
 
-# ---------- Building the HTML ----------
-
 # ---------- Company summary: a few sentences per company, written at build time ----------
 
 class CompanySummary(BaseModel):
@@ -78,7 +76,7 @@ class CompanySummary(BaseModel):
 def summarize_company(company_name, groups, saved):
     """Sum up a company's recent stories in a few sentences. Reuses the saved one if nothing changed."""
     all_ids = sorted(r["item"]["id"] for g in groups for r in g)
-    key = hashlib.sha1(("v2 " + " ".join(all_ids)).encode()).hexdigest()     # changes only when the stories change
+    key = hashlib.sha1(("v3 " + " ".join(all_ids)).encode()).hexdigest()     # changes only when the stories change
     if saved.get(company_name, {}).get("key") == key:
         return saved[company_name]["text"]
 
@@ -92,8 +90,9 @@ def summarize_company(company_name, groups, saved):
         lines.append(line)
     stories = "\n".join(lines)
     prompt = f"""You write the top-of-page summary for {company_name} in an equity analyst's news digest.
-Below are the recent stories, already briefed. In 2 to 4 terse sentences for a professional analyst, say what changed, most important first. No background
-explanations and no stating the obvious. Use only what the stories say: no new facts, no numbers that are not in them.
+Below are the recent stories, already briefed. In at most 2 terse sentences (45 words) for a professional analyst,
+say what changed, most important first. No background explanations, no stating the obvious, and don't name
+outlets or say a story is headline-only (the page shows sources). Use only what the stories say: no new facts, no numbers that are not in them.
 Where a story is based on a headline only, don't state it more firmly than the story does. If other headlines
 on the same event agree on a detail the main story leaves open (for example who won a ruling), you may use it
 and say it comes from several headlines.
@@ -105,6 +104,8 @@ and say it comes from several headlines.
         return ""
     saved[company_name] = {"key": key, "text": text}
     return text
+
+
 def eval_badge(r):
     c = r.get("check")
     if c is None:
@@ -132,48 +133,104 @@ def card(group):
     also = "".join(f'<li><a href="{esc(o["item"]["url"])}" dir="auto">{esc(o["item"]["title"])}</a></li>'
                    for o in others)
     problems = "".join(f"<li>{esc(p)}</li>" for p in r.get("check", {}).get("problems", []))
+    details = (f'<details><summary>Key facts and sources ({len(b["key_facts"])})</summary><ul>{facts}</ul></details>'
+               + (f'<details><summary>Questions for management</summary><ul>{questions}</ul></details>' if questions else "")
+               + (f'<details><summary>Review notes</summary><ul>{problems}</ul></details>' if problems else "")
+               + (f'<details><summary>Also covered by {len(others)} more</summary><ul>{also}</ul></details>' if others else ""))
 
     return f"""
-<article class="card {tier}" id="s{story_id}" data-id="{story_id}" data-company="{esc(item['company'])}">
+<article class="card {tier}" id="s{story_id}" data-id="{story_id}">
   <div class="meta">
+    <span class="badge {tier}">{TIER_LABEL[tier]}</span>
+    {esc(item['source'])} · {parse_date(item['published']):%d %b} {eval_badge(r)}
     <button class="mark" onclick="toggleRead('{story_id}')">Mark read</button>
-    <span class="badge {tier}">{TIER_LABEL[tier]}</span> {eval_badge(r)}
-    <b>{esc(item['company'])}</b> · {esc(item['source'])} · {parse_date(item['published']):%d %b %Y}
-    {"· headline only" if r.get("headline_only") else ""}
   </div>
-  <h3 dir="auto"><a href="{esc(item['url'])}">{esc(b['headline'])}</a></h3>
+  <h3 dir="auto"><a href="{esc(item['url'])}" target="_blank">{esc(b['headline'])}</a></h3>
   <p dir="auto">{esc(b['summary'])}</p>
-  <p dir="auto"><b>Why it matters:</b> {esc(b['why_it_matters'])}</p>
-  <details><summary>Key facts and quotes ({len(b['key_facts'])})</summary><ul>{facts}</ul></details>
-  <details><summary>Questions for management</summary><ul>{questions}</ul></details>
-  {f'<details><summary>Judge notes</summary><ul>{problems}</ul></details>' if problems else ''}
-  {f'<details><summary>Also covered by {len(others)} more</summary><ul>{also}</ul></details>' if others else ''}
+  <p dir="auto" class="why">{esc(b['why_it_matters'])}</p>
+  {details}
 </article>"""
 
 
+def headline_list(items):
+    """Stories we couldn't open (paywalls): shown as plain links, with no brief written from a headline."""
+    rows = "".join(f'<li><a href="{esc(r["item"]["url"])}" target="_blank" dir="auto">{esc(r["item"]["title"])}</a>'
+                   f' <span class="muted">{parse_date(r["item"]["published"]):%d %b}</span></li>'
+                   for r in sorted(items, key=lambda r: parse_date(r["item"]["published"]), reverse=True))
+    return f'<details class="headlines"><summary>{len(items)} more headlines (full text not available)</summary><ul>{rows}</ul></details>'
+
+
+def tile(company, n, groups, summary):
+    """One box on the overview: the counts, the summary and the top three stories."""
+    tiers = [min((final_tier(r) for r in g), key=TIER_ORDER.get) for g in groups]
+    counts = " · ".join(f"{tiers.count(t)} {TIER_LABEL[t].lower()}" for t in ("material", "worth_a_look") if tiers.count(t))
+    top = sorted(zip(tiers, groups), key=lambda p: (TIER_ORDER[p[0]], -max(parse_date(r["item"]["published"]).timestamp() for r in p[1])))[:3]
+    lines = "".join(f'<li dir="auto"><span class="dot {t}"></span>{esc(min(g, key=lambda r: TIER_ORDER[final_tier(r)])["brief"]["headline"])}</li>'
+                    for t, g in top)
+    return f"""
+<div class="tile{' quiet' if not groups else ''}" onclick="pick({n})">
+  <div class="tile-head"><h2>{esc(company)}</h2><span class="unread" data-company="{n}"></span></div>
+  <div class="muted">{counts or "No significant news"}</div>
+  <p dir="auto">{esc(summary)}</p>
+  <ul class="top">{lines}</ul>
+</div>"""
+
+
+def company_view(company, n, groups, headlines, summary):
+    """Everything for one company: the summary, the stories (material first), then the extra headlines."""
+    groups = sorted(groups, key=lambda g: (min(TIER_ORDER[final_tier(r)] for r in g),
+                                           -max(parse_date(r["item"]["published"]).timestamp() for r in g)))
+    cards = "".join(card(g) for g in groups) or '<p class="muted">No briefed stories in the last two weeks.</p>'
+    return f"""
+<section class="company" data-company="{n}" hidden>
+  <h2>{esc(company)} <span class="unread" data-company="{n}"></span></h2>
+  {f'<p class="summary" dir="auto">{esc(summary)}</p>' if summary else ''}
+  {cards}
+  {headline_list(headlines) if headlines else ''}
+</section>"""
+
+
 STYLE = """
-body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #222; }
-h1 { margin-bottom: 0; } .sub { color: #666; margin-top: .3rem; }
-.card { border: 1px solid #ddd; border-left: 6px solid #bbb; border-radius: 8px; padding: .8rem 1rem; margin: 1rem 0; }
-.card.material { border-left-color: #c0392b; } .card.worth_a_look { border-left-color: #e0a100; }
-.meta { font-size: .85rem; color: #555; } h3 { margin: .4rem 0; } h3 a { color: inherit; }
-.badge { font-size: .75rem; padding: .1rem .45rem; border-radius: 4px; background: #eee; }
-.badge.material { background: #c0392b; color: white; } .badge.worth_a_look { background: #e0a100; color: white; }
+[hidden] { display: none !important; }
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 1100px; margin: 0 auto;
+  padding: 1.5rem 1rem 4rem; color: #1d1d1f; background: #fafaf8; line-height: 1.45; }
+header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+h1 { font-size: 1.4rem; margin: 0; } .muted, .sub { color: #6e6e73; font-size: .85rem; }
+nav { margin: 1rem 0 1.25rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+nav button, .mark { font: inherit; font-size: .82rem; border: 1px solid #d2d2d7; background: white;
+  border-radius: 999px; padding: .25rem .75rem; cursor: pointer; }
+nav button.active { background: #1d1d1f; color: white; border-color: #1d1d1f; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1rem; }
+.tile { background: white; border: 1px solid #e5e5ea; border-radius: 12px; padding: 1rem 1.1rem; cursor: pointer; }
+.tile:hover { border-color: #a1a1a6; } .tile.quiet { opacity: .6; }
+.tile-head { display: flex; justify-content: space-between; align-items: baseline; }
+.tile h2 { font-size: 1.05rem; margin: 0; }
+.tile p { font-size: .9rem; margin: .5rem 0; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.top { list-style: none; padding: 0; margin: 0; font-size: .85rem; } .top li { margin: .3rem 0; }
+.dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .45rem; background: #c7c7cc; }
+.dot.material { background: #c0392b; } .dot.worth_a_look { background: #d4a017; }
+.unread { font-size: .75rem; color: #0a58ca; font-weight: 600; }
+.company > h2 { margin: .25rem 0 .5rem; } .summary { background: white; border: 1px solid #e5e5ea;
+  border-radius: 12px; padding: .8rem 1rem; }
+.card { background: white; border: 1px solid #e5e5ea; border-left: 4px solid #c7c7cc; border-radius: 10px;
+  padding: .75rem 1rem; margin: .8rem 0; }
+.card.material { border-left-color: #c0392b; } .card.worth_a_look { border-left-color: #d4a017; }
+.card.read { opacity: .45; } .meta { font-size: .8rem; color: #6e6e73; }
+.mark { float: right; font-size: .75rem; } h3 { margin: .35rem 0; font-size: 1rem; } h3 a { color: inherit; }
+.why { color: #3a3a3c; } details { margin: .25rem 0; font-size: .88rem; } summary { cursor: pointer; color: #515154; }
+q { color: #515154; }
+.badge { font-size: .7rem; padding: .08rem .4rem; border-radius: 4px; background: #eee; margin-right: .25rem; }
+.badge.material { background: #c0392b; color: white; } .badge.worth_a_look { background: #d4a017; color: white; }
 .badge.green { background: #e3f4e8; color: #1e7b3a; } .badge.red { background: #fbe3e1; color: #b0281a; }
-details { margin: .3rem 0; } summary { cursor: pointer; color: #444; } q { color: #555; }
-.filter button, .mark { font: inherit; font-size: .85rem; border: 1px solid #ccc; background: white;
-  border-radius: 6px; padding: .2rem .6rem; margin: .15rem; cursor: pointer; }
-.filter button.active { background: #222; color: white; border-color: #222; }
-.mark { float: right; } .card.read { opacity: .45; }
-#whatsnew { background: #f6f6f3; border-radius: 8px; padding: .5rem 1rem; }
-#whatsnew li { margin: .3rem 0; }
+.badge.grey { background: #eee; color: #555; }
 """
 
 
 SCRIPT = """
 // "Read" is remembered in this browser only (localStorage), so each person has their own.
 let read = new Set(JSON.parse(localStorage.getItem("fund-watch-read") || "[]"));
-let current = "all";
+const start = location.hash.match(/^#c(\\d+)$/);   // a link like .../#c3 opens that company
+let current = start ? start[1] : "all";
 
 function toggleRead(id) {
   read.has(id) ? read.delete(id) : read.add(id);
@@ -182,78 +239,49 @@ function toggleRead(id) {
 }
 
 function pick(company) {
-  current = company;
+  current = String(company);
+  history.replaceState(null, "", current === "all" ? location.pathname : "#c" + current);
   render();
+  window.scrollTo(0, 0);
 }
 
 function render() {
-  const unread = [];
+  document.getElementById("overview").hidden = current !== "all";
+  document.querySelectorAll("section.company").forEach(sec => sec.hidden = sec.dataset.company !== current);
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.company === current));
   document.querySelectorAll(".card").forEach(card => {
-    const show = current === "all" || card.dataset.company === current;
     const isRead = read.has(card.dataset.id);
-    card.hidden = !show;
     card.classList.toggle("read", isRead);
     card.querySelector(".mark").textContent = isRead ? "Mark unread" : "Mark read";
-    if (show && !isRead) unread.push(card);
   });
-  document.querySelectorAll("section").forEach(sec => {
-    const n = [...sec.querySelectorAll(".card")].filter(c => !c.hidden).length;
-    sec.hidden = n === 0;
-    sec.querySelector(".count").textContent = n;
+  document.querySelectorAll(".unread").forEach(label => {
+    const cards = document.querySelectorAll(`section.company[data-company="${label.dataset.company}"] .card`);
+    const n = [...cards].filter(c => !read.has(c.dataset.id)).length;
+    label.textContent = n ? `${n} unread` : "";
   });
-  document.querySelectorAll(".filter button").forEach(b =>
-    b.classList.toggle("active", b.dataset.company === current));
-
-  // What's new: one line per unread story for the chosen company, material first.
-  const box = document.getElementById("whatsnew");
-  box.hidden = current === "all";
-  box.innerHTML = "";
-  const title = document.createElement("h2");
-  title.textContent = `What's new for ${current}`;
-  box.append(title);
-  const summary = document.createElement("p");
-  summary.textContent = SUMMARIES[current] || "";
-  box.append(summary);
-  const listTitle = document.createElement("b");
-  listTitle.textContent = `${unread.length} unread:`;
-  box.append(listTitle);
-  const list = document.createElement("ul");
-  unread.forEach(card => {
-    const li = document.createElement("li");
-    const link = document.createElement("a");
-    link.href = "#" + card.id;
-    link.textContent = card.querySelector("h3").textContent;   // textContent is always safe
-    li.append(card.querySelector(".badge").textContent + ": ", link);
-    list.append(li);
-  });
-  box.append(unread.length ? list : "Nothing new. You've read everything for this company.");
 }
 
 render();
 """
 
 
-def build_page(sections, counts, noise_count, summaries):
+def build_page(views, tiles, noise_count):
     now = datetime.now(timezone.utc)
-    summaries_js = json.dumps(summaries).replace("</", "<\\/")   # "<\/" stops a summary from closing the script
     companies = [c["name"] for c in load_watchlist()]
-    buttons = "".join(f'<button data-company="{esc(c)}" onclick="pick(this.dataset.company)">{esc(c)}</button>'
-                      for c in companies)
-    body = "".join(f'<section><h2>{TIER_LABEL[tier]} (<span class="count">{counts[tier]}</span>)</h2>'
-                   + "".join(cards) + "</section>"
-                   for tier, cards in sections.items() if cards)
+    buttons = "".join(f'<button data-company="{n}" onclick="pick({n})">{esc(c)}</button>'
+                      for n, c in enumerate(companies))
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fund Watch</title><style>{STYLE}</style></head>
 <body>
-<h1>Fund Watch</h1>
-<p class="sub">Updated {now:%d %b %Y, %H:%M} UTC · last {DAYS} days · {noise_count} items screened out as noise ·
-a personal project built on public sources, not investment advice</p>
-<div class="filter"><button data-company="all" onclick="pick('all')">All companies</button>{buttons}</div>
-<div id="whatsnew" hidden></div>
-{body}
-<script>const SUMMARIES = {summaries_js};{SCRIPT}</script>
+<header><h1>Fund Watch</h1>
+<span class="sub">Updated {now:%d %b %Y, %H:%M} UTC · last {DAYS} days · {noise_count} items screened out ·
+public sources only, not investment advice</span></header>
+<nav><button data-company="all" onclick="pick('all')">Overview</button>{buttons}</nav>
+<div id="overview" class="grid">{"".join(tiles)}</div>
+{"".join(views)}
+<script>{SCRIPT}</script>
 </body></html>"""
 
 
@@ -263,33 +291,30 @@ def main():
     results = load_json(BRIEFS_FILE, {})
     cutoff = datetime.now(timezone.utc).timestamp() - DAYS * 86400
     recent = [r for r in results.values() if parse_date(r["item"]["published"]).timestamp() >= cutoff]
-    shown = [r for r in recent if "brief" in r and final_tier(r) != "noise"]
-    noise_count = len(recent) - len(shown)
+    briefed = [r for r in recent if "brief" in r and final_tier(r) != "noise"]
+    headlines = [r for r in recent if "brief" not in r and r["tier"] != "noise"]   # couldn't read the text
+    noise_count = len(recent) - len(briefed) - len(headlines)
 
-    stories, summaries = [], {}
     saved = load_json(SUMMARY_FILE, {})
-    for company in load_watchlist():
-        items = [r for r in shown if r["item"]["company"] == company["name"]]
-        if items:
-            print(f"{company['name']}: {len(items)} items")
-            groups = group_stories(company["name"], items)
-            stories += groups
-            summaries[company["name"]] = summarize_company(company["name"], groups, saved)
+    tiles, views, quiet = [], [], []
+    for n, company in enumerate(load_watchlist()):
+        name = company["name"]
+        items = [r for r in briefed if r["item"]["company"] == name]
+        extra = [r for r in headlines if r["item"]["company"] == name]
+        groups = group_stories(name, items) if items else []
+        summary = summarize_company(name, groups, saved) if groups else ""
+        print(f"{name}: {len(items)} briefed items in {len(groups)} stories, {len(extra)} more headlines")
+        views.append(company_view(name, n, groups, extra, summary))
+        material = sum(1 for g in groups if any(final_tier(r) == "material" for r in g))
+        (tiles if groups else quiet).append((material, len(groups), tile(name, n, groups, summary)))
     with open(SUMMARY_FILE, "w", encoding="utf-8") as f:
         json.dump(saved, f, ensure_ascii=False, indent=2)
 
-    sections = {"material": [], "worth_a_look": []}
-    counts = {"material": 0, "worth_a_look": 0}
-    stories.sort(key=lambda g: max(parse_date(r["item"]["published"]) for r in g), reverse=True)
-    for group in stories:
-        tier = min((final_tier(r) for r in group), key=TIER_ORDER.get)
-        sections[tier].append(card(group))
-        counts[tier] += 1
-
+    tiles.sort(key=lambda t: (t[0], t[1]), reverse=True)        # busiest companies first, quiet ones last
     os.makedirs("docs", exist_ok=True)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write(build_page(sections, counts, noise_count, summaries))
-    print(f"\n{len(shown)} items in {len(stories)} stories. Open {OUTPUT_FILE} in your browser.")
+        f.write(build_page(views, [t[2] for t in tiles + quiet], noise_count))
+    print(f"\n{len(briefed)} briefed items, {len(headlines)} extra headlines. Open {OUTPUT_FILE} in your browser.")
 
 
 if __name__ == "__main__":
