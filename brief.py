@@ -54,10 +54,20 @@ RUBRIC = """Materiality tiers:
 - Specific rules: an affirmed, unchanged credit rating is worth_a_look, not material. A routine dividend
   payment notice is noise unless the dividend amount or policy changes.
   
-The fund (Noked Capital) holds concentrated, long-term positions in quality companies. Judge each item by
+The fund holds concentrated, long-term positions in quality companies. Judge each item by
 whether it affects the company's competitive advantage, management quality and capital decisions, balance
 sheet and leverage, or long-term earnings power. A short-term price move on its own is noise. Flag any sign
 of rising competition or rising leverage."""
+
+STYLE = """Reader: the portfolio manager, an experienced buy-side professional. Write like an internal research note.
+- Lead with the fact and the number. No preamble, no filler, no hedging boilerplate.
+- Never explain basic finance or market concepts, and never state the obvious (for example, that a CEO
+  leaving matters more than a mid-level manager leaving, or that a lawsuit is a risk).
+- summary: at most 3 sentences. why_it_matters: at most 2 sentences, only the implication for the thesis
+  (moat, management and capital allocation, balance sheet, long-term earnings power).
+- Don't repeat the rubric, don't name the tier in the text, and don't write that only the headline was read
+  (the page shows a label for that).
+- questions_for_management: at most 2, only questions a PM would really ask. Leave the list empty if none."""
 
 
 def company_context(company):
@@ -107,11 +117,13 @@ Choose a tier and give a one-sentence reason that refers to the thesis. If the i
 
 
 def write_brief(item, company, text, headline_only):
-    limits = ("You only have the headline. Keep the brief short, say that the full article was not read, "
-              "and only quote the headline." if headline_only else "")
-    prompt = f"""You are a senior analyst at Noked Capital writing a brief for the portfolio manager.
+    limits = ("You only have the headline: write a one-sentence summary of what it says, use the headline "
+              "as the only key fact, and keep why_it_matters to one sentence." if headline_only else "")
+    prompt = f"""You are a senior analyst at a long-term, concentrated equity fund, writing for the portfolio manager.
 
 {RUBRIC}
+
+{STYLE}
 
 {company_context(company)}
 

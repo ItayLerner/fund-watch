@@ -4,7 +4,7 @@ stake_percent = 8.3              # a number
 is_israeli = True                # True or False is called a boolean
 
 # 2. f-strings: put variables inside text with {curly braces}
-print(f"Noked holds {stake_percent}% of {company}")
+print(f"The fund holds {stake_percent}% of {company}")
 
 # 3. Lists: an ordered collection, in square brackets
 holdings = ["Navitas", "Shufersal", "Nova"]

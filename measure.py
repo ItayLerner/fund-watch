@@ -1,4 +1,4 @@
-"""Lesson 7: measure Noked Watch against your own judgment, and test whether the judge catches errors.
+"""Lesson 7: measure Fund Watch against your own judgment, and test whether the judge catches errors.
 
 python measure.py pick 20    -> picks 20 items for you to label (golden/to_label.json)
 python measure.py score      -> compares your labels with the system's tiers
@@ -60,7 +60,7 @@ def score():
             misses.append((row, sys_))
 
     agree = len(rows) - len(misses)
-    print(f"\nYou and Noked Watch agree on {agree} of {len(rows)} items ({agree / len(rows):.0%}).\n")
+    print(f"\nYou and Fund Watch agree on {agree} of {len(rows)} items ({agree / len(rows):.0%}).\n")
     print(f"{'you said':14}" + "".join(f"{'system: ' + t:22}" for t in TIERS))
     for mine in TIERS:
         print(f"{mine:14}" + "".join(f"{table[mine][t]:<22}" for t in TIERS))

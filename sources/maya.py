@@ -4,7 +4,7 @@ import requests
 API_URL = "https://maya.tase.co.il/api/v1/reports/companies"
 REPORT_URL = "https://maya.tase.co.il/he/reports/{id}"   # check this format by opening one link
 MAX_REPORTS = 10
-HEADERS = {"User-Agent": "noked-watch/0.1 (personal project)",
+HEADERS = {"User-Agent": "fund-watch/0.1 (personal project)",
            "Accept": "application/json"}
 
 

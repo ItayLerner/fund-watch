@@ -1,4 +1,4 @@
-"""One door to every AI model. The rest of Noked Watch only ever calls ask_model()."""
+"""One door to every AI model. The rest of Fund Watch only ever calls ask_model()."""
 import json
 import anthropic
 from dotenv import load_dotenv

@@ -82,7 +82,7 @@ class Verdict(BaseModel):
 
 
 def judge(item, company, text, result, extraction, issues):
-    prompt = f"""You are the judge in a two-analyst review for Noked Capital. Two independent agents read the
+    prompt = f"""You are the judge in a two-analyst review for a long-term equity fund. Two independent agents read the
 same source and disagreed, or a code check failed. Decide using ONLY the source.
 
 {RUBRIC}

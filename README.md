@@ -1,2 +1,2 @@
-# noked-watch
+# fund-watch
 AI monitor for company news and filings

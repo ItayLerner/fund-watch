@@ -78,7 +78,7 @@ class CompanySummary(BaseModel):
 def summarize_company(company_name, groups, saved):
     """Sum up a company's recent stories in a few sentences. Reuses the saved one if nothing changed."""
     all_ids = sorted(r["item"]["id"] for g in groups for r in g)
-    key = hashlib.sha1(" ".join(all_ids).encode()).hexdigest()     # changes only when the stories change
+    key = hashlib.sha1(("v2 " + " ".join(all_ids)).encode()).hexdigest()     # changes only when the stories change
     if saved.get(company_name, {}).get("key") == key:
         return saved[company_name]["text"]
 
@@ -92,8 +92,8 @@ def summarize_company(company_name, groups, saved):
         lines.append(line)
     stories = "\n".join(lines)
     prompt = f"""You write the top-of-page summary for {company_name} in an equity analyst's news digest.
-Below are the recent stories, already briefed. In 2 to 4 sentences of plain English, tell the analyst what
-changed, most important first. Use only what the stories say: no new facts, no numbers that are not in them.
+Below are the recent stories, already briefed. In 2 to 4 terse sentences for a professional analyst, say what changed, most important first. No background
+explanations and no stating the obvious. Use only what the stories say: no new facts, no numbers that are not in them.
 Where a story is based on a headline only, don't state it more firmly than the story does. If other headlines
 on the same event agree on a detail the main story leaves open (for example who won a ruling), you may use it
 and say it comes from several headlines.
@@ -172,12 +172,12 @@ details { margin: .3rem 0; } summary { cursor: pointer; color: #444; } q { color
 
 SCRIPT = """
 // "Read" is remembered in this browser only (localStorage), so each person has their own.
-let read = new Set(JSON.parse(localStorage.getItem("noked-watch-read") || "[]"));
+let read = new Set(JSON.parse(localStorage.getItem("fund-watch-read") || "[]"));
 let current = "all";
 
 function toggleRead(id) {
   read.has(id) ? read.delete(id) : read.add(id);
-  localStorage.setItem("noked-watch-read", JSON.stringify([...read]));
+  localStorage.setItem("fund-watch-read", JSON.stringify([...read]));
   render();
 }
 
@@ -245,9 +245,9 @@ def build_page(sections, counts, noise_count, summaries):
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Noked Watch</title><style>{STYLE}</style></head>
+<title>Fund Watch</title><style>{STYLE}</style></head>
 <body>
-<h1>Noked Watch</h1>
+<h1>Fund Watch</h1>
 <p class="sub">Updated {now:%d %b %Y, %H:%M} UTC · last {DAYS} days · {noise_count} items screened out as noise ·
 a personal project built on public sources, not investment advice</p>
 <div class="filter"><button data-company="all" onclick="pick('all')">All companies</button>{buttons}</div>
