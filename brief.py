@@ -7,6 +7,10 @@ import sys
 from typing import Literal
 
 import requests
+import trafilatura
+from googlenewsdecoder import gnewsdecoder
+from io import BytesIO
+from pypdf import PdfReader
 from pydantic import BaseModel
 
 from ask_model import ask_model
@@ -79,14 +83,74 @@ def company_context(company):
 
 # ---------- Getting the text to read ----------
 
+TEXT_CACHE = "text_cache.json"   # full texts for this run only. Never committed: the articles aren't ours
+MIN_ARTICLE = 600                # a news page with less text than this is a paywall or a teaser
+MAYA_HTML = "https://mayafiles.tase.co.il/rhtm/{start}-{end}/H{id}.htm"
+MAYA_PDF = "https://mayafiles.tase.co.il/rpdf/{start}-{end}/P{id}-{n:02d}.pdf"   # attachments: -00, -01, ...
+
+def html_to_text(raw):
+    raw = re.sub(r"(?is)<(script|style).*?</\1>", " ", raw)   # drop code and styling
+    raw = re.sub(r"<[^>]+>", " ", raw)                        # drop HTML tags
+    return re.sub(r"\s+", " ", html.unescape(raw)).strip()    # tidy the spaces
+
+
+def sec_text(item):
+    page = requests.get(item["url"], headers={"User-Agent": os.environ["SEC_USER_AGENT"]}, timeout=30)
+    page.raise_for_status()
+    return html_to_text(page.text)
+
+
+def pdf_text(url):
+    page = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60)
+    page.raise_for_status()
+    if not page.content.startswith(b"%PDF"):
+        raise ValueError(f"not a PDF: the site sent a web page instead ({url})")
+    pdf = PdfReader(BytesIO(page.content))
+    return " ".join(p.extract_text() or "" for p in pdf.pages[:30])   # 30 pages is plenty for a brief
+
+
+def maya_text(item):
+    report_id = int(item["id"].removeprefix("maya-"))
+    start = (report_id - 1) // 1000 * 1000 + 1               # Maya files reports in folders of 1,000
+    url = MAYA_HTML.format(start=start, end=start + 999, id=report_id)
+    page = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+    page.raise_for_status()
+    page.encoding = page.apparent_encoding                    # older Hebrew files use a different encoding
+    text = html_to_text(page.text)                            # the form: who, when, what kind of event
+    for n in range(3):                                        # the substance is usually in attached PDFs
+        try:
+            text += " " + pdf_text(MAYA_PDF.format(start=start, end=start + 999, id=report_id, n=n))
+        except Exception:                                     # no (more) attachments: stop looking
+            break
+    return text
+
+
+def news_text(item):
+    decoded = gnewsdecoder(item["url"], interval=1)           # Google's link -> the real article's link
+    if not decoded.get("decoded_url"):
+        return ""
+    page = trafilatura.fetch_url(decoded["decoded_url"])
+    return trafilatura.extract(page) or ""                    # the article only: no menus, ads or comments
+
+
+FETCHERS = {"SEC EDGAR": sec_text, "Maya": maya_text, "Google News": news_text}
+
+
 def get_text(item):
-    """Return (text, headline_only). Filings are read in full; news is headline only (paywalls)."""
-    if item["source"] == "SEC EDGAR":
-        page = requests.get(item["url"], headers={"User-Agent": os.environ["SEC_USER_AGENT"]}, timeout=30)
-        raw = re.sub(r"(?is)<(script|style).*?</\1>", " ", page.text)   # drop code and styling
-        raw = re.sub(r"<[^>]+>", " ", raw)                              # drop HTML tags
-        text = re.sub(r"\s+", " ", html.unescape(raw)).strip()          # tidy the spaces
-        return text[:MAX_CHARS], False
+    """Return (text, headline_only). Reads the full text if it can, otherwise falls back to the headline."""
+    cache = load_json(TEXT_CACHE, {})
+    if item["id"] not in cache:
+        try:
+            text = FETCHERS[item["source"]](item)
+        except Exception as error:
+            print(f"    couldn't read the full text ({error})")
+            text = ""
+        cache[item["id"]] = text[:MAX_CHARS]
+        save_json(TEXT_CACHE, cache)
+    text = cache[item["id"]]
+    enough = MIN_ARTICLE if item["source"] == "Google News" else 1   # a short filing is still the whole filing
+    if len(text) >= enough:
+        return text, False
     return f"{item['title']} (published by {item['publisher']})", True
 
 
@@ -99,7 +163,7 @@ def quote_found(quote, text):
 # ---------- The two AI steps ----------
 
 def triage(item, company, text, headline_only):
-    seen_what = "ONLY the headline (the article is paywalled)" if headline_only else "the full document"
+    seen_what = "ONLY the headline" if headline_only else "the full document"
     prompt = f"""You screen news and filings for an equity analyst. You can see {seen_what}.
 
 {RUBRIC}
@@ -162,10 +226,16 @@ def main(limit):
     for n, item in enumerate(todo, 1):
         company = companies[item["company"]]
         try:
-            text, headline_only = get_text(item)
+            if item["source"] == "SEC EDGAR":     # SEC titles are just "6-K", so read the filing first
+                text, headline_only = get_text(item)
+            else:                                # other titles say enough to screen out noise cheaply
+                text, headline_only = f"{item['title']} (published by {item['publisher']})", True
             t = triage(item, company, text, headline_only)
             result = {"item": item, "tier": t.tier, "reason": t.reason, "headline_only": headline_only}
-            if t.tier != "noise":
+            if t.tier != "noise" and headline_only:
+                text, headline_only = get_text(item)          # worth reading: now fetch the full text
+                result["headline_only"] = headline_only
+            if t.tier != "noise" and not headline_only:       # no full text, no brief: it stays a headline
                 b = write_brief(item, company, text, headline_only)
                 result["brief"] = b.model_dump()
                 result["triage_tier"] = t.tier      # keep Haiku's first guess, for comparison
