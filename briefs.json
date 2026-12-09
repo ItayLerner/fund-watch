@@ -28011,5 +28011,451 @@
       "problems": [],
       "explanation": "A and B agree"
     }
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzhWMWZacWRlbkxXSHltdmF6WDdodGtpUW4tZlA3RWFkM2dWOWU5ekJ1WXhJZTA2Z3MteUQ3X2tQczRvUGpGQ2xWbEFKdW5EVDBaQXB3UmZHd3BoalhvMUdCdGxUcWc5SThtZFIybExYenRrZGlVX3dNVG1MYWMtblMxZERZWUFveWpjUXM2TG11SzUzTTRVbFNNT1ZNY0h1bmFjVkkxQjFkRHE5MzItRkJTeVFFQkx1VE9Tcml0T0E0QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzhWMWZacWRlbkxXSHltdmF6WDdodGtpUW4tZlA3RWFkM2dWOWU5ekJ1WXhJZTA2Z3MteUQ3X2tQczRvUGpGQ2xWbEFKdW5EVDBaQXB3UmZHd3BoalhvMUdCdGxUcWc5SThtZFIybExYenRrZGlVX3dNVG1MYWMtblMxZERZWUFveWpjUXM2TG11SzUzTTRVbFNNT1ZNY0h1bmFjVkkxQjFkRHE5MzItRkJTeVFFQkx1VE9Tcml0T0E0QQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Nova (NASDAQ:NVMI) Stock Price Target Cut by Needham & Company LLC - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYzhWMWZacWRlbkxXSHltdmF6WDdodGtpUW4tZlA3RWFkM2dWOWU5ekJ1WXhJZTA2Z3MteUQ3X2tQczRvUGpGQ2xWbEFKdW5EVDBaQXB3UmZHd3BoalhvMUdCdGxUcWc5SThtZFIybExYenRrZGlVX3dNVG1MYWMtblMxZERZWUFveWpjUXM2TG11SzUzTTRVbFNNT1ZNY0h1bmFjVkkxQjFkRHE5MzItRkJTeVFFQkx1VE9Tcml0T0E0QQ?oc=5",
+      "published": "Wed, 09 Dec 2026 13:37:49 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst price target cut from Needham on Nova (NVMI) is an analyst rating change, which is context rather than a thesis-changing event; it does not by itself alter the AI-driven process-control demand case, so monitor for any accompanying estimate or guidance changes.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Needham cuts price target on Nova (NVMI), per MarketBeat headline",
+      "summary": "A MarketBeat headline reports that Needham & Company LLC cut its stock price target on Nova (NASDAQ:NVMI). The full article was not read. The headline gives no new target, no prior target and no rating, and it does not say why the target was cut.",
+      "why_it_matters": "An analyst price-target cut is an analyst rating change, so it rates worth_a_look rather than material. It could reflect a softer outlook for process-control demand, more China or export risk, or valuation alone. The headline does not say which. That matters to the AI-driven demand thesis only if the cut comes from weaker orders or guidance, so the article or Needham's note should be checked for the reason.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Needham & Company LLC cut its price target on Nova stock.",
+          "quote": "Nova (NASDAQ:NVMI) Stock Price Target Cut by Needham & Company LLC",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Has there been any change in order trends or guidance from large logic and memory customers tied to AI demand?",
+        "How are China exposure and export restrictions currently affecting bookings and revenue outlook?",
+        "Are you seeing increased competitive pressure in process-control or metrology that could affect pricing or share?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWl3TjRVN1NjTEpoTzlNb0Zjb19NWmVqX2w0WGhRdXhST3ExUXY5X2pVZ2VrOHJfcHRZS1kxWXdSTXVoRmtmWEI3TWswRUZqSGV1OGlJMEFtbmtkTGg0ZnY4WXA0VHdMaV9nMWVGMHU4c0lRSVl1dDhLUExFbFlreFJWTVloc1pRalQ1c2ROVTRsTlVxdmtSMGI0eXZfTTM4TmJ6Ym9GWVB6eDh5?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWl3TjRVN1NjTEpoTzlNb0Zjb19NWmVqX2w0WGhRdXhST3ExUXY5X2pVZ2VrOHJfcHRZS1kxWXdSTXVoRmtmWEI3TWswRUZqSGV1OGlJMEFtbmtkTGg0ZnY4WXA0VHdMaV9nMWVGMHU4c0lRSVl1dDhLUExFbFlreFJWTVloc1pRalQ1c2ROVTRsTlVxdmtSMGI0eXZfTTM4TmJ6Ym9GWVB6eDh5?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "AI Chip Boom Has Toolmakers Expanding Capacity Before Orders Land - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUWl3TjRVN1NjTEpoTzlNb0Zjb19NWmVqX2w0WGhRdXhST3ExUXY5X2pVZ2VrOHJfcHRZS1kxWXdSTXVoRmtmWEI3TWswRUZqSGV1OGlJMEFtbmtkTGg0ZnY4WXA0VHdMaV9nMWVGMHU4c0lRSVl1dDhLUExFbFlreFJWTVloc1pRalQ1c2ROVTRsTlVxdmtSMGI0eXZfTTM4TmJ6Ym9GWVB6eDh5?oc=5",
+      "published": "Wed, 09 Dec 2026 14:37:30 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Sector-level piece on AI chip boom driving toolmakers to expand capacity ahead of orders; it is relevant context for AI-driven process-control demand but does not name Nova or change its case by itself, and may signal future competitive capacity additions.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Sector: toolmakers reportedly adding capacity ahead of AI chip orders (headline only, Nova not named)",
+      "summary": "A Quantisnow headline says semiconductor toolmakers are expanding capacity in anticipation of AI chip demand before orders arrive. Only the headline was available; the full article was not read. The headline does not name Nova, so it is unclear whether Nova or its process-control competitors are among the companies described.",
+      "why_it_matters": "This is sector context that touches the fund's thesis of AI-driven demand for process-control equipment, but it is not company-specific. On its own it is unlikely to change the case, so it is worth_a_look. It cuts both ways. It points to confidence in AI-driven tool demand, but building capacity before orders land carries risk. If orders fall short, it could lead to overcapacity, pricing pressure or rising competition. If Nova is among the companies expanding, it could also raise capex. We need the full article to know which companies are named and whether process control is involved.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Semiconductor toolmakers are reportedly expanding capacity in response to the AI chip boom, ahead of confirmed orders.",
+          "quote": "AI Chip Boom Has Toolmakers Expanding Capacity Before Orders Land",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Nova expanding manufacturing capacity ahead of booked orders, and how much capex does that involve?",
+        "How much visibility does Nova have into AI-related process-control orders from its largest customers?",
+        "Are competitors adding process-control capacity in ways that could pressure Nova's pricing or share?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is only a headline: 'AI Chip Boom Has Toolmakers Expanding Capacity Before Orders Land.' It does not name Nova, but it bears directly on the fund's thesis of AI-driven demand for semiconductor equipment. It also touches the fund's instruction to flag signs of rising competition, since capacity added ahead of orders can lead to overcapacity or pricing pressure. That makes it sector news relevant to the thesis, which fits worth_a_look rather than noise. Agent B's noise call treats it as unrelated to the company, but it speaks directly to the demand cycle Nova depends on. Agent A's brief is faithful. It accurately paraphrases the headline and says plainly that only the headline was available and that Nova is not named. Its discussion of overcapacity, competition and capex risk is clearly framed as possible implications rather than facts from the source, and its single key fact matches the headline exactly."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxObG1KZGNPSWhUYmdVX1dpU3NNNHhVQXlGMUNWWE8weG9CeWVPWGV4dWxpeVFYaHNvQXkzcE5qT090RDJsZDJOME9HbzZJOF9SUURhcFFTRmQ5Wk5sNHprOU1TODVvckczbE5zUExCSXJvS2VtZ28wZFN5T2FEN19ZVkpyZDdjS0ZvU3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObG1KZGNPSWhUYmdVX1dpU3NNNHhVQXlGMUNWWE8weG9CeWVPWGV4dWxpeVFYaHNvQXkzcE5qT090RDJsZDJOME9HbzZJOF9SUURhcFFTRmQ5Wk5sNHprOU1TODVvckczbE5zUExCSXJvS2VtZ28wZFN5T2FEN19ZVkpyZDdjS0ZvU3c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "NVMI Price Target Lowered by Needham to $400 - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObG1KZGNPSWhUYmdVX1dpU3NNNHhVQXlGMUNWWE8weG9CeWVPWGV4dWxpeVFYaHNvQXkzcE5qT090RDJsZDJOME9HbzZJOF9SUURhcFFTRmQ5Wk5sNHprOU1TODVvckczbE5zUExCSXJvS2VtZ28wZFN5T2FEN19ZVkpyZDdjS0ZvU3c?oc=5",
+      "published": "Wed, 09 Dec 2026 12:44:04 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Analyst price target cut on NVMI (Nova Ltd.) by Needham is a sell-side rating change that does not itself alter the AI process-control demand thesis, so it is context to monitor rather than a material fundamental event.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Needham lowers Nova (NVMI) price target to $400",
+      "summary": "Based on the headline only (full article not read), Needham has lowered its price target on Nova (NVMI) to $400. The headline does not give the prior target, the rating, or the reasons for the cut.",
+      "why_it_matters": "An analyst price-target cut is context, not a thesis-changing event by itself. It may reflect a more cautious view on Nova's outlook, for example AI-driven process-control demand, China exposure or valuation, but the headline gives no reason. It is worth checking whether the cut follows a change in guidance, customer orders or export-restriction assumptions. Any of those would matter more than the target change itself.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Needham lowered its price target on NVMI to $400.",
+          "quote": "NVMI Price Target Lowered by Needham to $400",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Has anything changed in near-term guidance or order visibility from large logic and memory customers that could explain analyst caution?",
+        "How are export restrictions affecting China revenue mix and outlook?",
+        "Are you seeing increased competitive pressure in process-control or metrology that could affect pricing or share?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mZlZ0LUIta1ltOXVmWVdKOEhCVktMQldmcEViaV9YY3JmWXl4a3pJUExleWw0V2ZTd3J5N19JWWxjMXMxQkd5ZzBZT19EZjJ5X3lMOWp6OHY0TFJNbEtycXZyYVo5QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mZlZ0LUIta1ltOXVmWVdKOEhCVktMQldmcEViaV9YY3JmWXl4a3pJUExleWw0V2ZTd3J5N19JWWxjMXMxQkd5ZzBZT19EZjJ5X3lMOWp6OHY0TFJNbEtycXZyYVo5QQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 480.000 call (NVMI271217C00480000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mZlZ0LUIta1ltOXVmWVdKOEhCVktMQldmcEViaV9YY3JmWXl4a3pJUExleWw0V2ZTd3J5N19JWWxjMXMxQkd5ZzBZT19EZjJ5X3lMOWp6OHY0TFJNbEtycXZyYVo5QQ?oc=5",
+      "published": "Tue, 08 Dec 2026 20:48:33 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for an NVMI Dec 2027 call contract, a routine price-quote item with no news on Nova's AI-driven process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTERzbHlSLW95WjdIcjRzTjhXVGVobHhQbEZ5d1pKeERCTjJGSlJmYTNFMmlsdEJaQXhLZUdMR0RBT0pQZ2FrMzJoTkdYWG9sR25VcWNNQktKbXBkeXlaeUlkYUk3QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTERzbHlSLW95WjdIcjRzTjhXVGVobHhQbEZ5d1pKeERCTjJGSlJmYTNFMmlsdEJaQXhLZUdMR0RBT0pQZ2FrMzJoTkdYWG9sR25VcWNNQktKbXBkeXlaeUlkYUk3QQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 480.000 call (NVMI271217C00480000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KTERzbHlSLW95WjdIcjRzTjhXVGVobHhQbEZ5d1pKeERCTjJGSlJmYTNFMmlsdEJaQXhLZUdMR0RBT0pQZ2FrMzJoTkdYWG9sR25VcWNNQktKbXBkeXlaeUlkYUk3QQ?oc=5",
+      "published": "Tue, 08 Dec 2026 11:00:46 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for an NVMI Dec 2027 call contract, a price-data listing with no news about Nova's guidance, orders, export exposure, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSS0yYWRIay1jNTRwWkxvSXBqR0tkeU96eWRaUl9IUEF6MllhTUN0Y2NHUThqUHFTM3JNbGRoNzR2S3JPenJhMkFremVZRWQzWVpnZ1pDM0dIcXN3T2FDQkc3NFVvUk00OEEyY2NkUThMV3lrLTMzNnFzdlVRX1pVY3NXQnRYTUJSa0NHa3FLbFlaRWVGdXM2XzU0XzlqVGhXd3R0LW1rSVZycDlZTnRSLWtPM21Yc0pPdW5oSHNtNlpXeDBySzJXcw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSS0yYWRIay1jNTRwWkxvSXBqR0tkeU96eWRaUl9IUEF6MllhTUN0Y2NHUThqUHFTM3JNbGRoNzR2S3JPenJhMkFremVZRWQzWVpnZ1pDM0dIcXN3T2FDQkc3NFVvUk00OEEyY2NkUThMV3lrLTMzNnFzdlVRX1pVY3NXQnRYTUJSa0NHa3FLbFlaRWVGdXM2XzU0XzlqVGhXd3R0LW1rSVZycDlZTnRSLWtPM21Yc0pPdW5oSHNtNlpXeDBySzJXcw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Needham maintains Camtek at Buy, lowers price target to $120 from $130 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSS0yYWRIay1jNTRwWkxvSXBqR0tkeU96eWRaUl9IUEF6MllhTUN0Y2NHUThqUHFTM3JNbGRoNzR2S3JPenJhMkFremVZRWQzWVpnZ1pDM0dIcXN3T2FDQkc3NFVvUk00OEEyY2NkUThMV3lrLTMzNnFzdlVRX1pVY3NXQnRYTUJSa0NHa3FLbFlaRWVGdXM2XzU0XzlqVGhXd3R0LW1rSVZycDlZTnRSLWtPM21Yc0pPdW5oSHNtNlpXeDBySzJXcw?oc=5",
+      "published": "Wed, 09 Dec 2026 11:31:11 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Needham keeps Buy but trims its price target to $120 from $130; an analyst rating/target change is context on sentiment for the AI advanced-packaging inspection thesis, not a change to Camtek's fundamentals by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Needham keeps Buy on Camtek, trims price target to $120 from $130",
+      "summary": "From the headline only (full article not read): Needham maintains its Buy rating on Camtek and lowers its price target to $120 from $130. The headline gives no reason for the cut.",
+      "why_it_matters": "This is an analyst rating action, which is worth_a_look under our rubric, not material. The Buy rating is unchanged, but the lower target could reflect softer near-term expectations, for example on guidance, advanced packaging/AI orders, or China exposure. That cannot be confirmed without the full note. On its own it does not change the thesis. It is worth checking whether the cut is tied to estimate revisions or competitive and export-related concerns.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Needham maintains a Buy rating on Camtek.",
+          "quote": "Needham maintains Camtek at Buy",
+          "verified": true
+        },
+        {
+          "claim": "Needham lowered its price target to $120 from $130.",
+          "quote": "lowers price target to $120 from $130",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Has anything changed in near-term order visibility or guidance, particularly for advanced packaging and AI-related customers?",
+        "Are there any developments in China demand or export restrictions affecting the outlook?",
+        "Is Camtek seeing increased competitive pressure on pricing or share in advanced packaging inspection?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWFU0LUtBemJCOTFWeGtrM3NlUzFMWWExMHk2dDUtazVRdWg5Sm9CdVNQS1U3ZHpkNHViMjRmYzhMVl91SFBhLVpQeTRLV0lpQVhtUVNpM0dhTkRrai1ORC1tVHIwSUZGd0xiUXJHMkY0OGVVcHppZGluM2JEZzVLT0JBYjVaZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWFU0LUtBemJCOTFWeGtrM3NlUzFMWWExMHk2dDUtazVRdWg5Sm9CdVNQS1U3ZHpkNHViMjRmYzhMVl91SFBhLVpQeTRLV0lpQVhtUVNpM0dhTkRrai1ORC1tVHIwSUZGd0xiUXJHMkY0OGVVcHppZGluM2JEZzVLT0JBYjVaZw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "www.sharewise.com",
+      "title": "Camtek Ltd.: Buy by Needham Company LL (Dec 9, 2026) - www.sharewise.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWFU0LUtBemJCOTFWeGtrM3NlUzFMWWExMHk2dDUtazVRdWg5Sm9CdVNQS1U3ZHpkNHViMjRmYzhMVl91SFBhLVpQeTRLV0lpQVhtUVNpM0dhTkRrai1ORC1tVHIwSUZGd0xiUXJHMkY0OGVVcHppZGluM2JEZzVLT0JBYjVaZw?oc=5",
+      "published": "Wed, 09 Dec 2026 14:44:32 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst rating change (Needham Buy) on Camtek is relevant sentiment context for the advanced-packaging inspection thesis, but a single broker reiteration is unlikely to change the investment case by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Needham rates Camtek a Buy (Dec 9, 2026)",
+      "summary": "A sharewise.com headline reports a Buy rating on Camtek Ltd. from Needham & Company, dated Dec 9, 2026. Only the headline was available. The full article was not read, so it is unknown whether this is a new rating, a reiteration or a price-target change, and no target or reasoning is given.",
+      "why_it_matters": "An analyst rating action is context, not a change to the investment case. Nothing in the headline bears on Camtek's guidance, big-customer orders, China or export exposure, competition or balance sheet. It is a mild positive read on sell-side sentiment around the AI and advanced-packaging inspection thesis. It is rated worth_a_look and is not material.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Needham & Company has a Buy rating on Camtek as of Dec 9, 2026.",
+          "quote": "Camtek Ltd.: Buy by Needham Company LL (Dec 9, 2026)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What share of current and expected bookings comes from AI-driven advanced-packaging customers versus traditional segments?",
+        "How has China exposure changed, and what impact do current or pending export restrictions have on the order outlook?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUc4SFE5TUp6ZWdxdHQ1Tmx4OHhqRk5wU1RSOHRGczlQb29JMlpKWFA5eGJZZEI1eHZhVUNTVVFwcVlXVWtiTEJ1bDFuQWJ1LS1JRld6dXJLWnRNX2ZjZkttSUd0Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUc4SFE5TUp6ZWdxdHQ1Tmx4OHhqRk5wU1RSOHRGczlQb29JMlpKWFA5eGJZZEI1eHZhVUNTVVFwcVlXVWtiTEJ1bDFuQWJ1LS1JRld6dXJLWnRNX2ZjZkttSUd0Zw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Feb 2027 160.000 call (CAMT270219C00160000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYcUc4SFE5TUp6ZWdxdHQ1Tmx4OHhqRk5wU1RSOHRGczlQb29JMlpKWFA5eGJZZEI1eHZhVUNTVVFwcVlXVWtiTEJ1bDFuQWJ1LS1JRld6dXJLWnRNX2ZjZkttSUd0Zw?oc=5",
+      "published": "Wed, 09 Dec 2026 09:09:08 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for a Camtek Feb 2027 call contract, containing no news about the company's business, orders, guidance, or competition relevant to the AI advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQXNHQUZnU1g4NE0wbEFhX3I4aV9BNmU0dVJHMVFMa3R4dksyTjFqX3A5VUM2WWFWaHZ3a1dINkZfZl9wRGxZanpyRHU5OExFRVdrRWN4b1p5bkxkRkdIRnlnYTFXazZvOWFKM2dYT3pWa1hKQkpSSU9LVXFEWjhFTFBBUUx0QkJkdkRzem45UDlWUVNwRExwY2d3dmphTGJrYzlRdXk3cDQxT2R3VVJrSzA4a1piYlNsMlFVSmJmN1JSanA3ZVB2ODdGTVA2bDdNZ1RkSnRqM3VmX1ljQmNuNGhfX3RYVHA5Q2VCM2syYw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQXNHQUZnU1g4NE0wbEFhX3I4aV9BNmU0dVJHMVFMa3R4dksyTjFqX3A5VUM2WWFWaHZ3a1dINkZfZl9wRGxZanpyRHU5OExFRVdrRWN4b1p5bkxkRkdIRnlnYTFXazZvOWFKM2dYT3pWa1hKQkpSSU9LVXFEWjhFTFBBUUx0QkJkdkRzem45UDlWUVNwRExwY2d3dmphTGJrYzlRdXk3cDQxT2R3VVJrSzA4a1piYlNsMlFVSmJmN1JSanA3ZVB2ODdGTVA2bDdNZ1RkSnRqM3VmX1ljQmNuNGhfX3RYVHA5Q2VCM2syYw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "kcentv.com",
+      "title": "TSMC town hall draws mixed reactions as proposed $22.6 billion facility sparks concerns in College Station - kcentv.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQXNHQUZnU1g4NE0wbEFhX3I4aV9BNmU0dVJHMVFMa3R4dksyTjFqX3A5VUM2WWFWaHZ3a1dINkZfZl9wRGxZanpyRHU5OExFRVdrRWN4b1p5bkxkRkdIRnlnYTFXazZvOWFKM2dYT3pWa1hKQkpSSU9LVXFEWjhFTFBBUUx0QkJkdkRzem45UDlWUVNwRExwY2d3dmphTGJrYzlRdXk3cDQxT2R3VVJrSzA4a1piYlNsMlFVSmJmN1JSanA3ZVB2ODdGTVA2bDdNZ1RkSnRqM3VmX1ljQmNuNGhfX3RYVHA5Q2VCM2syYw?oc=5",
+      "published": "Wed, 09 Dec 2026 01:51:10 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Local town hall reaction to TSMC's proposed $22.6B Arizona-style US fab project in College Station is relevant to capex plans and US footprint, but it is community sentiment about a proposal rather than a decision that changes the thesis on AI advanced-node leadership by itself.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Local town hall on proposed TSMC facility in College Station draws mixed reactions",
+      "summary": "Headline only; the full article was not read. A local TV report says a TSMC town hall in College Station drew mixed reactions, with a proposed $22.6 billion facility raising concerns. The headline does not say what the concerns were, what the facility would make, or its timeline or approval status.",
+      "why_it_matters": "Capex plans are on our watch list, and a proposed $22.6 billion US facility would add to TSMC's US build-out, which bears on tariffs and geopolitics. But the story is about local community reaction at a town hall, not a new company announcement or a change to capex guidance. Local pushback could matter if it delays or changes the project, but nothing in the headline shows that yet. This is worth_a_look, not material. We need to confirm whether this project is already in TSMC's stated capex plans.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "A TSMC town hall drew mixed reactions in College Station.",
+          "quote": "TSMC town hall draws mixed reactions",
+          "verified": true
+        },
+        {
+          "claim": "The proposed facility is valued at $22.6 billion and has raised concerns locally.",
+          "quote": "proposed $22.6 billion facility sparks concerns in College Station",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the proposed $22.6 billion College Station facility part of TSMC's current capex guidance, or would it be extra spending?",
+        "What would the facility produce (wafers, advanced packaging, or something else), and on what timeline?",
+        "What local or permitting concerns have been raised, and could they delay or change the project?",
+        "How would the cost and returns of this US site compare with TSMC's Taiwan fabs, and how would it affect margins?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbjVqTkh1ZjFhUzhudWJ2RVFOZWxpdU9qcDdtaXRqb3V3TUdVcVVGLW9pV2d2MVpMdnpVTjc0MlNxci1SaEE3RmtPa0Fmck1zdE1yWGdjandORno2UmZiOHZUNWdVdEcx?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbjVqTkh1ZjFhUzhudWJ2RVFOZWxpdU9qcDdtaXRqb3V3TUdVcVVGLW9pV2d2MVpMdnpVTjc0MlNxci1SaEE3RmtPa0Fmck1zdE1yWGdjandORno2UmZiOHZUNWdVdEcx?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הפיקוח התערב, ולאומי מוותר על תוכנית האופציות של חנן פרידמן - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qbjVqTkh1ZjFhUzhudWJ2RVFOZWxpdU9qcDdtaXRqb3V3TUdVcVVGLW9pV2d2MVpMdnpVTjc0MlNxci1SaEE3RmtPa0Fmck1zdE1yWGdjandORno2UmZiOHZUNWdVdEcx?oc=5",
+      "published": "Wed, 09 Dec 2026 10:09:57 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says the Israeli banking regulator intervened and Leumi is dropping CEO Hanan Friedman's option plan, a management-compensation and governance decision that bears on management quality and capital decisions in the thesis.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Bank Supervisor intervened; Leumi drops CEO Hanan Friedman's option plan",
+      "summary": "Based on the Globes headline only (the full article was not read), the Bank of Israel's Supervisor of Banks intervened, and Leumi is dropping the stock option plan for CEO Hanan Friedman. The headline does not give the size or terms of the plan, the regulator's reasoning, or any replacement pay arrangement.",
+      "why_it_matters": "Rated material. This is a direct regulatory intervention that names Leumi and affects how its CEO is paid and kept, which goes to management quality and governance, both core to our thesis. The direct financial effect is likely small, and dropping the plan removes some potential dilution. The risks are that a less competitive pay package could make it harder to retain the CEO who has driven Leumi's profitability, and that the regulator is getting more involved in bank decisions. That raises the question of whether it will also take a tighter line on capital return.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "The Bank of Israel's banking supervisor intervened over the CEO option plan.",
+          "quote": "הפיקוח התערב",
+          "verified": true
+        },
+        {
+          "claim": "Leumi is giving up the option plan for CEO Hanan Friedman.",
+          "quote": "לאומי מוותר על תוכנית האופציות של חנן פרידמן",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What were the terms and size of the proposed option plan for Hanan Friedman, and what were the Supervisor's specific objections?",
+        "Will a replacement long-term incentive be put in place, and has Friedman committed to staying as CEO?",
+        "Does the Supervisor's intervention signal tighter oversight that could also affect dividends or buyback plans?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IRHA2TUdLSGxVdDE3YW1XMmM0M3dBMTNkMjZXSjFnVEpQV1l6SzJXYXZsSGJCZUFzTEtkZnpXRVJjLTVKdXN0VGVmdk9XckhBbHpJTm1EdElnMkNFLTFzRTFDVnlvaGI0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IRHA2TUdLSGxVdDE3YW1XMmM0M3dBMTNkMjZXSjFnVEpQV1l6SzJXYXZsSGJCZUFzTEtkZnpXRVJjLTVKdXN0VGVmdk9XckhBbHpJTm1EdElnMkNFLTFzRTFDVnlvaGI0?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "לאומי עם הרווח הרבעוני הגבוה אי-פעם לבנק בישראל - 2.83 מיליארד שקל - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IRHA2TUdLSGxVdDE3YW1XMmM0M3dBMTNkMjZXSjFnVEpQV1l6SzJXYXZsSGJCZUFzTEtkZnpXRVJjLTVKdXN0VGVmdk9XckhBbHpJTm1EdElnMkNFLTFzRTFDVnlvaGI0?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline reports Bank Leumi's highest-ever quarterly profit at NIS 2.83 billion, a meaningful earnings surprise that bears directly on the thesis of strong profitability and capital return.",
+    "headline_only": true,
+    "brief": {
+      "headline": "Leumi posts record quarterly profit for an Israeli bank: NIS 2.83 billion",
+      "summary": "According to a Globes headline, Bank Leumi reported a quarterly net profit of NIS 2.83 billion, the highest quarterly profit ever recorded by a bank in Israel. Only the headline was available. The full article was not read, so the quarter, year-on-year change, consensus comparison, return on equity, credit loss provisions and any dividend or buyback announcement are unknown.",
+      "why_it_matters": "This is a quarterly earnings release, which is material under our rubric. A record profit directly supports the thesis of strong profitability, and it may support capital return. The headline does not say whether the result beat expectations or what drove it. Key open points are net interest income, credit losses, any one-off items and bank tax effects. The headline also does not say whether higher earnings come with a larger dividend or buyback. Those details decide whether this changes the case or only confirms it.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Leumi reported a quarterly profit of NIS 2.83 billion, described as the highest quarterly profit ever for a bank in Israel.",
+          "quote": "לאומי עם הרווח הרבעוני הגבוה אי-פעם לבנק בישראל - 2.83 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How did the result compare with consensus and with the prior-year quarter, and what was the return on equity?",
+        "How much of the profit came from net interest income versus one-off items, and how sensitive is it to expected Bank of Israel rate cuts?",
+        "What were credit loss provisions this quarter, and are you seeing any deterioration in credit quality?",
+        "Does the board plan to raise the dividend payout ratio or expand buybacks on the back of this profit, and where does the CET1 ratio stand against regulatory requirements?",
+        "Do you expect any additional bank taxes or regulatory measures in response to record bank profits?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iRDZDeGZhR3JqRWt4bmpnTGs4TExUa0tIZGducXYyYS1BOGFkc3R1ZnZVem1QZmNwNjBXUy0zZlN3ZVBTellSV0JiOTBaWHBXcmc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iRDZDeGZhR3JqRWt4bmpnTGs4TExUa0tIZGducXYyYS1BOGFkc3R1ZnZVem1QZmNwNjBXUy0zZlN3ZVBTellSV0JiOTBaWHBXcmc?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Global X Renewable Energy Producers ETF (RNRG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iRDZDeGZhR3JqRWt4bmpnTGs4TExUa0tIZGducXYyYS1BOGFkc3R1ZnZVem1QZmNwNjBXUy0zZlN3ZVBTellSV0JiOTBaWHBXcmc?oc=5",
+      "published": "Tue, 08 Dec 2026 04:10:49 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a quote page for the Global X Renewable Energy Producers ETF (RNRG), not an Enlight Renewable Energy item; it carries no news on Enlight's pipeline, project financing, or policy exposure.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTm1XUmk2cW1NaDlIRnBveTZuT1puRkFLbVZTWTdLRmxsRzk5Vm1Vdk10Yk91SlVsTWpUQTUtUnJyem1hWnhnWjZwWGVjQ0IzOWFiNUFlcC0yRFZoRmxOV2ZpeDdYY3ZhV0JhRHpMREVUTWZWdmxqWXBlUXJ0NURYR1FFTVp6WGRkTEc4REJDOWZVcVk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTm1XUmk2cW1NaDlIRnBveTZuT1puRkFLbVZTWTdLRmxsRzk5Vm1Vdk10Yk91SlVsTWpUQTUtUnJyem1hWnhnWjZwWGVjQ0IzOWFiNUFlcC0yRFZoRmxOV2ZpeDdYY3ZhV0JhRHpMREVUTWZWdmxqWXBlUXJ0NURYR1FFTVp6WGRkTEc4REJDOWZVcVk?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Tue: Progress in coalition talks boosts TASE - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTm1XUmk2cW1NaDlIRnBveTZuT1puRkFLbVZTWTdLRmxsRzk5Vm1Vdk10Yk91SlVsTWpUQTUtUnJyem1hWnhnWjZwWGVjQ0IzOWFiNUFlcC0yRFZoRmxOV2ZpeDdYY3ZhV0JhRHpMREVUTWZWdmxqWXBlUXJ0NURYR1FFTVp6WGRkTEc4REJDOWZVcVk?oc=5",
+      "published": "Tue, 08 Dec 2026 17:25:47 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a market wrap about the Tel Aviv Stock Exchange rising on coalition-talk progress, not a company-specific development for Enlight Renewable Energy; any macro or Israel-political effect on the thesis is too indirect to act on from this headline alone.",
+    "headline_only": true
   }
 }
