@@ -415,3 +415,73 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-09T14:57:37+00:00,TSMC,Google News,TSMC town hall draws mixed reactions as proposed $22.6 billion facility sparks concerns in College S,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-09T14:57:38+00:00,Bank Leumi,Google News,"הפיקוח התערב, ולאומי מוותר על תוכנית האופציות של חנן פרידמן - גלובס",material,material,0,False,material,True
 2026-12-09T14:57:40+00:00,Bank Leumi,Google News,לאומי עם הרווח הרבעוני הגבוה אי-פעם לבנק בישראל - 2.83 מיליארד שקל - גלובס,material,material,0,False,material,True
+2026-12-09T23:08:38+00:00,Navitas Petroleum,Google News,Falklands Oil Boom Reignites Tensions Between Britain and Argentina - Crude Oil Prices Today | OilPr,material,material,0,False,material,True
+2026-12-09T23:08:44+00:00,Navitas Petroleum,Google News,Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - FOX4KC.com,material,material,0,False,material,True
+2026-12-09T23:08:50+00:00,Navitas Petroleum,Google News,UN-backed Sea Court Rejects Argentina Bid to Pause Falklands Oil Drilling - Briefs Finance,material,material,0,False,material,True
+2026-12-09T23:08:57+00:00,Navitas Petroleum,Google News,בית הדין למשפט ימי דחה את בקשת ארגנטינה לעצור את קידוחיה של נאוויטס - TheMarker,material,material,0,False,material,True
+2026-12-09T23:09:03+00:00,Navitas Petroleum,Google News,מניית נאוויטס פטרוליום מזנקת לאחר דחיית בקשת ארגנטינה לעצירת פרויקט הנפט באיי פוקלנד - אמס,material,material,0,False,material,True
+2026-12-09T23:09:14+00:00,Navitas Petroleum,Google News,הישג לנאוויטס: נדחתה בקשת ארגנטינה להקפיא את פרויקט הנפט באיי פוקלנד - כלכליסט,material,material,0,False,material,True
+2026-12-09T23:09:20+00:00,Navitas Petroleum,Google News,הקלה לנאוויטס: בית הדין הבינלאומי דחה טענות ארגנטינה נגד פרויקט Sea Lion - ספונסר,material,material,0,False,material,True
+2026-12-09T23:09:32+00:00,Navitas Petroleum,Google News,נאוויטס מזנקת ב-12% - נדחתה בקשת ארגנטינה לעצור את פרויקט סי ליון - News1 מחלקה ראשונה,material,material,0,False,material,True
+2026-12-09T23:09:38+00:00,Shufersal,Google News,Shufersal to launch new chain as profit falls - Globes - Israel Business News,material,material,0,False,material,True
+2026-12-09T23:09:42+00:00,Shufersal,Google News,Carrefour Israel’s TASE IPO postponed - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:09:47+00:00,Shufersal,Google News,Shufersal stock faces profit decline as Hyper Neto chain is announced - ad-hoc-news.de,material,material,0,False,material,True
+2026-12-09T23:09:58+00:00,Shufersal,Google News,שופרסל מקימה רשת חדשה; הרווח הנקי נחתך ברבעון - גלובס,material,material,0,False,material,True
+2026-12-09T23:10:06+00:00,Shufersal,Google News,הרווח של שופרסל ירד ב-21% ברבעון השלישי ל-132 מיליון שקל; תשיק פורמט חדש ב-20 סניפים - כלכליסט,material,material,0,False,material,True
+2026-12-09T23:10:16+00:00,Shufersal,Google News,שופרסל רשמה ירידה ברווחים: מחזירה את המותג היפר נטו ותפתח 20 סניפים - YNET,material,material,0,False,material,True
+2026-12-09T23:10:35+00:00,Shufersal,Google News,האתגר החדש של האחים אמיר: להמציא את שופרסל מחדש - מעריב,worth_a_look,material,2,True,worth_a_look,True
+2026-12-09T23:10:46+00:00,Shufersal,Google News,הצרות של שופרסל - והקאמבק המפתיע משנות ה-90: ״יש מלחמה על הצרכן״ - כאן 11,material,material,0,False,material,True
+2026-12-09T23:10:59+00:00,Shufersal,Google News,"שופרסל מסתערת על הנדל""ן בישראל: תקים מגדל בן 30 קומות - ice (אייס)",worth_a_look,material,1,True,worth_a_look,True
+2026-12-09T23:11:16+00:00,TSMC,Google News,"Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs - Fox ",worth_a_look,material,1,True,worth_a_look,True
+2026-12-09T23:11:33+00:00,TSMC,Google News,TSMC's A14 1.4nm-class node is ready for chip design — Boost Cells promise 14% performance uplift or,worth_a_look,material,4,True,worth_a_look,True
+2026-12-09T23:11:48+00:00,Bank Leumi,Google News,"Israel’s growth increasingly depends on Nvidia, and a market crash could expose the risk - CTech",worth_a_look,noise,1,True,worth_a_look,True
+2026-12-09T23:11:53+00:00,Bank Leumi,Google News,Dollar shortage at Israeli banks pushes US currency to 14-month high - The Jerusalem Post,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:12:09+00:00,Bank Leumi,Google News,יותר מ-8 מיליארד שקל ברבעון האחרון: לאן הולכים רווחי השיא של הבנקים - זו הדרך,worth_a_look,material,1,True,worth_a_look,True
+2026-12-09T23:12:19+00:00,Bank Leumi,Google News,מיליארד שקל בדרך לירושלים: בנק לאומי ומגדל במימון ענק - ice (אייס),noise,worth_a_look,1,True,noise,True
+2026-12-09T23:12:23+00:00,Bank Hapoalim,Google News,Israel reconsiders a decade-old plan to keep Palestinian banks connected to its financial system - C,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:12:28+00:00,Navitas Petroleum,Google News,Argentina’s bid to stop UK oil activity near Falklands rejected by international court - KELO-AM,material,material,0,False,material,True
+2026-12-09T23:12:32+00:00,Navitas Petroleum,Google News,🇦🇷🇬🇧 Argentina's attempt to temporarily block a major oil drilling project near the disputed Falklan,material,material,0,False,material,True
+2026-12-09T23:12:37+00:00,Navitas Petroleum,Google News,Israel-Argentina ties face challenge over Falklands oil project - The Jerusalem Post,material,material,0,False,material,True
+2026-12-09T23:12:42+00:00,Navitas Petroleum,Google News,Navitas given green light for Falkland Islands oil project - Globes - Israel Business News,material,material,0,False,material,True
+2026-12-09T23:12:46+00:00,Navitas Petroleum,Google News,Argentina fails to block major oil project near UK-controlled Falkland Islands - The New Voice of Uk,material,material,0,False,material,True
+2026-12-09T23:12:52+00:00,Navitas Petroleum,Google News,Buenos Aires to expand sanctions list to five companies over Malvinas oil production · EIA - eia.med,material,material,0,False,material,True
+2026-12-09T23:13:02+00:00,Navitas Petroleum,Google News,"מנכ""ל נאוויטס: הקידוח בפוקלנד ייצא לדרך, גם אם יידחה בחודשיים - גלובס",material,material,0,False,material,True
+2026-12-09T23:13:12+00:00,Navitas Petroleum,Maya,מצגת לשוק ההון - רבעון שלישי 2026,material,material,0,False,material,True
+2026-12-09T23:13:28+00:00,Navitas Petroleum,Maya,"החלטת בית הדין הבינלאומי לדיני הים בבקשה לסעדים זמניים בק""ע פרויקט סי-ליון",material,material,1,True,material,True
+2026-12-09T23:13:38+00:00,Shufersal,Google News,"הרווח של שופרסל ירד, מחיה את הרשת הוותיקה ""היפר נטו"" - וואלה כסף",material,material,0,False,material,True
+2026-12-09T23:13:43+00:00,Shufersal,Google News,"זרוע הנדל""ן של שופרסל מקדמת מגדל מגורים ומסחר על שטח חניון בכפר סבא - מגדילים",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:13:50+00:00,Shufersal,Google News,ירידה של עשרות מיליוני שקלים: נתוני קבוצת שופרסל נחשפים - מעריב,material,material,0,False,material,True
+2026-12-09T23:13:54+00:00,Shufersal,Google News,"לא רק סופרמרקט: תוכנית נדל""ן חדשה של שופרסל - מגדל של 30 קומות - מעריב",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:14:06+00:00,Shufersal,Google News,אחרי יוניברס – היפר נטו: שופרסל ממשיכה להחיות מותגים ותיקים - מעריב,worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-09T23:14:12+00:00,Shufersal,Google News,שופרסל במהלך שמטלטל את אושר עד ורמי לוי: הרשת שכולם קברו קמה לתחייה - מעריב,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:14:36+00:00,Shufersal,Maya,מצגת לשוק ההון - רבעון שלישי לשנת 2026,material,material,11,True,material,True
+2026-12-09T23:15:04+00:00,Shufersal,Maya,דוח רבעון 3 לשנת 2026,material,material,1,True,material,True
+2026-12-09T23:15:07+00:00,Camtek,Google News,Camtek stock: Priortech lifts stake after November purchases - ad-hoc-news.de,material,material,0,False,material,True
+2026-12-09T23:15:27+00:00,TSMC,Google News,TSMC’s $22.6 billion Texas plan wouldn’t make 2nm-or-better chips until 2031 - Tom's Hardware,worth_a_look,material,1,True,worth_a_look,True
+2026-12-09T23:15:30+00:00,TSMC,Google News,"Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - Ne",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:15:35+00:00,TSMC,Google News,TSMC gives a sneap peak at AI Design Kit: Agentic AI with foundry expertise - Tom's Hardware,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:15:39+00:00,TSMC,Google News,Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories - PBS,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:15:50+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit - Yahoo Finance,worth_a_look,worth_a_look,2,True,worth_a_look,True
+2026-12-09T23:15:53+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) May Make Its $22.6 Billion Texas Plant Conditional - Yahoo ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:15:59+00:00,Bank Leumi,Maya,"Fitch Ratings מאשרת את דירוג אגרות החוב המכוסות של הבנק בדירוג -AA, עם אופק דירוג Stable.",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:16:04+00:00,Bank Leumi,Maya,"השלמת בחינה תקופתית של דירוג על ידי חברת הדירוג Moody's, ללא שינוי בדירוג או בתחזית הבנק",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:16:07+00:00,Bank Hapoalim,Maya,"בקשה לאישור תובענה ייצוגית נגד הבנק בעניין עמלת ""און-טיים""",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:16:12+00:00,Bank Hapoalim,Maya,"בקשה לאישור תובענה ייצוגית נגד הבנק בעניין תקלות במערכת המסחר בני""ע של הבנק",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:16:19+00:00,Navitas Petroleum,Google News,Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - WHEC.com,material,material,0,False,material,True
+2026-12-09T23:16:24+00:00,Navitas Petroleum,Google News,Argentina Loses Falklands Oil Challenge as Sea Lion Project Clears Major Legal Hurdle - Share Talk,material,material,0,False,material,True
+2026-12-09T23:16:30+00:00,Navitas Petroleum,Google News,Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands - Gloucester Daily Time,material,material,0,False,material,True
+2026-12-09T23:16:35+00:00,Navitas Petroleum,Google News,UN-backed court rejects Argentine bid to halt Falklands oil project - Free Malaysia Today,material,material,0,False,material,True
+2026-12-09T23:16:39+00:00,Navitas Petroleum,Google News,Navitas Petroleum stock gets Sea Lion boost after ITLOS ruling - ad-hoc-news.de,material,material,0,False,material,True
+2026-12-09T23:16:46+00:00,Shufersal,Google News,רבעון קשה לשופרסל: ירידה בכלל המדדים - חוץ מבנתון הזה - mako,material,material,0,False,material,True
+2026-12-09T23:16:53+00:00,Shufersal,Google News,היפר נטו חוזר: שופרסל מחזירה את הפורמט הנוסטלגי ומבטיחה לשפר את האונליין - פואנטה,material,material,0,False,material,True
+2026-12-09T23:17:11+00:00,Shufersal,Google News,נדחתה ייצוגית נגד שופרסל על איחורי משלוחים: צרכנים צריכים להכיר את החוק - YNET,worth_a_look,noise,2,True,worth_a_look,True
+2026-12-09T23:17:18+00:00,Shufersal,Google News,"נדחתה תביעה ייצוגית נגד שופרסל: ""אין מדיניות של אפס תקלות"" - גלובס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:17:23+00:00,Shufersal,Google News,"הרווחים של שופרסל וויקטורי נשחקים - בחו""ל כבר הבינו מה הצרכן רוצה | ד""ר חזי גור מזרחי - מעריב",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:17:31+00:00,Shufersal,Google News,"בדרך לרווחיות גבוהה יותר, רשת שופרסל מאבדת מכירות למתחרים - כלכליסט",material,material,0,False,material,True
+2026-12-09T23:17:44+00:00,Camtek,Google News,Camtek (NASDAQ:CAMT) Reports Third Quarter 2026 Results and Fourth Quarter Outlook: Stock Actively T,material,material,1,True,material,True
+2026-12-09T23:17:52+00:00,Camtek,Google News,"ניתוח: הצעת חוק MATCH האמריקנית עלולה לפגוע גם בקמטק, שסין הייתה 49% מהכנסותיה ב־2025 - Chiportal",material,material,0,False,material,True
+2026-12-09T23:17:55+00:00,TSMC,Google News,TSMC asks Texas for tax incentives to build semiconductor manufacturing campus - KJZZ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:18:00+00:00,TSMC,Google News,"Neighbors ask Brazos County for TSMC promises in writing, raise water and land concerns - KBTX News ",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:18:15+00:00,TSMC,Google News,Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant - 24/7 Wall St.,worth_a_look,material,1,True,worth_a_look,True
+2026-12-09T23:18:19+00:00,TSMC,Google News,‘We were shocked’: Neighbors of proposed TSMC site speak out - KBTX News 3,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-09T23:18:33+00:00,TSMC,Google News,The New Tariffs Spare Taiwan's Chips. What It Means for Taiwan Semiconductor and Apple Stock - 24/7 ,worth_a_look,material,1,True,worth_a_look,True

@@ -1,35 +1,35 @@
 {
   "Navitas Petroleum": {
-    "key": "408cfb0aeb52e35678bec868aaf214230d9a3fd4",
-    "text": "Argentina's attempt to halt Falklands drilling was rejected on 28 Nov, which several headlines attribute to the international sea tribunal in Hamburg, and one reports Navitas shares jumping about 12%; this is likely positive for Sea Lion, though only headlines were read. Argentina then escalated on 4 Dec with sanctions on several firms over the project; headlines disagree on the count (three to five) and several say Israeli funds with stakes in Navitas are among them, and Mercosur presidents also backed Argentina's stance. Navitas's CEO said pressure will continue but drilling will proceed even if delayed by two months, and that talks are advanced to replace contractors who walked away, though the contractors, reasons and cost or schedule impact are not stated; he also said he would prefer an American partner. All of this rests on headlines only, alongside routine filings on a Q3 presentation and Series D bond conversions and a TradingView headline citing record nine-month earnings and output."
+    "key": "4de59ef4056cb0c2ba040b3aa47c57f87da9d72a",
+    "text": "ITLOS rejected Argentina's bid to halt Sea Lion by 18-3, though arbitration continues; Argentina escalated, with sanctions cases against five Israeli funds holding Navitas shares, over 60 targets, and two contractors exited. Shenandoah offtake fell to ~35k bbl/d in Q4, and the CEO says Navitas must weigh a stake sale."
   },
   "Shufersal": {
-    "key": "1216e65b87bc24bff12c7bb0eaea0d1c0b8ae6d2",
-    "text": "Shufersal's latest quarterly results showed lower profit, and several headlines on the report agree that net profit fell about 21% to NIS 132 million in the third quarter. Headlines also say the company will relaunch the Hyper Neto brand in 20 branches, though the format, pricing and cost are not detailed. Other coverage, mostly headline-only, points to pressure from competitors, including claims of falling sales and lost share to Rami Levy and Yochananof, and a rival undercutting on meat prices. Shufersal has also moved on cheaper breakfast cereal brands and a planned tower of up to 30 floors in Kfar Saba, and a class action over delivery delays was rejected."
+    "key": "1c2e33f20b8c086220863b1dfe025f18a1831790",
+    "text": "Shufersal's Q3 revenue fell 4.6% to NIS 3.55bn and net profit dropped 14.5-21% depending on the source, with management blaming online losses from its delivery overhaul; it is relaunching Hyper Neto in about 20 stores. Rivals grew by cutting margins, and a Tel Aviv court rejected a delivery-delay class action."
   },
   "Nova": {
     "key": "c82493e75ac91abccdec74101ef8fc119ca40d7b",
     "text": "Needham & Company cut its price target on Nova (NVMI), according to a MarketBeat headline; a GuruFocus headline on the same event puts the new target at $400. The stories give no prior target, no rating and no reason for the cut, and the full articles were not read."
   },
   "Camtek": {
-    "key": "0e4a8e40e8d81238641f2f898f08d97e62a7e696",
-    "text": "Goldman Sachs downgraded Camtek to Sell from Neutral on 3 Dec and cut its price target to $105 from $125, with one Hebrew-language headline pointing to high China exposure as the reason. A separate analysis piece says the proposed US MATCH bill could hurt Camtek and that China was 49% of its 2025 revenue, though the bill's provisions and odds of passing are unknown. Analyst views are split: Morgan Stanley raised its target to $167 and Needham kept Buy but trimmed its target to $120 from $130, all from headlines only with no reasons given. Several headlines say Priortech raised its stake in Camtek to 20.94% via a roughly $16 million purchase, tied to a 13D/A filing on 26 Nov, and a headline also reports Q3 results and a Q4 outlook without figures."
+    "key": "ac252c874dfe261b08c12cd94f521c731efa7631",
+    "text": "Camtek guided Q4 to ~$180M (+40% YoY) and initial 2027 to >$800M after Q3 revenue of $161.3M (+28%), though gross margin slipped to 51.1% on component cost inflation. Separately, the proposed MATCH Act could reach its inspection tools in China (49% of 2025 revenue); Priortech raised its stake to 20.94%."
   },
   "TSMC": {
-    "key": "fe076987a4f37957a3678700767c389ff4a951bf",
-    "text": "The biggest item is TSMC's fifth Phoenix fab groundbreaking, which President Trump was set to attend. Several headlines say the Arizona commitment is still $265 billion: Reuters and Focus Taiwan report TSMC saying it has not raised its Arizona investment, which contradicts the $100B-addition framing in other headlines, and a Nikkei report (headline only) says the expansion will be accelerated. Also on the technical and policy side, TSMC says its A14 node is ready for chip design (headline only, with claimed gains over N2P), and a Yahoo Finance headline says new tariffs spare Taiwan's chips, though scope and terms are unknown. Watch items include a proposed $22.6B Brazos County, Texas project that has drawn local opposition and has no signed contracts per local headlines, a reported Longtan fab reconsideration with unclear direction, and a Bloomberg headline saying 'Nvidia fallout' is speeding foreign selling of the shares. All of these rest on headlines only."
+    "key": "645176cf4a66f02a9adeb662549eb339362f486c",
+    "text": "Trump will break ground on the fifth phase of TSMC's Arizona site under the unchanged $265B US pledge, while TSMC separately filed a non-binding $22.6bn Texas JETI application (2nm-class output 2031) with Arizona as fallback; local pushback and Dec. 10 hearings loom. A14 v0.9 PDK is ready with 2H27 risk and 2H28 HVM timing unchanged, and Taiwan chips are excluded from the new Section 301 proposal."
   },
   "Menif Financial Services": {
     "key": "1ce6b56be38735876aebe28fb1bf082d374f7061",
     "text": "Menif is reportedly slowing its real estate lending: per a Calcalist headline (full article not read), management says 'we are in a storm, there is no need to hand out money by force.' Figures, timing and reasons for the slowdown are not known. Separately, another Calcalist headline (also unread) has the CEO conceding that a sudden 10% price drop would clearly leave Menif worse off; the headline does not say which prices, and collateral prices such as real estate are only a guess."
   },
   "Bank Leumi": {
-    "key": "3f1f68ecbe1b8d1a71db6e4bfcb037a6b174ccd2",
-    "text": "The biggest items are a Globes headline saying Leumi posted a record quarterly net profit of NIS 2.83 billion, the highest ever for an Israeli bank, and several headlines (Maariv, Calcalist, Globes and others) saying Leumi, reportedly via Leumi Partners, signed an MOU to buy 10% of Tnuva for NIS 1.2 billion. Also from a Globes headline, the Bank of Israel's Supervisor of Banks intervened and Leumi is dropping CEO Hanan Friedman's option plan; the size, terms and reasoning are unknown. Ratings were stable: Moody's confirmed Baa1 long-term with a stable outlook (per several headlines) and Fitch affirmed the covered bonds at AA-, while S&P added an 'RXG' designation that the headline does not explain. Smaller headline-only items include a new high-tech investment unit led by Danny Peled, an investment in Delek Israel tied to a Hot Mobile purchase, a reported roughly NIS 1 billion Jerusalem financing with Migdal, and customer criticism of a new CEO offering as 'not competitive'."
+    "key": "1176973fc2c4fd8ef77f2f6463496b6dbc0f2ac6",
+    "text": "Shekel weakness (dollar at NIS 3.38) stalled Bank of Israel easing, and a report flags Leumi's large FX-hedging book amid dollar-liquidity strain, though no Leumi response is reported and rivals denied problems. Ratings were unchanged (Fitch covered bonds AA-/Stable, Moody's Baa1 stable); a record ~NIS 3bn quarter drew bank-tax criticism."
   },
   "Bank Hapoalim": {
-    "key": "50f51fb680a70cb34ae49893e5f8bd71760e03dd",
-    "text": "The most material item is a Maariv headline (8 Dec) saying the interest rate cut and the 'Smotrich tax' on banks eroded Hapoalim's profits; the period covered, size of the decline and any effect on dividends or buybacks are unknown. Hapoalim also exited its 20% stake in fintech lender Blender, which completed the buyback (headline only, no price or gain/loss given), and Moody's completed a periodic ratings review, with no word on any change. Legal and regulatory pressure also built up: two class action motions were filed, one over securities trading system malfunctions (one headline cites 600 million shekels) and one over the 'On-Time' fee, PayBox accused the bank of illegally delaying its Bit connection, and the CEO warned that sanctions on banks would be a catastrophe for Israel. Smaller items: Bit head Zeev Hogi is leaving after 30 years, Isracard is in talks to buy digital bank One Zero, and Israel is reconsidering the plan keeping Palestinian banks connected to its financial system, with Hapoalim's exposure unclear. All of these rest on headlines only."
+    "key": "a71d6db8994fd977a3f98da550f9d1ae8ee82d8f",
+    "text": "Discount will stop Palestinian correspondent banking on January 1, and Hapoalim is willing to continue only if it isn't alone; the state-backed fallback can't operate before 2027 and may not be viable. Hapoalim also faces two new class action motions: NIS 600m over trading-platform failures, and an unquantified one over the \"On-Time\" fee."
   },
   "Enlight Renewable Energy": {
     "key": "cb74040540afb7613d5b5b9740eaeaa0e56b2d10",

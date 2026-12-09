@@ -1,25 +1,5 @@
 [
   {
-    "id": "0001178913-26-005617",
-    "company": "Enlight Renewable Energy",
-    "source": "SEC EDGAR",
-    "publisher": "SEC",
-    "title": "6-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005617/zk2636608.htm",
-    "published": "2026-12-09",
-    "language": "en"
-  },
-  {
-    "id": "maya-1787926",
-    "company": "Enlight Renewable Energy",
-    "source": "Maya",
-    "publisher": "TASE",
-    "title": "אירועים ועסקאות",
-    "url": "https://maya.tase.co.il/he/reports/1787926",
-    "published": "2026-12-09",
-    "language": "he"
-  },
-  {
     "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLXUzT2tia1NGTXZ3WUdKQWt0QTM0cEd2T0tZZUp6RUZBcXFwZXZ2Z1I0UnNxRm1fRjlSQkNfR3JkTW9jR1BldDMxU0M4X0I4THFSOUJTTUV2UnFJOEFoSUREbWRmVzljVkZZclpEbkJRRUpkQTZYaEFTOUdhVjFLdnUtSl9zOEZ5clZDUTRVLUl2ZUdNaEJuc3ZBYUJreHhKb3ctQkRIazluTVR5bmIxS2VvRDVZQdIBuwFBVV95cUxQWktoRlpoWGpDU0ZtUC1jXzhEcnpzWE1iZ2pWR1VnMEkwbmE3WkpRcnFtZTI5SnJsOFJ6TXlxMzR4aWlyWnVBTjNJcW9BaXJyUWt0bm83bjM2TGVmM0pUeVplby1QdU9Td0gwOTZfaGVwYzJ2WUIyR0NCVlYwTVkwVDdQTE1JS2cwenJSQkxHYWJ3eFVsWE1LWVFaYlBFMDdGZ0EzSWlSWllJZ2NIUklDc1RVOFJwUkViSjh3?oc=5",
     "company": "Navitas Petroleum",
     "source": "Google News",
@@ -2587,6 +2567,296 @@
     "title": "לאומי עם הרווח הרבעוני הגבוה אי-פעם לבנק בישראל - 2.83 מיליארד שקל - גלובס",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IRHA2TUdLSGxVdDE3YW1XMmM0M3dBMTNkMjZXSjFnVEpQV1l6SzJXYXZsSGJCZUFzTEtkZnpXRVJjLTVKdXN0VGVmdk9XckhBbHpJTm1EdElnMkNFLTFzRTFDVnlvaGI0?oc=5",
     "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+    "language": "he"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUtnQkFCUVBxbWNSdEhzZUZJbFFfWWFoeUQwbjIxaC1kbGk3QU5uRXJPZ2E3RlZmcFNMeDkzeVgyWEQ3RzdXemRuTXQwX2hOakk3RDdod0xMTzNHckNHM0lDc2lodE1ESmpYVUVveW1uSE5mc25qMVk0MVcxMHYxb28tTlgzYldSc3dFY0NkaU9HVmF5aFhjRw?oc=5",
+    "company": "Navitas Petroleum",
+    "source": "Google News",
+    "publisher": "The Jewish Star",
+    "title": "Israeli oil caught in Falklands sovereignty fight - The Jewish Star",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUtnQkFCUVBxbWNSdEhzZUZJbFFfWWFoeUQwbjIxaC1kbGk3QU5uRXJPZ2E3RlZmcFNMeDkzeVgyWEQ3RzdXemRuTXQwX2hOakk3RDdod0xMTzNHckNHM0lDc2lodE1ESmpYVUVveW1uSE5mc25qMVk0MVcxMHYxb28tTlgzYldSc3dFY0NkaU9HVmF5aFhjRw?oc=5",
+    "published": "Wed, 09 Dec 2026 17:17:05 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1loNmItN180MlB5Xzc4Q2dOTXlSMUxKZTdwaTJWTVRmaktsM2ZsQzU4SHo2a25pbmhLeTN0ajE0T2NiX3Y3UGozRUJ3d1pFRUE3b1VYLWlPRDlvNzg2TG1rdXlHbS1qaHRaeWZDRGpVa05qU3JGaTRlRzFIUjdxZUR2elo4U196VEh6Z29iazB4T2xYYTFSYlBMdHlJSko2NURIag?oc=5",
+    "company": "Nova",
+    "source": "Google News",
+    "publisher": "Quiver Quantitative",
+    "title": "Nova Slides as Price-Target Cut Adds Pressure to Chip-Equipment Stock - Quiver Quantitative",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1loNmItN180MlB5Xzc4Q2dOTXlSMUxKZTdwaTJWTVRmaktsM2ZsQzU4SHo2a25pbmhLeTN0ajE0T2NiX3Y3UGozRUJ3d1pFRUE3b1VYLWlPRDlvNzg2TG1rdXlHbS1qaHRaeWZDRGpVa05qU3JGaTRlRzFIUjdxZUR2elo4U196VEh6Z29iazB4T2xYYTFSYlBMdHlJSko2NURIag?oc=5",
+    "published": "Wed, 09 Dec 2026 21:20:00 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLS1Xbm9ud2pHRERSTjFUSzNJdEJsUjBhYWVVb3A0ZTJqYTFiV2dMa3Z4OUtqRkRZUHNOUUZDX2M3WEtDQ2xsT2lja0VBRlhqaXpNZ0hyRkFLMnNIam1vVlI5bjJHYl9teDh1ekg2bnlyTmVGdHFabUotMlpsS1JjOEY5cENWTUM0R2hnbXNMUzdZaXlEaG5td296M1p5R2ZNTmtIZ29peE11WURONWZPUFctbUFDRnBjSVRTcA?oc=5",
+    "company": "Nova",
+    "source": "Google News",
+    "publisher": "MarketBeat",
+    "title": "Nova (NASDAQ:NVMI) Stock Price Down 5.2% After Analyst Downgrade - MarketBeat",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLS1Xbm9ud2pHRERSTjFUSzNJdEJsUjBhYWVVb3A0ZTJqYTFiV2dMa3Z4OUtqRkRZUHNOUUZDX2M3WEtDQ2xsT2lja0VBRlhqaXpNZ0hyRkFLMnNIam1vVlI5bjJHYl9teDh1ekg2bnlyTmVGdHFabUotMlpsS1JjOEY5cENWTUM0R2hnbXNMUzdZaXlEaG5td296M1p5R2ZNTmtIZ29peE11WURONWZPUFctbUFDRnBjSVRTcA?oc=5",
+    "published": "Wed, 09 Dec 2026 16:41:46 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkZjTEhQYTN0bjFobi1MWDZkdjZKLVY0VDFERWhiWUlxUFZBNVVNQTljZ25uQzc5bEJvazc5VDBvTEhMX2NrZVJWTUNWRTlydk1RSmxLOG1PcGhnY0JxUTF0WGNpMmFRTU9hM05YdVR1Sm9HYzVmdXEwUTQxTTVxX1h6QzhQUXlWUllVMFZ3MlVZUDBDT2VmQXFzbHVuWGRjOGc?oc=5",
+    "company": "Nova",
+    "source": "Google News",
+    "publisher": "GuruFocus",
+    "title": "Why Nova (NVMI) Stock Is Falling Today: Needham Price Target Cut - GuruFocus",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkZjTEhQYTN0bjFobi1MWDZkdjZKLVY0VDFERWhiWUlxUFZBNVVNQTljZ25uQzc5bEJvazc5VDBvTEhMX2NrZVJWTUNWRTlydk1RSmxLOG1PcGhnY0JxUTF0WGNpMmFRTU9hM05YdVR1Sm9HYzVmdXEwUTQxTTVxX1h6QzhQUXlWUllVMFZ3MlVZUDBDT2VmQXFzbHVuWGRjOGc?oc=5",
+    "published": "Wed, 09 Dec 2026 17:39:17 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80ZDNMWkx2aE5oeUF0TEd0bDF5S3JjQm1pOHNGa2dQVWV1U0hUS3hYR1FMeGpWalBuZFhPNDd0YVY0c3V6eWdTWXhkTVhWZXc3dHdiNGYzRWZudFI4cmhnR3pMaVZqUQ?oc=5",
+    "company": "Nova",
+    "source": "Google News",
+    "publisher": "Yahoo Finance UK",
+    "title": "NVMI Dec 2026 500.000 put (NVMI261218P00500000) stock price, news, quote and history - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80ZDNMWkx2aE5oeUF0TEd0bDF5S3JjQm1pOHNGa2dQVWV1U0hUS3hYR1FMeGpWalBuZFhPNDd0YVY0c3V6eWdTWXhkTVhWZXc3dHdiNGYzRWZudFI4cmhnR3pMaVZqUQ?oc=5",
+    "published": "Wed, 09 Dec 2026 08:42:22 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aNlJabEJ2dFdUc2d3SjRkZ2hSVnF0UmtqRGtCWDZqNWxGejgyZ2NtSlZfbkVaa0FWWjBwM1M0am5pX1lSN3o0a0V4dXUtVjdydnpUQ0lR?oc=5",
+    "company": "Nova",
+    "source": "Google News",
+    "publisher": "יום יום באילת",
+    "title": "שתי יריות לעבר גלגל במרדף באילת - יום יום באילת",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aNlJabEJ2dFdUc2d3SjRkZ2hSVnF0UmtqRGtCWDZqNWxGejgyZ2NtSlZfbkVaa0FWWjBwM1M0am5pX1lSN3o0a0V4dXUtVjdydnpUQ0lR?oc=5",
+    "published": "Wed, 09 Dec 2026 16:22:00 GMT",
+    "language": "he"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWnRKMUY5aXQwTGNEWlVTMk1YejBoUnJMOFljWks2TGdiR0hQekxReGctYzY0QnVZZUZQRzRYTDlCZV81cHYtSlgySXBxNk5oLV9YdWVpWnF6eVhnb2ZGMXQ4MHhnbmJpSzJCTDdlUDNmV3BDYkZTNFMtLVBpNjFpd2JzZTA5NS1VZDhqRWxPVkR6WFNCY1dZNjU5RkZaQjJobGRBNVZB?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "GuruFocus",
+    "title": "Why Camtek (CAMT) Stock Is Down 7.7% Today: Needham Cuts Price Target - GuruFocus",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWnRKMUY5aXQwTGNEWlVTMk1YejBoUnJMOFljWks2TGdiR0hQekxReGctYzY0QnVZZUZQRzRYTDlCZV81cHYtSlgySXBxNk5oLV9YdWVpWnF6eVhnb2ZGMXQ4MHhnbmJpSzJCTDdlUDNmV3BDYkZTNFMtLVBpNjFpd2JzZTA5NS1VZDhqRWxPVkR6WFNCY1dZNjU5RkZaQjJobGRBNVZB?oc=5",
+    "published": "Wed, 09 Dec 2026 17:37:17 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTlka2FNUFFvSW1VMUlkb2Jvak51SmRtZ05ZVnhvaVM3TVlkZjNETkNBOFg2RVlWZlFsUXgzUW5mdC1SODRlQWJDQXRUX0dmOTA1MGFwNHEwQlJFWW1SdUM2Q2FxQ01CY3htTi1rWks1S2ZuQkM1MUpHVEFoNUNTMm92dUdpZnlnS1p4d2NvQVdZazFsRGR1MW51S055M295SFFGQWZPQ19LVDZqSE9QYnlpaEJ6dE5xZ2xmdWNvTGU?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "ad-hoc-news.de",
+    "title": "Camtek stock: Needham maintains Buy, sets 120 US dollar target - ad-hoc-news.de",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNTlka2FNUFFvSW1VMUlkb2Jvak51SmRtZ05ZVnhvaVM3TVlkZjNETkNBOFg2RVlWZlFsUXgzUW5mdC1SODRlQWJDQXRUX0dmOTA1MGFwNHEwQlJFWW1SdUM2Q2FxQ01CY3htTi1rWks1S2ZuQkM1MUpHVEFoNUNTMm92dUdpZnlnS1p4d2NvQVdZazFsRGR1MW51S055M295SFFGQWZPQ19LVDZqSE9QYnlpaEJ6dE5xZ2xmdWNvTGU?oc=5",
+    "published": "Wed, 09 Dec 2026 16:34:59 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BTzV6d3lOaHRFWHJlaUdacGhyZlJCd2tvdzNhREtyNHVFZ1ZkZjBnaGhza0lGSnpnQkdPeEM4YVo4VUxqdTdLZ1hSOG5uUUVVWXZTVUJsb19SUWpUWTJfamJmQzdqZw?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "Yahoo Finance UK",
+    "title": "CAMT Dec 2027 230.000 call (CAMT271217C00230000) stock price, news, quote and history - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BTzV6d3lOaHRFWHJlaUdacGhyZlJCd2tvdzNhREtyNHVFZ1ZkZjBnaGhza0lGSnpnQkdPeEM4YVo4VUxqdTdLZ1hSOG5uUUVVWXZTVUJsb19SUWpUWTJfamJmQzdqZw?oc=5",
+    "published": "Wed, 09 Dec 2026 10:17:51 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MNTFPaUp4V040dEVmQ0NNTEZiU2pESndGcmZYcjl2cnZZSGFQcEZfZTI4U3BlTnRPX05ac2h1WUJ0OGNpQWFaSlZrN1BIWGFtSGpfZnVsRU9YeUd2VzFNSXZwb01yUQ?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "Yahoo Finance UK",
+    "title": "CAMT Feb 2027 105.000 put (CAMT270219P00105000) stock price, news, quote and history - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MNTFPaUp4V040dEVmQ0NNTEZiU2pESndGcmZYcjl2cnZZSGFQcEZfZTI4U3BlTnRPX05ac2h1WUJ0OGNpQWFaSlZrN1BIWGFtSGpfZnVsRU9YeUd2VzFNSXZwb01yUQ?oc=5",
+    "published": "Wed, 09 Dec 2026 08:44:50 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRnpEd3hvWDlJMWgzMUhKOXo1OXRhVk56ZVFUMlU5VFI2LWg4RzZpRFZXMXdZUk9OQy1LM3djdWF2TE9JX2Z6aVdBQXZSMDZHYjI0VjlyN1Q2akVJcW5oeUtOamhvZw?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "Yahoo Finance UK",
+    "title": "CAMT Dec 2027 85.000 put (CAMT271217P00085000) stock price, news, quote and history - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zRnpEd3hvWDlJMWgzMUhKOXo1OXRhVk56ZVFUMlU5VFI2LWg4RzZpRFZXMXdZUk9OQy1LM3djdWF2TE9JX2Z6aVdBQXZSMDZHYjI0VjlyN1Q2akVJcW5oeUtOamhvZw?oc=5",
+    "published": "Wed, 09 Dec 2026 08:01:26 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdUlWUkduRlhrT0xmTWk5M3BLUVIyZGMtbHdCbFBTTUhIYTE3U25iTEVxOGVpaWZ4LUFhWVpfUHB5STByMm9CQURMWll0dzRXVm13QnBVelpuOVItRVVjYkJyRXVJTlU0TzNqVUtR?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "Yahoo Finance UK",
+    "title": "CAMT Jan 2027 210.000 call (CAMT270115C00210000) interactive stock chart - Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qdUlWUkduRlhrT0xmTWk5M3BLUVIyZGMtbHdCbFBTTUhIYTE3U25iTEVxOGVpaWZ4LUFhWVpfUHB5STByMm9CQURMWll0dzRXVm13QnBVelpuOVItRVVjYkJyRXVJTlU0TzNqVUtR?oc=5",
+    "published": "Sun, 06 Dec 2026 14:26:37 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzMnI3WmJBNVlqYk1xdGxXeE9JS1E5Z1pMVzhvdXNqRWx1bEpzbHVOZXBrei1BVDVjeW9EeE9VcFJZTmtSc0w1Y1hqSlp3VnZPSFR0YjhkUXRTU0VvSjIzcw?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "Yahoo Finance",
+    "title": "CAMT261218P00075000 Interactive Stock Chart | CAMT Dec 2026 75.000 put Stock - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzMnI3WmJBNVlqYk1xdGxXeE9JS1E5Z1pMVzhvdXNqRWx1bEpzbHVOZXBrei1BVDVjeW9EeE9VcFJZTmtSc0w1Y1hqSlp3VnZPSFR0YjhkUXRTU0VvSjIzcw?oc=5",
+    "published": "Wed, 09 Dec 2026 05:05:32 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ySU5lSGdhV3NHQ3F4Nmw2X0E3WF9LbHNKOEZBNXlMeWt5ak9hRVJoXzdiQWc4c2pVRi1XOURQSmhNSWhQY3VsdGxKTTNjRFhDTDUtRFZjMldNWW5udF9BQkVWTkJPWnNtX0pyag?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "ביזפורטל",
+    "title": "הנאסד״ק יורד ב-0.5%; קמטק נופלת ב-10%, מיקרון קופצת ב-9% - ביזפורטל",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4ySU5lSGdhV3NHQ3F4Nmw2X0E3WF9LbHNKOEZBNXlMeWt5ak9hRVJoXzdiQWc4c2pVRi1XOURQSmhNSWhQY3VsdGxKTTNjRFhDTDUtRFZjMldNWW5udF9BQkVWTkJPWnNtX0pyag?oc=5",
+    "published": "Wed, 09 Dec 2026 13:47:00 GMT",
+    "language": "he"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnb0RQQXlhNzBseXRMaVRjamN2a244M0dlYS03TVdzOFRSX0NROERMbGNfV3R0YXY0eWt6dzU0bFZ4SkJQNmYxYm44TnRDWXBxWEJ1ZF8wYkU5dlE5VEEySTNfYVZHUQ?oc=5",
+    "company": "Camtek",
+    "source": "Google News",
+    "publisher": "ספונסר",
+    "title": "הבורסה בתל אביב ננעלה בירידות - המשקיעים ממתינים לחילופי שלטון והשבעת ממשלה - ספונסר",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnb0RQQXlhNzBseXRMaVRjamN2a244M0dlYS03TVdzOFRSX0NROERMbGNfV3R0YXY0eWt6dzU0bFZ4SkJQNmYxYm44TnRDWXBxWEJ1ZF8wYkU5dlE5VEEySTNfYVZHUQ?oc=5",
+    "published": "Wed, 09 Dec 2026 16:35:00 GMT",
+    "language": "he"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeFdJSVIzMy1oQnhkNmFLMm5lZUpkcmlCTG9jckszMFhZM2JtSHlINHpTMFJsQTRnQzB2ejliQldKRDdGSVkwdzFOVkZ5VlVDUGRhMV9KRDdUeHZXdFRiNU45aU4yUlY1aU1yVk04Ul9zeE4wX2ppRVFEdU9jNXNET2VSYlBtN1dHbTB0M0pRMXpQSDIzdGFyRktOREg2U0Z1cUxobHFEZW96ZC1hSDFCWTg3UlFGUFo3YmFBMlN5TG5Sa3NvRTJEb0Y2RFlYWVRMRjQ5MmJobTVaaURZUmF4aTFCdW9xVmdDNVlSMzMxUlZzN3o0RjFQejRuMA?oc=5",
+    "company": "TSMC",
+    "source": "Google News",
+    "publisher": "TIKR.com",
+    "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeFdJSVIzMy1oQnhkNmFLMm5lZUpkcmlCTG9jckszMFhZM2JtSHlINHpTMFJsQTRnQzB2ejliQldKRDdGSVkwdzFOVkZ5VlVDUGRhMV9KRDdUeHZXdFRiNU45aU4yUlY1aU1yVk04Ul9zeE4wX2ppRVFEdU9jNXNET2VSYlBtN1dHbTB0M0pRMXpQSDIzdGFyRktOREg2U0Z1cUxobHFEZW96ZC1hSDFCWTg3UlFGUFo3YmFBMlN5TG5Sa3NvRTJEb0Y2RFlYWVRMRjQ5MmJobTVaaURZUmF4aTFCdW9xVmdDNVlSMzMxUlZzN3o0RjFQejRuMA?oc=5",
+    "published": "Wed, 09 Dec 2026 21:40:37 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLXZKQ2tnYzN3RHlIWmFuNVFVVTBOQUJxZDZDMHQwbUJzb3JYZ1Y0OUxXT3ZQX2ZESUFNTS1weDZibDEwVzBHQzR5b1EtdUVkRzNQNmVUZmd4czRndFRFMk1xWUt3Um5QdUMtTTRab3A1UFhDQ05zdWlCZzIxY2pKWjJab2VaRlFIaGxjRUNSNTlPRHBOdENTUGhtSWVTSWRZMTBEcC1KTmRrUHRyNlVMTkRSV0h1RWRxX2lWdA?oc=5",
+    "company": "Bank Hapoalim",
+    "source": "Google News",
+    "publisher": "ad-hoc-news.de",
+    "title": "TA-35 Closes 0.83% Lower at 4,119.17 as Banks Slide - ad-hoc-news.de",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLXZKQ2tnYzN3RHlIWmFuNVFVVTBOQUJxZDZDMHQwbUJzb3JYZ1Y0OUxXT3ZQX2ZESUFNTS1weDZibDEwVzBHQzR5b1EtdUVkRzNQNmVUZmd4czRndFRFMk1xWUt3Um5QdUMtTTRab3A1UFhDQ05zdWlCZzIxY2pKWjJab2VaRlFIaGxjRUNSNTlPRHBOdENTUGhtSWVTSWRZMTBEcC1KTmRrUHRyNlVMTkRSV0h1RWRxX2lWdA?oc=5",
+    "published": "Wed, 09 Dec 2026 21:45:43 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84X2ZWeDAzSmVLVElSVU5NVDk3Z0k5dHlrMkFFSHppbXhIUEJDaXoyVUE3SmE1ak9tWWNFcTEyeVYxMUFoVzdRbllPSG1sYldGM3o3VmZubHd2cnpZ?oc=5",
+    "company": "Bank Hapoalim",
+    "source": "Google News",
+    "publisher": "וואלה",
+    "title": "מיליון שיחות: הבנקאית הישראלית שהיא בכלל בינה מלאכותית - וואלה",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84X2ZWeDAzSmVLVElSVU5NVDk3Z0k5dHlrMkFFSHppbXhIUEJDaXoyVUE3SmE1ak9tWWNFcTEyeVYxMUFoVzdRbllPSG1sYldGM3o3VmZubHd2cnpZ?oc=5",
+    "published": "Wed, 09 Dec 2026 18:14:23 GMT",
+    "language": "he"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUm9DMjN4NmtCWGhPMFlzcVZrd2J5aFdSaHQ5UHllcGE0eDFTSVBXYlhvc0xma0RqMVBZWjJuVFlQUDJYMVdBYVlRRjEtVW5JcnlVVDZnMVRnU001Yld2SXZIbmxjSzgxZUxzY0cySE1PQQ?oc=5",
+    "company": "Bank Hapoalim",
+    "source": "Google News",
+    "publisher": "אייס",
+    "title": "בנק הפועלים זכה בפרס בינלאומי: זה חלקה של מהפכת ה- AI בהישג - אייס",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CUm9DMjN4NmtCWGhPMFlzcVZrd2J5aFdSaHQ5UHllcGE0eDFTSVBXYlhvc0xma0RqMVBZWjJuVFlQUDJYMVdBYVlRRjEtVW5JcnlVVDZnMVRnU001Yld2SXZIbmxjSzgxZUxzY0cySE1PQQ?oc=5",
+    "published": "Wed, 09 Dec 2026 17:34:00 GMT",
+    "language": "he"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2tBZnBrYkVyQjB0R1JnZ01Gemh0MTNzcnVFVkJhcy1lMktuV2d5azA4dUFpeUtyYUF6UjM3NU1rQ09KVXhhQl9QS09jaHJpMkh5dndrLU02a0NJeGMtZU9FQ2xrdG5nNEFSajVCb1RfX2V1Znk1LVF4UUNKbUsxckhhaWJhazhSakJOWHNmbDBXMjJud1ZoWGkzQzRHaUcxa19z?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "Nasdaq",
+    "title": "Enlight Renewable Energy Ltd. Announces Results of Annual General Meeting - Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2tBZnBrYkVyQjB0R1JnZ01Gemh0MTNzcnVFVkJhcy1lMktuV2d5azA4dUFpeUtyYUF6UjM3NU1rQ09KVXhhQl9QS09jaHJpMkh5dndrLU02a0NJeGMtZU9FQ2xrdG5nNEFSajVCb1RfX2V1Znk1LVF4UUNKbUsxckhhaWJhazhSakJOWHNmbDBXMjJud1ZoWGkzQzRHaUcxa19z?oc=5",
+    "published": "Wed, 09 Dec 2026 19:38:00 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTdpaWN3YVQ5cU5Oa3JvREpLOU5jOGpYZ2pXTktvOF9rMS1oYkxrUnVyRVJUWHdSRXp5RXJyWFJxa0VoMG1CUWYwRW0yOHZlTDNkODlHVUN1cTRVU3FLRElkTVh3NHlPLUp1YnljUnc1a3lGbXlIOUtOYnBqdWNVaW90U0hVcWNGbGtLdkQ4Q1NMYy16UnZ3cjBDQ0Fjc0E?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "Zacks Investment Research",
+    "title": "ENLT: Enlight Renewable Energy Ltd. - Price & Consenus Chart - Zacks Investment Research",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTdpaWN3YVQ5cU5Oa3JvREpLOU5jOGpYZ2pXTktvOF9rMS1oYkxrUnVyRVJUWHdSRXp5RXJyWFJxa0VoMG1CUWYwRW0yOHZlTDNkODlHVUN1cTRVU3FLRElkTVh3NHlPLUp1YnljUnc1a3lGbXlIOUtOYnBqdWNVaW90U0hVcWNGbGtLdkQ4Q1NMYy16UnZ3cjBDQ0Fjc0E?oc=5",
+    "published": "Wed, 09 Dec 2026 17:06:00 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTJxdUlUZV9zVXBiQ3R2T3FDb3E1YXhMcENMY2xxeFBPWDdhejlydXZnOGl4N2hqQ08xZk1TTTVnLS1aS3kzaU9QT0Y2SmlYb0MteURtMmlGek04Tm5HQ19Kc3FDQjhoMVpBWnRvblE3YW1NdW9sdWNOOVRibnZzV1ZtUkI4YlBsckJXdXBOQThoT01lVmZ1T0JUV2lsbXNUUlRNTWt1RlprUXMwVFpCUjd3bVdickVIZ2hMZQ?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "TradingView",
+    "title": "ENLT Gains 19.2% in 1 Week: Can Project Growth Support More Upside? - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTJxdUlUZV9zVXBiQ3R2T3FDb3E1YXhMcENMY2xxeFBPWDdhejlydXZnOGl4N2hqQ08xZk1TTTVnLS1aS3kzaU9QT0Y2SmlYb0MteURtMmlGek04Tm5HQ19Kc3FDQjhoMVpBWnRvblE3YW1NdW9sdWNOOVRibnZzV1ZtUkI4YlBsckJXdXBOQThoT01lVmZ1T0JUV2lsbXNUUlRNTWt1RlprUXMwVFpCUjd3bVdickVIZ2hMZQ?oc=5",
+    "published": "Wed, 09 Dec 2026 14:33:00 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjFlRDlHT1diUGZQTHlZT2VxTzA5SVJLTVdYUXpwUTFKRnl0QjZkRmd5SUFqYVEtbWkwTFh1enQ4QWRodWZzUFRPOEF4WUMxbTJ2ZUpjek5qMFFWX0NiMzZ5a2kxTG5IdFhaem5uWU9WQ3NhclF6NUxTZTBCaDFlQlpOM2JrM080cV8xWjI5T0x4cnNiTWl0YW1oTVktUG8xLW5xek9yZUF1M3huUEFrV2Z0ZC1vYWVVNG5LdHJoWENydw?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "StockTitan",
+    "title": "Every proposal passed at Enlight Renewable (ENLT) even as one nominee drew opposition from 30M shares. - StockTitan",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjFlRDlHT1diUGZQTHlZT2VxTzA5SVJLTVdYUXpwUTFKRnl0QjZkRmd5SUFqYVEtbWkwTFh1enQ4QWRodWZzUFRPOEF4WUMxbTJ2ZUpjek5qMFFWX0NiMzZ5a2kxTG5IdFhaem5uWU9WQ3NhclF6NUxTZTBCaDFlQlpOM2JrM080cV8xWjI5T0x4cnNiTWl0YW1oTVktUG8xLW5xek9yZUF1M3huUEFrV2Z0ZC1vYWVVNG5LdHJoWENydw?oc=5",
+    "published": "Wed, 09 Dec 2026 19:37:23 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb08zd1FhYW1lQXRJaTFnZUNDM2lGLUw0WC1remFJYTZObm1vVC1qWDVnNGc1T3NBeFZ4NzZhcWNOdTNYVUxpd2UyVnJ0Y0VXRzluVXdTVmczZUZSSktfMEwxanluMVA3NFZPRUZFdTFkY3hORS0xMWppLVlJN3Rma3BoOF9hc0s4Q0oyYTQyZEV5cW5qMXctMw?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "Quantisnow",
+    "title": "ENLT: Enlight shareholders re-elect eight directors, approve auditors at AGM - Quantisnow",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb08zd1FhYW1lQXRJaTFnZUNDM2lGLUw0WC1remFJYTZObm1vVC1qWDVnNGc1T3NBeFZ4NzZhcWNOdTNYVUxpd2UyVnJ0Y0VXRzluVXdTVmczZUZSSktfMEwxanluMVA3NFZPRUZFdTFkY3hORS0xMWppLVlJN3Rma3BoOF9hc0s4Q0oyYTQyZEV5cW5qMXctMw?oc=5",
+    "published": "Wed, 09 Dec 2026 19:45:09 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcFJUdnB0cDluSnhCQ3RSNVJkV0cxRWIzNjc0aUNFVFh4Y0JWQ0gyQi1aempJLS0yYUZZZG9aOXJ4elR6d0YzWlA3dTZVU0lUMzlZTTJWNnY3NjduMXlZN3RKZFdTQjRrU3BZMDdlMnRWRXBpN0w3Mnc1MVdmMjc3U0xITEdJaFBRTHcxNFIyZHZxVmxONTJYV3hIM3NwcU9nLXV0RU5wZjdSV3RCQndLOUo0T1hDanZQOVl1M1Z6c2QxS2JnaElaWjNUcGVCOWZM?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "Kalkine Media",
+    "title": "Enlight Renewable Energy 2026 AGM: Eight Board Members Re-elected and Auditor Reappointed - Kalkine Media",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcFJUdnB0cDluSnhCQ3RSNVJkV0cxRWIzNjc0aUNFVFh4Y0JWQ0gyQi1aempJLS0yYUZZZG9aOXJ4elR6d0YzWlA3dTZVU0lUMzlZTTJWNnY3NjduMXlZN3RKZFdTQjRrU3BZMDdlMnRWRXBpN0w3Mnc1MVdmMjc3U0xITEdJaFBRTHcxNFIyZHZxVmxONTJYV3hIM3NwcU9nLXV0RU5wZjdSV3RCQndLOUo0T1hDanZQOVl1M1Z6c2QxS2JnaElaWjNUcGVCOWZM?oc=5",
+    "published": "Wed, 09 Dec 2026 21:31:07 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEJrOUFqYThrblA0UGRWb1NVRldLWHRVWDdkalhodUZwMHlET21YT25BM2VfeFdTVWJzLVNuSzZPZk5HTU5GUjdOTW0yUnpvY0FSY0pTeEh4Q0dCcXhXSFBhRHlVM3YzX2hPMWRrX1ZFbG9hNzl4TWFEMEVWLWU0Qy1OMUhZRk9VUnVpOUpab0dYZy0yQk1Fc1Z2X254cTY4WDhqSWVmOVZCcnBWdWhxMGJJQURybTdSdS0wN0stY2k?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "TradingView",
+    "title": "Can ENLT's Raised 2026 Outlook Turn Project Growth Into Better Cash? - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEJrOUFqYThrblA0UGRWb1NVRldLWHRVWDdkalhodUZwMHlET21YT25BM2VfeFdTVWJzLVNuSzZPZk5HTU5GUjdOTW0yUnpvY0FSY0pTeEh4Q0dCcXhXSFBhRHlVM3YzX2hPMWRrX1ZFbG9hNzl4TWFEMEVWLWU0Qy1OMUhZRk9VUnVpOUpab0dYZy0yQk1Fc1Z2X254cTY4WDhqSWVmOVZCcnBWdWhxMGJJQURybTdSdS0wN0stY2k?oc=5",
+    "published": "Wed, 09 Dec 2026 14:33:00 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjNfUzNVY0paS3JVa0xSMUxiOW8wM3hON2c5LU1XbTFzVWFsLXNwWDdGaEdHT0hfVW9mTVJjMGZRMlJYY1pVSXpYWW9naE9aR0dPeEFncXdTVEZDdlRDU3ZtbkJka2RaX0I1YnBsM0h4eGF4TDlmdkZqVDdaOHByamxXc1UtbXFJUE1SUzlxRVRvZ0JKUlpXU2xlVXFhcFNnQ3IteTg2Y29yWEFuSE1HT2dJT0VSVWN0eXduekRDYjY?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "TradingView",
+    "title": "Should You Buy ENLT as Growth Plans Face Premium Valuation and Debt? - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdjNfUzNVY0paS3JVa0xSMUxiOW8wM3hON2c5LU1XbTFzVWFsLXNwWDdGaEdHT0hfVW9mTVJjMGZRMlJYY1pVSXpYWW9naE9aR0dPeEFncXdTVEZDdlRDU3ZtbkJka2RaX0I1YnBsM0h4eGF4TDlmdkZqVDdaOHByamxXc1UtbXFJUE1SUzlxRVRvZ0JKUlpXU2xlVXFhcFNnQ3IteTg2Y29yWEFuSE1HT2dJT0VSVWN0eXduekRDYjY?oc=5",
+    "published": "Wed, 09 Dec 2026 14:33:00 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZkJuOThleHBMR1pSTEZfZk1hUXlfZ29PNl9vRTZiSEFLYnRvM0RMdUFrTXE0ZzVNZ1hOYzJPZHhlZHc2Tk5rLXhWSlpBVUhSaFUxWkktNUxEY1c3aG8yMzZteGJOa3djR1RvTUU0OWxUZFNuMTZMN1U1Z1d4MGs?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "Yahoo Finance",
+    "title": "ENLT Gains 19.2% in 1 Week: Can Project Growth Support More Upside? - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZkJuOThleHBMR1pSTEZfZk1hUXlfZ29PNl9vRTZiSEFLYnRvM0RMdUFrTXE0ZzVNZ1hOYzJPZHhlZHc2Tk5rLXhWSlpBVUhSaFUxWkktNUxEY1c3aG8yMzZteGJOa3djR1RvTUU0OWxUZFNuMTZMN1U1Z1d4MGs?oc=5",
+    "published": "Wed, 09 Dec 2026 14:33:00 GMT",
+    "language": "en"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pSFBpTm5KUzAxMmwzVldXNkRzal8ySjVBOTE4R3pySk1QQkt4TktPUnBSTFA3TW93cFdCY1N5dTVkbnE2cGMwQ3FESVN6c1FwaHpJT2NBQVlrVkxyN2dj?oc=5",
+    "company": "Enlight Renewable Energy",
+    "source": "Google News",
+    "publisher": "ביזפורטל",
+    "title": "חוות שרתים - כל הכתבות והמידע הקשורים לחוות שרתים - עמוד 6 - ביזפורטל",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pSFBpTm5KUzAxMmwzVldXNkRzal8ySjVBOTE4R3pySk1QQkt4TktPUnBSTFA3TW93cFdCY1N5dTVkbnE2cGMwQ3FESVN6c1FwaHpJT2NBQVlrVkxyN2dj?oc=5",
+    "published": "Sun, 06 Dec 2026 04:26:06 GMT",
     "language": "he"
   }
 ]
