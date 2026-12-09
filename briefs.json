@@ -28457,5 +28457,35 @@
     "tier": "noise",
     "reason": "This is a market wrap about the Tel Aviv Stock Exchange rising on coalition-talk progress, not a company-specific development for Enlight Renewable Energy; any macro or Israel-political effect on the thesis is too indirect to act on from this headline alone.",
     "headline_only": true
+  },
+  "0001178913-26-005617": {
+    "item": {
+      "id": "0001178913-26-005617",
+      "company": "Enlight Renewable Energy",
+      "source": "SEC EDGAR",
+      "publisher": "SEC",
+      "title": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005617/zk2636608.htm",
+      "published": "2026-12-09",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This 6-K only reports routine AGM results (auditor re-appointment, director re-elections, and RSU grants to non-executive directors) with no change to the pipeline, project financing, guidance, dividends, capital structure, or management roles that would affect the renewable growth thesis.",
+    "headline_only": false
+  },
+  "maya-1787926": {
+    "item": {
+      "id": "maya-1787926",
+      "company": "Enlight Renewable Energy",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "אירועים ועסקאות",
+      "url": "https://maya.tase.co.il/he/reports/1787926",
+      "published": "2026-12-09",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE category label ('Events and transactions') with no company-specific content, so nothing in it can be linked to Enlight's pipeline, financing, or policy watch items; it cannot be assessed as material and gives no basis to act.",
+    "headline_only": true
   }
 }
