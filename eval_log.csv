@@ -601,3 +601,7 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-10T14:59:37+00:00,Bank Hapoalim,Google News,Hapoalim again raising fees for payment app Bit - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-10T14:59:47+00:00,Bank Hapoalim,Google News,בפעם השנייה השנה: ביט מייקרת את העמלה עבור מי שמקבל כספים מעל הרף - כלכליסט,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-10T14:59:55+00:00,Bank Hapoalim,Google News,ביט מעלה שוב את עמלת קבלת הכספים - ערוץ 7,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T20:28:55+00:00,TSMC,Google News,"Taiwan Semiconductor Manufacturing (NYSE:TSM) Puts 1,536 Core HPC Chip Into Production - Yahoo Finan",noise,noise,0,False,noise,True
+2026-12-10T20:29:07+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-10T20:29:20+00:00,Bank Hapoalim,Google News,Bank Hapoalim US to finance $203M Manhattan project by Yakir Gabay - Ynetnews,noise,worth_a_look,1,True,noise,True
+2026-12-10T20:29:27+00:00,Bank Hapoalim,Google News,ביט מייקרת את עמלת קבלת תשלום ב-37.5% - YNET,worth_a_look,worth_a_look,0,False,worth_a_look,True
