@@ -31688,5 +31688,35 @@
     "tier": "noise",
     "reason": "The headline is a generic Hebrew-language article listing top-performing dual-listed stocks over 12 months, which is not specifically about Enlight Renewable Energy's renewable project pipeline, project financing, or policy exposure and gives no company-specific signal for the thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1ODNPa1ItV2lmX19ZVGdaREJvTkx0SWtyRGYwWWNmVjJTZ09xQ3BQVGRYel9sbkYxU2VYNzlGMkF4NFNneG5lQnFXdUlYZ2FvOUE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1ODNPa1ItV2lmX19ZVGdaREJvTkx0SWtyRGYwWWNmVjJTZ09xQ3BQVGRYel9sbkYxU2VYNzlGMkF4NFNneG5lQnFXdUlYZ2FvOUE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Singapore",
+      "title": "NICE Ltd. (NICE) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1ODNPa1ItV2lmX19ZVGdaREJvTkx0SWtyRGYwWWNmVjJTZ09xQ3BQVGRYel9sbkYxU2VYNzlGMkF4NFNneG5lQnFXdUlYZ2FvOUE?oc=5",
+      "published": "Wed, 09 Dec 2026 14:02:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic stock quote page for NICE Ltd., a software company unrelated to Nova's semiconductor process-control equipment thesis, so it is not really about Nova and carries no fundamental information.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbmhncDkzaHlEQWI4RUZDdlZYa1FqZ2dlQ2lybmcwYm9fNmVQbjRsZUZQdWlEd01fTi1jcGpkd3ptRHVUUjJ3bDJ1WDJWRUp6ZXF4Wko4ZjNFOVp6R29sekp1QjhmVTh2VS1EemdRWEhWVUdzdGwza21qaEFZSjlDVTBiMmliMHV3R3p2bExuajU5REF6MkNxM3V0YVVsSEMwUW9GemdpaEVGTkZuaVhlTTBBQzM2ZWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbmhncDkzaHlEQWI4RUZDdlZYa1FqZ2dlQ2lybmcwYm9fNmVQbjRsZUZQdWlEd01fTi1jcGpkd3ptRHVUUjJ3bDJ1WDJWRUp6ZXF4Wko4ZjNFOVp6R29sekp1QjhmVTh2VS1EemdRWEhWVUdzdGwza21qaEFZSjlDVTBiMmliMHV3R3p2bExuajU5REF6MkNxM3V0YVVsSEMwUW9GemdpaEVGTkZuaVhlTTBBQzM2ZWc?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "TipRanks",
+      "title": "Enlight Renewable Energy Shareholders Approve 2026 AGM Proposals - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbmhncDkzaHlEQWI4RUZDdlZYa1FqZ2dlQ2lybmcwYm9fNmVQbjRsZUZQdWlEd01fTi1jcGpkd3ptRHVUUjJ3bDJ1WDJWRUp6ZXF4Wko4ZjNFOVp6R29sekp1QjhmVTh2VS1EemdRWEhWVUdzdGwza21qaEFZSjlDVTBiMmliMHV3R3p2bExuajU5REF6MkNxM3V0YVVsSEMwUW9GemdpaEVGTkZuaVhlTTBBQzM2ZWc?oc=5",
+      "published": "Thu, 10 Dec 2026 08:25:14 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Shareholder approval of 2026 AGM proposals is routine governance with no clear change to the project pipeline, financing, or capital decisions, though it may include capital or board items worth confirming against the thesis of Israel, Europe and US renewable growth.",
+    "headline_only": true
   }
 }
