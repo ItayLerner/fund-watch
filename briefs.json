@@ -30483,5 +30483,553 @@
     "tier": "noise",
     "reason": "The headline is a generic pre-market wrap noting Nasdaq futures falling 1.1%, with no Camtek mention, so it is not about the company's advanced packaging inspection thesis and is a market-wide price move.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVWVoQzl4eHZURUMxa0s5VENUZ1FsMDVKdm1rT3k5eHBMOFJvaUFzckFPOXdhY3ZtRS02VktZc1JUSk51WXd2UWZvcGpBWjZ4VkxZVU8yVVc0RWYxN3A5cVBSYklWNW5vRUt0TUZiOEo?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVWVoQzl4eHZURUMxa0s5VENUZ1FsMDVKdm1rT3k5eHBMOFJvaUFzckFPOXdhY3ZtRS02VktZc1JUSk51WXd2UWZvcGpBWjZ4VkxZVU8yVVc0RWYxN3A5cVBSYklWNW5vRUt0TUZiOEo?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "החוזים על הנאסד\"ק יורדים 1.1%, אך הקוספי מוסיף 1.9% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1fVWVoQzl4eHZURUMxa0s5VENUZ1FsMDVKdm1rT3k5eHBMOFJvaUFzckFPOXdhY3ZtRS02VktZc1JUSk51WXd2UWZvcGpBWjZ4VkxZVU8yVVc0RWYxN3A5cVBSYklWNW5vRUt0TUZiOEo?oc=5",
+      "published": "Wed, 09 Dec 2026 22:09:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew market wrap about Nasdaq futures falling 1.1% while the Kospi rises 1.9%, with no mention of Camtek; it is not about Camtek's advanced-packaging inspection demand, guidance, customers, export rules, or competition, so it is not actionable for the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVW1YMXlZcmozdV9GRzlKY0FZOHVvRnRnMkN3Mmd3TTBNV2N6eXJVTUxCMnZqYlpRSFdTUkdlVzNQSWRTU2lHR25BbWJsUm5jajJZZTRTd1FWUFRYR3pfbnZaU04ydFdxNEl1Mk1UUkh5SFU3V3dqeHFDRGN5eDNyVGdEbDVDa2pyLXRtUG1wemx1QjhUMUk3QW92ZlBEQTkwX2l0cE5IZGd5ZTZxY0lIaXN6eU95WGpMOWxGS3hraGlkdGlu?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVW1YMXlZcmozdV9GRzlKY0FZOHVvRnRnMkN3Mmd3TTBNV2N6eXJVTUxCMnZqYlpRSFdTUkdlVzNQSWRTU2lHR25BbWJsUm5jajJZZTRTd1FWUFRYR3pfbnZaU04ydFdxNEl1Mk1UUkh5SFU3V3dqeHFDRGN5eDNyVGdEbDVDa2pyLXRtUG1wemx1QjhUMUk3QW92ZlBEQTkwX2l0cE5IZGd5ZTZxY0lIaXN6eU95WGpMOWxGS3hraGlkdGlu?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "TIKR.com",
+      "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVW1YMXlZcmozdV9GRzlKY0FZOHVvRnRnMkN3Mmd3TTBNV2N6eXJVTUxCMnZqYlpRSFdTUkdlVzNQSWRTU2lHR25BbWJsUm5jajJZZTRTd1FWUFRYR3pfbnZaU04ydFdxNEl1Mk1UUkh5SFU3V3dqeHFDRGN5eDNyVGdEbDVDa2pyLXRtUG1wemx1QjhUMUk3QW92ZlBEQTkwX2l0cE5IZGd5ZTZxY0lIaXN6eU95WGpMOWxGS3hraGlkdGlu?oc=5",
+      "published": "Thu, 10 Dec 2026 01:04:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an opinion piece on share price and valuation multiples (16x earnings vs 20x 5-year average) with no new company fact, guidance, capex, or advanced-node/packaging development that bears on TSMC's AI-chip thesis, so it is a short-term price-level story rather than a change to the investment case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGRrRGZHa2RFR0R1bHlPSHJ4OENkY2tLbGZSLXI5cVgycV9VY2lISmxqQ0VuNkRpankxM0YydUx1RURfYzIwTWptS0N0Qmp0ZHBiUXZDR1FlV3htZ1V3U2p6NFdSSXNOclZqbV81dGFyQVJ2M1MzRTJvRlhmOXgxZU84QUFCazlLekhISzU1bzBaeTRtM1FCRmNibw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGRrRGZHa2RFR0R1bHlPSHJ4OENkY2tLbGZSLXI5cVgycV9VY2lISmxqQ0VuNkRpankxM0YydUx1RURfYzIwTWptS0N0Qmp0ZHBiUXZDR1FlV3htZ1V3U2p6NFdSSXNOclZqbV81dGFyQVJ2M1MzRTJvRlhmOXgxZU84QUFCazlLekhISzU1bzBaeTRtM1FCRmNibw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTGRrRGZHa2RFR0R1bHlPSHJ4OENkY2tLbGZSLXI5cVgycV9VY2lISmxqQ0VuNkRpankxM0YydUx1RURfYzIwTWptS0N0Qmp0ZHBiUXZDR1FlV3htZ1V3U2p6NFdSSXNOclZqbV81dGFyQVJ2M1MzRTJvRlhmOXgxZU84QUFCazlLekhISzU1bzBaeTRtM1FCRmNibw?oc=5",
+      "published": "Fri, 04 Dec 2026 15:35:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock-comparison opinion piece about TSMC and ASML with no new company event, so it is not material and does not change the thesis of TSMC as the leading advanced-chip maker for AI.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qQThUWmhnWkl4Z2xPdzBXWkU4UmVmcEZYNVVEb0JUcUR5NF95VG9ZS1RBX0VpakdpLVRCaHZmSmZIZllrSzFuV2hPZ2luLXBlcERPX00wRVRnTVI0NkxQVnprazV3QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qQThUWmhnWkl4Z2xPdzBXWkU4UmVmcEZYNVVEb0JUcUR5NF95VG9ZS1RBX0VpakdpLVRCaHZmSmZIZllrSzFuV2hPZ2luLXBlcERPX00wRVRnTVI0NkxQVnprazV3QQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "פער של מיליארדים: הבנק שהרוויח כמעט 3 מיליארד שקל ברבעון, וזה שהסתפק ב\"רק\" 583 מיליון - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qQThUWmhnWkl4Z2xPdzBXWkU4UmVmcEZYNVVEb0JUcUR5NF95VG9ZS1RBX0VpakdpLVRCaHZmSmZIZllrSzFuV2hPZ2luLXBlcERPX00wRVRnTVI0NkxQVnprazV3QQ?oc=5",
+      "published": "Tue, 08 Dec 2026 08:11:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline compares quarterly profits of several Israeli banks in a sector-wide comparison and is not specifically about Bank Leumi's results, guidance, capital return, or any company-specific event, so it does not change the thesis of strong profitability and capital return at Leumi.",
+    "headline_only": true
+  },
+  "maya-1787974": {
+    "item": {
+      "id": "maya-1787974",
+      "company": "Shufersal",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "ביהמ\"ש דחה בקשת האישור כתובענה ייצוגית בק\"ע אתר אינטרנט בשם \"ישיר למהדרין\"",
+      "url": "https://maya.tase.co.il/he/reports/1787974",
+      "published": "2026-12-10",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns a court ruling on a class-action motion against a website called \"Yashir LaMehadrin\" and does not name Shufersal, so it doesn't clearly bear on its margins, online growth, or other thesis points.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53WC16akhKWUMzNDRFam84OC1DX05LVnVOMmg3R0d4Sm56Y0xseDFVNS1HdS00NS1wc2xZZnBCTEVOTHVDbXRwRFlUSzRobXYxVG5oWFUyc1NfZzl4cnJfVnYwV3dSQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53WC16akhKWUMzNDRFam84OC1DX05LVnVOMmg3R0d4Sm56Y0xseDFVNS1HdS00NS1wc2xZZnBCTEVOTHVDbXRwRFlUSzRobXYxVG5oWFUyc1NfZzl4cnJfVnYwV3dSQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 420.000 call (NVMI270219C00420000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53WC16akhKWUMzNDRFam84OC1DX05LVnVOMmg3R0d4Sm56Y0xseDFVNS1HdS00NS1wc2xZZnBCTEVOTHVDbXRwRFlUSzRobXYxVG5oWFUyc1NfZzl4cnJfVnYwV3dSQQ?oc=5",
+      "published": "Sun, 06 Dec 2026 16:41:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an options contract on NVMI, not news about Nova's business, competitive position, guidance, or capital decisions relevant to its AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tUVJibjhPUUQwNlc2SVhXSTJHUEk3Z0NZa09jUm8tY1VFX1g2M1JhMl9HMnByVFVMZFhoeDIxTFVlTjNJWjdPUGlqUjVMcHhUcHAtd0NpejJTRk9WUHVDWDJEOGdzWVhnblJuNG5JeG45b0FBbEE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tUVJibjhPUUQwNlc2SVhXSTJHUEk3Z0NZa09jUm8tY1VFX1g2M1JhMl9HMnByVFVMZFhoeDIxTFVlTjNJWjdPUGlqUjVMcHhUcHAtd0NpejJTRk9WUHVDWDJEOGdzWVhnblJuNG5JeG45b0FBbEE?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "הבורסה בתל אביב ננעלה בירידות - המשקיעים ממתינים לחילופי שלטון והשבעת ממשלה - פורום שוק ההון הישראלי - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tUVJibjhPUUQwNlc2SVhXSTJHUEk3Z0NZa09jUm8tY1VFX1g2M1JhMl9HMnByVFVMZFhoeDIxTFVlTjNJWjdPUGlqUjVMcHhUcHAtd0NpejJTRk9WUHVDWDJEOGdzWVhnblJuNG5JeG45b0FBbEE?oc=5",
+      "published": "Wed, 09 Dec 2026 16:36:31 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a Tel Aviv market wrap about general index moves and government transition, not a Camtek-specific development, so it has no bearing on the thesis of AI-driven advanced packaging inspection demand.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fSkI3LXFhek1VcFl6X3lIUkhRdnZrSDhuSFpmYjNrUFJfVTE0bmM3NDcwOTF2SmM2eWRzOTdteVlGZVBLay1JNVpSalFwUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fSkI3LXFhek1VcFl6X3lIUkhRdnZrSDhuSFpmYjNrUFJfVTE0bmM3NDcwOTF2SmM2eWRzOTdteVlGZVBLay1JNVpSalFwUQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "C14",
+      "title": "יום השבעת הממשלה: הבורסה נצבעת באדום - והשקל נחלש - C14",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fSkI3LXFhek1VcFl6X3lIUkhRdnZrSDhuSFpmYjNrUFJfVTE0bmM3NDcwOTF2SmM2eWRzOTdteVlGZVBLay1JNVpSalFwUQ?oc=5",
+      "published": "Thu, 10 Dec 2026 08:50:37 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general Israeli market wrap about the stock exchange falling and the shekel weakening on a government-anniversary day, not specific to Camtek, so it does not bear on AI-driven advanced-packaging inspection demand, guidance, orders, export restrictions, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yc2dvczB4c09NOW9pUWduRGxLUGpCQ0R4Z3Bsc1VCLVc5LTFYbU5qRXBUM3RDVThuREdNeDVTYWhXNWNfTk5tZ0VkOGhVZFo5ck9yN2loWS1IRDZ2Q0NSM2JxSEYzaXgy?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yc2dvczB4c09NOW9pUWduRGxLUGpCQ0R4Z3Bsc1VCLVc5LTFYbU5qRXBUM3RDVThuREdNeDVTYWhXNWNfTk5tZ0VkOGhVZFo5ck9yN2loWS1IRDZ2Q0NSM2JxSEYzaXgy?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "נעילה מעורבת בתל אביב; מניות הבנקים טיפסו, OPC זינקה במעל 10% - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yc2dvczB4c09NOW9pUWduRGxLUGpCQ0R4Z3Bsc1VCLVc5LTFYbU5qRXBUM3RDVThuREdNeDVTYWhXNWNfTk5tZ0VkOGhVZFo5ck9yN2loWS1IRDZ2Q0NSM2JxSEYzaXgy?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a Tel Aviv market wrap about banks and OPC shares; it is not about Camtek, so it has no bearing on the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mNm1oaXBUbUU1TUI3Ni1ieVA0Wmh2RF9TeGZJM3hTenFIeGRVSGkyZWFkUTk3NkVEaHp6Njg2NDg3cXFUaXg0N0N4NzNUUDdnWjNMemV2WU5IQy1lSXV3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mNm1oaXBUbUU1TUI3Ni1ieVA0Wmh2RF9TeGZJM3hTenFIeGRVSGkyZWFkUTk3NkVEaHp6Njg2NDg3cXFUaXg0N0N4NzNUUDdnWjNMemV2WU5IQy1lSXV3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "הדולר מתחזק, אורמת במוקד: לקראת פתיחת המסחר בת\"א - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mNm1oaXBUbUU1TUI3Ni1ieVA0Wmh2RF9TeGZJM3hTenFIeGRVSGkyZWFkUTk3NkVEaHp6Njg2NDg3cXFUaXg0N0N4NzNUUDdnWjNMemV2WU5IQy1lSXV3?oc=5",
+      "published": "Thu, 10 Dec 2026 07:36:24 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a pre-market Tel Aviv market preview about the dollar and Ormat, not about Camtek; it has no bearing on Camtek's advanced packaging inspection thesis, guidance, customers, or export exposure.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Bloomberg.com",
+      "title": "TSMC’s Revenue Jumps 64% in Sign of Strong AI Demand Momentum - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcjhqUmdyNXZZMXRldHNPWFQ4dmRlNm1iWWRoaWtvVjJfQ3hfSjROUWh4ZnZ1V1lhVUFSWUQybzY2QW11VjZCc2FGdHVtdXJLLU4yTXJzQ2NxbVhERm5CaVBmTDRqRHB1blB1TGwwSjJMOXhobzJERUY4Sks3b19iMXpPa051Sk11YUk5Q1l2ZW1mZUVmVmRnTWp6U3o5d2ZXZXFic0pQVHhxcmgzYXVvWA?oc=5",
+      "published": "Thu, 10 Dec 2026 05:40:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A 64% revenue jump is a strong monthly revenue signal directly tied to the thesis of AI advanced-chip demand, so it bears on earnings power and the core watch item of monthly revenue.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "CNBC",
+      "title": "TSMC’s November sales jump as AI chip demand stays strong - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5",
+      "published": "Thu, 10 Dec 2026 05:56:13 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "TSMC's monthly revenue is a watched metric, and a strong November sales jump driven by AI chip demand bears directly on the thesis of leading advanced-chip manufacturing for AI.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC November revenue NT$561.9bn, +63.5% YoY, -4.3% MoM; YTD +45.3%; fifth Arizona fab breaks ground",
+      "summary": "November revenue was NT$561.91bn ($17bn), up 63.5% YoY and down 4.3% from October. Revenue for January to November reached NT$5,047.52bn, up 45.3% YoY, so November growth ran well above the year-to-date pace. Separately, TSMC broke ground last week on its fifth advanced fab in Phoenix, with Trump, Tim Cook and senior AMD, Broadcom and Qualcomm executives attending.",
+      "why_it_matters": "November's YoY growth running well ahead of the 45.3% year-to-date pace points to accelerating AI and HPC demand into year-end, which supports the earnings-power leg of the thesis. Fab 5 in Arizona extends the US capex commitment and political goodwill on tariffs, but adds to the higher-cost overseas footprint that weighs on margins.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "November revenue was NT$561.91bn, up 63.5% YoY and down 4.3% MoM.",
+          "quote": "reported November revenue of 561.91 billion New Taiwan dollars ($17 billion), up 63.5% from a year earlier and down 4.3% from the previous month.",
+          "verified": true
+        },
+        {
+          "claim": "Revenue for the first 11 months of 2026 rose 45.3% YoY to NT$5,047.52bn.",
+          "quote": "Revenue for the first 11 months of 2026 rose 45.3% from a year earlier to NT$5,047.52 billion",
+          "verified": true
+        },
+        {
+          "claim": "Taiwan's November exports rose 44.8% YoY to $92.73bn, driven by AI, HPC, cloud shipments and higher prices.",
+          "quote": "Strong shipments tied to AI, high-performance computing and cloud services, along with higher prices, helped drive export growth, the ministry said.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC broke ground on its fifth advanced fab in Phoenix, Arizona.",
+          "quote": "TSMC broke ground on its fifth advanced semiconductor factory in Phoenix, Arizona, last week.",
+          "verified": true
+        },
+        {
+          "claim": "The groundbreaking was attended by Trump and senior executives of key customers.",
+          "quote": "The ceremony was attended by President Donald Trump, Apple Executive Chair Tim Cook and senior executives from AMD, Broadcom and Qualcomm.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Was November's 4.3% sequential decline driven by shipment timing or by softer node mix, and does it change the Q4 revenue outlook?",
+        "What is the capex budget and target node for Arizona fab 5, and how much margin dilution from overseas fabs should we expect as the US footprint scales?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor: the key fact on Taiwan's exports (44.8% YoY to $92.73bn) cites a quote that does not contain those figures. The numbers are correct and appear elsewhere in the source.",
+        "Minor: why_it_matters says Fab 5 brings 'political goodwill on tariffs' and that higher-cost overseas fabs 'weigh on margins'. Neither point is in the source; both are analyst interpretation, not reported facts."
+      ],
+      "explanation": "Every number in Agent A's brief matches the source: November revenue of NT$561.91bn, +63.5% YoY and -4.3% MoM, and January–November revenue of NT$5,047.52bn, +45.3%. The attendee list at the fifth Phoenix fab groundbreaking is also correct. The material tier is justified for two reasons. First, the company's own monthly revenue shows November growth running well above the year-to-date pace, which bears directly on long-term earnings power in the AI chip thesis. Second, breaking ground on a fifth advanced fab is a project milestone and a significant capital-allocation decision. The rubric lists both earnings data and project milestones as material, so Agent B's worth_a_look understates the item. Agent A's brief is faithful apart from a mis-cited quote and some interpretive commentary that goes beyond the source."
+    }
+  },
+  "maya-1788029": {
+    "item": {
+      "id": "maya-1788029",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788029",
+      "published": "2026-12-10",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline names no company, but a TASE notice of a change in share count could signal dilution or a capital action, which bears on the thesis's capital-raise watch item, so it needs checking against Menif before any further weight is given.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Menif buys back 11,500 shares at ILS 21.338 (ILS 245k) under its November program; 27.93% executed",
+      "summary": "On 09/12/2026 Menif repurchased 11,500 shares on-exchange at ILS 21.338, for ILS 245,387, under the buyback program reported on 17/11/2026. Treasury holdings rise to 675,049 shares, 1.09% of issued capital. Cumulative execution of the program now stands at 27.93%.",
+      "why_it_matters": "This is routine execution of an already-announced program, and the amount is immaterial to capital or leverage. It signals management sees value at around ILS 21, but cash spent on buybacks is capital not deployed into loan book growth.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "11,500 shares repurchased on 09/12/2026",
+          "quote": "כמות המניות נשוא השינוי: + 11,500",
+          "verified": true
+        },
+        {
+          "claim": "Purchase price ILS 21.338 per share",
+          "quote": "שער העסקה ב שקל חדש : 21.338",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration ILS 245,387",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 245,387",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now total 675,049",
+          "quote": "מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 675,049",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares equal 1.09% of issued capital",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 1.09",
+          "verified": true
+        },
+        {
+          "claim": "Program 27.93% executed; program reported 17/11/2026",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 27.93",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How does the buyback fit with equity needs for planned loan book growth and leverage targets, and at what point would you pause repurchases?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Minor: the last key fact combines the 27.93% execution rate with the 17/11/2026 program report date, but the quote supports only the execution rate. The date does appear elsewhere in the source."
+      ],
+      "explanation": "The filing is a routine report of daily buyback execution under a program already announced on 17/11/2026. It covers 11,500 shares for about ILS 245k, taking treasury holdings to 1.09% of issued capital. Nothing changes the buyback program itself, and the amount is immaterial to capital, leverage or the loan-growth thesis. Like a routine dividend payment notice, it is noise. Agent A's numbers all match the source: date, price 21.338, total 245,387, treasury shares 675,049, 1.09%, 27.93% executed, and program date 17/11/2026. The 'why it matters' commentary is reasonable interpretation rather than a factual claim."
+    }
+  },
+  "maya-1787976": {
+    "item": {
+      "id": "maya-1787976",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1787976",
+      "published": "2026-12-10",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline names no company and reads as a routine TASE share-count notice, but a change in share count could reflect buyback cancellation or issuance, which bears on the thesis's capital-return point, so it's worth confirming whether it concerns Bank Leumi.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi buys back 121,120 shares at NIS 73.804 (~NIS 8.9m); program 46.78% executed",
+      "summary": "On 09/12/2026 Leumi repurchased 121,120 shares at NIS 73.804 for NIS 8.94m under the buyback program reported on 19/05/2026. Cumulative execution of the program now stands at 46.78%. Dormant (treasury) shares total 150,476,321, or 9.31% of issued capital.",
+      "why_it_matters": "This is routine daily execution of an existing buyback, with no change to the program's size or policy, so it adds nothing new to the capital-return thesis. Execution at under half of the program roughly seven months in is the only data point worth tracking.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shares repurchased in the transaction",
+          "quote": "כמות המניות נשוא השינוי: + 121,120",
+          "verified": true
+        },
+        {
+          "claim": "Purchase price per share in NIS",
+          "quote": "שער העסקה ב שקל חדש : 73.804",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 8,939,140.48",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative program execution after this purchase",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 46.78",
+          "verified": true
+        },
+        {
+          "claim": "Buyback program was reported on 19 May 2026",
+          "quote": "תאריך הדיווח על תכנית הרכישה: 19/05/2026",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares as a share of issued capital",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 9.31",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a routine immediate report of one day's execution, 121,120 shares at NIS 73.804 (about NIS 8.94m), under the existing buyback plan reported on 19/05/2026. It does not change the program's size, terms or capital-return policy. That makes it routine execution of an already-known capital decision, which is noise. The purchase is tiny next to 1.47bn voting shares, and cumulative execution of 46.78% is just a progress update. Agent B's worth_a_look adds nothing that is new. Every figure in Agent A's brief matches the source: shares, price, total consideration, 46.78% execution, the 19/05/2026 plan date, 150,476,321 dormant shares and 9.31% of issued capital. 'Roughly seven months in' is a fair approximation of 19 May to 9 Dec. Leaving out that the purchase was off-exchange under a safe-harbor plan is not an error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZHpzVWFPXzlGTU9wdHVVUmxwdEhuZVZQcWU3dUk4VGNRWW9LVzE0dG9fVUp2OV9iaVV4c0hFUnNNYnpYQ1ZEaTI1YXJoeVEzWFR1YWpHMzdUcFRlVWtQNWVOYm9qdERP?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZHpzVWFPXzlGTU9wdHVVUmxwdEhuZVZQcWU3dUk4VGNRWW9LVzE0dG9fVUp2OV9iaVV4c0hFUnNNYnpYQ1ZEaTI1YXJoeVEzWFR1YWpHMzdUcFRlVWtQNWVOYm9qdERP?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "בנק הפועלים מעלה את העמלות באפליקציית ביט - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yZHpzVWFPXzlGTU9wdHVVUmxwdEhuZVZQcWU3dUk4VGNRWW9LVzE0dG9fVUp2OV9iaVV4c0hFUnNNYnpYQ1ZEaTI1YXJoeVEzWFR1YWpHMzdUcFRlVWtQNWVOYm9qdERP?oc=5",
+      "published": "Thu, 10 Dec 2026 10:43:36 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Bank Hapoalim raising fees on its Bit payment app is a minor pricing change affecting fee income and competitive positioning in digital payments, relevant context for the profitability thesis but unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim's bit raises receiving fee to 1.1% from 0.8% above NIS 25k/yr from Jan 2027, its second hike in eight months",
+      "summary": "From 1 January 2027, bit will charge 1.1% on annual receipts above NIS 25k, up from 0.8%. It is the second increase in eight months and puts the fee about 83% above the original 0.6% charge introduced in January 2025. Hapoalim says the change affects about 9% of roughly 3.7M active users, while Discount's PayBox lets users receive up to NIS 50k a year free, or NIS 100k for its credit-card holders.",
+      "why_it_matters": "Hapoalim is still trying to make a historically loss-making payments app pay, and the revenue at stake is immaterial at group level. The risk is competitive: bit's heaviest users have a cheaper PayBox alternative, and interoperability is coming, so this monetisation push may test how sticky bit's lead really is.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "The fee on receiving money rises to 1.1% from 0.8% starting 1 January 2027.",
+          "quote": "החל מ־1 בינואר 2027 תעמוד עמלת קבלת הכספים על 1.1%, לעומת 0.8% כיום - התייקרות של 37.5%",
+          "verified": true
+        },
+        {
+          "claim": "The fee applies only to amounts received above NIS 25k per calendar year.",
+          "quote": "העמלה תמשיך לחול רק על סכומים שיתקבלו מעבר לרף של 25 אלף שקל בשנה קלנדרית",
+          "verified": true
+        },
+        {
+          "claim": "This is the second hike in eight months: the fee started at 0.6% in January 2025 and rose to 0.8% in May, about 83% cumulative over two years.",
+          "quote": "בינואר 2025 החלה ביט לגבות לראשונה עמלה על קבלת כספים מעבר לרף השנתי, בשיעור של 0.6%, ובמאי האחרון העלתה אותה ל־0.8%. עם כניסת התעריף החדש לתוקף, העמלה תשלים התייקרות מצטברת של כ־83% בתוך שנתיים.",
+          "verified": true
+        },
+        {
+          "claim": "The payment apps have historically lost money for the banks, partly because of clearing fees on credit-card-funded transfers.",
+          "quote": "אפליקציות התשלומים, שהסבו להם לאורך השנים הפסדים, בין היתר בשל עמלות הסליקה הכרוכות בהעברת כספים באמצעות כרטיסי אשראי",
+          "verified": true
+        },
+        {
+          "claim": "Discount's PayBox offers higher free receiving thresholds: NIS 50k on its basic plan and NIS 100k for its credit-card holders.",
+          "quote": "פייבוקס שבבעלות בנק דיסקונט, מאפשרת כיום למשתמשיה לקבל עד 50 אלף שקל בשנה ללא עמלה במסלול הבסיסי, ועד 100 אלף שקל בשנה למחזיקי כרטיס האשראי שלה",
+          "verified": true
+        },
+        {
+          "claim": "Hapoalim says the change affects about 9% of roughly 3.7M active bit users.",
+          "quote": "העדכון צפוי להיות רלוונטי רק עבור כ-9% מכלל המשתמשים באפליקציה",
+          "verified": true
+        },
+        {
+          "claim": "bit's maximum stored balance was recently raised to NIS 50k from NIS 20k.",
+          "quote": "תקרת הצבירה האפשרית ביתרה באפליקציית ביט עלתה לאחרונה מ-20 אלף שקל ל-50 אלף שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What are bit's current operating loss and the target path to breakeven, and how much do the fee increases contribute?",
+        "Are you seeing high-volume users move to PayBox, and how will bit–PayBox interoperability affect bit's share and pricing power?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1787969": {
+    "item": {
+      "id": "maya-1787969",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מרשם בעלי מניות, שינויים ומצבת הון-פדיון חלקי - פועלים אג\"ח 200",
+      "url": "https://maya.tase.co.il/he/reports/1787969",
+      "published": "2026-12-10",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE shareholder register and partial redemption notice for Bank Hapoalim's competitor Bank Leumi-style bond series 'Poalim' ... specifically Poalim bond series 200, a routine debt redemption/registry filing that does not change the bank's profitability, capital return, or balance sheet thesis in a meaningful way.",
+    "headline_only": true
+  },
+  "maya-1787948": {
+    "item": {
+      "id": "maya-1787948",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1787948",
+      "published": "2026-12-10",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is an unnamed TASE notice on a change in share count, which could touch dilution or buyback cancellation for the thesis's capital-return story, but it doesn't clearly name Bank Hapoalim and may be a routine dormant-share administrative filing, so it needs verification before acting.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim buys back 114,272 shares for NIS 8.4m; four-phase program 15.13% executed, Phase A 64.11%",
+      "summary": "On 09/12/2026 Bank Hapoalim repurchased 114,272 shares at an average NIS 73.605 (range NIS 73.08–74.25), for about NIS 8.41m, under the program announced 16/11/2026. Treasury shares now total 35,035,897, or 2.62% of issued capital. Cumulative execution is 15.13% of the full four-phase program and 64.11% of Phase A.",
+      "why_it_matters": "This is routine execution of an existing buyback with no change to size or policy, and the daily tranche is immaterial. The pace (Phase A nearly two-thirds done within about a month of announcement) suggests capital return is on track.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shares repurchased on 09/12/2026",
+          "quote": "כמות המניות נשוא השינוי: + 114,272",
+          "verified": true
+        },
+        {
+          "claim": "Average purchase price NIS 73.605",
+          "quote": "שער העסקה ב שקל חדש : 73.605",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration about NIS 8.41m",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 8,410,990.56",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now 2.62% of issued capital",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 2.62",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative execution of the full program is 15.13%",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 15.13",
+          "verified": true
+        },
+        {
+          "claim": "Phase A of the program is 64.11% executed",
+          "quote": "שיעור הביצוע המצטבר של שלב א' בתוכנית הרכישה עומד על 64.11%.",
+          "verified": true
+        },
+        {
+          "claim": "Program was announced 16/11/2026",
+          "quote": "תאריך הדיווח על תכנית הרכישה: 16/11/2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What conditions (capital ratios, regulatory approval, security situation) govern moving from Phase A to Phases B–D of the buyback?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said noise, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing is a routine daily disclosure of buyback execution under a program already announced on 16/11/2026. It reports 114,272 shares bought on 09/12/2026 at an average NIS 73.605, about NIS 8.41m in total. Treasury shares now stand at 35,035,897, or 2.62% of issued capital. Cumulative execution is 15.13% of the four-phase program and 64.11% of Phase A. Nothing changes the program's size, terms or capital-return policy, and the tranche is tiny relative to the bank. A material tier would need a change in buyback or dividend policy, which this is not. Agent B's material call overstates a routine execution notice. Agent A's figures all match the source: share count, average price, NIS 73.08–74.25 range, consideration, treasury total and percentage, execution rates, and program date. The comment about Phase A's pace is a reasonable inference, since about three weeks passed between the program report and this trade. The brief is faithful."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kaFJQY1ZNSHM4aGpGR0s0QlpHV3pvWlQwTFBtTEtKa1JMUlF5YjVMTG93SUJFMkMtZGEzZzgxcDBqaFRqVUdCSVRiblo1Xy1LeGJ3c0k5REJxTGp4amZxUlBSZnBCdEQ0REFSV0J1LUJhMHht?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kaFJQY1ZNSHM4aGpGR0s0QlpHV3pvWlQwTFBtTEtKa1JMUlF5YjVMTG93SUJFMkMtZGEzZzgxcDBqaFRqVUdCSVRiblo1Xy1LeGJ3c0k5REJxTGp4amZxUlBSZnBCdEQ0REFSV0J1LUJhMHht?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "ENLT Gains 19.2% in 1 Week: Can Project Growth Support More Upside? - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kaFJQY1ZNSHM4aGpGR0s0QlpHV3pvWlQwTFBtTEtKa1JMUlF5YjVMTG93SUJFMkMtZGEzZzgxcDBqaFRqVUdCSVRiblo1Xy1LeGJ3c0k5REJxTGp4amZxUlBSZnBCdEQ0REFSV0J1LUJhMHht?oc=5",
+      "published": "Wed, 09 Dec 2026 14:33:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a short-term price-move story (19.2% weekly gain) with no new company-specific fact about project operation, financing, guidance, or policy, so it does not change the thesis on the Israel, Europe and US renewable pipeline.",
+    "headline_only": true
   }
 }
