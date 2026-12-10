@@ -543,3 +543,51 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-09T23:48:21+00:00,Navitas Petroleum,Google News,Falklands Oil Project Sparks Fresh UK-Argentina Dispute - Dosya Haber,worth_a_look,material,1,True,material,True
 2026-12-09T23:48:27+00:00,Navitas Petroleum,Google News,Argentina sanctions five more companies over oil near the Falkland Islands ᐉ News from Fakti.bg - Wo,material,material,0,False,material,True
 2026-12-09T23:48:33+00:00,Shufersal,Google News,שופרסל שוברת את שוק דגני הבוקר: השיקה מותגים חדשים שיימכרו בזול - אייס,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T05:59:55+00:00,Menif Financial Services,Google News,"מנכ""ל מניף: ""אם מחר המחירים יירדו ב־10% בבת אחת, ברור שמצב מניף יהיה פחות טוב"" - כלכליסט",material,material,0,False,material,True
+2026-12-10T06:00:00+00:00,Navitas Petroleum,Google News,Argentina sanctions three 'Israeli' funds over disputed Falklands oil project - Roya News,material,material,0,False,material,True
+2026-12-10T06:00:05+00:00,Navitas Petroleum,Google News,Argentina Targets Four Firms Over Falklands Oil Project - SuaraGarut.ID,material,material,0,False,material,True
+2026-12-10T06:00:09+00:00,Shufersal,Google News,Shufersal launches cheap cereals as Israeli supermarkets compete - The Jerusalem Post,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:00:13+00:00,Shufersal,Google News,Shufersal stock: Profit falls as Hyper Neto launch is planned - AD HOC NEWS,material,material,0,False,material,True
+2026-12-10T06:00:30+00:00,Shufersal,Google News,שופרסל מחזקת את פעילות היבוא הישיר והעצמאי בשוק דגני הבוקר במסגרת אסטרטגיית The Brands - אולמרקטינג,noise,worth_a_look,1,True,noise,True
+2026-12-10T06:00:35+00:00,TSMC,Google News,"Golden shovels, ‘YMCA,’ a $100 billion math error: Inside Trump’s Phoenix TSMC visit - Phoenix New T",material,material,0,False,material,True
+2026-12-10T06:00:38+00:00,TSMC,Google News,President Trump Delivers Historic Investment in American Technological Dominance - The White House (,material,material,0,False,material,True
+2026-12-10T06:00:43+00:00,Bank Leumi,Google News,Leumi Partners in advanced talks to acquire 10% of Tnuva at NIS 12 billion valuation - CTech,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:00:48+00:00,Navitas Petroleum,Google News,Argentina Moves to Sanction Subsea 7 Over Sea Lion Project - Wisevoter,material,material,0,False,material,True
+2026-12-10T06:00:53+00:00,Navitas Petroleum,Google News,"Argentina Targets Subsea 7, Navitas Investors in Sea Lion Sanctions - News and Statistics - IndexBox",material,material,0,False,material,True
+2026-12-10T06:01:08+00:00,Navitas Petroleum,Google News,Navitas Petroleum stock faces Argentina sanctions proceedings - AD HOC NEWS,material,material,1,True,material,True
+2026-12-10T06:01:13+00:00,TSMC,Google News,Taiwan Semiconductor Starts Plant Construction in Arizona - Advanced Manufacturing,material,material,0,False,material,True
+2026-12-10T06:01:16+00:00,TSMC,Google News,Why Is Taiwan Semiconductor Manufacturing (TSM) Reconsidering A Longtan Fab In Taiwan? - Yahoo Finan,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:01:20+00:00,Bank Leumi,Google News,Leumi Partners signs MOU to buy 10% Tnuva stake - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:01:39+00:00,Bank Leumi,Google News,לאומי פרטנרס חתמה על מזכר הבנות לרכישת 10% ממניות תנובה תמורת 1.2 מיליארד שקל - וואלה,worth_a_look,material,1,True,worth_a_look,True
+2026-12-10T06:01:49+00:00,Bank Leumi,Google News,לאומי פרטנרס רוכשת 10% מתנובה לפי שווי חברה של 1.2 מיליארד שקל - ספונסר,worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-10T06:01:54+00:00,Bank Leumi,Google News,לאומי חתם על מזכר הבנות לרכישת 10% מתנובה ב-1.2 מיליארד שקל - כלכליסט,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:01:57+00:00,Bank Leumi,Google News,טלטלה בשוק מוצרי החלב בישראל: עסקת הענק של תנובה ובנק לאומי - מעריב,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:02:01+00:00,Bank Leumi,Google News,לאומי רוכש 10% מתנובה ב-1.2 מיליארד שקל - כלכליסט,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:02:23+00:00,Bank Leumi,Google News,בנק לאומי נכנס לתנובה: ירכוש 10% מהמניות תמורת 1.2 מיליארד שקל - אייס,worth_a_look,material,1,True,worth_a_look,True
+2026-12-10T06:02:31+00:00,Shufersal,Google News,"אושר עד, שופרסל ויוחננוף יגיבו? הרשת שמוכרת בשר במאות שקלים פחות - אייס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:02:47+00:00,TSMC,Google News,TSMC clarifies U.S. investment remains at US$265 billion - Focus Taiwan,worth_a_look,material,2,True,material,True
+2026-12-10T06:03:08+00:00,Bank Leumi,Google News,"בנק לאומי מתקרב לתנובה - ויש פרט אחד שצריך להטריד את הצרכנים | ד""ר חזי גור מזרחי - מעריב",worth_a_look,material,2,True,worth_a_look,True
+2026-12-10T06:03:15+00:00,Bank Leumi,Google News,"מנכ""ל בנק לאומי הציג את הבשורה, הלקוחות תקפו: ""לא תחרותיים"" - אייס",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:03:25+00:00,TSMC,Google News,Trump celebrates expansion of Phoenix semiconductor manufacturing company - Arizona Capitol Times,worth_a_look,material,1,True,worth_a_look,True
+2026-12-10T06:03:30+00:00,Bank Leumi,Google News,Leumi Partners signs memorandum of understanding to acquire 10% of Tnuva shares for NIS 1.2 billion ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:03:34+00:00,Bank Leumi,Google News,Bank Leumi stock: Leumi Partners signs NIS 1.2 billion Tnuva MOU - ad-hoc-news.de,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:03:42+00:00,Menif Financial Services,Google News,"מניף לוחצת על הבלמים בהלוואות לנדל""ן: ""אנחנו בסערה, לא צריך לחלק כסף בכוח"" - כלכליסט",material,material,0,False,material,True
+2026-12-10T06:03:52+00:00,Bank Leumi,Maya,חברת הדירוג Moody's הודיעה על אישור דירוג הבנק לטווח ארוך (Baa1) באופק stable ודירוג הבנק לטווח קצר ,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:04:06+00:00,Navitas Petroleum,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-10T06:04:16+00:00,TSMC,Google News,President Trump speaks at TSMC groundbreaking ceremony in north Phoenix - FOX 10 Phoenix,worth_a_look,material,1,True,worth_a_look,True
+2026-12-10T06:04:23+00:00,TSMC,Google News,Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall - KBTX N,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:04:28+00:00,Navitas Petroleum,Google News,Argentina targets Subsea 7 over Falklands oil development - Splash247,material,material,0,False,material,True
+2026-12-10T06:04:32+00:00,Bank Leumi,Google News,Leumi Partners buys 10% Tnuva stake at NIS 12b valuation - Globes - Israel Business News,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:04:35+00:00,Bank Hapoalim,Google News,הורדת הריבית ומס סמוטריץ' שחקו את רווחי בנק הפועלים | יהודה שרוני - מעריב,material,material,0,False,material,True
+2026-12-10T06:04:53+00:00,Nova,Google News,Nova (NASDAQ:NVMI) Stock Price Target Cut by Needham & Company LLC - MarketBeat,worth_a_look,worth_a_look,2,True,worth_a_look,True
+2026-12-10T06:04:57+00:00,Nova,Google News,AI Chip Boom Has Toolmakers Expanding Capacity Before Orders Land - Quantisnow,noise,noise,0,False,noise,True
+2026-12-10T06:04:59+00:00,Camtek,Google News,"Camtek Ltd.: Buy by Needham Company LL (Dec 9, 2026) - www.sharewise.com",noise,noise,0,False,noise,True
+2026-12-10T06:05:17+00:00,Bank Leumi,Google News,"הפיקוח התערב, ולאומי מוותר על תוכנית האופציות של חנן פרידמן - גלובס",worth_a_look,material,1,True,worth_a_look,True
+2026-12-10T06:05:40+00:00,Bank Leumi,Google News,לאומי עם הרווח הרבעוני הגבוה אי-פעם לבנק בישראל - 2.83 מיליארד שקל - גלובס,material,material,1,True,material,True
+2026-12-10T06:05:56+00:00,Nova,Google News,Nova Slides as Price-Target Cut Adds Pressure to Chip-Equipment Stock - Quiver Quantitative,noise,worth_a_look,1,True,noise,True
+2026-12-10T06:06:02+00:00,Nova,Google News,Nova (NASDAQ:NVMI) Stock Price Down 5.2% After Analyst Downgrade - MarketBeat,noise,noise,0,False,noise,True
+2026-12-10T06:06:05+00:00,Camtek,Google News,"Camtek stock: Needham maintains Buy, sets 120 US dollar target - ad-hoc-news.de",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:06:17+00:00,Enlight Renewable Energy,Google News,Can ENLT's Raised 2026 Outlook Turn Project Growth Into Better Cash? - TradingView,material,material,1,True,material,True
+2026-12-10T06:06:30+00:00,Enlight Renewable Energy,Google News,Should You Buy ENLT as Growth Plans Face Premium Valuation and Debt? - TradingView,worth_a_look,worth_a_look,2,True,worth_a_look,True
+2026-12-10T06:06:35+00:00,TSMC,Google News,WATCH: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny - PBS,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-10T06:06:39+00:00,Navitas Petroleum,Google News,Argentina Targets Four More Firms Over Falklands Oil Development - Crude Oil Prices Today | OilPrice,material,material,0,False,material,True
