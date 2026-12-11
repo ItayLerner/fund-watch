@@ -32300,5 +32300,359 @@
     "tier": "noise",
     "reason": "The headline is a generic Yahoo Finance SEC filings listing page for ENLT with no specific disclosure content, so nothing visible indicates a project milestone, financing, guidance, or policy change affecting the pipeline thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfbnpHUEJkMUZsZjgwdkstYWpHYTB5MWhMUGRyTnpoV2RBdTlFa3g1YWZyeVlvbXNCemRxSVhHWk9OM0pfVXNkc19icHgzTU9nMm5BUUt2cFNkOW5icDBhRFJsTVBYNkQ5SEFGNG55dG1RbTJXcVNyN0pUZnhHUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfbnpHUEJkMUZsZjgwdkstYWpHYTB5MWhMUGRyTnpoV2RBdTlFa3g1YWZyeVlvbXNCemRxSVhHWk9OM0pfVXNkc19icHgzTU9nMm5BUUt2cFNkOW5icDBhRFJsTVBYNkQ5SEFGNG55dG1RbTJXcVNyN0pUZnhHUQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Share Talk",
+      "title": "Falklands Oil Stocks Rally on Tribunal Ruling - Share Talk",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBfbnpHUEJkMUZsZjgwdkstYWpHYTB5MWhMUGRyTnpoV2RBdTlFa3g1YWZyeVlvbXNCemRxSVhHWk9OM0pfVXNkc19icHgzTU9nMm5BUUt2cFNkOW5icDBhRFJsTVBYNkQ5SEFGNG55dG1RbTJXcVNyN0pUZnhHUQ?oc=5",
+      "published": "Sun, 06 Dec 2026 13:30:14 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A tribunal ruling affecting Falklands oil stocks could bear directly on Sea Lion development and its legal challenges, which is a core thesis watch item; the headline is about a rally, so the ruling's substance needs checking, but it is potentially material for the Sea Lion case.",
+    "headline_only": false,
+    "brief": {
+      "headline": "ITLOS rejects Argentina's bid to halt Falklands offshore activity 18–3, removing near-term injunction risk on Sea Lion",
+      "summary": "On 28 November 2026 the International Tribunal for the Law of the Sea rejected, by 18 votes to three, Argentina's request for provisional measures to halt offshore hydrocarbon activity around the Falklands. This removes the immediate threat of a court-ordered restriction on Sea Lion, but the wider arbitration remains unresolved and Milei says the ruling does not settle the dispute. Separately, Navitas and Eco Atlantic confirmed exploration drilling north of the Falklands in 2027 on a prospect estimated at up to three billion barrels.",
+      "why_it_matters": "Removing the injunction risk de-risks the Sea Lion timeline and should ease project financing, though the open arbitration keeps a sovereignty overhang on long-dated cash flows. The 2027 exploration well adds upside optionality but also a new capital call alongside Sea Lion development.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "ITLOS rejected Argentina's request to halt offshore hydrocarbon activities by 18 votes to 3 on 28 November 2026.",
+          "quote": "the International Tribunal for the Law of the Sea rejected Argentina’s request to halt offshore hydrocarbon activities by 18 votes to three on 28 November 2026.",
+          "verified": true
+        },
+        {
+          "claim": "The ruling removes the immediate threat of provisional restrictions on Sea Lion, but the wider arbitration is unresolved.",
+          "quote": "The ruling removed the immediate threat of court-ordered provisional restrictions on the Sea Lion oil development, although the wider arbitration concerning Argentina’s claims remains unresolved.",
+          "verified": true
+        },
+        {
+          "claim": "Argentina's president maintains the ruling does not settle the wider dispute.",
+          "quote": "Argentina’s President Javier Milei has maintained that the tribunal ruling does not settle the wider legal dispute.",
+          "verified": true
+        },
+        {
+          "claim": "Navitas and Eco Atlantic plan 2027 exploration drilling north of the Falklands on a prospect of up to 3bn barrels.",
+          "quote": "Navitas Petroleum and Eco Atlantic Oil & Gas (AIM: ECO) confirmed plans for exploration drilling north of the Falkland Islands in 2027, targeting a prospect with estimated potential of up to three billion barrels.",
+          "verified": true
+        },
+        {
+          "claim": "The UK government welcomed the ruling and reaffirmed sovereignty over the islands and surrounding maritime areas.",
+          "quote": "The Government maintained that the United Kingdom holds sovereignty over the Falkland Islands and sovereign rights over their surrounding maritime areas.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the expected timeline and remaining legal exposure from the main arbitration, and have Sea Lion lenders conditioned financing on its outcome?",
+        "What is Navitas's working interest and net cost exposure on the 2027 northern Falklands exploration well, and is any of it carried?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11amE3ZFQtUlB4LXNiY3c3R3IyMzdfMktkejV0LS1aQzRqU3Y1WWRRZjdScGZUcVpUSzVPdG1ZeDFRX093T0dQcGNKS2k4eVpNRk5IMDhpTlRBWHZHb2ptSHRWbGRpQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11amE3ZFQtUlB4LXNiY3c3R3IyMzdfMktkejV0LS1aQzRqU3Y1WWRRZjdScGZUcVpUSzVPdG1ZeDFRX093T0dQcGNKS2k4eVpNRk5IMDhpTlRBWHZHb2ptSHRWbGRpQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI May 2027 450.000 call (NVMI270521C00450000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11amE3ZFQtUlB4LXNiY3c3R3IyMzdfMktkejV0LS1aQzRqU3Y1WWRRZjdScGZUcVpUSzVPdG1ZeDFRX093T0dQcGNKS2k4eVpNRk5IMDhpTlRBWHZHb2ptSHRWbGRpQQ?oc=5",
+      "published": "Tue, 08 Dec 2026 08:35:41 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for a May 2027 call contract on NVMI, a price-quote listing with no company news; it says nothing about Nova's process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZWG5sWm9lYW91QW03UDlBdWFPRmFZaVhhdktPbEZ2ZDI0ZUc1d0N3T0ZJY01HaGdPMllaNE8tckMtbW9xNGlIWmR2Ump2MTNrcS1UQmxucXVVb01rZmc3eUZXZno4YmkyWEFTVXBUOW45QTZMN0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZWG5sWm9lYW91QW03UDlBdWFPRmFZaVhhdktPbEZ2ZDI0ZUc1d0N3T0ZJY01HaGdPMllaNE8tckMtbW9xNGlIWmR2Ump2MTNrcS1UQmxucXVVb01rZmc3eUZXZno4YmkyWEFTVXBUOW45QTZMN0E?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI May 2027 340.000 call (NVMI270521C00340000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZWG5sWm9lYW91QW03UDlBdWFPRmFZaVhhdktPbEZ2ZDI0ZUc1d0N3T0ZJY01HaGdPMllaNE8tckMtbW9xNGlIWmR2Ump2MTNrcS1UQmxucXVVb01rZmc3eUZXZno4YmkyWEFTVXBUOW45QTZMN0E?oc=5",
+      "published": "Thu, 10 Dec 2026 16:00:06 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract seasonal chart page for NVMI, a derivatives price-pattern item with no news about Nova's process-control business, AI-driven demand, guidance, customers, export controls, or competition, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkZDVOWmVGWEY0dkN6ZGtIeTc0TzFtSlYwc29zbXRSQmlWcEcyS1JGT20tTVoway16c3FLUEtuU3BmampiS25kZ3VR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkZDVOWmVGWEY0dkN6ZGtIeTc0TzFtSlYwc29zbXRSQmlWcEcyS1JGT20tTVoway16c3FLUEtuU3BmampiS25kZ3VR?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "חדשות 04",
+      "title": "חדשות 04 - טלטלה בשווקים: הביטקוין מאבד 6.5% - והדולר מטפס ל-3.33 שקלים - חדשות 04",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkZDVOWmVGWEY0dkN6ZGtIeTc0TzFtSlYwc29zbXRSQmlWcEcyS1JGT20tTVoway16c3FLUEtuU3BmampiS25kZ3VR?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a general market wrap about Bitcoin's drop and the shekel-dollar rate, not about Nova or its process-control equipment thesis, so it is not about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DNC0zZFY2RGZVOFA0elJET2xXaU9vdXUxNlEzN3U5U0pzZlBDV0ZwRTlPMm9lM0MyYkl1ckt3TUpVUE90cjh1dDdYTFZFc1dlUjRqM2pVS0F0Z25yVktj?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DNC0zZFY2RGZVOFA0elJET2xXaU9vdXUxNlEzN3U5U0pzZlBDV0ZwRTlPMm9lM0MyYkl1ckt3TUpVUE90cjh1dDdYTFZFc1dlUjRqM2pVS0F0Z25yVktj?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "פתיחה אדומה בת\"א: מניות השבבים צונחות - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DNC0zZFY2RGZVOFA0elJET2xXaU9vdXUxNlEzN3U5U0pzZlBDV0ZwRTlPMm9lM0MyYkl1ckt3TUpVUE90cjh1dDdYTFZFc1dlUjRqM2pVS0F0Z25yVktj?oc=5",
+      "published": "Fri, 11 Dec 2026 08:29:05 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a daily Tel Aviv market-open price-move story about chip stocks in general, not a Nova-specific development; it does not change the AI process-control demand thesis, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDNId3l4SE1MbjNISmMtbl9yeVRrMTNlSVVfa010VWRqYm9WOU55cEZNaVZOcTF5S0I5VVkwZzZqRHNneWRsUy1pUWFnQ0N0cEtaYlNRNFQtZmtBTXBoLVZJd05mOFowWlVrd0ZGejNHV05EbWtDbVJ0ZjZlUHZlOHdHeWhIZ09KSW42d3JJdFkxZVNtU2VqSHNjblhuREk3cHZv?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDNId3l4SE1MbjNISmMtbl9yeVRrMTNlSVVfa010VWRqYm9WOU55cEZNaVZOcTF5S0I5VVkwZzZqRHNneWRsUy1pUWFnQ0N0cEtaYlNRNFQtZmtBTXBoLVZJd05mOFowWlVrd0ZGejNHV05EbWtDbVJ0ZjZlUHZlOHdHeWhIZ09KSW42d3JJdFkxZVNtU2VqSHNjblhuREk3cHZv?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Moomoo",
+      "title": "Options Whale Alert: $136K Bullish Long Call Opened on $CAMT - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVDNId3l4SE1MbjNISmMtbl9yeVRrMTNlSVVfa010VWRqYm9WOU55cEZNaVZOcTF5S0I5VVkwZzZqRHNneWRsUy1pUWFnQ0N0cEtaYlNRNFQtZmtBTXBoLVZJd05mOFowWlVrd0ZGejNHV05EbWtDbVJ0ZjZlUHZlOHdHeWhIZ09KSW42d3JJdFkxZVNtU2VqSHNjblhuREk3cHZv?oc=5",
+      "published": "Fri, 11 Dec 2026 01:07:31 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Options flow alert on a single $136K call trade is a short-term trading signal with no change to Camtek's advanced packaging inspection thesis, competitive position, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EMGMzSElGWU9KZGxnTXZLdm9CVmdNbDZfRWJCLXZzd25YdG95bDFybUN6UDkwZkhGQWZMWE9Oc0dRcW1rV1h2SmFWVHlUUFlzS3Rhd29lUnpVNklsWV9XOXFxZXF0S2htUXFvZ1dFZmI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EMGMzSElGWU9KZGxnTXZLdm9CVmdNbDZfRWJCLXZzd25YdG95bDFybUN6UDkwZkhGQWZMWE9Oc0dRcW1rV1h2SmFWVHlUUFlzS3Rhd29lUnpVNklsWV9XOXFxZXF0S2htUXFvZ1dFZmI?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Investing.com",
+      "title": "פתיחה בירידות בתל אביב: ת\"א 35 יורד 1.9%, מניות השבבים קמטק ונובה בלחץ מאת Investing.com - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EMGMzSElGWU9KZGxnTXZLdm9CVmdNbDZfRWJCLXZzd25YdG95bDFybUN6UDkwZkhGQWZMWE9Oc0dRcW1rV1h2SmFWVHlUUFlzS3Rhd29lUnpVNklsWV9XOXFxZXF0S2htUXFvZ1dFZmI?oc=5",
+      "published": "Fri, 11 Dec 2026 08:37:58 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move market story (Tel Aviv opens lower, TA-35 down 1.9%, chip stocks Camtek and Nova under pressure) with no company-specific fundamental news on guidance, orders, export rules, or competition relevant to the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0aW8tMWg4NzBaVjFQb0pPZ05xdDZkakxFeVZabUtqR3FfeXFUeDBveDc5TC1YQnJfbEx4VkZvaF9sdUdqc1NYb3FCdzhhdjEyY2k2elNndmJYZlI5aEdJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0aW8tMWg4NzBaVjFQb0pPZ05xdDZkakxFeVZabUtqR3FfeXFUeDBveDc5TC1YQnJfbEx4VkZvaF9sdUdqc1NYb3FCdzhhdjEyY2k2elNndmJYZlI5aEdJ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "צפי לפתיחה שלילית בת\"א ביומה הראשון של ממשלת איזנקוט - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0aW8tMWg4NzBaVjFQb0pPZ05xdDZkakxFeVZabUtqR3FfeXFUeDBveDc5TC1YQnJfbEx4VkZvaF9sdUdqc1NYb3FCdzhhdjEyY2k2elNndmJYZlI5aEdJ?oc=5",
+      "published": "Fri, 11 Dec 2026 07:02:52 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Tel Aviv market-opening forecast tied to a government transition and does not concern Camtek or semiconductor inspection demand, so it is not about this company's thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkpjT0hiVFBnbWhYVGNBM0pGWU9rczd3ZVpURmVqTTVBSW5tZFVZdzhfTC1rTktxSHItNHNQRV9yTzZWRGJaVWhzMVp0UFVvLThXazA3dndjU2dUZ1pKTm1OSnFrM0loeTh1M0FxSGdCSHZqMGZ3SFBiZ25qdC1lSWhwbjMxYkRmb3JHSmxyNWNldw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkpjT0hiVFBnbWhYVGNBM0pGWU9rczd3ZVpURmVqTTVBSW5tZFVZdzhfTC1rTktxSHItNHNQRV9yTzZWRGJaVWhzMVp0UFVvLThXazA3dndjU2dUZ1pKTm1OSnFrM0loeTh1M0FxSGdCSHZqMGZ3SFBiZ25qdC1lSWhwbjMxYkRmb3JHSmxyNWNldw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "College Station ISD trustees approve TSMC tax agreement - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkpjT0hiVFBnbWhYVGNBM0pGWU9rczd3ZVpURmVqTTVBSW5tZFVZdzhfTC1rTktxSHItNHNQRV9yTzZWRGJaVWhzMVp0UFVvLThXazA3dndjU2dUZ1pKTm1OSnFrM0loeTh1M0FxSGdCSHZqMGZ3SFBiZ25qdC1lSWhwbjMxYkRmb3JHSmxyNWNldw?oc=5",
+      "published": "Fri, 11 Dec 2026 04:56:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a local Texas school district tax agreement for TSMC's Arizona-area or Texas expansion, not a development in TSMC's advanced-node, packaging, capex, or AI-demand thesis; it is at most a minor local project item and does not change the investment case.",
+    "headline_only": true
+  },
+  "maya-1788249": {
+    "item": {
+      "id": "maya-1788249",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788249",
+      "published": "2026-12-11",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "A change in share count could signal dilution or a capital action affecting Menif's capital decisions, but the headline is generic and doesn't clearly name the company, so it needs verification against the filing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Menif buys back 3,016 shares at ₪21.116 (₪63,686) under its existing program; treasury stock now 678,065 shares (1.1%)",
+      "summary": "On 10/12/2026 Menif bought 3,016 of its own shares on the exchange at ₪21.116, for a total of ₪63,685.86. The purchase falls under the buyback program reported on 17/11/2026, which is now 28.57% executed. Dormant (treasury) shares rose from 675,049 to 678,065, or 1.1% of issued capital.",
+      "why_it_matters": "This is routine execution of an already-disclosed program, and the amount is immaterial to capital and the loan-funding base. The relevant capital-allocation signal was the program announcement itself: a growth lender returning capital rather than retaining it.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Purchase price per share was ₪21.116.",
+          "quote": "שער העסקה ב שקל חדש : 21.116",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration was ₪63,685.86.",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 63,685.86",
+          "verified": true
+        },
+        {
+          "claim": "3,016 shares were bought, taking dormant shares to 678,065.",
+          "quote": "כמות המניות נשוא השינוי: + 3,016 מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 678,065",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares equal 1.1% of issued capital.",
+          "quote": "% המניות ללא זכויות מההון המונפק והנפרע: 1.1",
+          "verified": true
+        },
+        {
+          "claim": "The purchase was under an approved program reported 17/11/2026, now 28.57% executed.",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 28.57 תאריך הדיווח על תכנית הרכישה: 17/11/2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing is a routine immediate report of a small on-exchange purchase: 3,016 shares at ₪21.116, about ₪63.7k in total. It was made under a buyback program already reported on 17/11/2026 and now 28.57% executed. Treasury shares rose from 675,049 to 678,065, which is 1.1% of issued capital. The filing does not create or change a buyback policy, and the amount is trivial for the balance sheet and the lending base. The capital-allocation signal belonged to the original program announcement, so this execution notice is noise. Agent A's numbers, quotes and characterization all match the source. Its remark that the program means returning capital rather than retaining it is reasonable interpretation, not a factual error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xY1lVdkJ6b1ZFWV9xYlZlTWgzSkVMVEgxOXdGN0ZGOU5UU3MzNmtGbmZBUUJ2UGFuQ1AteFMzUzlGSUhwVHpDRzJZcVRVbWV2NW1FTjRnX0UxdWFHZHIwVGtORkU2X0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xY1lVdkJ6b1ZFWV9xYlZlTWgzSkVMVEgxOXdGN0ZGOU5UU3MzNmtGbmZBUUJ2UGFuQ1AteFMzUzlGSUhwVHpDRzJZcVRVbWV2NW1FTjRnX0UxdWFHZHIwVGtORkU2X0E?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "CTech",
+      "title": "\"AI can not only accelerate investigations, but also significantly improve their quality\" - CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xY1lVdkJ6b1ZFWV9xYlZlTWgzSkVMVEgxOXdGN0ZGOU5UU3MzNmtGbmZBUUJ2UGFuQ1AteFMzUzlGSUhwVHpDRzJZcVRVbWV2NW1FTjRnX0UxdWFHZHIwVGtORkU2X0E?oc=5",
+      "published": "Mon, 07 Dec 2026 15:02:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic quote about AI in investigations from a tech publication and does not concern Bank Leumi's profitability, capital return, credit losses, rates, or regulation, so it is not really about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rdUNxaUJsSks0M05kNlJqOTU1S1I5cTBGRG5wb2NINURqQW1MVDY1U0E5d296T25TT18xekY4SGkxOEhDb0FHRXhmdGYtYUt5T0tkUm4xNm1ZcEw5akJz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rdUNxaUJsSks0M05kNlJqOTU1S1I5cTBGRG5wb2NINURqQW1MVDY1U0E5d296T25TT18xekY4SGkxOEhDb0FHRXhmdGYtYUt5T0tkUm4xNm1ZcEw5akJz?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "רמי לוי מול הבנקים, לאומי בדרך לתנובה ואקזיט ענק בהייטק - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rdUNxaUJsSks0M05kNlJqOTU1S1I5cTBGRG5wb2NINURqQW1MVDY1U0E5d296T25TT18xekY4SGkxOEhDb0FHRXhmdGYtYUt5T0tkUm4xNm1ZcEw5akJz?oc=5",
+      "published": "Fri, 11 Dec 2026 05:36:59 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general Israeli business roundup (Rami Levy vs. banks, Leumi mentioned only in passing alongside a dairy company and a tech exit) and does not clearly indicate a Bank Leumi-specific material event affecting its profitability, capital return, or balance sheet.",
+    "headline_only": true
+  },
+  "maya-1788208": {
+    "item": {
+      "id": "maya-1788208",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788208",
+      "published": "2026-12-11",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE notice of a share-count change that names no company, so it may not concern Hapoalim; if it does, a change in shares outstanding bears on the thesis's buybacks and capital return, so check the filing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim buys back 115,463 shares at avg NIS 73.44; phase A of the buyback is 67.71% executed",
+      "summary": "On 10/12/2026 Hapoalim bought 115,463 shares at an average NIS 73.44 (range NIS 72.92–73.99), about NIS 8.48m in total, under the buyback program reported on 16/11/2026. Treasury (dormant) shares rose to 35,151,360, or 2.63% of issued capital. Cumulative execution is 15.98% of the full four-phase program and 67.71% of phase A.",
+      "why_it_matters": "This is routine daily execution of a buyback already in place, and the capital-return pace is unchanged. The phase A progress figure is the only useful data point for tracking when later phases might start.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Purchase of 115,463 shares on 10/12/2026 at an average price of NIS 73.44",
+          "quote": "התאריך בו בוצעה העסקה: 10/12/2026 שער העסקה ב שקל חדש : 73.440 ערך נקוב של סך ני\"ע ב שקל חדש : 115,463",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration about NIS 8.48m",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 8,479,602.72",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now 35,151,360, or 2.63% of issued capital",
+          "quote": "מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 35,151,360 שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 2.63",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative execution of the whole program is 15.98%",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 15.98",
+          "verified": true
+        },
+        {
+          "claim": "Phase A of the four-phase program is 67.71% executed",
+          "quote": "שיעור הביצוע המצטבר של שלב א' בתוכנית הרכישה עומד על 67.71%.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "With phase A about two-thirds done, what triggers and timing govern the move to phase B, and does that depend on CET1 headroom or regulatory approval?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a routine daily filing reporting execution of a buyback program already announced on 16/11/2026. On 10/12/2026 the bank bought 115,463 shares at an average NIS 73.44 (range 72.92–73.99), about NIS 8.48m in total. Dormant shares rose to 35,151,360, or 2.63% of issued capital. Cumulative execution is 15.98% of the four-phase program and 67.71% of phase A. The filing does not change the size, pace or policy of the buyback, so it carries no new information about capital return. Under the rubric, routine execution notices are noise, like routine dividend payment notices. Agent B's worth_a_look overstates the item. Every figure in Agent A's brief matches the source, including the price range, total consideration, treasury share count and percentage, plan report date, and the program and phase A execution rates. Agent A's question about phase B timing is framed as a question, not as a claim from the source."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JMHJyT0hzUHBQbGVRQm5XelpVQVBmMEpzWF95X1dUNnkxTWZBWG9rcVQ4Y05aaFNIQTJxeDZzUTlOSUw2MVgtSkdYcnZmTlNBT1E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JMHJyT0hzUHBQbGVRQm5XelpVQVBmMEpzWF95X1dUNnkxTWZBWG9rcVQ4Y05aaFNIQTJxeDZzUTlOSUw2MVgtSkdYcnZmTlNBT1E?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "Enlight Renewable Energy Ltd (ENLT) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JMHJyT0hzUHBQbGVRQm5XelpVQVBmMEpzWF95X1dUNnkxTWZBWG9rcVQ4Y05aaFNIQTJxeDZzUTlOSUw2MVgtSkdYcnZmTlNBT1E?oc=5",
+      "published": "Fri, 11 Dec 2026 08:03:01 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance quote and stock-page listing with no substantive news about Enlight's pipeline, project financing, guidance, or policy, so it gives no new information on the thesis.",
+    "headline_only": true
   }
 }
