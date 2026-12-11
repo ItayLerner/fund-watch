@@ -32607,5 +32607,20 @@
       ],
       "explanation": "Every number and quote in Agent A's brief matches the source: the 64% YoY rise to NT$561.9bn, the 4.3% MoM decline, the 45.3% rise to NT$5.05tn for 11M, the 63% analyst expectation, the fifth Phoenix fab, the 44.8% export growth and the roughly 30% drawdown from the peak. The brief is therefore faithful. However, this is a routine monthly revenue release that the source says was largely expected and that tracks consensus. The Arizona fab groundbreaking is described as 'recent', meaning it was already announced. The item confirms continued AI demand, which supports the thesis, but it adds no surprise, guidance change or capital-allocation decision. It also shows no new competitive or leverage development that would change a long-term case. It is useful context, so worth_a_look rather than material."
     }
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yX0stR1RoWVd4LVhhR05VSldLeWZ3TFJtNWVFVmk5QklXWWdjc1EyUUM3V3F4WGZzUmhIYmI0aDVsQ215ODZlbWpQVU5Ia1IyckViU005YmctbzBiTkhGQjR2SkJjc0QtSURNRnhn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yX0stR1RoWVd4LVhhR05VSldLeWZ3TFJtNWVFVmk5QklXWWdjc1EyUUM3V3F4WGZzUmhIYmI0aDVsQ215ODZlbWpQVU5Ia1IyckViU005YmctbzBiTkhGQjR2SkJjc0QtSURNRnhn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 240.000 put (NVMI271217P00240000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yX0stR1RoWVd4LVhhR05VSldLeWZ3TFJtNWVFVmk5QklXWWdjc1EyUUM3V3F4WGZzUmhIYmI0aDVsQ215ODZlbWpQVU5Ia1IyckViU005YmctbzBiTkhGQjR2SkJjc0QtSURNRnhn?oc=5",
+      "published": "Tue, 08 Dec 2026 03:20:27 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options quote page for an NVMI Dec 2027 put contract, which is trading-instrument data with no new information about Nova's process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
   }
 }
