@@ -50,10 +50,10 @@ def group_stories(company_name, items):
     """Ask the cheap model which items report the same event. Returns lists of items."""
     if len(items) < 2:
         return [items]
-    titles = "\n".join(f"{n}: {r['item']['title']}" for n, r in enumerate(items))
+    titles = "\n".join(f"{n}: {r['brief']['headline']}" for n, r in enumerate(items))
     prompt = f"""These headlines are all about {company_name}. Group the ones that report the SAME event
 (for example the same court ruling, the same quarterly results or the same deal), even if they are in
-different languages. Different events stay in separate groups. Every number must appear exactly once.
+different languages. The company's own filing, its investor presentation and press coverage of the same quarterly results are ONE event. Different events stay in separate groups. Every number must appear exactly once.
 
 {titles}"""
     try:
