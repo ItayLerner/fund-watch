@@ -32890,5 +32890,354 @@
     "tier": "noise",
     "reason": "The headline is a generic Yahoo Finance listing of ENLT 6-K and SEC filings with no specific content, so it gives no actionable signal on the Israel, Europe or US project pipeline, financing, or guidance; the underlying filings would need to be checked individually.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0pGalJHczJLR1E1Z1dPNzV5MmN5TF80VjJ6WDg0Y0RHUi1sR0F3c3lQZGxHd0xfVDRWM2Z0clBrdWFBemFNbzRmeHlqNFZoRmFaQ09iRjdCSTY2QnRDYnFWc2xvVVE4aVFaQTAwRXp3cEpMcGlDa3VIWEdoNGJkRDVQTVktX3ktaDlwc3FNM1pNOElNOFF3eXVnUzI0a1pXWXI1Z0lWcThzRmI0blpRSFNpblJfSE1QWU4yS24tTjBFUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0pGalJHczJLR1E1Z1dPNzV5MmN5TF80VjJ6WDg0Y0RHUi1sR0F3c3lQZGxHd0xfVDRWM2Z0clBrdWFBemFNbzRmeHlqNFZoRmFaQ09iRjdCSTY2QnRDYnFWc2xvVVE4aVFaQTAwRXp3cEpMcGlDa3VIWEdoNGJkRDVQTVktX3ktaDlwc3FNM1pNOElNOFF3eXVnUzI0a1pXWXI1Z0lWcThzRmI0blpRSFNpblJfSE1QWU4yS24tTjBFUQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Brazil Energy Insight",
+      "title": "Eco Atlantic, Navitas face Guyana’s revised fiscal terms in Orinduik license talks - Brazil Energy Insight",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0pGalJHczJLR1E1Z1dPNzV5MmN5TF80VjJ6WDg0Y0RHUi1sR0F3c3lQZGxHd0xfVDRWM2Z0clBrdWFBemFNbzRmeHlqNFZoRmFaQ09iRjdCSTY2QnRDYnFWc2xvVVE4aVFaQTAwRXp3cEpMcGlDa3VIWEdoNGJkRDVQTVktX3ktaDlwc3FNM1pNOElNOFF3eXVnUzI0a1pXWXI1Z0lWcThzRmI0blpRSFNpblJfSE1QWU4yS24tTjBFUQ?oc=5",
+      "published": "Fri, 11 Dec 2026 16:27:14 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline concerns Navitas and Eco Atlantic facing Guyana's revised fiscal terms in Orinduik license talks, which is a fiscal/regulatory development in a non-thesis region (Guyana) that could affect future project economics but does not directly touch Shenandoah, Sea Lion, or the balance sheet and is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Guyana says Orinduik relicensing must use its tougher new fiscal regime, which hits economics of Navitas' proposed farm-in",
+      "summary": "Guyana's Natural Resources Minister said any new license must sit under the new fiscal regime: 10% royalty, 10% corporate tax, a 65% cost recovery cap and a 50-50 profit oil split. Stabroek, by contrast, has a 2% royalty, a 75% cap and no corporate tax. Eco Atlantic and Navitas are negotiating a new PSA for Orinduik to appraise the 2019 Jethro-1 and Joe-1 heavy oil discoveries, and the old license expired on January 14. Under the proposed farm-in, Navitas would pay US$2.5m for 80% and operatorship and carry up to US$11m of Eco Atlantic's exploration spend.",
+      "why_it_matters": "The upfront exposure is small, and the harsher terms cut the value of a non-core heavy-oil option rather than touching Shenandoah or Sea Lion. The real issue is capital allocation: Navitas would take on a new frontier operatorship while Sea Lion financing is still the main call on its balance sheet.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "The minister said any new license must be under the new fiscal regime, and extensions cannot be used to keep old terms.",
+          "quote": "Now we have the new fiscal regime; any new license signed by any company would have to be under the new fiscal regime,",
+          "verified": true
+        },
+        {
+          "claim": "The new model terms are 10% royalty, 10% corporate tax, a 65% cost recovery ceiling and a 50-50 profit oil split.",
+          "quote": "Guyana’s new model terms for deep and shallow water blocks include a 10% royalty, 10% corporate tax, a 65% cost recovery ceiling, and a 50-50 split of profit oil between the government and the contractor.",
+          "verified": true
+        },
+        {
+          "claim": "These terms are stricter than Stabroek's.",
+          "quote": "These provisions are stricter than those in the Stabroek Block agreement, which carries a 2% royalty, a 75% cost recovery ceiling, and no corporate tax.",
+          "verified": true
+        },
+        {
+          "claim": "Navitas would pay US$2.5m for an 80% working interest and operatorship, subject to regulatory approval.",
+          "quote": "Navitas could pay Eco Atlantic US$2.5 million for an 80% working interest and operatorship, subject to regulatory approval.",
+          "verified": true
+        },
+        {
+          "claim": "Navitas would carry up to US$11m of Eco Atlantic's exploration spend.",
+          "quote": "Navitas would also cover up to US$11 million in exploration spending attributable to Eco Atlantic’s remaining 20% interest, excluding mobilization costs.",
+          "verified": true
+        },
+        {
+          "claim": "The PSA timeline has slipped from Q3 2026 to year-end.",
+          "quote": "Eco Atlantic said it expected to conclude the discussions with the government by year-end, revising an earlier target of the third quarter of 2026.",
+          "verified": true
+        },
+        {
+          "claim": "The previous license expired on January 14.",
+          "quote": "The previous Orinduik license reached the end of its second renewal term on January 14.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Do Jethro/Joe heavy-oil economics still clear your hurdle under a 65% cost recovery cap, 10% royalty and 10% tax, and what total Orinduik spend beyond the US$11m carry are you prepared to commit?",
+        "How does taking on Orinduik operatorship fit with Sea Lion financing priorities and your leverage targets?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The key fact 'PSA timeline has slipped from Q3 2026 to year-end' adds an interpretation the source does not state. The source only says Eco Atlantic now expects to conclude by year-end, 'revising an earlier target of the third quarter of 2026.' Given the December date, year-end could mean an earlier target, not a slip.",
+        "The why_it_matters claim that Sea Lion financing is 'still the main call on its balance sheet' is outside context, not from the source. It is analysis rather than a sourced fact."
+      ],
+      "explanation": "The source is a ministerial statement that Orinduik relicensing must use Guyana's existing 2023-era fiscal regime. It is not a new regulation; it clarifies how existing terms apply to a block where Navitas has only a proposed farm-in (US$2.5m plus up to US$11m carry). For a fund whose thesis rests on Shenandoah and Sea Lion, this is a small, non-core heavy-oil option. Tougher terms reduce its value but are unlikely to change Navitas's long-term earnings power or balance sheet. The capital-allocation angle (taking a new frontier operatorship) is worth monitoring, so worth_a_look fits better than material. Agent A's numbers and quotes all match the source: 10% royalty, 10% tax, 65% cost recovery cap, 50-50 profit split, Stabroek comparison, US$2.5m for 80%, US$11m carry, and the January 14 expiry. The only weakness is the 'slipped' framing of the timeline revision and some unsourced analytical context, neither of which misstates a fact."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkQxdC00R2Nua0JyVWd6Mnd2YkpyUGk3WVFnNWVGcUEwUmZFNlg1TmxIMEFBZWpTRjFRNUlmcFlrZ2x6Vm5vNHQtb3VYTUxvejNXeUZHUndDcjZKWm9EWXFvZVJxRGpUTm1RdW9WeVJNSk81dlI4UFB4cUxaQV9pMDNsRFAxcDAtV1R0dWZCanFKV3Q0SlI2OURaMmpxSHFwNmowSUxaZHdaX2JWMXFhY2NwSEYtN0xYdTIxUjlBOXJ5aDB0MzFsMUlDOEUxVWZCRHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkQxdC00R2Nua0JyVWd6Mnd2YkpyUGk3WVFnNWVGcUEwUmZFNlg1TmxIMEFBZWpTRjFRNUlmcFlrZ2x6Vm5vNHQtb3VYTUxvejNXeUZHUndDcjZKWm9EWXFvZVJxRGpUTm1RdW9WeVJNSk81dlI4UFB4cUxaQV9pMDNsRFAxcDAtV1R0dWZCanFKV3Q0SlI2OURaMmpxSHFwNmowSUxaZHdaX2JWMXFhY2NwSEYtN0xYdTIxUjlBOXJ5aDB0MzFsMUlDOEUxVWZCRHc?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "ad-hoc-news.de",
+      "title": "Navitas Petroleum stock faces Argentine criminal complaints over Sea Lion - ad-hoc-news.de",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNkQxdC00R2Nua0JyVWd6Mnd2YkpyUGk3WVFnNWVGcUEwUmZFNlg1TmxIMEFBZWpTRjFRNUlmcFlrZ2x6Vm5vNHQtb3VYTUxvejNXeUZHUndDcjZKWm9EWXFvZVJxRGpUTm1RdW9WeVJNSk81dlI4UFB4cUxaQV9pMDNsRFAxcDAtV1R0dWZCanFKV3Q0SlI2OURaMmpxSHFwNmowSUxaZHdaX2JWMXFhY2NwSEYtN0xYdTIxUjlBOXJ5aDB0MzFsMUlDOEUxVWZCRHc?oc=5",
+      "published": "Fri, 11 Dec 2026 15:49:06 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Criminal complaints in Argentina over the Sea Lion project are a legal challenge to a core thesis development project, which the fund is watching for costs and legal risk, though the headline is from a low-quality aggregator and the complaint's weight is unverified.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Argentina files criminal complaints against Navitas executives over Sea Lion",
+      "summary": "On December 9, Argentina's Office of the President announced criminal complaints against directors, managers and representatives tied to Navitas Petroleum, Rockhopper, Borders & Southern, Eco Atlantic and related subsidiaries. Argentina alleges the companies conducted hydrocarbon exploration and production on its continental shelf without Argentine authorization. The government said it will pursue administrative and judicial measures to stop the activities and establish criminal responsibility; the partners hold Falkland Islands government licences.",
+      "why_it_matters": "Argentina has moved from sanctioning companies to targeting individual executives, which raises the legal-risk premium on Sea Lion and could deter lenders, contractors and service providers with Argentine exposure at the financing stage. Licences and operations are unaffected for now, but the action adds friction to the second leg of the thesis.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina's presidency announced criminal complaints against executives linked to Navitas and other oil companies on December 9.",
+          "quote": "On Wednesday, December 9, Argentina's Office of the President announced criminal complaints against executives linked to Navitas Petroleum and other oil companies over offshore activity near the Falkland Islands.",
+          "verified": true
+        },
+        {
+          "claim": "The complaints name individuals at Navitas, Rockhopper, Borders & Southern, Eco Atlantic and related subsidiaries.",
+          "quote": "The complaints target directors, managers and representatives connected with Navitas Petroleum, Rockhopper Exploration, Borders & Southern Petroleum, Eco Atlantic Oil & Gas and related subsidiaries.",
+          "verified": true
+        },
+        {
+          "claim": "Argentina alleges the activity on its continental shelf is unauthorized.",
+          "quote": "Argentina alleges that the companies conducted hydrocarbon exploration and production activities on its continental shelf without Argentine authorization.",
+          "verified": true
+        },
+        {
+          "claim": "Argentina intends to pursue measures aimed at halting the activities.",
+          "quote": "The government said it would pursue administrative and judicial measures aimed at stopping the activities and determining possible criminal responsibility.",
+          "verified": true
+        },
+        {
+          "claim": "Executives of both the Navitas operating entity and the listed LP are named.",
+          "quote": "The publication listed executives associated with Navitas Petroleum Development and Production Limited and Navitas Petroleum LP.",
+          "verified": true
+        },
+        {
+          "claim": "The Sea Lion partners hold Falkland Islands government licences.",
+          "quote": "the project partners hold licenses issued by the Falkland Islands government.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have any Sea Lion lenders, ECAs, FPSO or drilling contractors raised conditions, delays or withdrawal risk because of the Argentine complaints, and is any financing or contract timetable affected?",
+        "What legal protection and UK/Falklands government support are in place for named executives, and does the action change board composition, travel or personal-liability coverage?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xY2VrY1FORmxhdkpxY21sYW03b3BydHVYYXBvOGhOaURQbXktODNlT3dhdmdwZl9wbTBtektSdEVqTGgzVXAtYmV5RkVJOVBucWNpNFRNTmZCTVhMaklEZGNQXzRYQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xY2VrY1FORmxhdkpxY21sYW03b3BydHVYYXBvOGhOaURQbXktODNlT3dhdmdwZl9wbTBtektSdEVqTGgzVXAtYmV5RkVJOVBucWNpNFRNTmZCTVhMaklEZGNQXzRYQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 290.000 put (NVMI261218P00290000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xY2VrY1FORmxhdkpxY21sYW03b3BydHVYYXBvOGhOaURQbXktODNlT3dhdmdwZl9wbTBtektSdEVqTGgzVXAtYmV5RkVJOVBucWNpNFRNTmZCTVhMaklEZGNQXzRYQQ?oc=5",
+      "published": "Wed, 09 Dec 2026 03:04:49 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract (a put option price/history page), not news about Nova's process-control business, guidance, customers, export exposure, or competition, so it carries no thesis-relevant information.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE10MHNpaXc1SGhJdWNUR3B6TzRWRWQzNXlGa1ZzOVNRd0duaEdzVGExVnNjRDFNcWttb2szRmdmYV9LbFcxNDRzaXktNkZUMlgtcDVNWUhzX0FoX3gyQVJTWjZXVlpqbXc5cUwxdkhn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10MHNpaXc1SGhJdWNUR3B6TzRWRWQzNXlGa1ZzOVNRd0duaEdzVGExVnNjRDFNcWttb2szRmdmYV9LbFcxNDRzaXktNkZUMlgtcDVNWUhzX0FoX3gyQVJTWjZXVlpqbXc5cUwxdkhn?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 100.000 call (CAMT261218C00100000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10MHNpaXc1SGhJdWNUR3B6TzRWRWQzNXlGa1ZzOVNRd0duaEdzVGExVnNjRDFNcWttb2szRmdmYV9LbFcxNDRzaXktNkZUMlgtcDVNWUhzX0FoX3gyQVJTWjZXVlpqbXc5cUwxdkhn?oc=5",
+      "published": "Thu, 10 Dec 2026 09:55:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract stock chart page for a CAMT call option, a price-quote page with no company news, so it has no bearing on Camtek's advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5",
+      "published": "Thu, 10 Dec 2026 13:30:17 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Seeking Alpha analysis of a hypothetical 50% Nvidia cut to TSMC's stock; it is speculative commentary on valuation and customer concentration in AI chips, not a confirmed change to TSMC's competitive position, capital decisions, or earnings power.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmJtWWx1c1dwYXJjSEJyUjhMZm1fYlBMVjZ1S09xc21Gc0x6YmFCYkpIc2YybF9GOWh2TF9WYkJaZFpHVFo0QVJKWjk3d1JXLWNBZllnRXlfdnVjRXh0dnM5Rlc4RWgyRGFWbHQ2OEQ4Q0Y0bzRaYjBPRHpmYXZtR0d1LXVibjB3eDFFZ0VpSGtvbWdKQWhxYlhLTWlxS3JE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmJtWWx1c1dwYXJjSEJyUjhMZm1fYlBMVjZ1S09xc21Gc0x6YmFCYkpIc2YybF9GOWh2TF9WYkJaZFpHVFo0QVJKWjk3d1JXLWNBZllnRXlfdnVjRXh0dnM5Rlc4RWgyRGFWbHQ2OEQ4Q0Y0bzRaYjBPRHpmYXZtR0d1LXVibjB3eDFFZ0VpSGtvbWdKQWhxYlhLTWlxS3JE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The White House (.gov)",
+      "title": "President Trump Participates in the TSMC Groundbreaking Ceremony - The White House (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmJtWWx1c1dwYXJjSEJyUjhMZm1fYlBMVjZ1S09xc21Gc0x6YmFCYkpIc2YybF9GOWh2TF9WYkJaZFpHVFo0QVJKWjk3d1JXLWNBZllnRXlfdnVjRXh0dnM5Rlc4RWgyRGFWbHQ2OEQ4Q0Y0bzRaYjBPRHpmYXZtR0d1LXVibjB3eDFFZ0VpSGtvbWdKQWhxYlhLTWlxS3JE?oc=5",
+      "published": "Fri, 04 Dec 2026 20:33:35 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A presidential appearance at a TSMC groundbreaking ceremony signals US policy support for TSMC's US fab expansion, which touches the Taiwan geopolitics and US tariff/onshoring theme, but a ceremony alone does not change capex, advanced-node demand, or the investment case.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Trump attends TSMC groundbreaking in Phoenix; page gives no facility, capex or timeline details",
+      "summary": "The White House posted video of President Trump at a TSMC groundbreaking ceremony in Phoenix, AZ on December 4, 2026. The page does not say which facility broke ground (fab, advanced packaging or other), and gives no capex figure, node or start date.",
+      "why_it_matters": "The President attending in person points to political goodwill toward TSMC's US build-out, which bears on tariff and export-policy risk. Without scope or spend disclosed, this does not change the capex, margin or capacity outlook for the thesis.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "President Trump attended a TSMC groundbreaking ceremony in Phoenix, Arizona.",
+          "quote": "President Trump Participates in a Groundbreaking Ceremony at TSMC in Phoenix, AZ",
+          "verified": true
+        },
+        {
+          "claim": "The ceremony took place on December 4, 2026.",
+          "quote": "December 4, 2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which Arizona facility broke ground (N2/A16 fab or advanced packaging), and does it add to the existing US capex commitment or pull forward its timing?",
+        "Is the expanded US footprint tied to any tariff or Section 232 relief, and what is the expected gross-margin dilution from Arizona as more of the build-out ramps?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Reuters",
+      "title": "TSMC's November revenue jumps 63.5% y/y on AI demand - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLW9SaTlucmtqb203V0lfXzJDXzRPVVR0bTVpZHBzcUl3ZVNfZHFjQkF2a2Y0MjVzUHZubUNBb2RwYUVadnJ3eTNEQmt6RWMweFI2TTNRLTM1UHNCRFVpcGp5eWRWcUZTZUQ1bkg0am5VWWk0LUpBcTRXWThXYmdCeTgyMjhnaVBTWmJNRklGUXN3RDdYYTZKcw?oc=5",
+      "published": "Thu, 10 Dec 2026 05:57:43 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "TSMC's monthly revenue surging 63.5% y/y on AI demand is a direct read on the AI advanced-chip thesis and on the monthly revenue metric the fund is watching, which could meaningfully shift the earnings outlook.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkpjT0hiVFBnbWhYVGNBM0pGWU9rczd3ZVpURmVqTTVBSW5tZFVZdzhfTC1rTktxSHItNHNQRV9yTzZWRGJaVWhzMVp0UFVvLThXazA3dndjU2dUZ1pKTm1OSnFrM0loeTh1M0FxSGdCSHZqMGZ3SFBiZ25qdC1lSWhwbjMxYkRmb3JHSmxyNWNld9IBpgFBVV95cUxQdk1MbXc1bGNyVjZkcVdaSGZCR1JMbW9FeDVsQjdnVTNOQ043NkpVaVR2SnR3b1Rja0FDYkxLT3BxX3Y1cUZBV1VLU3RtWGQ4Ul9lXzYyckpGUXdlV0NFRnNrSVpLdFdCLXo3c1JLbUFRdkpWU0RSaU1uQ2FYcHJGLURHRjFyUTFMb01HVjMxU0lsSERYbl9qSnVoWFFCM1NxOWI1Szln?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkpjT0hiVFBnbWhYVGNBM0pGWU9rczd3ZVpURmVqTTVBSW5tZFVZdzhfTC1rTktxSHItNHNQRV9yTzZWRGJaVWhzMVp0UFVvLThXazA3dndjU2dUZ1pKTm1OSnFrM0loeTh1M0FxSGdCSHZqMGZ3SFBiZ25qdC1lSWhwbjMxYkRmb3JHSmxyNWNld9IBpgFBVV95cUxQdk1MbXc1bGNyVjZkcVdaSGZCR1JMbW9FeDVsQjdnVTNOQ043NkpVaVR2SnR3b1Rja0FDYkxLT3BxX3Y1cUZBV1VLU3RtWGQ4Ul9lXzYyckpGUXdlV0NFRnNrSVpLdFdCLXo3c1JLbUFRdkpWU0RSaU1uQ2FYcHJGLURHRjFyUTFMb01HVjMxU0lsSERYbl9qSnVoWFFCM1NxOWI1Szln?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "College Station ISD trustees approve TSMC tax agreement - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkpjT0hiVFBnbWhYVGNBM0pGWU9rczd3ZVpURmVqTTVBSW5tZFVZdzhfTC1rTktxSHItNHNQRV9yTzZWRGJaVWhzMVp0UFVvLThXazA3dndjU2dUZ1pKTm1OSnFrM0loeTh1M0FxSGdCSHZqMGZ3SFBiZ25qdC1lSWhwbjMxYkRmb3JHSmxyNWNld9IBpgFBVV95cUxQdk1MbXc1bGNyVjZkcVdaSGZCR1JMbW9FeDVsQjdnVTNOQ043NkpVaVR2SnR3b1Rja0FDYkxLT3BxX3Y1cUZBV1VLU3RtWGQ4Ul9lXzYyckpGUXdlV0NFRnNrSVpLdFdCLXo3c1JLbUFRdkpWU0RSaU1uQ2FYcHJGLURHRjFyUTFMb01HVjMxU0lsSERYbl9qSnVoWFFCM1NxOWI1Szln?oc=5",
+      "published": "Fri, 11 Dec 2026 04:56:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline concerns a local Texas school district approving a tax agreement tied to TSMC's US fab, a minor and tangential item that touches US manufacturing footprint but is unlikely to change the AI-chip leadership thesis, capex plans, or balance sheet by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "College Station ISD approves 10-year JETI tax break for TSMC's proposed $22.6bn Brazos County, Texas fab",
+      "summary": "College Station ISD trustees voted 6-0, with one abstention, to approve a JETI Act agreement that taxes M&O on only half of the eligible property's value for 10 years. They also designated a roughly 3,232-acre reinvestment zone for a planned campus that could bring more than 2,000 jobs. Governor Abbott has until Dec. 24 to approve the state's part, the county deal is still pending, and project leaders want to break ground by year-end while they pursue CHIPS Act incentives.",
+      "why_it_matters": "A second US fab site beyond Arizona adds $22.6bn of capex. It expands TSMC's US footprint, which is a hedge against tariff and Taiwan risk, but it also adds to the higher-cost overseas capacity that dilutes margins. This local approval is an incremental step; node, timing and the size of federal subsidies are the variables that matter for returns.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Trustees approved the tax agreement for a $22.6bn TSMC plant in Brazos County.",
+          "quote": "College Station ISD trustees voted 6-0, with one abstention, to approve a proposed tax agreement tied to Taiwan Semiconductor Manufacturing Company’s $22.6 billion chip plant in Brazos County.",
+          "verified": true
+        },
+        {
+          "claim": "The reinvestment zone covers about 3,232 acres.",
+          "quote": "trustees designated TSMC Reinvestment Zone No. 1, a necessary legal step covering about 3,232 acres south of College Station to make the property eligible for local tax incentives.",
+          "verified": true
+        },
+        {
+          "claim": "The incentive is a 10-year, 50% M&O tax abatement.",
+          "quote": "the district would grant TSMC a 10-year tax break by charging Maintenance and Operations (M&O) taxes on only half of the eligible property’s value.",
+          "verified": true
+        },
+        {
+          "claim": "I&S taxes are uncapped and estimated at $186.1m over the decade.",
+          "quote": "CSISD estimates those uncapped taxes could bring in another $186.1 million over the same decade",
+          "verified": true
+        },
+        {
+          "claim": "State sign-off and a county agreement are still pending.",
+          "quote": "Gov. Greg Abbott has until Dec. 24 to sign off on the state’s end of the JETI agreement. Brazos County commissioners are expected to consider a separate county tax agreement.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC targets groundbreaking before year-end and is pursuing CHIPS Act incentives.",
+          "quote": "Project leaders have said they hope to break ground before the end of the year as they work to secure federal incentives tied to the CHIPS Act.",
+          "verified": true
+        },
+        {
+          "claim": "The campus could bring more than 2,000 jobs, and there was organized local opposition.",
+          "quote": "TSMC is considering land near Koppe Bridge Road for a semiconductor campus that could bring more than 2,000 jobs to the region.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the Texas campus incremental to the announced Arizona investment, and what node or advanced packaging capacity is it intended for?",
+        "How much CHIPS Act support is assumed in the Texas project's returns, and what happens to the plan if it falls short?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 50",
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The key fact about 'organized local opposition' cites a quote about the 2,000 jobs that does not support it. Opposition is in the source (about 160 speakers, a 900-person town hall), but not in the quoted line.",
+        "The 'why it matters' section's reference to Arizona as an existing US site, and its margin-dilution point, come from outside knowledge or analysis, not the source. This is acceptable as context but not sourced.",
+        "The flagged '50' is not an error. The brief's 'half' and '50% M&O tax abatement' are an equivalent restatement of the source's 'only half of the eligible property's value'."
+      ],
+      "explanation": "The source is a local news report that a school district approved a JETI tax-incentive agreement and a reinvestment zone for TSMC's already-proposed $22.6bn Brazos County, Texas fab. The project was public before this, so the article is an incremental local approval step, not a new investment decision. Governor approval, the county agreement and city agreements are all still pending, and TSMC is described as still 'considering' the land. A 10-year, 50% M&O tax break is immaterial to TSMC's earnings power, balance sheet or competitive position. Nothing here changes capex guidance, leverage or the AI-chip thesis. It is useful context on TSMC's US expansion and subsidy pursuit, so worth_a_look is right rather than material. Agent A's brief gets every number right ($22.6bn, 3,232 acres, 10 years, half of value, $186.1m, 2,000+ jobs, Dec. 24), and the pending approvals and CHIPS Act context are accurate. The only issues are minor: one mis-supported key fact and some unsourced analysis in 'why it matters'."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXg0SVo5UEVtQWpYM3IxSXJLUGJoWXRoYUotb1dGTlVjSFlQbGZ0Nm1ERS1vMzlwQm1JZWdyZGdIeEpzUW9DeWZleTI4aWMwcXpBOGtoWUF4RkRfeWZBeGZWa0YwQXQyeUZxYWZXNllEMmJ4WU1ZdVAxeE41d3BpSk9rMFo5dlVtUjlBSFJWUm1sUENYOTBSZ3pXOU9VWDFvM3VIcldkYWdlYkhVeXZLYllJcGU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXg0SVo5UEVtQWpYM3IxSXJLUGJoWXRoYUotb1dGTlVjSFlQbGZ0Nm1ERS1vMzlwQm1JZWdyZGdIeEpzUW9DeWZleTI4aWMwcXpBOGtoWUF4RkRfeWZBeGZWa0YwQXQyeUZxYWZXNllEMmJ4WU1ZdVAxeE41d3BpSk9rMFo5dlVtUjlBSFJWUm1sUENYOTBSZ3pXOU9VWDFvM3VIcldkYWdlYkhVeXZLYllJcGU?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "Taiwan Semiconductor's November sales show AI spending continues, Wedbush says (TSM:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOXg0SVo5UEVtQWpYM3IxSXJLUGJoWXRoYUotb1dGTlVjSFlQbGZ0Nm1ERS1vMzlwQm1JZWdyZGdIeEpzUW9DeWZleTI4aWMwcXpBOGtoWUF4RkRfeWZBeGZWa0YwQXQyeUZxYWZXNllEMmJ4WU1ZdVAxeE41d3BpSk9rMFo5dlVtUjlBSFJWUm1sUENYOTBSZ3pXOU9VWDFvM3VIcldkYWdlYkhVeXZLYllJcGU?oc=5",
+      "published": "Fri, 11 Dec 2026 12:34:06 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline points to TSMC's November monthly sales, a watched metric, read as evidence of continued AI chip demand supporting the thesis, but it is a broker commentary on a single month's revenue and is unlikely to change the case by itself.",
+    "headline_only": true
   }
 }
