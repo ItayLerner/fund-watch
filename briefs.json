@@ -32055,5 +32055,250 @@
       "problems": [],
       "explanation": "A and B agree"
     }
+  },
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzhyZERjWE5qb29TbDNRVXQ3S0lsU180TXh5WWZ6RnhicE5wN0ctWkRLeUcyeEM0TWtrMndLc2ZQWnB4aFUwV183OUlsaEFzNnI2VW94LTRCc1hPX0RtVDgyWmhQbDNQVEluQTZpdk8tWl9KdXBGWEVxLUVLbUg3QUZIbw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzhyZERjWE5qb29TbDNRVXQ3S0lsU180TXh5WWZ6RnhicE5wN0ctWkRLeUcyeEM0TWtrMndLc2ZQWnB4aFUwV183OUlsaEFzNnI2VW94LTRCc1hPX0RtVDgyWmhQbDNQVEluQTZpdk8tWl9KdXBGWEVxLUVLbUg3QUZIbw?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "NewzTodays",
+      "title": "Argentina Sanctions Firms Over Falklands Oil Drilling - NewzTodays",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzhyZERjWE5qb29TbDNRVXQ3S0lsU180TXh5WWZ6RnhicE5wN0ctWkRLeUcyeEM0TWtrMndLc2ZQWnB4aFUwV183OUlsaEFzNnI2VW94LTRCc1hPX0RtVDgyWmhQbDNQVEluQTZpdk8tWl9KdXBGWEVxLUVLbUg3QUZIbw?oc=5",
+      "published": "Fri, 04 Dec 2026 11:00:01 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Argentine sanctions on firms over Falklands oil drilling could directly affect Sea Lion development, a core thesis item, through legal challenges, permitting and financing risk, though the headline does not confirm Navitas is among the sanctioned firms.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Argentina sanctions Subsea 7 and three Navitas shareholder funds over Sea Lion; ITLOS had declined to halt the project",
+      "summary": "Argentina has sanctioned four companies tied to Falklands drilling: offshore contractor Subsea 7 and three investment funds that hold interests in Navitas. In late November the International Tribunal for the Law of the Sea declined Argentina's request for provisional measures, so Sea Lion operations can proceed. Milei says diplomatic and legal challenges will continue.",
+      "why_it_matters": "The ITLOS ruling removes a near-term legal block to Sea Lion. Argentina is now targeting the project's contractor and Navitas's own shareholders, which raises execution and financing friction on the asset that carries the second leg of the thesis.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Argentina sanctioned four companies, including Subsea 7 and three investment funds holding interests in Navitas.",
+          "quote": "The targeted companies include major offshore contractor Subsea 7 and three investment funds holding interests in Navitas Petroleum, the Israeli firm operating the Sea Lion oil project.",
+          "verified": true
+        },
+        {
+          "claim": "Sea Lion targets up to 50,000 bpd from an estimated 315 million barrels.",
+          "quote": "aims to produce up to 50,000 barrels per day from reserves estimated at 315 million barrels",
+          "verified": true
+        },
+        {
+          "claim": "ITLOS declined to intervene, and operations can proceed.",
+          "quote": "the court declined to intervene on sovereignty grounds in a ruling issued at the end of November, allowing operations to proceed",
+          "verified": true
+        },
+        {
+          "claim": "Argentina signals continued legal and diplomatic challenges.",
+          "quote": "signaling that diplomatic and legal challenges will persist",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Do the sanctions on Subsea 7 affect its Sea Lion scope, schedule or cost, and is there contractual protection or a replacement option?",
+        "Have the sanctions on shareholder funds affected lender or equity appetite for the remaining Sea Lion financing?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qWFB0bnlTam04MzlDUXQtOUR1YzNweDY2S0RSUnhaN0phVkVIeFBHTDI5dmJER21IbV9JaXlEckJFYkc2TG5HSmdHQ003VGZYejdTR0RlZmtzb0hfTXBjYVNtbXpBNm5vTDNDWmxn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qWFB0bnlTam04MzlDUXQtOUR1YzNweDY2S0RSUnhaN0phVkVIeFBHTDI5dmJER21IbV9JaXlEckJFYkc2TG5HSmdHQ003VGZYejdTR0RlZmtzb0hfTXBjYVNtbXpBNm5vTDNDWmxn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2026 190.000 put (NVMI261218P00190000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qWFB0bnlTam04MzlDUXQtOUR1YzNweDY2S0RSUnhaN0phVkVIeFBHTDI5dmJER21IbV9JaXlEckJFYkc2TG5HSmdHQ003VGZYejdTR0RlZmtzb0hfTXBjYVNtbXpBNm5vTDNDWmxn?oc=5",
+      "published": "Thu, 10 Dec 2026 17:57:11 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options price chart page for an NVMI put contract, a trading instrument page with no news about Nova's AI process-control demand, guidance, customers, export rules, or competition, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zbXpXSWo1bGNXclZoR0hiOU01eXJUeHpjNXNNRVgtSVJjODlzcy04ZFJQNDBLbnNXSGd5eTZwUmdtM0sxUVM5dlM0YXhYLVBHVjBJci1Sb0JPbDlSTW00cEhzWHlJdmJPUzI3NHVKOXI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zbXpXSWo1bGNXclZoR0hiOU01eXJUeHpjNXNNRVgtSVJjODlzcy04ZFJQNDBLbnNXSGd5eTZwUmdtM0sxUVM5dlM0YXhYLVBHVjBJci1Sb0JPbDlSTW00cEhzWHlJdmJPUzI3NHVKOXI?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "קמטק ונובה צפויות לרדת בפתיחה בתל אביב - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zbXpXSWo1bGNXclZoR0hiOU01eXJUeHpjNXNNRVgtSVJjODlzcy04ZFJQNDBLbnNXSGd5eTZwUmdtM0sxUVM5dlM0YXhYLVBHVjBJci1Sb0JPbDlSTW00cEhzWHlJdmJPUzI3NHVKOXI?oc=5",
+      "published": "Fri, 11 Dec 2026 02:42:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a pre-market price-move story (Camtek and Nova expected to open lower in Tel Aviv), which is a daily price move with no change to Nova's AI process-control demand thesis, guidance, customers, or competitive position.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fSDJpLTJ3VzV5blFMcFdRcl9uRUx4T3ZFdG9kRFZiVmtxdkZIUjZHelhlOUNpN1pPeGx0amtXMjBqMklKYXRBcmlqLVAtb0ZTY3QxVWlJVDl1U3BuMHE3cQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fSDJpLTJ3VzV5blFMcFdRcl9uRUx4T3ZFdG9kRFZiVmtxdkZIUjZHelhlOUNpN1pPeGx0amtXMjBqMklKYXRBcmlqLVAtb0ZTY3QxVWlJVDl1U3BuMHE3cQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "CAMT270115P00130000 Interactive Stock Chart | CAMT Jan 2027 130.000 put Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fSDJpLTJ3VzV5blFMcFdRcl9uRUx4T3ZFdG9kRFZiVmtxdkZIUjZHelhlOUNpN1pPeGx0amtXMjBqMklKYXRBcmlqLVAtb0ZTY3QxVWlJVDl1U3BuMHE3cQ?oc=5",
+      "published": "Thu, 10 Dec 2026 12:42:20 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options price chart page for a Camtek January 2027 put contract, not news about the company's business, guidance, orders, export exposure, or competition, so it does not bear on the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zX3E1Z0FoeEN2engwOV9jWkpkNGFDQjRMUkhUdlJzZEY0RVlzT25naFZJbGhTSXQ4dXNtVWdNUENtV2RXNDZ2Y0JWLUJzMWcwbDBtMXB4b1M4b3E3bDZaRnJEd2U2RmRn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zX3E1Z0FoeEN2engwOV9jWkpkNGFDQjRMUkhUdlJzZEY0RVlzT25naFZJbGhTSXQ4dXNtVWdNUENtV2RXNDZ2Y0JWLUJzMWcwbDBtMXB4b1M4b3E3bDZaRnJEd2U2RmRn?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "בורסת ת\"א ננעלה בירידות קלות; מניות הביטוח זינקו, ירידות בטכנולוגיה - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zX3E1Z0FoeEN2engwOV9jWkpkNGFDQjRMUkhUdlJzZEY0RVlzT25naFZJbGhTSXQ4dXNtVWdNUENtV2RXNDZ2Y0JWLUJzMWcwbDBtMXB4b1M4b3E3bDZaRnJEd2U2RmRn?oc=5",
+      "published": "Thu, 10 Dec 2026 15:11:29 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a Tel Aviv market wrap about light index declines and insurance stocks rising; it is not really about Camtek and does not bear on its advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTNXeXlmV2hVRUxOaEhqY18yZXRVTjZLYnpaN2t2dDNOd2hCOTB0QjZaMjFuMHc4MVJMa1o2NHdjSHlKdUtNSFZaVUxpME8wYVZpZ3VPX3dBalMxQ1doQW04eFl0N2xWOWlGR1lJZkx0eGZGamwxem1aQjBDdjVOZ3N4a18?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTNXeXlmV2hVRUxOaEhqY18yZXRVTjZLYnpaN2t2dDNOd2hCOTB0QjZaMjFuMHc4MVJMa1o2NHdjSHlKdUtNSFZaVUxpME8wYVZpZ3VPX3dBalMxQ1doQW04eFl0N2xWOWlGR1lJZkx0eGZGamwxem1aQjBDdjVOZ3N4a18?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Barron's",
+      "title": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcTNXeXlmV2hVRUxOaEhqY18yZXRVTjZLYnpaN2t2dDNOd2hCOTB0QjZaMjFuMHc4MVJMa1o2NHdjSHlKdUtNSFZaVUxpME8wYVZpZ3VPX3dBalMxQ1doQW04eFl0N2xWOWlGR1lJZkx0eGZGamwxem1aQjBDdjVOZ3N4a18?oc=5",
+      "published": "Thu, 10 Dec 2026 21:23:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Headline is a market-commentary piece about SpaceX and TSMC's remarks on equipment suppliers; it does not clearly signal a change to TSMC's advanced-node leadership, capex plans, or leverage, so it is not material to the AI-chip thesis on its own.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV2FzVWpscUNnYmVuQlBYZHV3YWdoZ1E4ME9YNEpZMlJQZXFFbGZmMG9zNUZHNUlrSS15RE1ZZXUyLVlPNXJ6c2ZVSHRjU04zbklmSUczOGtzMWNhWlZTS2w5NDhmWFRxV25nbXBBMXhWOHp1NlFVTnNQdjh2WTZpZjhQb2V2dWNfbUVuemtOU0FjUkQwOWxYdHp2WQ?oc=5",
+      "published": "Fri, 04 Dec 2026 22:11:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Stock-pick roundup about suppliers benefiting from TSMC Arizona spending; it reflects sector context tied to TSMC's capex plans but gives no new TSMC-specific information that would change the case.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Simply Wall St supplier screen cites TSMC's US$265b+ Arizona commitment; no new TSMC information",
+      "summary": "A Simply Wall St promotional piece uses TSMC's commitment of over US$265b to its Arizona hub as the hook for a screen of U.S. and Taiwanese semiconductor supplier stocks. It profiles Qnity Electronics (materials, US$24.5b market cap, US$450–470m 2026 capex for cleanroom and CMP pad capacity in the U.S. and Taiwan) and Nova (metrology, about US$1.0b revenue). Nothing in it is new disclosure from or about TSMC.",
+      "why_it_matters": "The US$265b+ Arizona figure is restated context rather than a new capex decision, so it says nothing new about TSMC's capital allocation, overseas margin dilution or advanced-node demand. Supplier capacity additions in materials and metrology are consistent with continued fab build-out but do not change the thesis.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The article references TSMC's commitment of more than US$265b to its Arizona hub.",
+          "quote": "TSMC's decision to commit over US$265b to its Arizona hub has turned U.S. chip manufacturing from a long term policy goal into a live capital spending story.",
+          "verified": true
+        },
+        {
+          "claim": "Supplier Qnity Electronics plans US$450–470m of 2026 capex for capacity in the U.S. and Taiwan.",
+          "quote": "US$450 to 470m of 2026 capex for cleanroom and CMP pad capacity in the U.S. and Taiwan and advanced inspection tools",
+          "verified": true
+        },
+        {
+          "claim": "Nova, a metrology supplier, has about US$1.0b in revenue.",
+          "quote": "Nova generates about US$1.0b in revenue from Semiconductor Equipment and Services that support chip manufacturing and packaging customers.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a Simply Wall St promotional stock screen. It uses TSMC's Arizona commitment of over US$265b only as a hook, then profiles third-party suppliers (Qnity, Nova, and Lam Research per the headline). It contains no new disclosure from TSMC and nothing about its competitive position, capital decisions, leverage or earnings power. Supplier capacity additions are not a sign of rising competition for TSMC. This is promotional content not really about the company, so it is noise. Agent A's numbers all match the source: US$265b+, Qnity's US$24.5b market cap and US$450–470m of 2026 capex, and Nova's roughly US$1.0b revenue. Describing the Arizona figure as restated context is a reasonable reading of a promotional piece. Omitting Lam Research, which appears only in the headline, is not a material error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkVxdDZXVUk5cFJYem9rblllYTdmeFBKV1VoWXZ5YmMzVEIwQTd5SmM5cVY0aFhDU0hRNFpIcVRrQVE3Z0pIMGRNMEN5cTNXU01ab1R4MnNKMHBBc0Zld0VfalBDUDVxM0hqQ1VGaThuZUF5aDdPOElkRW1fTDJYQ3VvamQ2VlZSbjZlQU41Y1BuU3diQjBDTmNtMEZta3ZDSDE0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkVxdDZXVUk5cFJYem9rblllYTdmeFBKV1VoWXZ5YmMzVEIwQTd5SmM5cVY0aFhDU0hRNFpIcVRrQVE3Z0pIMGRNMEN5cTNXU01ab1R4MnNKMHBBc0Zld0VfalBDUDVxM0hqQ1VGaThuZUF5aDdPOElkRW1fTDJYQ3VvamQ2VlZSbjZlQU41Y1BuU3diQjBDTmNtMEZta3ZDSDE0?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "WATCH LIVE: College Station ISD holds public hearings on TSMC tax breaks - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkVxdDZXVUk5cFJYem9rblllYTdmeFBKV1VoWXZ5YmMzVEIwQTd5SmM5cVY0aFhDU0hRNFpIcVRrQVE3Z0pIMGRNMEN5cTNXU01ab1R4MnNKMHBBc0Zld0VfalBDUDVxM0hqQ1VGaThuZUF5aDdPOElkRW1fTDJYQ3VvamQ2VlZSbjZlQU41Y1BuU3diQjBDTmNtMEZta3ZDSDE0?oc=5",
+      "published": "Thu, 10 Dec 2026 22:59:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a local school district hearing about tax breaks in College Station, Texas, and the headline gives no sign of a new TSMC commitment, capex change, or regulatory impact on the company's thesis, so it is a routine meeting notice rather than something that alters the AI-advanced-chip case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3FKVmxlXzRHZHNOVFFsaUJ1SFVjY0VNdnc5a0llY0djMEZBSjFzSXF5SVctREl6Qi1OQ2o5bmNCUkdPLVdLRUlVdHpoQU1sSXg0VjJUalBkYlNjTWttRTFtcFU3YU9WR1lGeXNMeG0ybTB0OHZTMG5vcEl0Z28xS3B4bWVIZjgwSTVlYlNTVkxPNXpkMERPcUVUbmJtUlpBQ3VHcmlISEZtcW8?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3FKVmxlXzRHZHNOVFFsaUJ1SFVjY0VNdnc5a0llY0djMEZBSjFzSXF5SVctREl6Qi1OQ2o5bmNCUkdPLVdLRUlVdHpoQU1sSXg0VjJUalBkYlNjTWttRTFtcFU3YU9WR1lGeXNMeG0ybTB0OHZTMG5vcEl0Z28xS3B4bWVIZjgwSTVlYlNTVkxPNXpkMERPcUVUbmJtUlpBQ3VHcmlISEZtcW8?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) is One of the Most Interesting Trillion Dollar Picks - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3FKVmxlXzRHZHNOVFFsaUJ1SFVjY0VNdnc5a0llY0djMEZBSjFzSXF5SVctREl6Qi1OQ2o5bmNCUkdPLVdLRUlVdHpoQU1sSXg0VjJUalBkYlNjTWttRTFtcFU3YU9WR1lGeXNMeG0ybTB0OHZTMG5vcEl0Z28xS3B4bWVIZjgwSTVlYlNTVkxPNXpkMERPcUVUbmJtUlpBQ3VHcmlISEZtcW8?oc=5",
+      "published": "Fri, 11 Dec 2026 02:48:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic stock-pick promotional headline with no new company event; it offers no information about TSMC's advanced-node demand, capex, or geopolitical exposure that would change the AI-foundry thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjNwWFhrem9OXzV3YnhlQXZfVUN6d0NlcHVkRjhodzJPa0VOcXJsWnI0ZjZsNE5jNGNBR1I0dnRURU9tNWpLVkZ0TGRlLVRBNkJGZWt5NGM2UDRiSlNuM0hEclNFVzJRMUJNNkp1M2ZNMWM4YU5vN09OM3dTb3pRTGF6OU9CREVhQWtyRkZTeWZyQ3M1R2tjem56ekdWQTljd2N0eElqQkNDVVFRUEp4dzllYlowNnNnME9ETTlxdG4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjNwWFhrem9OXzV3YnhlQXZfVUN6d0NlcHVkRjhodzJPa0VOcXJsWnI0ZjZsNE5jNGNBR1I0dnRURU9tNWpLVkZ0TGRlLVRBNkJGZWt5NGM2UDRiSlNuM0hEclNFVzJRMUJNNkp1M2ZNMWM4YU5vN09OM3dTb3pRTGF6OU9CREVhQWtyRkZTeWZyQ3M1R2tjem56ekdWQTljd2N0eElqQkNDVVFRUEp4dzllYlowNnNnME9ETTlxdG4?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Stock Traders Daily",
+      "title": "Trading Systems Reacting to (ENLT) Volatility - Stock Traders Daily",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMjNwWFhrem9OXzV3YnhlQXZfVUN6d0NlcHVkRjhodzJPa0VOcXJsWnI0ZjZsNE5jNGNBR1I0dnRURU9tNWpLVkZ0TGRlLVRBNkJGZWt5NGM2UDRiSlNuM0hEclNFVzJRMUJNNkp1M2ZNMWM4YU5vN09OM3dTb3pRTGF6OU9CREVhQWtyRkZTeWZyQ3M1R2tjem56ekdWQTljd2N0eElqQkNDVVFRUEp4dzllYlowNnNnME9ETTlxdG4?oc=5",
+      "published": "Thu, 10 Dec 2026 16:54:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic trading-systems commentary on ENLT price volatility, a short-term price move with no news about project milestones, financing, guidance, or policy affecting Enlight's renewable pipeline in Israel, Europe, or the US.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HRWxQZnNhX2hiQXpqV0FrTndkZVh0YWNyR0ZTMkowbl9tMFVQb3lnRlpuYXQzNzNsNGtYeUxodjV4ZDFZU25KSURiNktZNHdwQWh0eWtKdjN2ZUZ1TE1SR0tTQ3dxRVFySkJQbVBCbTlXQWhUMHcxcWJB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HRWxQZnNhX2hiQXpqV0FrTndkZVh0YWNyR0ZTMkowbl9tMFVQb3lnRlpuYXQzNzNsNGtYeUxodjV4ZDFZU25KSURiNktZNHdwQWh0eWtKdjN2ZUZ1TE1SR0tTQ3dxRVFySkJQbVBCbTlXQWhUMHcxcWJB?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "ENLT 6-K & SEC Filings - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HRWxQZnNhX2hiQXpqV0FrTndkZVh0YWNyR0ZTMkowbl9tMFVQb3lnRlpuYXQzNzNsNGtYeUxodjV4ZDFZU25KSURiNktZNHdwQWh0eWtKdjN2ZUZ1TE1SR0tTQ3dxRVFySkJQbVBCbTlXQWhUMHcxcWJB?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Yahoo Finance SEC filings listing page for ENLT with no specific disclosure content, so nothing visible indicates a project milestone, financing, guidance, or policy change affecting the pipeline thesis.",
+    "headline_only": true
   }
 }

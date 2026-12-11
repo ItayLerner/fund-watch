@@ -605,3 +605,5 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-10T20:29:07+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
 2026-12-10T20:29:20+00:00,Bank Hapoalim,Google News,Bank Hapoalim US to finance $203M Manhattan project by Yakir Gabay - Ynetnews,noise,worth_a_look,1,True,noise,True
 2026-12-10T20:29:27+00:00,Bank Hapoalim,Google News,ביט מייקרת את עמלת קבלת תשלום ב-37.5% - YNET,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-11T05:36:40+00:00,Navitas Petroleum,Google News,Argentina Sanctions Firms Over Falklands Oil Drilling - NewzTodays,material,material,0,False,material,True
+2026-12-11T05:36:50+00:00,TSMC,Google News,3 Semiconductor Stocks Riding TSMC Arizona Spending Including Lam Research Stock - Yahoo Finance,noise,worth_a_look,1,True,noise,True
