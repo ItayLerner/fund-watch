@@ -1,7 +1,7 @@
 {
   "Navitas Petroleum": {
-    "key": "43da179cfbca8f94dc0becf67dc864c71fbb0fa5",
-    "text": "Argentina escalated beyond sanctions to criminal complaints against Navitas-linked directors and managers (Dec 9), after ITLOS rejected its provisional-measures bid 18-3; Navitas still guides Sea Lion drilling for March and first oil mid-2028. Shenandoah Q4-to-date output fell to ~35k bbl/d, and Guyana's tougher fiscal terms weigh on Orinduik."
+    "key": "ab286987030649bf06866c1038a578f7a1168389",
+    "text": "Argentina escalated against Sea Lion despite ITLOS rejecting its provisional-measures bid 18-3: criminal complaints against Navitas-linked executives, plus sanctions on more fund holders (65 sanctioned in total) and Subsea 7. Shenandoah share fell to ~35k bbl/d; Guyana's tougher fiscal terms squeeze Orinduik economics."
   },
   "Shufersal": {
     "key": "a36094895449f1497e34172fae2674dbbfd287fa",
@@ -12,12 +12,12 @@
     "text": "Needham cut its Nova target to $400 from $420 and kept Buy, the fourth sell-side target cut since October after Barclays ($500), Jefferies ($460) and a Citigroup downgrade to Neutral ($415); no reasons are given. The stock opened at $323.10, well below its 52-week high of $615.99."
   },
   "Camtek": {
-    "key": "b657f6520b3c3fa1d1aadf66dab81529bda38fab",
-    "text": "Sentiment turned more cautious: Goldman reportedly downgraded Camtek to Sell with a $105 target (several headlines), and Needham cut its target to $120 while keeping Buy. Separately, the proposed MATCH Act could reach inspection tools and China service (China 49% of 2025 revenue), while controlling holder Priortech bought about $16M of stock."
+    "key": "16962207b9191a42c6af29192070006db7ffef12",
+    "text": "Goldman downgraded Camtek to Sell with a $105 target (per several headlines), and Needham cut its target to $120 while keeping Buy; Morgan Stanley's target item is mixed. Priortech bought about $16M of stock, and the proposed MATCH Act could reach Camtek's inspection tools and China service (China 49% of 2025 revenue)."
   },
   "TSMC": {
-    "key": "3559a014aac021322dd5223e48b26e8d3eec4862",
-    "text": "TSMC's fifth Phoenix fab broke ground with a reported $100bn add taking the US commitment above $265bn, though one headline says TSMC clarified it remains $265bn; separately, a $22.6B Texas fab faces local pushback ahead of Dec. 10 hearings. November revenue was NT$561.91bn, up 63.5% YoY and down 4.3% MoM."
+    "key": "3936558549fb32243bacab24afdcbdb1f77a39fd",
+    "text": "TSMC broke ground on its fifth Phoenix fab with Trump attending; the White House puts total US investment at $265bn. November revenue was NT$561.91bn, up 63.5% YoY but down 4.3% MoM. Separately, a potential $22.6B Texas fab filed for tax abatement amid local pushback; Taiwan chips fell outside the new Section 301 proposal."
   },
   "Menif Financial Services": {
     "key": "cf0bdcd5c6e1d1a99410ed625e8ccaae67f54642",
@@ -28,8 +28,8 @@
     "text": "Leumi Partners signed an MOU to buy ~10% of Tnuva for NIS 1.2bn (per several headlines) ahead of its IPO, and Leumi cancelled CEO Friedman's Leumi Partners-linked option grant after Bank Supervision guidance. Moody's affirmed Baa1 stable, flagging 18% loan growth and CET1 of 11.4% vs 10.9% internal minimum; S&P's new RXG rating is level with its BBB+ issuer rating."
   },
   "Bank Hapoalim": {
-    "key": "c8e43758e7cea0d721f8d48a775e356bba77e3c6",
-    "text": "Bit will raise its receiving fee to 1.1% from 0.8% from 1 January 2027, its second hike in eight months, as Paybox accuses Hapoalim of stalling interoperability and the Bank of Israel examines the dispute over charging for the link. Also: a class action over the \"On-Time\" fee, Bit head Hugi's exit, Moody's ratings unchanged, and the CEO's sanctions warning."
+    "key": "54bcec4e25800b4f3c7d46b59798e00e97069375",
+    "text": "Bit will raise its receiving fee to 1.1% from 0.8% on funds above NIS 25k from 1 January 2027, its second hike in eight months, hitting about 9% of users, while Bank of Israel reviews Hapoalim's bid to charge for the PayBox link amid a Paybox complaint over delays. Bit head Zeev Hugi is leaving; a class action over the \"On-Time\" fee was filed, and Moody's left ratings unchanged."
   },
   "Enlight Renewable Energy": {
     "key": "4b9b6c640181a3a289aa327e2249a1ca5ff8e371",

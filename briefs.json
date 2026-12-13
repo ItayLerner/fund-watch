@@ -33052,5 +33052,636 @@
       "problems": [],
       "explanation": "The source reports a 40% jump in Q3 revenues and income to $231.4M and a raised, narrowed 2026 guidance, which is a guidance change and therefore material. Agent A's figures all match the source: $80M U.S. (+90%), ~$154M adjusted EBITDA (+38%), $33.5M net income, $91.2M operating profit, $46.4M financing expense, guidance of $810-830M and $575-590M, nine-month operating cash of $289.1M versus $2.09B of project spending. The flagged '28' comes from '1H28', shorthand for the source's 'first half of 2028' on CO-Bar's startup, so it is an equivalent wording rather than an error. The point about rising leverage is a fair inference from the $1.80B of net financing inflows and the gap between project spending and operating cash."
     }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sc2pDcUF0bk9aRkpFcnpCRmtMUE83N2tkQXhkQ1dUZVdhd1ZaemNGemtzXzAyWXFsaEtWOWJSSlpGekNSWlJOd2gxTm56N0tKRGRXQ0NRdVBQQnVzVUc0WFkxWjhwSi1y?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sc2pDcUF0bk9aRkpFcnpCRmtMUE83N2tkQXhkQ1dUZVdhd1ZaemNGemtzXzAyWXFsaEtWOWJSSlpGekNSWlJOd2gxTm56N0tKRGRXQ0NRdVBQQnVzVUc0WFkxWjhwSi1y?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "השחקנית החדשה במתחם האלף בראשון לציון - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sc2pDcUF0bk9aRkpFcnpCRmtMUE83N2tkQXhkQ1dUZVdhd1ZaemNGemtzXzAyWXFsaEtWOWJSSlpGekNSWlJOd2gxTm56N0tKRGRXQ0NRdVBQQnVzVUc0WFkxWjhwSi1y?oc=5",
+      "published": "Sun, 06 Dec 2026 16:47:13 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (\"The new player in the Alef complex in Rishon LeZion\") does not mention Shufersal and appears to concern a retail tenant at a shopping center, so it is not clearly about the company's margins, online growth, or competition; it is unlikely to be a material change to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZUkxMZ3R2NXVoR2xYMWJ6a1ZfZkdUb3lCc3lRY1NRS3d5Yi1FN05iYnRLVjYtS01CQ2dpd2F1YWw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZUkxMZ3R2NXVoR2xYMWJ6a1ZfZkdUb3lCc3lRY1NRS3d5Yi1FN05iYnRLVjYtS01CQ2dpd2F1YWw?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "רדיו חיפה",
+      "title": "מצלמות האבטחה תיעדו: גנב קופות הצדקה במתחם כורדני חזר להכות שוב - רדיו חיפה",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5ZUkxMZ3R2NXVoR2xYMWJ6a1ZfZkdUb3lCc3lRY1NRS3d5Yi1FN05iYnRLVjYtS01CQ2dpd2F1YWw?oc=5",
+      "published": "Thu, 10 Dec 2026 09:08:36 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a local crime story about a charity-box thief at a Kordani complex, with no mention of Shufersal, its margins, online sales, management, or competition, so it is not about the company and does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNN21wVzZvQ3NFYk9PZVVrMWdaYWw2QXNuOHRLYUFqNnIyX3A1VWlseldjQzVIMkFXUmVqZVdXaXFCa2haeHRDMDljQlRlanNNT0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNN21wVzZvQ3NFYk9PZVVrMWdaYWw2QXNuOHRLYUFqNnIyX3A1VWlseldjQzVIMkFXUmVqZVdXaXFCa2haeHRDMDljQlRlanNNT0E?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Allot Ltd. (ALLT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNN21wVzZvQ3NFYk9PZVVrMWdaYWw2QXNuOHRLYUFqNnIyX3A1VWlseldjQzVIMkFXUmVqZVdXaXFCa2haeHRDMDljQlRlanNNT0E?oc=5",
+      "published": "Fri, 11 Dec 2026 18:39:13 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic stock quote page for Allot Ltd. (ALLT), a network security company unrelated to Nova's process-control semiconductor equipment business, so it is not about Nova or its AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPazZKdW5KamI1ZS1DWUw3RF9DdmFVUXRBRlR6MFBPUDhGRGE2UDM1eFN2eThraHhaM1dKS0ZFSVl2RllVTWNIaDRQaFh1YWdkOWpHajJYbDlFd0F0TDZVaEswbnFmWEtDSHRLbnBiU2tFVmZBSlNHVWdPOXd5WFVVTGxLY3V2aGhqRkRrZjJEY0lHQ3ZVZHE5ME1NMmxRNTM4bkZ1LXMxR1cwRExkMnhfVXY5ajVDbEFFbHc2b1J2dTZCSFdvWXpYY2dn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPazZKdW5KamI1ZS1DWUw3RF9DdmFVUXRBRlR6MFBPUDhGRGE2UDM1eFN2eThraHhaM1dKS0ZFSVl2RllVTWNIaDRQaFh1YWdkOWpHajJYbDlFd0F0TDZVaEswbnFmWEtDSHRLbnBiU2tFVmZBSlNHVWdPOXd5WFVVTGxLY3V2aGhqRkRrZjJEY0lHQ3ZVZHE5ME1NMmxRNTM4bkZ1LXMxR1cwRExkMnhfVXY5ajVDbEFFbHc2b1J2dTZCSFdvWXpYY2dn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Stock Traders Daily",
+      "title": "Behavioral Patterns of NVMI and Institutional Flows - Stock Traders Daily",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPazZKdW5KamI1ZS1DWUw3RF9DdmFVUXRBRlR6MFBPUDhGRGE2UDM1eFN2eThraHhaM1dKS0ZFSVl2RllVTWNIaDRQaFh1YWdkOWpHajJYbDlFd0F0TDZVaEswbnFmWEtDSHRLbnBiU2tFVmZBSlNHVWdPOXd5WFVVTGxLY3V2aGhqRkRrZjJEY0lHQ3ZVZHE5ME1NMmxRNTM4bkZ1LXMxR1cwRExkMnhfVXY5ajVDbEFFbHc2b1J2dTZCSFdvWXpYY2dn?oc=5",
+      "published": "Sat, 12 Dec 2026 11:26:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock-trading commentary piece about trading patterns and institutional flows in NVMI, with no new fundamental information on Nova's AI-driven process-control demand, guidance, customers, export exposure, or competition, so it does not affect the investment case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxSVl2T05hdnlPT3BfNXhfZGRDTnVVbTVoaVZFT0ZUd3VVWjlSanExSWR1TVMwMXJVX3JubW5VQ09iSGxtUG51VjZqTE83S2NyZk43NXhWQzUxNGFhOHN5Vkh5UV96Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxSVl2T05hdnlPT3BfNXhfZGRDTnVVbTVoaVZFT0ZUd3VVWjlSanExSWR1TVMwMXJVX3JubW5VQ09iSGxtUG51VjZqTE83S2NyZk43NXhWQzUxNGFhOHN5Vkh5UV96Zw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 240.000 put (NVMI271217P00240000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxSVl2T05hdnlPT3BfNXhfZGRDTnVVbTVoaVZFT0ZUd3VVWjlSanExSWR1TVMwMXJVX3JubW5VQ09iSGxtUG51VjZqTE83S2NyZk43NXhWQzUxNGFhOHN5Vkh5UV96Zw?oc=5",
+      "published": "Sat, 12 Dec 2026 06:02:53 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Dec 2027 put option on NVMI, a derivatives price listing with no new company fundamentals, guidance, orders, or export and competition developments bearing on Nova's process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qSW1mWWFyQlVWd2N1Rm9fTEJDUm8zTGEtVHdEMUdNbUtVQmthWFVoWWN6d19MZ3ZIc2l6VjlHc0t3TFR1aThYeWZPbHJwU2UyOWppRFNoNlVfb0RjbTRXck5NLS1CX2dnX3VZMU93d0pZOTZyRWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qSW1mWWFyQlVWd2N1Rm9fTEJDUm8zTGEtVHdEMUdNbUtVQmthWFVoWWN6d19MZ3ZIc2l6VjlHc0t3TFR1aThYeWZPbHJwU2UyOWppRFNoNlVfb0RjbTRXck5NLS1CX2dnX3VZMU93d0pZOTZyRWc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Jan 2027 310.000 put (NVMI270115P00310000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qSW1mWWFyQlVWd2N1Rm9fTEJDUm8zTGEtVHdEMUdNbUtVQmthWFVoWWN6d19MZ3ZIc2l6VjlHc0t3TFR1aThYeWZPbHJwU2UyOWppRFNoNlVfb0RjbTRXck5NLS1CX2dnX3VZMU93d0pZOTZyRWc?oc=5",
+      "published": "Sat, 12 Dec 2026 03:14:25 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options-contract seasonal chart page for an NVMI put, a trading-data item with no new company fundamentals, guidance, orders, export or China exposure, or competitive news bearing on Nova's AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZHFZTGFPSUJnTHZkY0xKZ1ZNaVBsRGtfV3RLbjFnNXRsa0xiUnp2Vk9XRnNKbXl2bWQ5emFLczR2dlNJWWQ2X2hMSTVkV0JrY19oTEFlOWNxUjlSWXFvNmNjVkVDajN2SHh2eG9SYUU3UEMzc3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZHFZTGFPSUJnTHZkY0xKZ1ZNaVBsRGtfV3RLbjFnNXRsa0xiUnp2Vk9XRnNKbXl2bWQ5emFLczR2dlNJWWQ2X2hMSTVkV0JrY19oTEFlOWNxUjlSWXFvNmNjVkVDajN2SHh2eG9SYUU3UEMzc3c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 330.000 put (NVMI271217P00330000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nZHFZTGFPSUJnTHZkY0xKZ1ZNaVBsRGtfV3RLbjFnNXRsa0xiUnp2Vk9XRnNKbXl2bWQ5emFLczR2dlNJWWQ2X2hMSTVkV0JrY19oTEFlOWNxUjlSWXFvNmNjVkVDajN2SHh2eG9SYUU3UEMzc3c?oc=5",
+      "published": "Thu, 10 Dec 2026 01:04:26 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract seasonal-returns chart page for an NVMI put, a trading-data item with no new information on Nova's AI process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE51allUdXRhODJZRWpHOXFiQi1KbXJmQ3F3Z2ZoVDBVWmZHSkkxQTFuMnBRN3JRRWJBUFNiQ3VyY1c4ZDdiak9SOWx4amNkQ2hSdDJ0V0VVZFRxRVg3V01Udmc0VlR0WUpackpBT05B?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51allUdXRhODJZRWpHOXFiQi1KbXJmQ3F3Z2ZoVDBVWmZHSkkxQTFuMnBRN3JRRWJBUFNiQ3VyY1c4ZDdiak9SOWx4amNkQ2hSdDJ0V0VVZFRxRVg3V01Udmc0VlR0WUpackpBT05B?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 480.000 call (NVMI271217C00480000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51allUdXRhODJZRWpHOXFiQi1KbXJmQ3F3Z2ZoVDBVWmZHSkkxQTFuMnBRN3JRRWJBUFNiQ3VyY1c4ZDdiak9SOWx4amNkQ2hSdDJ0V0VVZFRxRVg3V01Udmc0VlR0WUpackpBT05B?oc=5",
+      "published": "Tue, 08 Dec 2026 11:10:50 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options contract price chart page for an NVMI call option, a derivatives quote with no new information about Nova's AI-driven process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LQms0dWx4YnBpRUF5emZvVlY1WVczUDNtWElNSUxiZ0hVVE9hc0NXdjlVaThtTm1zSE9DSkdtZkpOSUpOa042S2U3eHJyX2x3VlBlNVdPN3FJSmgxbGJUSTF0aWtCV0kxY19lUkl4SE80U1RiT2c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LQms0dWx4YnBpRUF5emZvVlY1WVczUDNtWElNSUxiZ0hVVE9hc0NXdjlVaThtTm1zSE9DSkdtZkpOSUpOa042S2U3eHJyX2x3VlBlNVdPN3FJSmgxbGJUSTF0aWtCV0kxY19lUkl4SE80U1RiT2c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Singapore",
+      "title": "NVMI Dec 2026 700.000 put (NVMI261218P00700000) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LQms0dWx4YnBpRUF5emZvVlY1WVczUDNtWElNSUxiZ0hVVE9hc0NXdjlVaThtTm1zSE9DSkdtZkpOSUpOa042S2U3eHJyX2x3VlBlNVdPN3FJSmgxbGJUSTF0aWtCV0kxY19lUkl4SE80U1RiT2c?oc=5",
+      "published": "Wed, 09 Dec 2026 23:24:35 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options page for an NVMI put contract with a seasonal returns chart, a routine price-market item that adds no new information about Nova's process-control demand, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yeGUyRWFPQWZuaFA3cE9menlxUDZoTnhqTGVEWURWb0d6RWlzU1c5TUp5ZnQzamFZTkMxOXFhckRZUkpKZVk5QXNBVWdSOGhkREtUbWwxaFNTaW1EYllxX3JLZWZxYl84SXpjTXZsZHpzOVlCamc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yeGUyRWFPQWZuaFA3cE9menlxUDZoTnhqTGVEWURWb0d6RWlzU1c5TUp5ZnQzamFZTkMxOXFhckRZUkpKZVk5QXNBVWdSOGhkREtUbWwxaFNTaW1EYllxX3JLZWZxYl84SXpjTXZsZHpzOVlCamc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Singapore",
+      "title": "NVMI Dec 2027 470.000 put (NVMI271217P00470000) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yeGUyRWFPQWZuaFA3cE9menlxUDZoTnhqTGVEWURWb0d6RWlzU1c5TUp5ZnQzamFZTkMxOXFhckRZUkpKZVk5QXNBVWdSOGhkREtUbWwxaFNTaW1EYllxX3JLZWZxYl84SXpjTXZsZHpzOVlCamc?oc=5",
+      "published": "Wed, 09 Dec 2026 16:47:35 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance page about an options contract and seasonal price chart for NVMI, not a substantive development in Nova's AI process-control demand, customer orders, export or China exposure, or competitive position.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbE9CRk5vaXAwMGk0b0ZUdFFXTlhBeU1za09iNUJiYjZDUDlfQU9YeWh2b1RjUWJqaXVsZWc2QkhnR0tEYmFrY1NLQlNpZ0FfMkpwT3E3V0xWc1Jrb2lfUnlJejlTV01GZWJrcUVB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbE9CRk5vaXAwMGk0b0ZUdFFXTlhBeU1za09iNUJiYjZDUDlfQU9YeWh2b1RjUWJqaXVsZWc2QkhnR0tEYmFrY1NLQlNpZ0FfMkpwT3E3V0xWc1Jrb2lfUnlJejlTV01GZWJrcUVB?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 240.000 put (NVMI271217P00240000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVbE9CRk5vaXAwMGk0b0ZUdFFXTlhBeU1za09iNUJiYjZDUDlfQU9YeWh2b1RjUWJqaXVsZWc2QkhnR0tEYmFrY1NLQlNpZ0FfMkpwT3E3V0xWc1Jrb2lfUnlJejlTV01GZWJrcUVB?oc=5",
+      "published": "Tue, 08 Dec 2026 03:22:22 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is just a Yahoo Finance options-chart page for an NVMI Dec 2027 put option, carrying no fundamental news about Nova's AI process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jd0Q2UTdjUDFjYW55cXRscVUycjJBSHdSbVk4UlJFRnk3OHRIaDlTU3dIYUhZZjRVSTBSU0Z6YnZuSnp4OVg5a2pjbVRRc2FDRUVQbW04dndwZHphclpmVjV6cHNlRFliSXZVVmhR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jd0Q2UTdjUDFjYW55cXRscVUycjJBSHdSbVk4UlJFRnk3OHRIaDlTU3dIYUhZZjRVSTBSU0Z6YnZuSnp4OVg5a2pjbVRRc2FDRUVQbW04dndwZHphclpmVjV6cHNlRFliSXZVVmhR?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2026 290.000 put (NVMI261218P00290000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jd0Q2UTdjUDFjYW55cXRscVUycjJBSHdSbVk4UlJFRnk3OHRIaDlTU3dIYUhZZjRVSTBSU0Z6YnZuSnp4OVg5a2pjbVRRc2FDRUVQbW04dndwZHphclpmVjV6cHNlRFliSXZVVmhR?oc=5",
+      "published": "Tue, 08 Dec 2026 03:09:42 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options quote page for an NVMI put contract, which is a routine price-quote item with no new information about Nova's AI process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcHJZTE9TVURjZko4M0U0WkkyTmJ4YU9tRHVicHZfZVIyUk1YeDcyZGdkR1JVRFNlT2pjZ25pR2RkaFlYRHhPc0JVS0dwTDFSWVd3YjdfQk9LTEI5MEQwY2YyR2ZnM0JGa1NHY0Jn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcHJZTE9TVURjZko4M0U0WkkyTmJ4YU9tRHVicHZfZVIyUk1YeDcyZGdkR1JVRFNlT2pjZ25pR2RkaFlYRHhPc0JVS0dwTDFSWVd3YjdfQk9LTEI5MEQwY2YyR2ZnM0JGa1NHY0Jn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI May 2027 350.000 put (NVMI270521P00350000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VcHJZTE9TVURjZko4M0U0WkkyTmJ4YU9tRHVicHZfZVIyUk1YeDcyZGdkR1JVRFNlT2pjZ25pR2RkaFlYRHhPc0JVS0dwTDFSWVd3YjdfQk9LTEI5MEQwY2YyR2ZnM0JGa1NHY0Jn?oc=5",
+      "published": "Thu, 10 Dec 2026 11:57:35 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options price chart page for an NVMI put contract, a trading-quote page with no new company information, so it does not bear on Nova's AI-driven process-control demand, competition, export exposure, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlQtbURhQ0N2S0pReExzSjA0Wld4ZVMwV0ZBUUw4czhMSnRibDRpZW5KYmRuaEpJYlpUcVNJNnYzUVJlNUREdTJKLUw1X2VreEdsUThjNXBfNWttTTVNQzhxVFVIeHh1U203RnE5SjNyR2RkS19YVU84TTFUVWltVm82ZDB3bUpTUnl0RXo4LW5tRmxqOU1zNlNFenJpNXdSNml4bWVqTmNxSENmMkE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlQtbURhQ0N2S0pReExzSjA0Wld4ZVMwV0ZBUUw4czhMSnRibDRpZW5KYmRuaEpJYlpUcVNJNnYzUVJlNUREdTJKLUw1X2VreEdsUThjNXBfNWttTTVNQzhxVFVIeHh1U203RnE5SjNyR2RkS19YVU84TTFUVWltVm82ZDB3bUpTUnl0RXo4LW5tRmxqOU1zNlNFenJpNXdSNml4bWVqTmNxSENmMkE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "הארץ",
+      "title": "זו אחת המשימות המיותרות שראיתי כמורה. אבל העיקר שדחפנו פנימה AI - הארץ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlQtbURhQ0N2S0pReExzSjA0Wld4ZVMwV0ZBUUw4czhMSnRibDRpZW5KYmRuaEpJYlpUcVNJNnYzUVJlNUREdTJKLUw1X2VreEdsUThjNXBfNWttTTVNQzhxVFVIeHh1U203RnE5SjNyR2RkS19YVU84TTFUVWltVm82ZDB3bUpTUnl0RXo4LW5tRmxqOU1zNlNFenJpNXdSNml4bWVqTmNxSENmMkE?oc=5",
+      "published": "Sun, 13 Dec 2026 04:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew Haaretz piece about a teacher's complaint regarding redundant tasks and pushing AI into schools; it has nothing to do with Nova's process-control equipment business, AI semiconductor demand, guidance, customers, or export exposure, so it is not about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UVzdqUEIyMjZSYV94bGdQTXl6N29fNVBnQ2o5R281MzlNX0lVSEFfMi1CczBNVnEteWc3TjlaYUNzRWhDeXFhczhQekNFSm1mSzZEQ0tLUlZmcWdZTllDak1Ea0hkQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UVzdqUEIyMjZSYV94bGdQTXl6N29fNVBnQ2o5R281MzlNX0lVSEFfMi1CczBNVnEteWc3TjlaYUNzRWhDeXFhczhQekNFSm1mSzZEQ0tLUlZmcWdZTllDak1Ea0hkQQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Feb 2027 90.000 call (CAMT270219C00090000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UVzdqUEIyMjZSYV94bGdQTXl6N29fNVBnQ2o5R281MzlNX0lVSEFfMi1CczBNVnEteWc3TjlaYUNzRWhDeXFhczhQekNFSm1mSzZEQ0tLUlZmcWdZTllDak1Ea0hkQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 15:51:44 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract (Feb 2027 $90 call), a generic price and quote listing with no new company information bearing on AI-driven advanced packaging demand, competitive position, guidance, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWlJsVktqZjlCeDVhNUtNQ19VMmNFYTZtSzc5dWFIb1JWb1k2LS1aMnNZek9NalJNdVRYS2pLY3JFSG5CMDVRZHNKYlhWTDlJV1l6UkU0dXpKTzlqLVlpag?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWlJsVktqZjlCeDVhNUtNQ19VMmNFYTZtSzc5dWFIb1JWb1k2LS1aMnNZek9NalJNdVRYS2pLY3JFSG5CMDVRZHNKYlhWTDlJV1l6UkU0dXpKTzlqLVlpag?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "CAMT270521C00125000 Interactive Stock Chart | CAMT May 2027 125.000 call Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWlJsVktqZjlCeDVhNUtNQ19VMmNFYTZtSzc5dWFIb1JWb1k2LS1aMnNZek9NalJNdVRYS2pLY3JFSG5CMDVRZHNKYlhWTDlJV1l6UkU0dXpKTzlqLVlpag?oc=5",
+      "published": "Thu, 10 Dec 2026 10:37:21 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is just a Yahoo Finance options-chart page for a May 2027 Camtek call contract, a routine quote listing with no company news, guidance, orders, export, or competition content bearing on the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tcUtheTRjMnZOY0lfRkJZOU5IM2ctLXgtbFBtakt0bnI3dlNKR3lFcFEzZ3F6VTYtZTh3NjFPTkZ5eXhRRlNSS2VwdjdYREtxQzRDY0FQcHdvVl9DcE90YVdsVTNEU1ZSeUpfLU9n?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tcUtheTRjMnZOY0lfRkJZOU5IM2ctLXgtbFBtakt0bnI3dlNKR3lFcFEzZ3F6VTYtZTh3NjFPTkZ5eXhRRlNSS2VwdjdYREtxQzRDY0FQcHdvVl9DcE90YVdsVTNEU1ZSeUpfLU9n?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Dec 2026 75.000 put (CAMT261218P00075000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tcUtheTRjMnZOY0lfRkJZOU5IM2ctLXgtbFBtakt0bnI3dlNKR3lFcFEzZ3F6VTYtZTh3NjFPTkZ5eXhRRlNSS2VwdjdYREtxQzRDY0FQcHdvVl9DcE90YVdsVTNEU1ZSeUpfLU9n?oc=5",
+      "published": "Wed, 09 Dec 2026 06:27:06 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options quote page for a Camtek put contract, a generic price-chart item with no new information on Camtek's inspection-equipment business, advanced-packaging demand, guidance, customers, or China exposure.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpaE9UWUo4RWZtZkcxaml2Y1JZNk5Ra0tmZ3RrOUNjaE5FTGVqNXlFQlVucDJSVHIwRXVhd0pwSjlscWwzdkRPaTRnTmtJUXJtVk9PWUVCQ3FtRUo3eWhROVY4UG9SbXAzNlZpd3dR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpaE9UWUo4RWZtZkcxaml2Y1JZNk5Ra0tmZ3RrOUNjaE5FTGVqNXlFQlVucDJSVHIwRXVhd0pwSjlscWwzdkRPaTRnTmtJUXJtVk9PWUVCQ3FtRUo3eWhROVY4UG9SbXAzNlZpd3dR?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Feb 2027 95.000 put (CAMT270219P00095000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpaE9UWUo4RWZtZkcxaml2Y1JZNk5Ra0tmZ3RrOUNjaE5FTGVqNXlFQlVucDJSVHIwRXVhd0pwSjlscWwzdkRPaTRnTmtJUXJtVk9PWUVCQ3FtRUo3eWhROVY4UG9SbXAzNlZpd3dR?oc=5",
+      "published": "Sat, 12 Dec 2026 00:36:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is just a Yahoo Finance options price-chart page for a Camtek put contract, carrying no company news, guidance, orders, export or competition information relevant to the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TSGMyVHFsSGpfYmRYLXhxbDlocldHZXdDNDdTTG5vVDNCU2VBVl8wa291bzB3MDRfeW80X2c1elZtTklNaGM3ODRweVR5QlFIRHBldDRoU0JRcU5SNVkzcVhYS0Q1d3JFWVZzR0N1Vms0SHkwczhWWlpCdmNOQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TSGMyVHFsSGpfYmRYLXhxbDlocldHZXdDNDdTTG5vVDNCU2VBVl8wa291bzB3MDRfeW80X2c1elZtTklNaGM3ODRweVR5QlFIRHBldDRoU0JRcU5SNVkzcVhYS0Q1d3JFWVZzR0N1Vms0SHkwczhWWlpCdmNOQQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "השוק הוציא מפולת די מהירה בלא מעט מניות - פורום שוק ההון הישראלי - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TSGMyVHFsSGpfYmRYLXhxbDlocldHZXdDNDdTTG5vVDNCU2VBVl8wa291bzB3MDRfeW80X2c1elZtTklNaGM3ODRweVR5QlFIRHBldDRoU0JRcU5SNVkzcVhYS0Q1d3JFWVZzR0N1Vms0SHkwczhWWlpCdmNOQQ?oc=5",
+      "published": "Fri, 11 Dec 2026 13:15:55 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This Hebrew headline is a generic market-wide selloff story from a forum/sponsored post that does not name Camtek or any specific company fundamentals, so it does not bear on the advanced-packaging inspection thesis, guidance, customers, or China exposure and is only a short-term price move.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkdpaTFKcXc3NTlnaEhoYzBDeUllY1EzX2NKVS1lZjNQeFZiM1N5bmNaSzFyZWF0bWJvc3JHcDVIQVgtcG5HcUFOeW1OZDBETng3N1pZWWR6STd3akZORHB1c25GaW03bnEwbTBLMkZ2RnRpQjNTZkhRc1B1WW5UOHRFR3BiWkQzam13LVBOTDBDQUlRWDdDdUdn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkdpaTFKcXc3NTlnaEhoYzBDeUllY1EzX2NKVS1lZjNQeFZiM1N5bmNaSzFyZWF0bWJvc3JHcDVIQVgtcG5HcUFOeW1OZDBETng3N1pZWWR6STd3akZORHB1c25GaW03bnEwbTBLMkZ2RnRpQjNTZkhRc1B1WW5UOHRFR3BiWkQzam13LVBOTDBDQUlRWDdDdUdn?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Wedbush Has a Strong Message for TSMC Stock Fans - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkdpaTFKcXc3NTlnaEhoYzBDeUllY1EzX2NKVS1lZjNQeFZiM1N5bmNaSzFyZWF0bWJvc3JHcDVIQVgtcG5HcUFOeW1OZDBETng3N1pZWWR6STd3akZORHB1c25GaW03bnEwbTBLMkZ2RnRpQjNTZkhRc1B1WW5UOHRFR3BiWkQzam13LVBOTDBDQUlRWDdDdUdn?oc=5",
+      "published": "Fri, 11 Dec 2026 16:33:31 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Analyst commentary from Wedbush on TSMC stock is a sentiment item that could signal views on AI chip demand, but it is an analyst opinion without new fundamental data, so it is unlikely to change the thesis of TSMC as the leading advanced-chip maker for AI by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Wedbush keeps Outperform: November sales +64% YoY, Q4 tracking ~13% QoQ",
+      "summary": "Wedbush's Matt Bryson says TSMC's November sales rose 64% YoY but came in slightly below October. October and November together put Q4 on track for roughly 13% sequential growth, in line with historical patterns. He keeps his Outperform rating, cites tight component supply from recent Asia checks, and notes AMD, Nvidia and Broadcom commentary points to solid demand through 2027.",
+      "why_it_matters": "Third-party read-through supports continued AI-driven demand and TSMC's guidance credibility into 2027, with no sign of a demand air-pocket. It adds no new company data beyond the already-published monthly revenue.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "November sales rose 64% year over year but were slightly below October.",
+          "quote": "Analyst Matt Bryson noted that November sales rose 64% from a year earlier but came in slightly below October.",
+          "verified": true
+        },
+        {
+          "claim": "Two months of data put Q4 on track for about 13% sequential growth.",
+          "quote": "Even so, he said results for the two months put TSMC on track for roughly 13% sequential growth in the quarter, in line with historical trends.",
+          "verified": true
+        },
+        {
+          "claim": "Wedbush maintained its Outperform rating.",
+          "quote": "Bryson kept his Outperform rating.",
+          "verified": true
+        },
+        {
+          "claim": "Component supply remains tight, per the analyst's Asia checks.",
+          "quote": "He also said component supply remains tight, based on his recent travels through Asia.",
+          "verified": true
+        },
+        {
+          "claim": "Key AI customers signal solid demand into Q4 and through 2027.",
+          "quote": "Comments from TSMC customers, including AMD, Nvidia (NASDAQ:NVDA) and Broadcom (NASDAQ:AVGO), point to solid expectations for the fourth quarter and generally through 2027.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Was November's sequential dip versus October driven by wafer shipment timing or by advanced-packaging capacity constraints?",
+        "Given tight supply and customer visibility through 2027, is current capex sufficient for advanced-node and CoWoS demand, or will 2027 capex step up?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcjNHSnVleHdlOVdRSXpFaERCbHJXT1R1dmNoSS1Pek9xZnJfdnA5OEdRazZUemxlRjVfN0Vfd0Q1Y2pfcHBNNHo3S0ZOaVhwaFFjeWwyUmwzQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcjNHSnVleHdlOVdRSXpFaERCbHJXT1R1dmNoSS1Pek9xZnJfdnA5OEdRazZUemxlRjVfN0Vfd0Q1Y2pfcHBNNHo3S0ZOaVhwaFFjeWwyUmwzQQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "SemiAnalysis",
+      "title": "VLSI 2026 Roundup: TSMC A16 vs. Intel 18A-P and Samsung SF2P - SemiAnalysis",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcjNHSnVleHdlOVdRSXpFaERCbHJXT1R1dmNoSS1Pek9xZnJfdnA5OEdRazZUemxlRjVfN0Vfd0Q1Y2pfcHBNNHo3S0ZOaVhwaFFjeWwyUmwzQQ?oc=5",
+      "published": "Thu, 10 Dec 2026 02:40:53 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Technical comparison of TSMC's A16 advanced node against Intel 18A-P and Samsung SF2P touches the thesis on advanced-node competitiveness and rising competition, but it is an analyst roundup of conference papers, not a new company event that would change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "VLSI 2026: TSMC details A16 backside power ahead of Q4 2026 ramp; Intel 18A-P matches the half-node uplift and targets foundry customers",
+      "summary": "TSMC disclosed A16, which adds direct backside contacts (Super Power Rail) to N2P and is slated for volume production in Q4 2026. On Arm core sub-blocks it shows 8-10% higher frequency, 20% lower power and 8-10% lower area, with ~95% unrepaired yield on a 256 Mb SRAM test chip and a working 224G PAM-4 receiver, a demo Intel has not yet matched on 18A. Intel's 18A-P is in risk production with a claimed uplift in line with A16's, and is being reworked for external customers (more Vt options, tighter corners, foundry-standard rules).",
+      "why_it_matters": "A16's early yield data, retained N2P design compatibility and 224G SerDes silicon support TSMC's process lead at the leading edge for AI and networking chips. Intel is closing the per-node performance gap and lowering barriers for external designers, so competitive pressure on the leading edge is rising even if TSMC's ecosystem lead remains.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "A16 is TSMC's first angstrom-class node, with volume production targeted for Q4 2026.",
+          "quote": "TSMC unveiled A16, its first “angstrom-class” node, slated for volume production in Q4 2026.",
+          "verified": true
+        },
+        {
+          "claim": "A16 delivers 8-10% higher frequency, 20% lower power and 8-10% lower area on simulated Arm core sub-blocks.",
+          "quote": "TSMC simulated sub-blocks of an Arm Cortex-A715 core, showing 8-10% higher frequencies iso-voltage, 20% lower power iso-speed and 8-10% lower area iso-speed through layout efficiency enabled by backside power delivery.",
+          "verified": true
+        },
+        {
+          "claim": "A16 keeps N2P transistor behavior and six Vt flavors, which eases customer migration.",
+          "quote": "All transistor IV curves and the six Vt flavors remain matched to N2P, simplifying porting of design and IP blocks.",
+          "verified": true
+        },
+        {
+          "claim": "The A16 SRAM test chip shows ~95% unrepaired yield and passed reliability testing.",
+          "quote": "A 256 Mb SRAM test chip averaged ~95% unrepaired yield, operated successfully down to 0.4 V, and passed 1000-hour high-temperature operating life (HTOL) with 183 mV margin.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC has 224G SerDes working in silicon on A16; Intel has not shown the equivalent on 18A.",
+          "quote": "As of now, though, there is still no public 224G silicon demo on Intel’s backside-powered node.",
+          "verified": true
+        },
+        {
+          "claim": "Intel 18A-P is in risk production.",
+          "quote": "It is already in risk production with some of Intel Nova Lake’s tiles as its lead product, while remaining design-compatible with 18A.",
+          "verified": true
+        },
+        {
+          "claim": "Intel 18A-P's uplift over 18A matches A16's uplift over N2P.",
+          "quote": "That jump is in line with TSMC A16’s 8-10% uplift over N2P, and double that of the 5% step from N2 to N2P.",
+          "verified": true
+        },
+        {
+          "claim": "Intel is designing 18A-P with external foundry customers in mind.",
+          "quote": "A focus of 18A-P has been to make it easier for external customers to use.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is A16 still on track for Q4 2026 volume production, and how many AI/HPC customers have committed tape-outs versus staying on N2P?",
+        "Given the extra backside process steps on A16, what wafer price premium are you getting relative to N2P, and does it fully cover the added cost?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3hPRm5nVV93Yks3dzBhM3ZmRzBVWlJOcmJ4dV9wUTUxNnBSWWttOWVtOG5TOEZkOFBkTl9kOGtyYV84QmpYdUo0SXR5TnU1ajB1cDVjQzF4MGVENG9BWWVncGVjWnU2NGNidGxPNlNZdnBKWjNiM09hdnJndk9uMkdJUFJiQ1l5TFNpWThEOW93czc10gGoAUFVX3lxTFBReTRwRk1kejFNZk5nZXpPVXBPTUs4QktfUWJfVW9RdlVReGMwUENxZGNvbWNPcTgta3RPU2U3RkRVQmtjYU5ldXVlbUM3S19Xc0FXM2lzZXVqMTdscXo3SWJTQWtONkxHZEZIT0pRdHk2Wkx5YTZfczgtNEViWDN6b3BLTWlQVVB2QTNMX01qX2I0WWtZQUN5OC10QWswbTNBZHhqd3QzUA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3hPRm5nVV93Yks3dzBhM3ZmRzBVWlJOcmJ4dV9wUTUxNnBSWWttOWVtOG5TOEZkOFBkTl9kOGtyYV84QmpYdUo0SXR5TnU1ajB1cDVjQzF4MGVENG9BWWVncGVjWnU2NGNidGxPNlNZdnBKWjNiM09hdnJndk9uMkdJUFJiQ1l5TFNpWThEOW93czc10gGoAUFVX3lxTFBReTRwRk1kejFNZk5nZXpPVXBPTUs4QktfUWJfVW9RdlVReGMwUENxZGNvbWNPcTgta3RPU2U3RkRVQmtjYU5ldXVlbUM3S19Xc0FXM2lzZXVqMTdscXo3SWJTQWtONkxHZEZIT0pRdHk2Wkx5YTZfczgtNEViWDN6b3BLTWlQVVB2QTNMX01qX2I0WWtZQUN5OC10QWswbTNBZHhqd3QzUA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "What happens next for TSMC’s proposed Brazos County chip plant? - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3hPRm5nVV93Yks3dzBhM3ZmRzBVWlJOcmJ4dV9wUTUxNnBSWWttOWVtOG5TOEZkOFBkTl9kOGtyYV84QmpYdUo0SXR5TnU1ajB1cDVjQzF4MGVENG9BWWVncGVjWnU2NGNidGxPNlNZdnBKWjNiM09hdnJndk9uMkdJUFJiQ1l5TFNpWThEOW93czc10gGoAUFVX3lxTFBReTRwRk1kejFNZk5nZXpPVXBPTUs4QktfUWJfVW9RdlVReGMwUENxZGNvbWNPcTgta3RPU2U3RkRVQmtjYU5ldXVlbUM3S19Xc0FXM2lzZXVqMTdscXo3SWJTQWtONkxHZEZIT0pRdHk2Wkx5YTZfczgtNEViWDN6b3BLTWlQVVB2QTNMX01qX2I0WWtZQUN5OC10QWswbTNBZHhqd3QzUA?oc=5",
+      "published": "Sat, 12 Dec 2026 01:54:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline concerns TSMC's proposed Brazos County (Texas) plant, a US expansion tied to the thesis on advanced-node capacity and US footprint, but the headline alone doesn't show a decision, milestone, or capex change, so it's context rather than a case-changing event.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC Texas fab proposal advances: College Station ISD approves JETI school-tax deal on 3,232-acre zone; TSMC still uncommitted",
+      "summary": "College Station ISD trustees voted 6-0 to approve a JETI agreement taxing half of eligible property value for M&O over 10 years, and designated a reinvestment zone of about 3,232 acres for a proposed TSMC fab in Brazos County, Texas. The governor still has to sign off, and the county abatement vote is likely no earlier than late January, but local officials say TSMC is still aiming to break ground before year-end. Project leaders are tying the timing to a federal manufacturing tax credit that requires construction to begin by Dec. 31, 2026, although TSMC has not announced a final decision to build.",
+      "why_it_matters": "A second US fab site on this scale would mean more US capex, likely at higher cost per wafer than Taiwan, but would also hedge tariff and Taiwan-concentration risk. The rush to start construction before the credit deadline suggests federal subsidies are shaping where and when TSMC builds.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "School board approved the JETI agreement and a reinvestment zone of about 3,232 acres, both by 6-0 votes.",
+          "quote": "Trustees voted 6-0 late Thursday, with one recusal, to approve the proposed agreement under the Texas Jobs, Energy, Technology and Innovation, or JETI, program. In a separate 6-0 vote, also with one recusal, the board designated a reinvestment zone covering approximately 3,232 acres.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC has not committed to building the plant.",
+          "quote": "TSMC has not announced a final decision to build in Brazos County.",
+          "verified": true
+        },
+        {
+          "claim": "Incentive terms: 50% M&O taxable value for 10 years.",
+          "quote": "College Station ISD would tax half of the eligible property's value for maintenance and operations, or M&O, for 10 years.",
+          "verified": false
+        },
+        {
+          "claim": "The comptroller has recommended the application; the governor must still approve.",
+          "quote": "The Texas comptroller has recommended the application. The governor must also agree before the company, governor and school district can execute the agreement.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC has filed a county abatement application; a vote could come as early as late January.",
+          "quote": "Kacal said he believes commissioners could vote as early as late January after a 30-day notice.",
+          "verified": true
+        },
+        {
+          "claim": "Timing is tied to a federal credit deadline for starting construction.",
+          "quote": "Under one federal manufacturing tax credit, qualifying construction must begin by Dec. 31, 2026, but a groundbreaking ceremony alone does not guarantee eligibility.",
+          "verified": true
+        },
+        {
+          "claim": "Infrastructure costs remain unresolved.",
+          "quote": "The city said no final infrastructure responsibilities or financial commitments have been approved.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is a Texas fab incremental to the Arizona build-out or a reallocation, and how would it change the capex trajectory and the margin dilution from overseas fabs?",
+        "How much of the Texas project's economics depends on qualifying for the federal manufacturing credit by starting construction before Dec. 31, 2026?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Agent A quote not found in source: College Station ISD would tax half of the eligible property's value for maintena",
+        "Number in brief not found in source: 50",
+        "Agent B quote not found in source: College Station ISD would tax half of the eligible property's value for maintena"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The flagged issues are false positives. The quote 'College Station ISD would tax half of the eligible property's value for maintenance and operations, or M&O, for 10 years' appears verbatim in the source. The only difference is a curly versus straight apostrophe, which tripped the string match for both agents. '50%' is an equivalent restatement of 'half', not an error. The rest of Agent A's brief is accurate to the source: the two 6-0 votes with one recusal, the zone of about 3,232 acres, the comptroller recommendation with governor approval still pending, the county abatement vote no earlier than late January, the federal credit requiring construction to begin by Dec. 31, 2026, unresolved infrastructure costs, and TSMC not having committed. On tier, this is a local incentive step for a fab TSMC has not committed to build, with several approvals still outstanding. That is relevant context for TSMC's US capex and its geographic diversification, but it does not yet change the investment case. Both agents' worth_a_look is correct."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Motley Fool",
+      "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
+      "published": "Sat, 12 Dec 2026 21:15:46 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Motley Fool opinion piece comparing NVIDIA and TSMC as stock picks; it contains no new company event affecting TSMC's AI advanced-chip leadership, capex, or other thesis factors, so it is not actionable.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWRBakl6TTlFQWlKcWh3b2U0WGhDZFNZSDB4cGZ5c3VzMHZrYzVZVHRzTTdvaGYxNS1JNkNvXzdlSFk1YWkyN1VKbmxxLU9vaVN0NGJZc3Y0VzJuZkdkVm1QVU9QNmVDb0tSSmE1QVl4Z2gzZEFRU1FZY3htMnlDSXFlUmYtM1R1TzVnQzdhT2xaRVJYUTY2Zm5Jc3VRcWJicVp4b1lnWk9xaE1X?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWRBakl6TTlFQWlKcWh3b2U0WGhDZFNZSDB4cGZ5c3VzMHZrYzVZVHRzTTdvaGYxNS1JNkNvXzdlSFk1YWkyN1VKbmxxLU9vaVN0NGJZc3Y0VzJuZkdkVm1QVU9QNmVDb0tSSmE1QVl4Z2gzZEFRU1FZY3htMnlDSXFlUmYtM1R1TzVnQzdhT2xaRVJYUTY2Zm5Jc3VRcWJicVp4b1lnWk9xaE1X?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Benzinga",
+      "title": "TSMC Shares Fall 1.47% Premarket as November Revenue Declines - Taiwan Semiconductor (NYSE:TSM) - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWRBakl6TTlFQWlKcWh3b2U0WGhDZFNZSDB4cGZ5c3VzMHZrYzVZVHRzTTdvaGYxNS1JNkNvXzdlSFk1YWkyN1VKbmxxLU9vaVN0NGJZc3Y0VzJuZkdkVm1QVU9QNmVDb0tSSmE1QVl4Z2gzZEFRU1FZY3htMnlDSXFlUmYtM1R1TzVnQzdhT2xaRVJYUTY2Zm5Jc3VRcWJicVp4b1lnWk9xaE1X?oc=5",
+      "published": "Thu, 10 Dec 2026 10:39:42 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a premarket daily price-move story about TSMC shares falling 1.47%, which the fund treats as noise; the November revenue decline is a monthly revenue data point the thesis watches, but the headline gives no detail on its size or cause, and the market reaction alone does not change the long-term AI advanced-chip case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKN0U2eGlvekE0NllyTWxndTRwQXB4aHJueEdQUzVRTlJpaG5JV05tSzVOcTV0cTVNNDBoS25NdmpsT0p6ODZoNWJkRXI4ZUttRWVIUkRWZDlBendUdUo5NHJmWm1HSXdRNHdyRTln?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKN0U2eGlvekE0NllyTWxndTRwQXB4aHJueEdQUzVRTlJpaG5JV05tSzVOcTV0cTVNNDBoS25NdmpsT0p6ODZoNWJkRXI4ZUttRWVIUkRWZDlBendUdUo5NHJmWm1HSXdRNHdyRTln?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Ynetnews",
+      "title": "Eisenkot’s road to 2033: why Israel’s diplomatic reset runs through the Christian world - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKN0U2eGlvekE0NllyTWxndTRwQXB4aHJueEdQUzVRTlJpaG5JV05tSzVOcTV0cTVNNDBoS25NdmpsT0p6ODZoNWJkRXI4ZUttRWVIUkRWZDlBendUdUo5NHJmWm1HSXdRNHdyRTln?oc=5",
+      "published": "Sat, 12 Dec 2026 15:16:24 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Israeli diplomacy and political strategy involving Eisenkot, not about Bank Hapoalim, its profitability, capital returns, credit losses, or bank regulation, so it does not affect the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nWFBPeU83M2FVQ2JYWGV3blRmYUtZR2dhcFk2WFZ6WnF4QXhsYm1NY1lRZEdCTFlvUWxZSno1b0FnSVphTTBDSl9PdlYwVExwZmdHbHh3QmhvdGhMWVVjSWhfSWp4XzQxbF9Ra2NwTWZUN3ExVFAtVg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nWFBPeU83M2FVQ2JYWGV3blRmYUtZR2dhcFk2WFZ6WnF4QXhsYm1NY1lRZEdCTFlvUWxZSno1b0FnSVphTTBDSl9PdlYwVExwZmdHbHh3QmhvdGhMWVVjSWhfSWp4XzQxbF9Ra2NwTWZUN3ExVFAtVg?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "The Jerusalem Post",
+      "title": "Bit fee for receiving money is rising - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nWFBPeU83M2FVQ2JYWGV3blRmYUtZR2dhcFk2WFZ6WnF4QXhsYm1NY1lRZEdCTFlvUWxZSno1b0FnSVphTTBDSl9PdlYwVExwZmdHbHh3QmhvdGhMWVVjSWhfSWp4XzQxbF9Ra2NwTWZUN3ExVFAtVg?oc=5",
+      "published": "Sun, 13 Dec 2026 09:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline concerns Bit, the instant-payment app run by a bank consortium, so it touches fee income and competition in Israeli retail banking rather than Hapoalim directly; relevant context for the thesis but unlikely to change the case alone unless Hapoalim's fee revenue or regulation is specifically affected.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim raises Bit receiving fee to 1.1% from 0.8% on 1 Jan 2027, its second hike in eight months",
+      "summary": "From January 1, 2027, Bit will charge 1.1% (up from 0.8%; it was 0.6% before May 2026) on money received above NIS 25,000 a year. The bank estimates the fee will hit 9% of 3.7m active users (about 333,000), up from about 180,000 when charging began in January 2025. Bit carried about NIS 29.4bn of transfers in 2025, and about two-thirds of its users are not Hapoalim customers.",
+      "why_it_matters": "Repeated price increases with a growing payer base show pricing power in Israel's dominant payment app and move it away from the loss-making status the banks cited to the Bank of Israel, though the earnings contribution is likely small for the group. The risk is that cumulative fee hikes on small businesses and individuals draw Bank of Israel or political scrutiny, or push users to competing apps.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Receiving fee rises from 0.8% to 1.1% starting January 1, 2027, on amounts above NIS 25,000 a year.",
+          "quote": "Starting January 1, 2027, the fee for receiving money on Bank Hapoalim's payment app will rise from 0.8% to 1.1%, a 37.5% increase. The fee will be charged on amounts received above NIS 25,000 a year.",
+          "verified": true
+        },
+        {
+          "claim": "This is the second hike in eight months, after a move from 0.6% to 0.8% on May 1.",
+          "quote": "On May 1 this year, Bit raised the rate from 0.6% to 0.8%.",
+          "verified": true
+        },
+        {
+          "claim": "The fee will apply to about 333,000 of 3.7m active users.",
+          "quote": "the number of active Bit users stands at 3.7 million, of whom 9%, about 333,000 people, are expected to be affected by the hike",
+          "verified": true
+        },
+        {
+          "claim": "Bit transfer volume was about NIS 29.4bn in 2025.",
+          "quote": "In 2025, the volume of money transfers through it stood at NIS 2.45 billion on average per month, about NIS 29.4 billion a year.",
+          "verified": true
+        },
+        {
+          "claim": "Most Bit users bank elsewhere, so Bit gives Hapoalim reach beyond its own customer base.",
+          "quote": "about two-thirds of its users are not Bank Hapoalim customers",
+          "verified": true
+        },
+        {
+          "claim": "Fee charging depends on Bank of Israel approval, granted after banks argued the apps were loss-making.",
+          "quote": "after the Bank of Israel approved allowing banks to charge fees on payment apps, following their claims that operating them is loss-making",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is Bit's revenue and profit contribution after the 2027 hike, and is the app now profitable on a standalone basis?",
+        "Has the Bank of Israel commented on the repeated fee increases, and have you seen any shift in volume or users to competing payment apps since the May hike?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xb2pCUzRWd00yX2RUWHkwRkh3MWdoRDllb0c5eHc5ZEFXd19MSU9XMVl3eGNna19CUzZOY3c0VDVyVi1iZ0hqZF9rOTNmRkhySklXa2Z4bkE3NjhXcS1F?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xb2pCUzRWd00yX2RUWHkwRkh3MWdoRDllb0c5eHc5ZEFXd19MSU9XMVl3eGNna19CUzZOY3c0VDVyVi1iZ0hqZF9rOTNmRkhySklXa2Z4bkE3NjhXcS1F?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "עד פי 1,392 מהרווח: 10 המניות עם המכפילים הגבוהים בת\"א - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xb2pCUzRWd00yX2RUWHkwRkh3MWdoRDllb0c5eHc5ZEFXd19MSU9XMVl3eGNna19CUzZOY3c0VDVyVi1iZ0hqZF9rOTNmRkhySklXa2Z4bkE3NjhXcS1F?oc=5",
+      "published": "Sun, 13 Dec 2026 09:49:25 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Tel Aviv stock-screen listing of the highest P/E multiples among many companies, not a company-specific event; it does not address Enlight's project pipeline, financing, tax-credit policy, or guidance, so it is not really about Enlight Renewable Energy.",
+    "headline_only": true
   }
 }
