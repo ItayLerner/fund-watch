@@ -771,3 +771,9 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-14T05:50:13+00:00,TSMC,Google News,"Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsin",worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-14T05:50:24+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
 2026-12-14T05:50:37+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-14T10:55:42+00:00,Navitas Petroleum,Google News,The “Israeliization” of the Malvinas oil plan: Tel Aviv funds control more than 76% of Sea Lion and ,worth_a_look,material,1,True,material,True
+2026-12-14T10:55:46+00:00,TSMC,Google News,"Broadcom's Move to Quietly Lock Down 460,000 Pieces of Taiwan Semiconductor’s Most Scarce Resource K",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-14T10:56:03+00:00,Bank Leumi,Google News,"מגדל פנתה לעומר זיו מלאומי כמועמד לתפקיד המנכ""ל במקומו של רונן אגסי - כלכליסט",worth_a_look,material,1,True,worth_a_look,True
+2026-12-14T10:56:07+00:00,Bank Leumi,Google News,מגדל מחפשת יורש לרונן אגסי: פנתה לאחד הבכירים בבנק לאומי - אייס,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-14T10:56:11+00:00,Bank Leumi,Maya,שינוי החזקות בעלי עניין/נושאי משרה-בן צבי בשמת חנה,noise,noise,0,False,noise,True
+2026-12-14T10:56:20+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
