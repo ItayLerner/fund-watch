@@ -296,6 +296,8 @@ def build_page(views, tiles, noise_count):
 <header><h1>Fund Watch</h1>
 <span class="sub">Updated {now:%d %b %Y, %H:%M} UTC · last {DAYS} days · {noise_count} items screened out ·
 public sources only, not investment advice</span></header>
+<p class="sub">Tracks {len(companies)} companies across Maya, SEC EDGAR and about 230 news outlets in English and Hebrew.
+Each item is screened, briefed and checked by two AI models before it appears here.</p>
 <nav><button data-company="all" onclick="pick('all')">Overview</button>{buttons}</nav>
 <div id="overview" class="grid">{"".join(tiles)}</div>
 {"".join(views)}
