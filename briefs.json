@@ -33683,5 +33683,793 @@
     "tier": "noise",
     "reason": "The headline is a generic Tel Aviv stock-screen listing of the highest P/E multiples among many companies, not a company-specific event; it does not address Enlight's project pipeline, financing, tax-credit policy, or guidance, so it is not really about Enlight Renewable Energy.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bzFudHBSQkFYQTRQeDNiMzZqNkxzZGc3Q2VyLWxKZ3ZhSFJzdnB1SmFRelpnTEpZZ3k0VTlWTF9DWEFrYl9HSUs2cG54VjU3WGZuVWlhMDdPNGNOVEVlM1VnUnB5S0pKUHVrZmNNMjkwUHlS?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bzFudHBSQkFYQTRQeDNiMzZqNkxzZGc3Q2VyLWxKZ3ZhSFJzdnB1SmFRelpnTEpZZ3k0VTlWTF9DWEFrYl9HSUs2cG54VjU3WGZuVWlhMDdPNGNOVEVlM1VnUnB5S0pKUHVrZmNNMjkwUHlS?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "כיכר השבת",
+      "title": "124 ימים עד שהספקים רואים כסף: הנתון שמאחורי מכירת 30 סניפי קרפור - כיכר השבת",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bzFudHBSQkFYQTRQeDNiMzZqNkxzZGc3Q2VyLWxKZ3ZhSFJzdnB1SmFRelpnTEpZZ3k0VTlWTF9DWEFrYl9HSUs2cG54VjU3WGZuVWlhMDdPNGNOVEVlM1VnUnB5S0pKUHVrZmNNMjkwUHlS?oc=5",
+      "published": "Sun, 13 Dec 2026 19:16:01 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns the sale of 30 Carrefour branches and supplier payment timing, not Shufersal; it does not clearly bear on Shufersal's margins, online growth, competition or controlling shareholder, so it is not really about this company (though it may signal competitive shifts in Israeli grocery worth monitoring).",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51Z3dwNm04N2JoZm5pSlNZc0IxQzhFNzhUWDlDenloNWV5RE1lalpmNDZJc0ZreWtXQ2FqTlA5NlJfS2V0YUdRcFJZMEY4YjBBeU9SXzZBb0FOLTFoLTZqVy16ZTljeWVW?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51Z3dwNm04N2JoZm5pSlNZc0IxQzhFNzhUWDlDenloNWV5RE1lalpmNDZJc0ZreWtXQ2FqTlA5NlJfS2V0YUdRcFJZMEY4YjBBeU9SXzZBb0FOLTFoLTZqVy16ZTljeWVW?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הבעלים של סופר ספיר במגעים לרכישת יאנגו דלי - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51Z3dwNm04N2JoZm5pSlNZc0IxQzhFNzhUWDlDenloNWV5RE1lalpmNDZJc0ZreWtXQ2FqTlA5NlJfS2V0YUdRcFJZMEY4YjBBeU9SXzZBb0FOLTFoLTZqVy16ZTljeWVW?oc=5",
+      "published": "Wed, 09 Dec 2026 14:54:42 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Super Sapir's owner, a close supermarket competitor, is in talks to buy Yango Deli, an online grocery delivery player, which could strengthen a rival in the online sales growth that underpins Shufersal's thesis.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Sapir Group (Super Sapir/Neto Hisachon) eyes Yango Deli quick-commerce business as its Carrefour bid stalls",
+      "summary": "Oren Sapir, co-owner of Sapir Group, wants to buy Yango Deli, which MNW bought from Yandex in June 2025 for about $40m; no price has been disclosed. The move comes a week after the Competition Authority said it will not continue reviewing Sapir's bid for control of Carrefour without a signed Carrefour agreement, which led rival bidder Victory to withdraw. Sapir is preparing an IPO at about ILS 1.5bn, targets about ILS 3.5bn in 2027 sales, and plans to double Neto Hisachon to about 60 stores and grow Super Sapir to more than 100.",
+      "why_it_matters": "A fast-expanding discount rival buying ready-made picking centers, couriers and inventory systems would put direct pressure on Shufersal's online lead, a core part of the thesis, and Yango Deli is run by a former Shufersal Amiga deputy CEO. The stalled Carrefour process lowers the near-term risk of a scaled discount consolidator, partly offsetting the competitive threat.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Oren Sapir of Sapir Group is interested in buying Yango Deli.",
+          "quote": "איש העסקים אורן ספיר, מבעלי קבוצת ספיר המחזיקה ברשתות המזון סופר ספיר ונטו חיסכון, מעוניין לרכוש את חברת משלוחי הסופר המהירים יאנגו דלי - כך נודע לגלובס.",
+          "verified": true
+        },
+        {
+          "claim": "The price Sapir would pay is unknown.",
+          "quote": "בשלב זה לא ידוע מהו הסכום שספיר מעוניין לשלם עבור יאנגו דלי.",
+          "verified": true
+        },
+        {
+          "claim": "Yango Deli brings existing picking centers, couriers and inventory systems.",
+          "quote": "באמצעות תשתית טכנולוגית ולוגיסטית קיימת הכוללת מרכזי ליקוט, מערך שליחים ומערכות לניהול מלאי",
+          "verified": true
+        },
+        {
+          "claim": "Sapir is preparing an IPO at about ILS 1.5bn and targets about ILS 3.5bn in 2027 sales.",
+          "quote": "קבוצת ספיר נערכת להנפקה בבורסה לפי שווי מוערך של כ-1.5 מיליארד שקל, ומכוונת למחזור מכירות של כ-3.5 מיליארד שקל ב-2027.",
+          "verified": true
+        },
+        {
+          "claim": "Neto Hisachon has about 30 stores and the group plans to double that in 2027.",
+          "quote": "רשת הדיסקאונט נטו חיסכון מונה כ-30 סניפים, ובכוונת הקבוצה להכפיל את מספרם במהלך 2027.",
+          "verified": true
+        },
+        {
+          "claim": "Super Sapir has about 65 stores, with plans to grow beyond 100.",
+          "quote": "רשת הסופרמרקטים השכונתיים סופר ספיר מונה כ-65 סניפים, וגם אותה מתכננת הקבוצה להרחיב ליותר מ-100 סניפים.",
+          "verified": true
+        },
+        {
+          "claim": "The Competition Authority halted review of the Carrefour merger, and Victory withdrew.",
+          "quote": "בשבוע שעבר הודיעה רשות התחרות כי לא תמשיך בבחינת המיזוג האפשרי בהיעדר הסכמה חתומה מצד קרפור. בעקבות הודעת הרשות, המתעניינת הנוספת ברשת, ויקטורי שבשליטת אייל רביד, הודיעה על פרישתה מהמהלך.",
+          "verified": true
+        },
+        {
+          "claim": "Shufersal had previously shown interest in investing in Yango Deli.",
+          "quote": "כמה מקמעונאיות המזון בישראל, ובהן שופרסל ורמי לוי, גילו עניין בהשקעה ביאנגו דלי",
+          "verified": true
+        },
+        {
+          "claim": "Yango Deli was sold in June 2025 to MNW for about $40m.",
+          "quote": "ביוני 2025 נמכרה הפעילות הישראלית של יאנגו דלי לקבוצת MNW שבבעלות איש העסקים אלצ'ין מרזייב, בעסקה שהוערכה בכ-40 מיליון דולר.",
+          "verified": true
+        },
+        {
+          "claim": "Yango Deli's CEO is a former deputy CEO of Shufersal Amiga.",
+          "quote": "בספטמבר האחרון מונתה למנכ\"לית יאנגו דלי נעמה אלשיך, שכיהנה קודם לכן כמשנה למנכ\"ל שופרסל אמיגה, הזרוע המוסדית של שופרסל.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is Shufersal still interested in Yango Deli or other quick-commerce assets, and what would a Sapir-owned Yango mean for Shufersal Online's share and delivery economics?",
+        "How is Shufersal responding on price and footprint to Sapir's planned doubling of Neto Hisachon and its IPO-funded expansion?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 60"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "Both agents chose worth_a_look, and that is correct. This is a competitor's reported interest in acquiring Yango Deli. No price is known, nothing is signed, and Sapir has not commented. It flags possible rising competition in Shufersal's online business, which is central to the thesis. However, it does not directly involve Shufersal and is too tentative to be material. The flagged '60' is not an error: the source says Neto Hisachon has about 30 stores and the group plans to double that in 2027, so 'about 60' is simple arithmetic equivalent to the source. Agent A's other facts check out against the source: the ~$40m June 2025 MNW deal, the IPO at ~ILS 1.5bn, the ~ILS 3.5bn 2027 sales target, the Carrefour review halt and Victory's withdrawal, Shufersal's earlier interest, and the CEO being a former Shufersal Amiga executive. Describing Yango Deli as bought 'from Yandex' is consistent with the source's background."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RSDZyX3NVdEcySV9HUXQzM3pwcnl2N0VFY0ptWmVRT21wX0dWWWY1cm1zN09kT045dzV2d0tCczFqdzdYYm5yN1pCSWRwZjhwUVVFZWEza2o?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RSDZyX3NVdEcySV9HUXQzM3pwcnl2N0VFY0ptWmVRT21wX0dWWWY1cm1zN09kT045dzV2d0tCczFqdzdYYm5yN1pCSWRwZjhwUVVFZWEza2o?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "חדשות באר שבע והנגב",
+      "title": "גבר מת לאחר שהתמוטט בביתו. נבדק חשד לדליפת גז - חדשות באר שבע והנגב",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RSDZyX3NVdEcySV9HUXQzM3pwcnl2N0VFY0ptWmVRT21wX0dWWWY1cm1zN09kT045dzV2d0tCczFqdzdYYm5yN1pCSWRwZjhwUVVFZWEza2o?oc=5",
+      "published": "Sun, 13 Dec 2026 14:42:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a local Beersheba story about a man who collapsed at home and a suspected gas leak; it does not concern Shufersal, its margins, online sales, competition, or controlling shareholders, so it is not relevant to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5",
+      "published": "Sun, 13 Dec 2026 21:09:28 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic retail-investor listicle on AI infrastructure semiconductor stocks; it does not appear to be specifically about Nova's process-control business, guidance, orders, or competition, so it adds nothing to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tWUt4LXpiY1ZMdlM2eExrM3VaRXIwd05SZUhCVzFjaEFqTENVVG95R3pYemVjRTJqdUlEREo0d1FrenVjWjhCTVFkQUdSZkR3S1VKS0s3WC1VVUJwSHh5YnRxV3I1dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tWUt4LXpiY1ZMdlM2eExrM3VaRXIwd05SZUhCVzFjaEFqTENVVG95R3pYemVjRTJqdUlEREo0d1FrenVjWjhCTVFkQUdSZkR3S1VKS0s3WC1VVUJwSHh5YnRxV3I1dw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 330.000 put (NVMI271217P00330000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tWUt4LXpiY1ZMdlM2eExrM3VaRXIwd05SZUhCVzFjaEFqTENVVG95R3pYemVjRTJqdUlEREo0d1FrenVjWjhCTVFkQUdSZkR3S1VKS0s3WC1VVUJwSHh5YnRxV3I1dw?oc=5",
+      "published": "Sat, 12 Dec 2026 03:32:22 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price-quote listing with no company news, so it carries no information on Nova's process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xRUpZczBGaVgyV0FmVUJfc3RBUXMyaV9iWVBfQm05RWY0UmZYZ2Rsb0U4cHNici13S2JwWWRQLVZfcmVuLXRKOFc4bDVvZi1YTmc1azFHcDRfc2dwVndEUlZpTjdVRXlTMThIUmFR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xRUpZczBGaVgyV0FmVUJfc3RBUXMyaV9iWVBfQm05RWY0UmZYZ2Rsb0U4cHNici13S2JwWWRQLVZfcmVuLXRKOFc4bDVvZi1YTmc1azFHcDRfc2dwVndEUlZpTjdVRXlTMThIUmFR?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2027 330.000 put (NVMI271217P00330000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xRUpZczBGaVgyV0FmVUJfc3RBUXMyaV9iWVBfQm05RWY0UmZYZ2Rsb0U4cHNici13S2JwWWRQLVZfcmVuLXRKOFc4bDVvZi1YTmc1azFHcDRfc2dwVndEUlZpTjdVRXlTMThIUmFR?oc=5",
+      "published": "Thu, 10 Dec 2026 02:27:25 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options price-chart page for an NVMI put contract, which is a trading instrument listing rather than news about Nova's AI-driven process-control demand, guidance, customers, export rules, or competition, so it has no bearing on the investment case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmLWxGVkt3VHkxRnpWd2ZZRzE2c2EwOW5FVGxaZkM3Um1KUzQ4N1lYUU1ZMDdyeTAtMHNKNElOR1pvR3lvSVd3MGtDSFlyTkJ4bWRYVDN1U2ZxbjJVWDJWWEtGVzZtZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmLWxGVkt3VHkxRnpWd2ZZRzE2c2EwOW5FVGxaZkM3Um1KUzQ4N1lYUU1ZMDdyeTAtMHNKNElOR1pvR3lvSVd3MGtDSFlyTkJ4bWRYVDN1U2ZxbjJVWDJWWEtGVzZtZw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI May 2027 340.000 call (NVMI270521C00340000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmLWxGVkt3VHkxRnpWd2ZZRzE2c2EwOW5FVGxaZkM3Um1KUzQ4N1lYUU1ZMDdyeTAtMHNKNElOR1pvR3lvSVd3MGtDSFlyTkJ4bWRYVDN1U2ZxbjJVWDJWWEtGVzZtZw?oc=5",
+      "published": "Thu, 10 Dec 2026 17:15:26 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price-quote listing with no new company information on guidance, orders, export rules, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2N1NtMlIyRHJDbF8tV1V1VXg2eWJ5UGtLZXRldUNiMmh4UlJWb3FMZ1hQYWhnc1BqT0E5QXdBdncyY0RxNEVCQmpLQkN0RzR3SHl4Y01oTnUwbWdVeHN0eU1hUUlfY3IzM295bjhR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2N1NtMlIyRHJDbF8tV1V1VXg2eWJ5UGtLZXRldUNiMmh4UlJWb3FMZ1hQYWhnc1BqT0E5QXdBdncyY0RxNEVCQmpLQkN0RzR3SHl4Y01oTnUwbWdVeHN0eU1hUUlfY3IzM295bjhR?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Jan 2027 320.000 call (NVMI270115C00320000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2N1NtMlIyRHJDbF8tV1V1VXg2eWJ5UGtLZXRldUNiMmh4UlJWb3FMZ1hQYWhnc1BqT0E5QXdBdncyY0RxNEVCQmpLQkN0RzR3SHl4Y01oTnUwbWdVeHN0eU1hUUlfY3IzM295bjhR?oc=5",
+      "published": "Sat, 12 Dec 2026 01:43:32 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options-quote page for an NVMI call contract, a trading instrument listing rather than news on Nova's AI process-control demand, guidance, customers, export exposure, or competition, so it carries no thesis-relevant information.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kb0x4MkIyOVBneDVCXzhxdWZnd3lra2ZiSXpSSWdjQzU5QkZSamVhdU1IeHRuaXlyQnZPb3NRZGJ1XzFOdlJfbmNNWjBaMVp1MjJDXzAwbHRkMExwbDFGVUFSS1lGMVhLbkxfVVZ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kb0x4MkIyOVBneDVCXzhxdWZnd3lra2ZiSXpSSWdjQzU5QkZSamVhdU1IeHRuaXlyQnZPb3NRZGJ1XzFOdlJfbmNNWjBaMVp1MjJDXzAwbHRkMExwbDFGVUFSS1lGMVhLbkxfVVZ3?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI May 2027 480.000 call (NVMI270521C00480000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kb0x4MkIyOVBneDVCXzhxdWZnd3lra2ZiSXpSSWdjQzU5QkZSamVhdU1IeHRuaXlyQnZPb3NRZGJ1XzFOdlJfbmNNWjBaMVp1MjJDXzAwbHRkMExwbDFGVUFSS1lGMVhLbkxfVVZ3?oc=5",
+      "published": "Tue, 08 Dec 2026 18:45:41 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options price chart page for an NVMI May 2027 call contract, a derivatives quote with no news about Nova's process-control demand, guidance, customers, export rules, or competition, so it does not bear on the AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uakZoV3VuTXQtTnMtOFVoVHhTU0d6anNGLVlSSG1ocTZMc1FOcHY4WG1qZnZkN3llcGE3M3JPMDZURl9uY0JBZUZOdkY1WGZ4Vmx4WjdPcWg5ZDAzbEE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uakZoV3VuTXQtTnMtOFVoVHhTU0d6anNGLVlSSG1ocTZMc1FOcHY4WG1qZnZkN3llcGE3M3JPMDZURl9uY0JBZUZOdkY1WGZ4Vmx4WjdPcWg5ZDAzbEE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "YNET",
+      "title": "המנהל נרצח בנובה וכטב\"ם הרס את המקום: הבר הפופולרי באילת נקלע לחובות ונסגר - YNET",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uakZoV3VuTXQtTnMtOFVoVHhTU0d6anNGLVlSSG1ocTZMc1FOcHY4WG1qZnZkN3llcGE3M3JPMDZURl9uY0JBZUZOdkY1WGZ4Vmx4WjdPcWg5ZDAzbEE?oc=5",
+      "published": "Sun, 13 Dec 2026 13:35:52 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (Hebrew, roughly: a manager was murdered at Nova and a drone destroyed the place, a popular Eilat bar fell into debt and closed) concerns an Eilat bar, not Nova Ltd. the semiconductor process-control company, so it is not about the thesis of AI-driven process-control demand.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZRXB0T0Z6TDZYOFlkVnBxMlhQYzhrMHJkVGtiTUZ5TEVRcjM2YzdrRm13a0pvLXM0Q2ZDUWdJOEdEeFFTc1JQRmRmX0xLMEdtaERMUl9MdldWSHhoYXdYdGRWUnJkTklHZXR2bE1ZeWw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZRXB0T0Z6TDZYOFlkVnBxMlhQYzhrMHJkVGtiTUZ5TEVRcjM2YzdrRm13a0pvLXM0Q2ZDUWdJOEdEeFFTc1JQRmRmX0xLMEdtaERMUl9MdldWSHhoYXdYdGRWUnJkTklHZXR2bE1ZeWw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "קמטק בראש היורדות במדד ת\"א 125 בדצמבר, עם ירידה של כ-19% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZRXB0T0Z6TDZYOFlkVnBxMlhQYzhrMHJkVGtiTUZ5TEVRcjM2YzdrRm13a0pvLXM0Q2ZDUWdJOEdEeFFTc1JQRmRmX0xLMEdtaERMUl9MdldWSHhoYXdYdGRWUnJkTklHZXR2bE1ZeWw?oc=5",
+      "published": "Mon, 14 Dec 2026 04:50:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This headline is about Camtek, a competitor, and reports only a monthly share-price drop, which is a short-term price move with no change to Nova's competitive position, thesis drivers, or fundamentals.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YbWVZS2o5MkJMZ0VXaklYU2hkY3Y3M18zOExvWXpuWjVwR1JVOXhwNUZ5S2xLd29MeWRiN2ROdE9lTkJPaEZ5TW9yZHlhS0lpdzdDdGpwdVY4UUdncG1ZRGxKclNpaGhGUF9fWDhaalI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YbWVZS2o5MkJMZ0VXaklYU2hkY3Y3M18zOExvWXpuWjVwR1JVOXhwNUZ5S2xLd29MeWRiN2ROdE9lTkJPaEZ5TW9yZHlhS0lpdzdDdGpwdVY4UUdncG1ZRGxKclNpaGhGUF9fWDhaalI?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "אלביט צפויה לעלות 3.5% בפתיחה בתל אביב, טבע ונייס צפויות לרדת 3.5% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YbWVZS2o5MkJMZ0VXaklYU2hkY3Y3M18zOExvWXpuWjVwR1JVOXhwNUZ5S2xLd29MeWRiN2ROdE9lTkJPaEZ5TW9yZHlhS0lpdzdDdGpwdVY4UUdncG1ZRGxKclNpaGhGUF9fWDhaalI?oc=5",
+      "published": "Sun, 13 Dec 2026 23:20:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a Tel Aviv pre-market price-move story about Elbit, Teva and NICE; it does not concern Nova or its process-control equipment thesis, so it is not about Nova.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44WVZWUWJwa0twMFJuRXJhRHgxeHB5M0FlVG5pS3FhdGp1VzhOcllvWnFXaENUb2RBaUdXVzAzRUIxN0tvY2lOSG1aajV2WjVpdlBKWVJQQ1BvU1JOOGhz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44WVZWUWJwa0twMFJuRXJhRHgxeHB5M0FlVG5pS3FhdGp1VzhOcllvWnFXaENUb2RBaUdXVzAzRUIxN0tvY2lOSG1aajV2WjVpdlBKWVJQQ1BvU1JOOGhz?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "מהפך בבורסה בדצמבר: מניות השבבים נופלות, מניות האנרגיה מזנקות - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44WVZWUWJwa0twMFJuRXJhRHgxeHB5M0FlVG5pS3FhdGp1VzhOcllvWnFXaENUb2RBaUdXVzAzRUIxN0tvY2lOSG1aajV2WjVpdlBKWVJQQ1BvU1JOOGhz?oc=5",
+      "published": "Mon, 14 Dec 2026 04:13:12 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general Israeli market wrap about chip stocks falling and energy stocks rising in December, with no Nova-specific news, so it does not bear on Nova's AI process-control thesis beyond sector sentiment.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NldlX3FLVWxvUW5kcXIybVVPdGhqMzc3RlczUHJPWnNiSnRDcThCa21qaGxGSmtkWmIza1Y1RW9qZV94YzJSNzk5Z3EtTUlRLUY0N2hPMWxFU2hFd09IZWo0LUlzdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NldlX3FLVWxvUW5kcXIybVVPdGhqMzc3RlczUHJPWnNiSnRDcThCa21qaGxGSmtkWmIza1Y1RW9qZV94YzJSNzk5Z3EtTUlRLUY0N2hPMWxFU2hFd09IZWo0LUlzdw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Feb 2027 95.000 put (CAMT270219P00095000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4NldlX3FLVWxvUW5kcXIybVVPdGhqMzc3RlczUHJPWnNiSnRDcThCa21qaGxGSmtkWmIza1Y1RW9qZV94YzJSNzk5Z3EtTUlRLUY0N2hPMWxFU2hFd09IZWo0LUlzdw?oc=5",
+      "published": "Wed, 09 Dec 2026 19:08:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract (a Feb 2027 put), which is a generic price-quote listing with no new company fundamentals, orders, guidance, or competitive developments relevant to the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KbVp2SS1Fb2tNUVhFMThiV2JUTHFUbUF1UEx3eGVYaXFSX0p0ZThpdzdRUVJxcDYtbWItdmgtWnhBa3JuVDVveWZuMzlyWkpWWS1LOXBRQkhtaUlfcnQ0LQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KbVp2SS1Fb2tNUVhFMThiV2JUTHFUbUF1UEx3eGVYaXFSX0p0ZThpdzdRUVJxcDYtbWItdmgtWnhBa3JuVDVveWZuMzlyWkpWWS1LOXBRQkhtaUlfcnQ0LQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "CAMT270219C00105000 Interactive Stock Chart | CAMT Feb 2027 105.000 call Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KbVp2SS1Fb2tNUVhFMThiV2JUTHFUbUF1UEx3eGVYaXFSX0p0ZThpdzdRUVJxcDYtbWItdmgtWnhBa3JuVDVveWZuMzlyWkpWWS1LOXBRQkhtaUlfcnQ0LQ?oc=5",
+      "published": "Sun, 13 Dec 2026 12:10:54 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance stock chart page for a Camtek Feb 2027 105 call option, a price-quote listing with no news about Camtek's advanced packaging demand, guidance, customers, export exposure, or competition, so it has no bearing on the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LRi12ZTQzbU50YnBKNnp2T3o5UUQ1TEV2NHBEYWVkV0I3ekNEY19WVTFNN29OaENxM25ub3VaaW9Kb1lmd3V3MklmMmxhMWg4RkxtYWR3V3pWXzZ0Q0FsM1Vua3d0d2Zlckw4d05n?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LRi12ZTQzbU50YnBKNnp2T3o5UUQ1TEV2NHBEYWVkV0I3ekNEY19WVTFNN29OaENxM25ub3VaaW9Kb1lmd3V3MklmMmxhMWg4RkxtYWR3V3pWXzZ0Q0FsM1Vua3d0d2Zlckw4d05n?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Feb 2027 105.000 call (CAMT270219C00105000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LRi12ZTQzbU50YnBKNnp2T3o5UUQ1TEV2NHBEYWVkV0I3ekNEY19WVTFNN29OaENxM25ub3VaaW9Kb1lmd3V3MklmMmxhMWg4RkxtYWR3V3pWXzZ0Q0FsM1Vua3d0d2Zlckw4d05n?oc=5",
+      "published": "Sun, 13 Dec 2026 12:03:26 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract stock chart page for a Camtek call option, carrying no news about the company's business, guidance, orders, export exposure, or competition relevant to the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TdnRRNUtER2xpcjhYTXdQTnNFVGd0Q0N4LUJnQkJCeDh0YjhNOW5UbWdMdmN1OFlTdndDRHhpNnlLeEZHaVFQWlZVd3hydy1HVzAxakQzdkZiREpmRUdzeTQwWFd0WlYwZUowdFVB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TdnRRNUtER2xpcjhYTXdQTnNFVGd0Q0N4LUJnQkJCeDh0YjhNOW5UbWdMdmN1OFlTdndDRHhpNnlLeEZHaVFQWlZVd3hydy1HVzAxakQzdkZiREpmRUdzeTQwWFd0WlYwZUowdFVB?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT May 2027 125.000 call (CAMT270521C00125000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TdnRRNUtER2xpcjhYTXdQTnNFVGd0Q0N4LUJnQkJCeDh0YjhNOW5UbWdMdmN1OFlTdndDRHhpNnlLeEZHaVFQWlZVd3hydy1HVzAxakQzdkZiREpmRUdzeTQwWFd0WlYwZUowdFVB?oc=5",
+      "published": "Sat, 12 Dec 2026 03:30:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract price-chart page for a May 2027 CAMT call option, a trading-quote item with no news about Camtek's advanced packaging demand, guidance, customers, export exposure, or competition, so it does not affect the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnQXFkZnRvYWt6SkRLODRZYy1uaGYxaEFLS3hIQ2hCOFk3TnczNXU0emRhSFdZWWsyMWxvcjI1blZOVUNlMFNXcG1HZFhhUmEzbjVNUnZ2eVFZMHE4aXZWZ2lCSXM5WllwV3Rrcm9n?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnQXFkZnRvYWt6SkRLODRZYy1uaGYxaEFLS3hIQ2hCOFk3TnczNXU0emRhSFdZWWsyMWxvcjI1blZOVUNlMFNXcG1HZFhhUmEzbjVNUnZ2eVFZMHE4aXZWZ2lCSXM5WllwV3Rrcm9n?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Jan 2027 125.000 call (CAMT270115C00125000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnQXFkZnRvYWt6SkRLODRZYy1uaGYxaEFLS3hIQ2hCOFk3TnczNXU0emRhSFdZWWsyMWxvcjI1blZOVUNlMFNXcG1HZFhhUmEzbjVNUnZ2eVFZMHE4aXZWZ2lCSXM5WllwV3Rrcm9n?oc=5",
+      "published": "Sat, 12 Dec 2026 14:10:44 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options quote page for a CAMT January 2027 call contract, which is a price-quote listing with no news about Camtek's advanced packaging demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE16a0hBRW1ObXlZOFk0Tm56ejlvdkl0ZHFhLXdvcTk5ZXNRYW44aEpQem4yemFuVllPVlpmcVZGRmwtLVg3aGNmUWxlNWVTSjBXWUN0ZHhyLXd1M2hjRlFOVXYyRmpIb1lUNnBvMmR3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16a0hBRW1ObXlZOFk0Tm56ejlvdkl0ZHFhLXdvcTk5ZXNRYW44aEpQem4yemFuVllPVlpmcVZGRmwtLVg3aGNmUWxlNWVTSjBXWUN0ZHhyLXd1M2hjRlFOVXYyRmpIb1lUNnBvMmR3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT May 2027 110.000 call (CAMT270521C00110000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16a0hBRW1ObXlZOFk0Tm56ejlvdkl0ZHFhLXdvcTk5ZXNRYW44aEpQem4yemFuVllPVlpmcVZGRmwtLVg3aGNmUWxlNWVTSjBXWUN0ZHhyLXd1M2hjRlFOVXYyRmpIb1lUNnBvMmR3?oc=5",
+      "published": "Fri, 11 Dec 2026 11:30:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for a May 2027 Camtek call contract, a trading-price page with no news about the company's competitive position, guidance, orders, export exposure, or balance sheet relevant to the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrVTRYY0ZmLVVhdkNIZTNOV21WcmkycFY5ZWlTcy1GQWZHNkMxdVRZYXgwMmcydGpRT2JlamVIV3ZWeTEzdEdEUnZMc2R6NzlHQW5NNnc4T243Q2JtUmI0aXZhSGRseFplU0psUXZ6aDc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrVTRYY0ZmLVVhdkNIZTNOV21WcmkycFY5ZWlTcy1GQWZHNkMxdVRZYXgwMmcydGpRT2JlamVIV3ZWeTEzdEdEUnZMc2R6NzlHQW5NNnc4T243Q2JtUmI0aXZhSGRseFplU0psUXZ6aDc?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "נפט הברנט עולה 1% אחרי טענות איראן על מכליות שנפגעו במצר הורמוז - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrVTRYY0ZmLVVhdkNIZTNOV21WcmkycFY5ZWlTcy1GQWZHNkMxdVRZYXgwMmcydGpRT2JlamVIV3ZWeTEzdEdEUnZMc2R6NzlHQW5NNnc4T243Q2JtUmI0aXZhSGRseFplU0psUXZ6aDc?oc=5",
+      "published": "Sun, 13 Dec 2026 23:16:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew-language oil market story about Brent crude rising 1% on Iran tanker claims in the Strait of Hormuz; it is not about Camtek or its semiconductor inspection business in advanced packaging, so it is not relevant to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmtLVlUtb3ZGam9LOUVrWkNrNEFweXRfSGczd3UwMk1laG5Kanp0RTh1TXpHWmJmbDJfQ3lMVkk1OFFMdzAySWdiNHdCajJKZ210RUhTZm0zcmdUWnA4VDRmWE9jR2kxb2tKRHZ0SGJ4OUd4cWdrVW81S1lld1ZybWJpOXVyOGg1dlZfTE90MVVYNEZJVzBITnZiM1U?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmtLVlUtb3ZGam9LOUVrWkNrNEFweXRfSGczd3UwMk1laG5Kanp0RTh1TXpHWmJmbDJfQ3lMVkk1OFFMdzAySWdiNHdCajJKZ210RUhTZm0zcmdUWnA4VDRmWE9jR2kxb2tKRHZ0SGJ4OUd4cWdrVW81S1lld1ZybWJpOXVyOGg1dlZfTE90MVVYNEZJVzBITnZiM1U?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC Just Delivered Welcome News for Nvidia Stock Investors - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmtLVlUtb3ZGam9LOUVrWkNrNEFweXRfSGczd3UwMk1laG5Kanp0RTh1TXpHWmJmbDJfQ3lMVkk1OFFMdzAySWdiNHdCajJKZ210RUhTZm0zcmdUWnA4VDRmWE9jR2kxb2tKRHZ0SGJ4OUd4cWdrVW81S1lld1ZybWJpOXVyOGg1dlZfTE90MVVYNEZJVzBITnZiM1U?oc=5",
+      "published": "Fri, 11 Dec 2026 16:43:46 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline frames TSMC news through its benefit to Nvidia, a key AI-chip customer, which bears on AI advanced-node demand, but the headline alone gives no new TSMC-specific figures, capex, or guidance change, so it is sector context rather than a case-changing event.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC November revenue NT$561.91bn, +63.5% YoY and a record November; down 4.3% MoM",
+      "summary": "November revenue rose 63.5% YoY to NT$561.91bn, the highest November on record, though it fell 4.3% from October; 11-month 2026 revenue is up 45.3% to about NT$5.05tn. Wedbush says quarter-to-date sales follow normal seasonal patterns and reads the sequential dip as no sign of weakening AI demand. Q4 guidance stands at $52.3–54.3bn (about 58% YoY at the midpoint) with 65–67% gross margin; December sales are due January 8 and 2026 capex guidance is $60–64bn.",
+      "why_it_matters": "The print supports the thesis that demand for advanced-node and packaging capacity is holding up despite worries about AI capex returns, and it looks consistent with Q4 guidance rather than above it. The bigger signal for long-term earnings power will be 2027 capex guidance and 2nm cost and margin dilution, which will show how much capacity management is willing to commit.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "November revenue grew 63.5% YoY.",
+          "quote": "The world's largest contract chipmaker reported a 63.5% year-over-year jump in November revenue",
+          "verified": true
+        },
+        {
+          "claim": "November revenue was NT$561.91bn, a record November, but down 4.3% from October.",
+          "quote": "November revenue reached NT$561.91 billion, its highest-ever November sales figure, despite declining 4.3% from October.",
+          "verified": true
+        },
+        {
+          "claim": "Revenue for the first 11 months of 2026 rose 45.3% to about NT$5.05tn.",
+          "quote": "cumulative revenue for the first 11 months of 2026 climbed 45.3% to approximately NT$5.05 trillion.",
+          "verified": true
+        },
+        {
+          "claim": "Q4 guidance is $52.3–54.3bn, about 58% YoY at the midpoint, with 65–67% gross margin.",
+          "quote": "Management expects fourth-quarter revenue of $52.3 billion to $54.3 billion, representing roughly 58% year-over-year growth at the midpoint, alongside gross margins of 65% to 67%.",
+          "verified": true
+        },
+        {
+          "claim": "2026 capex is expected at $60–64bn.",
+          "quote": "The company expects to spend $60 billion to $64 billion in 2026.",
+          "verified": true
+        },
+        {
+          "claim": "Wedbush views quarter-to-date sales as in line with seasonality.",
+          "quote": "Wedbush believes TSMC's quarter-to-date sales remain broadly consistent with historical seasonal patterns",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much of the 2027 capex step-up goes to advanced packaging versus 2nm and A16 wafer capacity, and what customer commitments back it?",
+        "How much gross margin dilution do you expect from the 2nm ramp in 2027, and how fast can pricing offset it?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2RjSk5YTzFMM0ZLQVExYzluV0Q1dUhnVVdIM3pxSlduMWtsN1lJeFBuRHdTLXFZN0xjbUZkYTdaTUFZb3NuMTRyVy04d0VDQ0VHV0F3WndhMlp3M3VLZVRBWE9iSVNSOVUwVjc2ZkpUb1VzSU5sakd0aW5EdFQxSURyZlhCdno0Q2NQSDVGN0hEYlFaOFFlTzQ3WQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2RjSk5YTzFMM0ZLQVExYzluV0Q1dUhnVVdIM3pxSlduMWtsN1lJeFBuRHdTLXFZN0xjbUZkYTdaTUFZb3NuMTRyVy04d0VDQ0VHV0F3WndhMlp3M3VLZVRBWE9iSVNSOVUwVjc2ZkpUb1VzSU5sakd0aW5EdFQxSURyZlhCdno0Q2NQSDVGN0hEYlFaOFFlTzQ3WQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Signals AZ",
+      "title": "TSMC Phoenix Expansion Advances Semiconductor Manufacturing - Signals AZ",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2RjSk5YTzFMM0ZLQVExYzluV0Q1dUhnVVdIM3pxSlduMWtsN1lJeFBuRHdTLXFZN0xjbUZkYTdaTUFZb3NuMTRyVy04d0VDQ0VHV0F3WndhMlp3M3VLZVRBWE9iSVNSOVUwVjc2ZkpUb1VzSU5sakd0aW5EdFQxSURyZlhCdno0Q2NQSDVGN0hEYlFaOFFlTzQ3WQ?oc=5",
+      "published": "Fri, 11 Dec 2026 23:14:56 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says the Phoenix expansion advances, which touches TSMC's US capacity and tariff/geopolitical hedging, but without specifics on capex, node, or timing it is unlikely to change the AI-leadership case by itself and may be a recap of known project progress.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC breaks ground on Arizona Phase 5 and South Campus; $265B US plan unchanged",
+      "summary": "TSMC Arizona held a groundbreaking in North Phoenix for its Phase 5 expansion and the launch of its South Campus Project. The ceremony advances the previously disclosed plan, raised in July 2026 to $265 billion from an original $12 billion, covering 10 fabs, two advanced packaging facilities and an R&D center in Phoenix. The source is a City of Phoenix release and gives no new capex figures, node mix or timeline for Phase 5.",
+      "why_it_matters": "This is execution on an already-disclosed plan, but it locks in more high-cost US capacity, including packaging, that serves tariff and geopolitical hedging more than returns. Watch whether the Arizona build dilutes group margins and returns on capital as spend on the $265 billion program ramps.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Groundbreaking held for Phase 5 expansion and the South Campus Project in North Phoenix.",
+          "quote": "joined TSMC Arizona in North Phoenix on Friday for a groundbreaking ceremony to celebrate the semiconductor manufacturer’s Phase 5 expansion and launch of its South Campus Project",
+          "verified": true
+        },
+        {
+          "claim": "Planned Arizona investment rose from $12B in 2020 to $265B in July 2026, covering 10 fabs, two advanced packaging facilities and one R&D center.",
+          "quote": "Originally announced in 2020 as a $12 billion commitment, TSMC’s planned total investment surged to $265 billion in July 2026, to include 10 fabrication plants, two advanced packaging facilities, and one research and development center in Phoenix.",
+          "verified": true
+        },
+        {
+          "claim": "The expansion is expected to create more than 10,000 direct jobs and 11,000 indirect jobs.",
+          "quote": "Upon completion, this latest expansion is expected to create more than 10,000 direct jobs and 11,000 indirect jobs across the region",
+          "verified": true
+        },
+        {
+          "claim": "About 80 companies make up the local supply-chain ecosystem around TSMC Arizona.",
+          "quote": "a semiconductor supply chain ecosystem that now includes approximately 80 companies across Greater Phoenix",
+          "verified": true
+        },
+        {
+          "claim": "Water recycling met about 65% of needs at startup, with a 90% reclamation target.",
+          "quote": "At startup, approximately 65 percent of the facility’s operational water needs were met through onsite recycling systems",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What node and advanced-packaging mix and production timing are planned for Phase 5 and the South Campus, and how much of it is backed by committed customer demand?",
+        "What gross-margin dilution from Arizona do you expect as the $265 billion program ramps, and how much of the cost gap is being passed through in US wafer pricing?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a City of Phoenix release about a groundbreaking ceremony for TSMC Arizona's Phase 5 expansion and South Campus. The $265 billion plan (10 fabs, two advanced packaging facilities, one R&D center) was already disclosed in July 2026. The release adds no new capex, node mix, timeline, customer commitments or financial terms, so it is execution context on a known plan rather than a value-changing milestone. That makes it worth_a_look, not material. Agent A's figures match the source: $12B to $265B, 10,000 direct and 11,000 indirect jobs, about 80 supply-chain companies, and 65% water recycling against a 90% goal. Its point that the release gives no new capex or node details is accurate. The view that the build serves geopolitical hedging more than returns is the agent's own interpretation, not a claim from the source, but it is framed as analysis and is not a factual error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQYkkwcjZrNVhQRk5mSVhmS2JsRFhHaU82blI1QUxhRnk0N3lmNWlBSVdDWllhUWVBYkdxSVA5cVU4UWlkekR6c2N1SFhTd2JvTHEyQTRSLWxraHR6YXNHa1QwNnF2SzdULU1YV25QM0xINGZuTC1ram1ZTTN5X0QtcGdVU004MWhxckV0VTc4WS0zQUZVVE5JWFQtRWJ3QlZQTWhfNFNUVEs1TTNBeGdSMlVSSkg5bDgtVWN3QklrcXVsdmg5bEFNdTZoUzFvVDJFeGtMbFhmcGI4cWI5d1MyZEJSeDdhdERuNHNCVk40ZThQODZBMlpocmVhck1Yd3ZfY1JaejFoMktYcVRST1dGUVdhbVc3UldXdXhWX1lWVjh2YlAxT05DeDc3QWsxV3ZGRGVyeEtQMkVsU1EwX25oRzJqQTlnMzlOM1VKeGl4R0hwVUQtSGc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQYkkwcjZrNVhQRk5mSVhmS2JsRFhHaU82blI1QUxhRnk0N3lmNWlBSVdDWllhUWVBYkdxSVA5cVU4UWlkekR6c2N1SFhTd2JvTHEyQTRSLWxraHR6YXNHa1QwNnF2SzdULU1YV25QM0xINGZuTC1ram1ZTTN5X0QtcGdVU004MWhxckV0VTc4WS0zQUZVVE5JWFQtRWJ3QlZQTWhfNFNUVEs1TTNBeGdSMlVSSkg5bDgtVWN3QklrcXVsdmg5bEFNdTZoUzFvVDJFeGtMbFhmcGI4cWI5d1MyZEJSeDdhdERuNHNCVk40ZThQODZBMlpocmVhck1Yd3ZfY1JaejFoMktYcVRST1dGUVdhbVc3UldXdXhWX1lWVjh2YlAxT05DeDc3QWsxV3ZGRGVyeEtQMkVsU1EwX25oRzJqQTlnMzlOM1VKeGl4R0hwVUQtSGc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Tom's Hardware",
+      "title": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blames US restrictions on chipmaking equipment - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQYkkwcjZrNVhQRk5mSVhmS2JsRFhHaU82blI1QUxhRnk0N3lmNWlBSVdDWllhUWVBYkdxSVA5cVU4UWlkekR6c2N1SFhTd2JvTHEyQTRSLWxraHR6YXNHa1QwNnF2SzdULU1YV25QM0xINGZuTC1ram1ZTTN5X0QtcGdVU004MWhxckV0VTc4WS0zQUZVVE5JWFQtRWJ3QlZQTWhfNFNUVEs1TTNBeGdSMlVSSkg5bDgtVWN3QklrcXVsdmg5bEFNdTZoUzFvVDJFeGtMbFhmcGI4cWI5d1MyZEJSeDdhdERuNHNCVk40ZThQODZBMlpocmVhck1Yd3ZfY1JaejFoMktYcVRST1dGUVdhbVc3UldXdXhWX1lWVjh2YlAxT05DeDc3QWsxV3ZGRGVyeEtQMkVsU1EwX25oRzJqQTlnMzlOM1VKeGl4R0hwVUQtSGc?oc=5",
+      "published": "Sun, 13 Dec 2026 13:30:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline is about SMIC, a Chinese competitor, saying it trails TSMC by five or six years due to US equipment export restrictions; it is competitive context that reinforces TSMC's advanced-node lead and touches export limits and Chinese customers, but it does not change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Ex-SMIC co-founder says China is now 5–6 years behind TSMC at the leading edge, and the gap is widening",
+      "summary": "Xie Zhifeng, an SMIC co-founder who left in 2011, told Tencent News that China's advanced chipmaking is five or six years behind TSMC, down from about one year at its best. He blames US-led tool controls, including EUV, and cites further choke points in inspection equipment, EDA and materials. SMIC's best node, N+3, matches TSMC N6 density only through extra DUV multi-patterning, at higher cost and lower yields, and arrived about five years after TSMC's N6.",
+      "why_it_matters": "An insider view that the gap to China's best foundry is widening supports the durability of TSMC's leading-edge moat while export controls hold. The counterpoint is Huawei's Ascend 950DT reportedly matching Nvidia GB300 on decode throughput per chip, which points to Chinese AI demand being met domestically on lagging nodes rather than at TSMC.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Xie puts China five or six years behind TSMC and says the gap is growing.",
+          "quote": "China’s advanced chipmaking is now five or six years behind TSMC, and the gap is growing",
+          "verified": true
+        },
+        {
+          "claim": "He blames US-led equipment controls, especially on EUV.",
+          "quote": "the U.S.-led controls have kept the most advanced tools — including ASML’s EUV lithography machines — out of China’s hands",
+          "verified": true
+        },
+        {
+          "claim": "SMIC N+3 matches TSMC N6 density only by using extra DUV patterning steps, which raises cost and defect risk.",
+          "quote": "This costs more and raises the risk of defects and lower yields.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC reached N6 volume production about five years before SMIC's N+3.",
+          "quote": "TSMC reached volume production on N6 at the end of 2020, and N+3 only showed up about five years later, in late 2025.",
+          "verified": true
+        },
+        {
+          "claim": "MiniMax reports that Huawei's Ascend 950DT matches Nvidia GB300 on decode throughput per chip.",
+          "quote": "MiniMax saying its M4 model on the Ascend 950DT matches rival models on Nvidia’s GB300 in decode throughput per chip",
+          "verified": true
+        },
+        {
+          "claim": "Xie sees China securing supply of every key item within five years, which the article calls a big if.",
+          "quote": "Xie thinks a secure supply of every key item could be in reach within five years, though that’s a big if",
+          "verified": true
+        },
+        {
+          "claim": "Xie expects memory to stay in short supply for the next decade.",
+          "quote": "he, at least, expects memory to stay in short supply for the next decade",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much revenue from Chinese AI and HPC customers is now displaced by domestic alternatives such as Huawei Ascend, and how is that reflected in mix guidance?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTg5ajlKWENZWDVqbVBWemlONGZ3QVQ4di1sa3AxWVFJaTZIbEtSY1QtYTRaakc3R2dVMGVYVEFQOHNVOTNtRVBvRTJmeERlbC1uRUM4WUgxVDdrYk10UUstcURzSmRJemJPSTJZU1ZSdDhFMFNSeG8zS3NoSXhIb2dJdUVhTWNTUFNvdXd5YzBFNlB6aTNWVzNJakphaTI1MjJFcjNVQUpEb2ZtRmlQTlc0bXZwX2VTUFRv?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTg5ajlKWENZWDVqbVBWemlONGZ3QVQ4di1sa3AxWVFJaTZIbEtSY1QtYTRaakc3R2dVMGVYVEFQOHNVOTNtRVBvRTJmeERlbC1uRUM4WUgxVDdrYk10UUstcURzSmRJemJPSTJZU1ZSdDhFMFNSeG8zS3NoSXhIb2dJdUVhTWNTUFNvdXd5YzBFNlB6aTNWVzNJakphaTI1MjJFcjNVQUpEb2ZtRmlQTlc0bXZwX2VTUFRv?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTg5ajlKWENZWDVqbVBWemlONGZ3QVQ4di1sa3AxWVFJaTZIbEtSY1QtYTRaakc3R2dVMGVYVEFQOHNVOTNtRVBvRTJmeERlbC1uRUM4WUgxVDdrYk10UUstcURzSmRJemJPSTJZU1ZSdDhFMFNSeG8zS3NoSXhIb2dJdUVhTWNTUFNvdXd5YzBFNlB6aTNWVzNJakphaTI1MjJFcjNVQUpEb2ZtRmlQTlc0bXZwX2VTUFRv?oc=5",
+      "published": "Sat, 12 Dec 2026 21:35:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic 'which AI stock is a better buy' comparison piece with no new company-specific event; it offers investment opinion rather than new information on TSMC's advanced-node leadership, capex, or customer demand relevant to the AI chip thesis.",
+    "headline_only": true
+  },
+  "maya-1788328": {
+    "item": {
+      "id": "maya-1788328",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788328",
+      "published": "2026-12-13",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a TASE notice of a change in share count (Hebrew: 'dormant shares - change in number of shares'), which could signal a capital action affecting dilution for Menif's non-bank lending thesis, but the headline alone doesn't confirm the company or size of the change, so it needs a check of the filing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Menif buys back 2,681 shares at NIS 20.844 under existing plan; treasury stock now 1.10%",
+      "summary": "On 11/12/2026 Menif repurchased 2,681 shares on-exchange at NIS 20.844, about NIS 55.9k in total, under the buyback plan reported on 17/11/2026. Treasury (dormant) shares rose to 680,746, or 1.10% of issued capital. The plan is now 29.12% executed.",
+      "why_it_matters": "This is routine execution of an already-disclosed buyback and is immaterial in size, so it does not change capital allocation or the capital base backing loan book growth. The slow pace of the plan is worth tracking against funding and capital needs for growth.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shares were bought on-exchange on 11/12/2026 at NIS 20.844 per share",
+          "quote": "התאריך בו בוצעה העסקה: 11/12/2026 שער העסקה ב שקל חדש : 20.844",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration was NIS 55,882.76",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 55,882.76",
+          "verified": true
+        },
+        {
+          "claim": "2,681 shares were repurchased, taking treasury shares to 680,746",
+          "quote": "כמות המניות נשוא השינוי: + 2,681 מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 680,746",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares are 1.10% of issued capital",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 1.10",
+          "verified": true
+        },
+        {
+          "claim": "The purchase was made under the approved plan, which is 29.12% executed; the plan was reported on 17/11/2026",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 29.12 תאריך הדיווח על תכנית הרכישה: 17/11/2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Minor: the remark that the plan's pace is 'slow' is Agent A's own reading; the source gives only the 29.12% cumulative execution and the 17/11/2026 plan date, with no benchmark for pace. This is not a factual error."
+      ],
+      "explanation": "The source is a routine immediate report of one on-exchange repurchase under a buyback plan already disclosed on 17/11/2026. Menif bought 2,681 shares at NIS 20.844, about NIS 55.9k in total. Treasury shares rose from 678,065 to 680,746, or 1.10% of 61,750,050 issued shares. The purchase is tiny next to roughly 61 million shares outstanding. It does not change capital allocation, leverage or the capital base for loan growth, and the buyback policy itself is not new. Routine execution of an already-announced plan is noise, so Agent B's worth_a_look overstates it. Every figure in Agent A's brief matches the source: date, price, total consideration, share counts, 1.10%, 29.12% executed and the plan report date. The brief is faithful."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFlUb1F2N01yOXY0bDMyYUVVRzlyYUlqdVhnM2FfNHNvczNpZ2I5SW43RFAwdExrZWNLZFBuT0MyT0FhWk5RZ0ZmVGlocWZ4Y0gxc2tMQTYtWUtxMkFUdHhVdDVPVTRuMDFsamhDSXJtbmZ5eGZ1RVhNcEtad3IzZHVtWDR6d21laFljR081NmJ6cjEzc3VMMndVYWwybEF2Sk0w?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFlUb1F2N01yOXY0bDMyYUVVRzlyYUlqdVhnM2FfNHNvczNpZ2I5SW43RFAwdExrZWNLZFBuT0MyT0FhWk5RZ0ZmVGlocWZ4Y0gxc2tMQTYtWUtxMkFUdHhVdDVPVTRuMDFsamhDSXJtbmZ5eGZ1RVhNcEtad3IzZHVtWDR6d21laFljR081NmJ6cjEzc3VMMndVYWwybEF2Sk0w?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "ABF Journal",
+      "title": "Linea Energy Closes $350MM Corporate Credit Facility with Lender Syndicate - ABF Journal",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNFlUb1F2N01yOXY0bDMyYUVVRzlyYUlqdVhnM2FfNHNvczNpZ2I5SW43RFAwdExrZWNLZFBuT0MyT0FhWk5RZ0ZmVGlocWZ4Y0gxc2tMQTYtWUtxMkFUdHhVdDVPVTRuMDFsamhDSXJtbmZ5eGZ1RVhNcEtad3IzZHVtWDR6d21laFljR081NmJ6cjEzc3VMMndVYWwybEF2Sk0w?oc=5",
+      "published": "Mon, 14 Dec 2026 02:43:09 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Linea Energy's $350MM credit facility, which is not about Bank Hapoalim, so it does not bear on the bank's profitability, capital return, or credit-loss thesis and is noise under the screening rules.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNlFnZnR5MEVBcUN3RGtJS0lkdWpON0Jfcm1XTVhQd0ZUMm00b1JqbG9VbTZpSzN1NklWYkZ6RFRsNnd3bldQak1WTEl4b0ptUG5sUXJpdFYzUkFRODV4b2pqNDNJaHE4c2dwQ21LOVI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNlFnZnR5MEVBcUN3RGtJS0lkdWpON0Jfcm1XTVhQd0ZUMm00b1JqbG9VbTZpSzN1NklWYkZ6RFRsNnd3bldQak1WTEl4b0ptUG5sUXJpdFYzUkFRODV4b2pqNDNJaHE4c2dwQ21LOVI?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "הפסיד בסאב-פריים והפך את זה למקצוע: יועץ ההשקעות של הפועלים מסמן את הביוטק - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JNlFnZnR5MEVBcUN3RGtJS0lkdWpON0Jfcm1XTVhQd0ZUMm00b1JqbG9VbTZpSzN1NklWYkZ6RFRsNnd3bldQak1WTEl4b0ptUG5sUXJpdFYzUkFRODV4b2pqNDNJaHE4c2dwQ21LOVI?oc=5",
+      "published": "Sun, 13 Dec 2026 20:44:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Bank Hapoalim's rival Bank Leumi-style investment adviser (Hapoalim's competitor Bank Hapoalim is not mentioned; it concerns Hapoalim, a different bank, and a biotech stock pick), so it is not about Bank Hapoalim's profitability, capital return, or the other thesis items, making it noise for this fund.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSaHBZY2U5dlB0NlVISzNoYTZTaWVpOVlnWlotbW5UcFV1bkw4QUUyamZSanJRQWVNUi1Nbk5IbHVMV2NoZW56NlB2T1N2dnNj?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSaHBZY2U5dlB0NlVISzNoYTZTaWVpOVlnWlotbW5UcFV1bkw4QUUyamZSanJRQWVNUi1Nbk5IbHVMV2NoZW56NlB2T1N2dnNj?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "בנק הפועלים - כלכלית בראשון: ממשלה חדשה, אתגרים כלכליים ישנים - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSaHBZY2U5dlB0NlVISzNoYTZTaWVpOVlnWlotbW5UcFV1bkw4QUUyamZSanJRQWVNUi1Nbk5IbHVMV2NoZW56NlB2T1N2dnNj?oc=5",
+      "published": "Sun, 13 Dec 2026 13:01:07 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a general Sunday economic-outlook piece about a new Israeli government and old economic challenges, with no company-specific news for Bank Hapoalim (no earnings, dividend, buyback, or capital change), so it does not affect the thesis beyond generic macro context.",
+    "headline_only": true
+  },
+  "maya-1788393": {
+    "item": {
+      "id": "maya-1788393",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788393",
+      "published": "2026-12-13",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline (Hebrew, 'dormant shares - change in number of shares', TASE-published) suggests a change in share count for a dormant-shares register, which could touch capital structure, but the headline alone does not show whether it is a material buyback, issuance, or a routine administrative update, so it warrants a check against the filing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim buys back 141,205 shares for NIS 10.4m; phase A of buyback 72% complete",
+      "summary": "On 11/12/2026 Hapoalim repurchased 141,205 shares at an average NIS 73.465 (range NIS 72.43–74.07), about NIS 10.37m, under the buyback plan reported on 16/11/2026. Treasury shares now total 35,292,565, or 2.64% of issued capital. Cumulative execution is 17.02% of the full four-phase plan and 72.10% of phase A.",
+      "why_it_matters": "This is routine execution of an already-announced plan and does not change the capital-return thesis. Phase A is 72% done within about a month of approval, so the bank is executing at a steady pace.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "141,205 shares repurchased on 11/12/2026",
+          "quote": "כמות המניות נשוא השינוי: + 141,205",
+          "verified": true
+        },
+        {
+          "claim": "Average transaction price was NIS 73.465",
+          "quote": "שער העסקה ב שקל חדש : 73.465",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration was about NIS 10.37m",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 10,373,625.33",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares are 2.64% of issued capital after the purchase",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 2.64",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative execution of the full plan is 17.02%",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 17.02",
+          "verified": true
+        },
+        {
+          "claim": "Phase A of the plan is 72.10% executed",
+          "quote": "שיעור הביצוע המצטבר של שלב א' בתוכנית הרכישה עומד על 72.10%.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "With phase A nearly complete, what conditions or approvals govern the start of phase B, and is its timing tied to capital ratios or the security situation?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing is a routine immediate report of one day's buyback execution (141,205 shares at an average NIS 73.465, about NIS 10.37m) under a plan already announced on 16/11/2026. It does not change the size, terms or policy of the capital-return programme. Like a routine dividend payment notice, ordinary execution of a known plan is noise. Execution pace (17.02% of the full plan, 72.10% of phase A) is mildly informative but adds nothing that would change the thesis. Every number in Agent A's brief matches the source: share count, price, price range, consideration, treasury total of 35,292,565, 2.64%, 17.02%, 72.10% and the 16/11/2026 plan date. 'About a month of approval' is a loose inference, since the source gives the plan's report date rather than its approval date, but it is not a factual error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDNyVjdlaXl2eHNVNVBUdkhsdkFlZ0UxLVQ2RHBUajIydjJNdGJCTkRfTFVhZ0pON0RzODNYbXBRamptdUlWd2VhdXVuUGI4OTZYVFZaV3JWVmQ4SExNeWRsbzB6YlpQcU1jYUZyWnhsMjZNeGVCb3dSa3pyWXIzVXJlNjBfRUtrUUR2YUpXb3pwWVplM0g1c21HamZxR0YxT0NBaHpYNVZMRXBzOC03dlN0SzdqWEMtb3djbjgzQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDNyVjdlaXl2eHNVNVBUdkhsdkFlZ0UxLVQ2RHBUajIydjJNdGJCTkRfTFVhZ0pON0RzODNYbXBRamptdUlWd2VhdXVuUGI4OTZYVFZaV3JWVmQ4SExNeWRsbzB6YlpQcU1jYUZyWnhsMjZNeGVCb3dSa3pyWXIzVXJlNjBfRUtrUUR2YUpXb3pwWVplM0g1c21HamZxR0YxT0NBaHpYNVZMRXBzOC03dlN0SzdqWEMtb3djbjgzQQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Should You Buy ENLT as Growth Plans Face Premium Valuation and Debt? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVDNyVjdlaXl2eHNVNVBUdkhsdkFlZ0UxLVQ2RHBUajIydjJNdGJCTkRfTFVhZ0pON0RzODNYbXBRamptdUlWd2VhdXVuUGI4OTZYVFZaV3JWVmQ4SExNeWRsbzB6YlpQcU1jYUZyWnhsMjZNeGVCb3dSa3pyWXIzVXJlNjBfRUtrUUR2YUpXb3pwWVplM0g1c21HamZxR0YxT0NBaHpYNVZMRXBzOC03dlN0SzdqWEMtb3djbjgzQQ?oc=5",
+      "published": "Wed, 09 Dec 2026 14:33:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic 'should you buy' valuation commentary with no new project, financing, guidance, or policy event; it restates known debt and premium-valuation concerns rather than adding information on the Israel, Europe, or US pipeline thesis.",
+    "headline_only": true
   }
 }
