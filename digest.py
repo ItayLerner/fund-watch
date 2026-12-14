@@ -40,6 +40,21 @@ def esc(text):
     return html.escape(str(text))
 
 
+def lead(group):
+    """The item a story is shown by: the highest tier, and an official filing before a news article."""
+    return min(group, key=lambda r: (TIER_ORDER[final_tier(r)], r["item"]["source"] == "Google News"))
+
+
+def newest(group):
+    """When a story last had news: the date of its most recent item."""
+    return max(parse_date(r["item"]["published"]) for r in group)
+
+
+def source_name(item):
+    """Who published it: the newspaper for news, the filing system for filings."""
+    return {"Maya": "Maya filing", "SEC EDGAR": "SEC filing"}.get(item["source"], item.get("publisher", item["source"]))
+
+
 # ---------- Story grouping: one cheap AI call per company ----------
 
 class Groups(BaseModel):
@@ -142,7 +157,7 @@ def card(group):
 <article class="card {tier}" id="s{story_id}" data-id="{story_id}">
   <div class="meta">
     <span class="badge {tier}">{TIER_LABEL[tier]}</span>
-    {esc(item['source'])} · {parse_date(item['published']):%d %b} {eval_badge(r)}
+    {esc(source_name(item))} · {parse_date(item['published']):%d %b} {eval_badge(r)}
     <button class="mark" onclick="toggleRead('{story_id}')">Mark read</button>
   </div>
   <h3 dir="auto"><a href="{esc(item['url'])}" target="_blank">{esc(b['headline'])}</a></h3>
@@ -164,8 +179,11 @@ def tile(company, n, groups, summary):
     """One box on the overview: the counts, the summary and the top three stories."""
     tiers = [min((final_tier(r) for r in g), key=TIER_ORDER.get) for g in groups]
     counts = " · ".join(f"{tiers.count(t)} {TIER_LABEL[t].lower()}" for t in ("material", "worth_a_look") if tiers.count(t))
-    top = sorted(zip(tiers, groups), key=lambda p: (TIER_ORDER[p[0]], -max(parse_date(r["item"]["published"]).timestamp() for r in p[1])))[:3]
-    lines = "".join(f'<li dir="auto"><span class="dot {t}"></span>{esc(min(g, key=lambda r: TIER_ORDER[final_tier(r)])["brief"]["headline"])}</li>'
+    top = sorted(zip(tiers, groups), key=lambda p: newest(p[1]), reverse=True)[:3]      # most recent first
+    lines = "".join(f'<li dir="auto"><span class="dot {t}"></span>'
+                    f'<a href="{esc(lead(g)["item"]["url"])}" target="_blank" onclick="event.stopPropagation()">'
+                    f'{esc(lead(g)["brief"]["headline"])}</a> '
+                    f'<span class="muted">{esc(source_name(lead(g)["item"]))} · {parse_date(lead(g)["item"]["published"]):%d %b}</span></li>'
                     for t, g in top)
     return f"""
 <div class="tile{' quiet' if not groups else ''}" onclick="pick({n})">
@@ -178,8 +196,7 @@ def tile(company, n, groups, summary):
 
 def company_view(company, n, groups, headlines, summary):
     """Everything for one company: the summary, the stories (material first), then the extra headlines."""
-    groups = sorted(groups, key=lambda g: (min(TIER_ORDER[final_tier(r)] for r in g),
-                                           -max(parse_date(r["item"]["published"]).timestamp() for r in g)))
+    groups = sorted(groups, key=newest, reverse=True)                     # most recent first
     cards = "".join(card(g) for g in groups) or '<p class="muted">No briefed stories in the last two weeks.</p>'
     return f"""
 <section class="company" data-company="{n}" hidden>
@@ -207,6 +224,7 @@ nav button.active { background: #1d1d1f; color: white; border-color: #1d1d1f; }
 .tile h2 { font-size: 1.05rem; margin: 0; }
 .tile p { font-size: .9rem; margin: .5rem 0; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
 .top { list-style: none; padding: 0; margin: 0; font-size: .85rem; } .top li { margin: .3rem 0; }
+.top a { color: inherit; } .top a:hover { text-decoration: underline; } .top .muted { font-size: .75rem; }
 .dot { display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .45rem; background: #c7c7cc; }
 .dot.material { background: #c0392b; } .dot.worth_a_look { background: #d4a017; }
 .unread { font-size: .75rem; color: #0a58ca; font-weight: 600; }
