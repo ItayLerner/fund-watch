@@ -35351,5 +35351,337 @@
     "tier": "noise",
     "reason": "A branch refurbishment launch for Bank Hapoalim's business banking unit (the headline names Bank Hapoalim's rival, Bank Hapoalim is not named; it refers to Bank Hapoalim as 'הפועלים' which is Bank Hapoalim's Hebrew name, but this is routine PR fluff about a single upgraded branch) with no effect on the profitability, capital return, credit losses, or competitive position that the thesis depends on.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HV2pxNm1WQXZwVGRoaTVNVlRfOUhMQS0zLXRWRENUdVBwcUVNT1B1V1hfajBORi1vZ1lkOG9QOHRXbkVjVVZ0TTlkeE83Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HV2pxNm1WQXZwVGRoaTVNVlRfOUhMQS0zLXRWRENUdVBwcUVNT1B1V1hfajBORi1vZ1lkOG9QOHRXbkVjVVZ0TTlkeE83Zw?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "אמס",
+      "title": "נדחתה הייצוגית נגד שופרסל בפרשת \"ישיר למהדרין\" - אמס",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HV2pxNm1WQXZwVGRoaTVNVlRfOUhMQS0zLXRWRENUdVBwcUVNT1B1V1hfajBORi1vZ1lkOG9QOHRXbkVjVVZ0TTlkeE83Zw?oc=5",
+      "published": "Mon, 14 Dec 2026 15:28:26 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A court rejecting the class action against Shufersal in the 'Yashir Lemahdrin' matter is a court ruling that names the company and reduces contingent legal liability, which bears on the balance sheet and capital decisions the thesis depends on, though the financial size is unclear from the headline.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Court rejects NIS 30m class-action certification against Shufersal over discounted Haredi-focused 'Yashir LaMehadrin' site",
+      "summary": "On 9 December the Central-Lod District Court denied certification of a NIS 30m class action alleging that Shufersal discriminated against secular customers by pricing its 'Yashir LaMehadrin' site below Shufersal Online; the personal claims were also dismissed. Judge Avi Forg found the site was open to everyone, that delivery zones were set on logistical and economic grounds, and that the price gaps reflected legitimate business considerations, including Shufersal Online's 3.3x–4.5x wider assortment. Five petitioners were ordered to pay NIS 20k in costs, and the court held that shutting the site after the 2021 Channel 12 exposé was not an admission of wrongdoing.",
+      "why_it_matters": "The financial exposure was immaterial, but the ruling supports Shufersal's ability to run differentiated price points across separate online channels, provided access is not restricted by customer segment. That preserves pricing flexibility in the online business as it competes for price-sensitive segments.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "The district court rejected the request to certify the class action against Shufersal.",
+          "quote": "בית המשפט המחוזי מרכז-לוד דחה את הבקשה לאשר תביעה ייצוגית נגד רשת שופרסל",
+          "verified": true
+        },
+        {
+          "claim": "The judge found no prohibited discrimination and attributed the price gaps to legitimate business considerations.",
+          "quote": "השופט אבי פורג קבע כי לא הוכחה אפליה אסורה בין לקוחות חרדים לחילונים, וכי פערי המחירים בין האתרים נבעו משיקולים עסקיים לגיטימיים.",
+          "verified": true
+        },
+        {
+          "claim": "The claim was NIS 30m, and the personal claims were also dismissed.",
+          "quote": "בסופו של דבר נדחתה הבקשה לאישור התביעה הייצוגית, שהועמדה על 30 מיליון שקלים, וכן נדחו התביעות האישיות.",
+          "verified": true
+        },
+        {
+          "claim": "Five petitioners were ordered to pay Shufersal NIS 20k in legal costs.",
+          "quote": "חמישה מהמבקשים חויבו לשלם לשופרסל הוצאות משפט בסכום כולל של 20 אלף שקלים.",
+          "verified": true
+        },
+        {
+          "claim": "Shufersal Online offered a 3.3x to 4.5x wider product range than the discount site.",
+          "quote": "באתר שופרסל אונליין הוצע מגוון מוצרים רחב פי 3.3 עד פי 4.5",
+          "verified": true
+        },
+        {
+          "claim": "Shutting the site after the exposé was not deemed an admission of breaking the law.",
+          "quote": "השופט אף קבע כי עצירת פעילות האתר לאחר תחקיר חדשות 12 אינה מהווה הודאה בכך שהרשת פעלה בניגוד לחוק.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the ruling change your appetite to reintroduce a lower-priced online channel or format for price-sensitive segments, and what would that do to blended online margins?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source reports a district court denying certification of a NIS 30m class action over Shufersal's discontinued 'Yashir LaMehadrin' site. Court rulings that name the company are usually material, but this one is not. The claimed amount is small relative to Shufersal's size, and the ruling removes a contingent liability rather than creating one. The site was frozen in 2021, so there is no operational change. The source also says the ruling ends the proceeding only 'at least at this stage', so an appeal is still possible. Nothing in the item changes margins, online growth, leverage or management, so it does not meet the bar for material. It is still worth a look because the court affirmed that different prices across separate sales channels are not prohibited discrimination when access is open to all. That bears on Shufersal's online pricing flexibility. Agent A's brief matches the source on every point: the court, the 9 December ruling date, the NIS 30m claim, dismissal of the personal claims, NIS 20k costs against five petitioners, the 3.3x–4.5x wider assortment, the logistical basis for delivery zones, and the finding that closing the site was not an admission. Spelling the judge's name 'Forg' rather than 'Porag' is a transliteration choice, not an error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sOW9nZ0t0SzI3VVJyWm40eVFKWjRIdEloWklmWk5YelJsckNyNkdvU2lJWlp0WDM4YUw5V0hnek9lSlZ3M2FET1A1RE5hNkNrUHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sOW9nZ0t0SzI3VVJyWm40eVFKWjRIdEloWklmWk5YelJsckNyNkdvU2lJWlp0WDM4YUw5V0hnek9lSlZ3M2FET1A1RE5hNkNrUHc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "Onto Innovation Inc. (ONTO) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sOW9nZ0t0SzI3VVJyWm40eVFKWjRIdEloWklmWk5YelJsckNyNkdvU2lJWlp0WDM4YUw5V0hnek9lSlZ3M2FET1A1RE5hNkNrUHc?oc=5",
+      "published": "Sun, 13 Dec 2026 18:12:26 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic stock quote page for Onto Innovation (ONTO), a different process-control company, not Nova, and it contains no news or fundamental development relevant to Nova's AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50VHJFTzZNNFRoejl4enJyNXBIR2puREk5eHFkbWZkM2V4SVBHbHh1ajBKRmR3OXlYTV8zRVd1aXdwX1RxdWE3bjdEVTNxNTJpYmt1ZTNzeHU1MlhWYWwzMA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50VHJFTzZNNFRoejl4enJyNXBIR2puREk5eHFkbWZkM2V4SVBHbHh1ajBKRmR3OXlYTV8zRVd1aXdwX1RxdWE3bjdEVTNxNTJpYmt1ZTNzeHU1MlhWYWwzMA?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "NVMI261218P00180000 Interactive Stock Chart | NVMI Dec 2026 180.000 put Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50VHJFTzZNNFRoejl4enJyNXBIR2puREk5eHFkbWZkM2V4SVBHbHh1ajBKRmR3OXlYTV8zRVd1aXdwX1RxdWE3bjdEVTNxNTJpYmt1ZTNzeHU1MlhWYWwzMA?oc=5",
+      "published": "Fri, 11 Dec 2026 07:56:14 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance stock chart page for a Nova Dec 2026 180 put option, a price-tracking page with no news on Nova's AI process-control demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBdmJhU0dmRTA3OTg2U0tFWkdUZlBRVlBaN1oxaUhkRXg4THFjd3YxY21JWWVNNzBxczgtT0JCQlBWRE4zcnByTV82VV9PZ25rYnA2ak12d2xNbElWMWlLMm1pUmtGUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBdmJhU0dmRTA3OTg2U0tFWkdUZlBRVlBaN1oxaUhkRXg4THFjd3YxY21JWWVNNzBxczgtT0JCQlBWRE4zcnByTV82VV9PZ25rYnA2ak12d2xNbElWMWlLMm1pUmtGUQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Singapore",
+      "title": "CAMT Feb 2027 55.000 put (CAMT270219P00055000) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBdmJhU0dmRTA3OTg2U0tFWkdUZlBRVlBaN1oxaUhkRXg4THFjd3YxY21JWWVNNzBxczgtT0JCQlBWRE4zcnByTV82VV9PZ25rYnA2ak12d2xNbElWMWlLMm1pUmtGUQ?oc=5",
+      "published": "Wed, 09 Dec 2026 09:12:58 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract (Feb 2027 $55 put), a price-data listing with no new information on guidance, orders, export exposure, competition, or the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRHlmMjlKWWd0SUFPbVppSW1UVTI2MW0tYlMwQ0RRZUlWVUtFMEh1cThaR211RFFNdUxibUNpOEFwZl9WX25XeFdYRW5IeFV5NkNXZ25HMlBMc0N3eFJtTUpBYUtleEhtSUEyT2FCNXlMV2NqVWdwcmhBcUxqNWVkN2pNQkZQcUdsanR4cXhrNmRXYzV0LTNZTTZHOVlic0FkaU80TEhuYmlzNjRCOTBjTDFOWGJHa0RLb3Q2Tm5DOXVLMGlYc1RabnVwM0ZCRWhFWEt0TmEzU2pRdndCV2s1SGdqM09CNHdadTVsc2F4cGU5aVNoWVlDWjNvTWZxWjh0QkxLQ2U2NlpkMlhUN3dNQnAxR0FnUlhFakhwMHY3LURHam43SzZlZ2ZIWEdUVVZzcVZiMjZzVlNYNzQ2TmVJaA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRHlmMjlKWWd0SUFPbVppSW1UVTI2MW0tYlMwQ0RRZUlWVUtFMEh1cThaR211RFFNdUxibUNpOEFwZl9WX25XeFdYRW5IeFV5NkNXZ25HMlBMc0N3eFJtTUpBYUtleEhtSUEyT2FCNXlMV2NqVWdwcmhBcUxqNWVkN2pNQkZQcUdsanR4cXhrNmRXYzV0LTNZTTZHOVlic0FkaU80TEhuYmlzNjRCOTBjTDFOWGJHa0RLb3Q2Tm5DOXVLMGlYc1RabnVwM0ZCRWhFWEt0TmEzU2pRdndCV2s1SGdqM09CNHdadTVsc2F4cGU5aVNoWVlDWjNvTWZxWjh0QkxLQ2U2NlpkMlhUN3dNQnAxR0FnUlhFakhwMHY3LURHam43SzZlZ2ZIWEdUVVZzcVZiMjZzVlNYNzQ2TmVJaA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Tom's Hardware",
+      "title": "Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations — $200,000 pay offers and stock options threaten Taylor fab's 2027 2nm ramp - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQRHlmMjlKWWd0SUFPbVppSW1UVTI2MW0tYlMwQ0RRZUlWVUtFMEh1cThaR211RFFNdUxibUNpOEFwZl9WX25XeFdYRW5IeFV5NkNXZ25HMlBMc0N3eFJtTUpBYUtleEhtSUEyT2FCNXlMV2NqVWdwcmhBcUxqNWVkN2pNQkZQcUdsanR4cXhrNmRXYzV0LTNZTTZHOVlic0FkaU80TEhuYmlzNjRCOTBjTDFOWGJHa0RLb3Q2Tm5DOXVLMGlYc1RabnVwM0ZCRWhFWEt0TmEzU2pRdndCV2s1SGdqM09CNHdadTVsc2F4cGU5aVNoWVlDWjNvTWZxWjh0QkxLQ2U2NlpkMlhUN3dNQnAxR0FnUlhFakhwMHY3LURHam43SzZlZ2ZIWEdUVVZzcVZiMjZzVlNYNzQ2TmVJaA?oc=5",
+      "published": "Sat, 12 Dec 2026 11:05:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "TSMC is reportedly poaching Samsung Texas chip engineers with large pay offers, which signals competition for talent around its advanced-node (2nm) ramp and its US footprint, but the headline is about a competitor's staffing problem and a Musk venture rather than a direct change to TSMC's capex, earnings, or capital decisions, so it is context rather than a case-changer.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Texas fab talent war: TSMC and Musk's TeraFab recruiting Samsung Taylor engineers, putting Samsung's 2027 2nm ramp at risk",
+      "summary": "Maeil Business News reports TSMC and Tesla's TeraFab are recruiting Samsung's Taylor, Texas engineers, with Tesla offering $200,000 to an engineer earning $120,000 and TSMC paying up to $170,000 to senior designers. The report places a proposed TSMC site in Brazos County within two hours of Taylor, alongside TeraFab in Grimes County, with more than 10 data center campuses planned in Williamson County also competing for facility talent. MK cites risks to Samsung's 'initial operations and yield stabilization' ahead of its 2027 2nm ramp.",
+      "why_it_matters": "Any slip in Samsung's Taylor 2nm execution supports TSMC's leading-edge share. The offsetting risk is wage inflation in Texas, which adds to TSMC's US cost and margin dilution, while TeraFab is a new, well-funded entrant competing for the same engineers.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Tesla offered a Samsung engineer a large raise to join TeraFab.",
+          "quote": "Tesla offered $200,000 to an engineer earning $120,000 with Samsung in an attempt to entice them to its TeraFab factory",
+          "verified": true
+        },
+        {
+          "claim": "TSMC pays senior designers up to $170,000.",
+          "quote": "MK also reports that TSMC pays up to $170,000 to senior designers.",
+          "verified": true
+        },
+        {
+          "claim": "Market base pay for engineers with 4-5 years of experience is $95,000-$145,000.",
+          "quote": "engineers with four to five years of experience earn between $95,000 and $145,000 as a base salary",
+          "verified": true
+        },
+        {
+          "claim": "A proposed TSMC site in Brazos County and TeraFab in Grimes County would sit near Samsung's Taylor fab.",
+          "quote": "including a proposed TSMC site in Brazos County and the TeraFab facility in Grimes County",
+          "verified": true
+        },
+        {
+          "claim": "Data center build-out is tightening the Texas labor market further.",
+          "quote": "in Williamson County alone, near Samsung's Taylor operation, there are more than 10 new data center campuses planned",
+          "verified": true
+        },
+        {
+          "claim": "Talent loss threatens Samsung's 2027 2nm ramp.",
+          "quote": "MK cites concerns with \"initial operations and yield stabilization\"",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the status and timeline of the Brazos County site, and how does it fit the US capex plan?",
+        "How much US labor cost inflation is built into overseas-fab margin dilution guidance, and what is engineer attrition in Arizona?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xVnNPOEEzeWFSc0dJZWpWcnAxWU1lbWZJYmYyY3RPN2RWU1ROcFNhWWJxd3Nrc2h1NTczc0RYSTkwS3hCMXJZZnF5RlMzaFdF?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xVnNPOEEzeWFSc0dJZWpWcnAxWU1lbWZJYmYyY3RPN2RWU1ROcFNhWWJxd3Nrc2h1NTczc0RYSTkwS3hCMXJZZnF5RlMzaFdF?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xVnNPOEEzeWFSc0dJZWpWcnAxWU1lbWZJYmYyY3RPN2RWU1ROcFNhWWJxd3Nrc2h1NTczc0RYSTkwS3hCMXJZZnF5RlMzaFdF?oc=5",
+      "published": "Mon, 14 Dec 2026 04:50:42 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance quote and stock-history page with no new fundamental, competitive, geopolitical, or capital-allocation information relevant to TSMC's advanced-chip leadership thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pN0Vyd2NNOENJT0dSV2ZCU2lYUzFfaHNZUFcwXzNEX2JMQWlVM3luU241c0FQWEh0bHdJVkdVdlVsVFJMMkdrUlFBbklqVEZLUnloNQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pN0Vyd2NNOENJT0dSV2ZCU2lYUzFfaHNZUFcwXzNEX2JMQWlVM3luU241c0FQWEh0bHdJVkdVdlVsVFJMMkdrUlFBbklqVEZLUnloNQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM.BA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pN0Vyd2NNOENJT0dSV2ZCU2lYUzFfaHNZUFcwXzNEX2JMQWlVM3luU241c0FQWEh0bHdJVkdVdlVsVFJMMkdrUlFBbklqVEZLUnloNQ?oc=5",
+      "published": "Mon, 14 Dec 2026 04:53:33 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance quote/stock price landing page with no new company-specific event, so it gives no new information on TSMC's AI chip leadership, capex, or Taiwan risk.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWHJIS0pLY0pFQmUxbXc4Ql9tVmlNb1cwYU5zdFFVZ3NFbmhZR2RiQi02eTZNdVA4VUdIaGdBUGMyVWhHaDFxRWJkR3d4dWdaVTdfbk5DQXNMTnFQS2t6MmpZclNvUEVUcEpKLVU1Unl2My1GN3FHRnhDWTVRUV9aSDVTMHZKLUtxRXlTX3ZKN0VxNHh5aHhUQW80Vnhkd005dklkd1dfUF9GdHNCQk45ckFwYVNkNU1yN0hmbXd3amJTbDc1V2xKM3ludkZtSGJEbFhTYm9EdTBhNHV3Mk5sUA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWHJIS0pLY0pFQmUxbXc4Ql9tVmlNb1cwYU5zdFFVZ3NFbmhZR2RiQi02eTZNdVA4VUdIaGdBUGMyVWhHaDFxRWJkR3d4dWdaVTdfbk5DQXNMTnFQS2t6MmpZclNvUEVUcEpKLVU1Unl2My1GN3FHRnhDWTVRUV9aSDVTMHZKLUtxRXlTX3ZKN0VxNHh5aHhUQW80Vnhkd005dklkd1dfUF9GdHNCQk45ckFwYVNkNU1yN0hmbXd3amJTbDc1V2xKM3ludkZtSGJEbFhTYm9EdTBhNHV3Mk5sUA?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Quantum X Labs to Sell 19.99% of Gix Media for $228,600, With Option for Remaining Stake - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWHJIS0pLY0pFQmUxbXc4Ql9tVmlNb1cwYU5zdFFVZ3NFbmhZR2RiQi02eTZNdVA4VUdIaGdBUGMyVWhHaDFxRWJkR3d4dWdaVTdfbk5DQXNMTnFQS2t6MmpZclNvUEVUcEpKLVU1Unl2My1GN3FHRnhDWTVRUV9aSDVTMHZKLUtxRXlTX3ZKN0VxNHh5aHhUQW80Vnhkd005dklkd1dfUF9GdHNCQk45ckFwYVNkNU1yN0hmbXd3amJTbDc1V2xKM3ludkZtSGJEbFhTYm9EdTBhNHV3Mk5sUA?oc=5",
+      "published": "Fri, 11 Dec 2026 21:13:01 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline concerns Quantum X Labs selling a small stake in Gix Media, which is not about Bank Leumi, so it has no bearing on the thesis of strong profitability and capital return at Leumi.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sOTVuQVJkbGprYXpzb3ZCMGVGYW1EdHRILWRpbWRjemktWUl3X01NOHlTeFZCTVNBNkdhZWl1OU1KWTlyV2daUXJmWUIyRDBEYklEX3J2aEZnMDYwbURxSy1jQlB1NmZBdklVd1FnaEdWQ0RocEZqQk53?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sOTVuQVJkbGprYXpzb3ZCMGVGYW1EdHRILWRpbWRjemktWUl3X01NOHlTeFZCTVNBNkdhZWl1OU1KWTlyV2daUXJmWUIyRDBEYklEX3J2aEZnMDYwbURxSy1jQlB1NmZBdklVd1FnaEdWQ0RocEZqQk53?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Mugglehead Investment Magazine",
+      "title": "Quantum X Labs agrees to sell 19.99% of Gix Media to group including former co‑CEO - Mugglehead Investment Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sOTVuQVJkbGprYXpzb3ZCMGVGYW1EdHRILWRpbWRjemktWUl3X01NOHlTeFZCTVNBNkdhZWl1OU1KWTlyV2daUXJmWUIyRDBEYklEX3J2aEZnMDYwbURxSy1jQlB1NmZBdklVd1FnaEdWQ0RocEZqQk53?oc=5",
+      "published": "Sat, 12 Dec 2026 13:25:38 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline concerns Quantum X Labs selling a stake in Gix Media, a company unrelated to Bank Leumi's banking business, so it does not bear on the thesis of strong profitability and capital return at Leumi.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXQjR6Q3FkUk9MbEdVMXlzOFFYTTZaUHVhV2J3OVRVQWZTcXU4elpDVVJLTTg2SHI5UzU5d1RualRuZTh6d1NWTlloU1Z0dzJKZTJnWWZoc251RTIzNFRyZk1iNWJrUzlq?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXQjR6Q3FkUk9MbEdVMXlzOFFYTTZaUHVhV2J3OVRVQWZTcXU4elpDVVJLTTg2SHI5UzU5d1RualRuZTh6d1NWTlloU1Z0dzJKZTJnWWZoc251RTIzNFRyZk1iNWJrUzlq?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "Fri: Stock indices rise, shekel weakens - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXQjR6Q3FkUk9MbEdVMXlzOFFYTTZaUHVhV2J3OVRVQWZTcXU4elpDVVJLTTg2SHI5UzU5d1RualRuZTh6d1NWTlloU1Z0dzJKZTJnWWZoc251RTIzNFRyZk1iNWJrUzlq?oc=5",
+      "published": "Sun, 13 Dec 2026 08:49:01 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic market wrap about stock indices and the shekel, a daily price-move story that does not concern Bank Leumi specifically and gives no new information on its profitability, capital returns, or credit quality.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWnBGejV3MHlYV0dqeXI2QUhOdGZ1RlFwUlVsRS0tLTREcE5UUHZqS2tSVG1UNkFrRzdYVFZMcGNWYXhxZ2FjWEc0ZnR3ZDFqaEpvOWUzYVBITmJwZkhtY0VpYmszVkl4Uy1aMHc1U2hvc1JVSHRMMHZPYUg5amYwZ21IbXp1NTV2WFM0NWx3R1JVaVlhSVpvcEcwMjlfZmwyVlBZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWnBGejV3MHlYV0dqeXI2QUhOdGZ1RlFwUlVsRS0tLTREcE5UUHZqS2tSVG1UNkFrRzdYVFZMcGNWYXhxZ2FjWEc0ZnR3ZDFqaEpvOWUzYVBITmJwZkhtY0VpYmszVkl4Uy1aMHc1U2hvc1JVSHRMMHZPYUg5amYwZ21IbXp1NTV2WFM0NWx3R1JVaVlhSVpvcEcwMjlfZmwyVlBZ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "\"החשבון התאפס, שעות של התקף חרדה\": כך כמעט איבדו זוג 800 אלף שקל - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWnBGejV3MHlYV0dqeXI2QUhOdGZ1RlFwUlVsRS0tLTREcE5UUHZqS2tSVG1UNkFrRzdYVFZMcGNWYXhxZ2FjWEc0ZnR3ZDFqaEpvOWUzYVBITmJwZkhtY0VpYmszVkl4Uy1aMHc1U2hvc1JVSHRMMHZPYUg5amYwZ21IbXp1NTV2WFM0NWx3R1JVaVlhSVpvcEcwMjlfZmwyVlBZ?oc=5",
+      "published": "Tue, 08 Dec 2026 04:10:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a consumer anecdote about a couple nearly losing 800,000 shields in a banking or account mishap, not a Bank Leumi-specific development affecting its profitability, capital returns, credit losses, or regulation; it does not bear on the thesis and is at most a passing reference to the banking sector.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOUVZOER1RVMtNFVsSnBSUmV3dG1xZVRtbE5ZblJ3N09mV3p3bml2QVNNbU5rUDB1U0Zpb3VjU0dvX3ljTk9mRGstbVFtaWM0Q1hzcXAxYjcyNTdDTTdJMGJkWXJ3UmJR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOUVZOER1RVMtNFVsSnBSUmV3dG1xZVRtbE5ZblJ3N09mV3p3bml2QVNNbU5rUDB1U0Zpb3VjU0dvX3ljTk9mRGstbVFtaWM0Q1hzcXAxYjcyNTdDTTdJMGJkWXJ3UmJR?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "תרוויח מהנפקת פלסן סאסא: השנה הסוערת בקרן שהקימו יוצאי לאומי - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zOUVZOER1RVMtNFVsSnBSUmV3dG1xZVRtbE5ZblJ3N09mV3p3bml2QVNNbU5rUDB1U0Zpb3VjU0dvX3ljTk9mRGstbVFtaWM0Q1hzcXAxYjcyNTdDTTdJMGJkWXJ3UmJR?oc=5",
+      "published": "Tue, 08 Dec 2026 04:06:14 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a fund founded by former Leumi executives profiting from the Plasan SASA IPO, which is not really about Bank Leumi itself and does not bear on its profitability, capital return, or balance sheet thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iVGVtT1J3ZEJvcEtDa3kySEZCQjV5eVJSd253QkxiWkNMTEVwaDRzMDdSb1pUeUxWdkNxdHF1RHlFbHIzWWdtU0FBazVpQU5pdW9YUHF1NnpHOGpyWl9WUTFnYUVtUC1Ubmc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iVGVtT1J3ZEJvcEtDa3kySEZCQjV5eVJSd253QkxiWkNMTEVwaDRzMDdSb1pUeUxWdkNxdHF1RHlFbHIzWWdtU0FBazVpQU5pdW9YUHF1NnpHOGpyWl9WUTFnYUVtUC1Ubmc?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "בעזרת רכישת אלומיי קפיטל, עופר ינאי רוצה להשתלט על תחנת הכוח דוראד - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iVGVtT1J3ZEJvcEtDa3kySEZCQjV5eVJSd253QkxiWkNMTEVwaDRzMDdSb1pUeUxWdkNxdHF1RHlFbHIzWWdtU0FBazVpQU5pdW9YUHF1NnpHOGpyWl9WUTFnYUVtUC1Ubmc?oc=5",
+      "published": "Sun, 13 Dec 2026 09:05:03 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Ofer Yanai's acquisition of Alumi Capital to take over the Dorad power plant, which is not about Bank Leumi, so it does not bear on the thesis of strong profitability and capital return at Leumi.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGZCRlRWSG1fYno5X2RzQ0tmTFdlSXRzcjc1T1o4djBEY0ZwbHYtdnpsTGp1blVMdjc4MFFCYnczZHdZUElTYjNndF9vYVdTS081Yl9Yc0xGY1NDUU5GcnpyQ1hqN29pVWlqRlVxYjJmRGNRT3VRcENkYlgweGs1bFk0RzlYSlduVVZidmVtQU8?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGZCRlRWSG1fYno5X2RzQ0tmTFdlSXRzcjc1T1o4djBEY0ZwbHYtdnpsTGp1blVMdjc4MFFCYnczZHdZUElTYjNndF9vYVdTS081Yl9Yc0xGY1NDUU5GcnpyQ1hqN29pVWlqRlVxYjJmRGNRT3VRcENkYlgweGs1bFk0RzlYSlduVVZidmVtQU8?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Traders Union",
+      "title": "בנק הפועלים יעלה את עמלת ביט ל־1.1%, והאפליקציה עדיין הפסדית - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdGZCRlRWSG1fYno5X2RzQ0tmTFdlSXRzcjc1T1o4djBEY0ZwbHYtdnpsTGp1blVMdjc4MFFCYnczZHdZUElTYjNndF9vYVdTS081Yl9Yc0xGY1NDUU5GcnpyQ1hqN29pVWlqRlVxYjJmRGNRT3VRcENkYlgweGs1bFk0RzlYSlduVVZidmVtQU8?oc=5",
+      "published": "Mon, 14 Dec 2026 10:09:31 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Hapoalim raising its Bit payments-app fee to 1.1% is a small pricing change on a product that still loses money, so it is unlikely to move the profitability or capital-return thesis on its own, though it is worth tracking as a fee and competitive-positioning signal.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeUw5RmNaOVNtQmtUcTdodlprc2NaNHJzZVR6enVkbmNVcUdBMENZNE55TUxWRVpOU19OUFVHSlRrdTVzWTBtWFpZaUVBYlJzMVoyMXgyZ0hMNGlsVTRIbHZIdjNVekpBSktzSmRlVEdHZ0hFMmdOZ0VRdVJjZDRVNEk1Q1g2dy1KN3lfYlExM05RUW0tV0wwQ0VYdFdyWjV6UVBPMm0zUzgtWkw5Y2JmQUlVLVlqOTNRcVNPTE9uckFUSmdEVmZzQjR0V3htVmMxdzJuX0ZqcTB4bkFiRU9uOXI0SnFZZy1meVE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeUw5RmNaOVNtQmtUcTdodlprc2NaNHJzZVR6enVkbmNVcUdBMENZNE55TUxWRVpOU19OUFVHSlRrdTVzWTBtWFpZaUVBYlJzMVoyMXgyZ0hMNGlsVTRIbHZIdjNVekpBSktzSmRlVEdHZ0hFMmdOZ0VRdVJjZDRVNEk1Q1g2dy1KN3lfYlExM05RUW0tV0wwQ0VYdFdyWjV6UVBPMm0zUzgtWkw5Y2JmQUlVLVlqOTNRcVNPTE9uckFUSmdEVmZzQjR0V3htVmMxdzJuX0ZqcTB4bkFiRU9uOXI0SnFZZy1meVE?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "The Globe and Mail",
+      "title": "Can ENLT's Raised 2026 Outlook Turn Project Growth Into Better Cash? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeUw5RmNaOVNtQmtUcTdodlprc2NaNHJzZVR6enVkbmNVcUdBMENZNE55TUxWRVpOU19OUFVHSlRrdTVzWTBtWFpZaUVBYlJzMVoyMXgyZ0hMNGlsVTRIbHZIdjNVekpBSktzSmRlVEdHZ0hFMmdOZ0VRdVJjZDRVNEk1Q1g2dy1KN3lfYlExM05RUW0tV0wwQ0VYdFdyWjV6UVBPMm0zUzgtWkw5Y2JmQUlVLVlqOTNRcVNPTE9uckFUSmdEVmZzQjR0V3htVmMxdzJuX0ZqcTB4bkFiRU9uOXI0SnFZZy1meVE?oc=5",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline points to a raised 2026 outlook for Enlight (ENLT), which bears on guidance and whether pipeline project growth converts to cash, but a commentary-style piece from a headline alone does not show a new, concrete change to the thesis; verify the actual raised guidance figures before treating it as material.",
+    "headline_only": true
   }
 }
