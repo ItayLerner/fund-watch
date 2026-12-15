@@ -36240,5 +36240,444 @@
     "tier": "material",
     "reason": "Israel's Electricity Authority approved transferring Enlight's electricity supply license to the Hadar Enlight partnership, a regulatory ruling naming the company that changes how its Israeli supply business is held, which bears on the thesis's Israel regulation and capital-structure watch items.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3bzhWbDFkYmJKOFVaZVBGdFdXR3VobVJKSldLTUdFWnFhNXBSLVN6TGdPUkhuWkhYanQ3SU5mSlVmNnhMRFg5OUJHRTBiQVFCRlJxNQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3bzhWbDFkYmJKOFVaZVBGdFdXR3VobVJKSldLTUdFWnFhNXBSLVN6TGdPUkhuWkhYanQ3SU5mSlVmNnhMRFg5OUJHRTBiQVFCRlJxNQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "AzerNews",
+      "title": "AnewZ releases documentary trailer on Falklands-Malvinas dispute over oil drilling rights [VIDEO] - AzerNews",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3bzhWbDFkYmJKOFVaZVBGdFdXR3VobVJKSldLTUdFWnFhNXBSLVN6TGdPUkhuWkhYanQ3SU5mSlVmNnhMRFg5OUJHRTBiQVFCRlJxNQ?oc=5",
+      "published": "Tue, 15 Dec 2026 09:10:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a documentary trailer about the Falklands-Malvinas dispute from a media outlet, not a Navitas Petroleum development; it does not affect Sea Lion financing, legal challenges, or production, so it is not about the company itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45MmdnRGVCUkxxT1lLLThzcjN1X1RlbmhOell2ZHk5dmNhNGdKRVhyVll1MThPUWFqdzJiM2ZVYkxGdW4wa0RoSnptOUI5dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45MmdnRGVCUkxxT1lLLThzcjN1X1RlbmhOell2ZHk5dmNhNGdKRVhyVll1MThPUWFqdzJiM2ZVYkxGdW4wa0RoSnptOUI5dw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "C14",
+      "title": "דרישה מיועמ״שית הכנסת: להבטיח ייצוג לאופוזיציה בראשות הוועדות - C14",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45MmdnRGVCUkxxT1lLLThzcjN1X1RlbmhOell2ZHk5dmNhNGdKRVhyVll1MThPUWFqdzJiM2ZVYkxGdW4wa0RoSnptOUI5dw?oc=5",
+      "published": "Tue, 15 Dec 2026 09:00:23 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Israeli Knesset committee chair representation for the opposition (published by C14), which is not about Nova Semiconductors or its process-control equipment thesis, so it is not really about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDdWYWlvZnpjdlpXSU9LLU1tdHpobjdmcXFNM3h6VDlLeFljZGZGVTRFa1JWYmNGZi0xWUtyb1pLSjktcjZ3aHFkUC1IVnZKakVqSk0wdnZrNW9tdzVLV2lvM1ZrTTg1RmVKYTFSQ0dHdjZLb2F5VEQxSzdBNHBudnhnQ1ExUXh1Qml1NVEwSHcyM0VRMm9mM3h0eGcyZFBx?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDdWYWlvZnpjdlpXSU9LLU1tdHpobjdmcXFNM3h6VDlLeFljZGZGVTRFa1JWYmNGZi0xWUtyb1pLSjktcjZ3aHFkUC1IVnZKakVqSk0wdnZrNW9tdzVLV2lvM1ZrTTg1RmVKYTFSQ0dHdjZLb2F5VEQxSzdBNHBudnhnQ1ExUXh1Qml1NVEwSHcyM0VRMm9mM3h0eGcyZFBx?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Manufacturing Digital",
+      "title": "TSMC, Mistral & Schneider: Top Manufacturing News This Week - Manufacturing Digital",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDdWYWlvZnpjdlpXSU9LLU1tdHpobjdmcXFNM3h6VDlLeFljZGZGVTRFa1JWYmNGZi0xWUtyb1pLSjktcjZ3aHFkUC1IVnZKakVqSk0wdnZrNW9tdzVLV2lvM1ZrTTg1RmVKYTFSQ0dHdjZLb2F5VEQxSzdBNHBudnhnQ1ExUXh1Qml1NVEwSHcyM0VRMm9mM3h0eGcyZFBx?oc=5",
+      "published": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a roundup of multiple manufacturing headlines (TSMC, Mistral, Schneider) with no specific TSMC event, so it gives no new information on advanced-node demand, capex, or the AI chip thesis and is not really about TSMC.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RR2YzREZaX3VkWWRCc0hJRXFmOU9oUlIwNk5SMXZaQzNYbkZPYjdTSXhfN1NIeGV5clVJRk5sTHZMajRoNjdwLXZUUVN3SnlGbW5mQmNkcEpXT2UtLVRSUU0yQVpkT2lHNFM4VDloeFVnU2doNFE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RR2YzREZaX3VkWWRCc0hJRXFmOU9oUlIwNk5SMXZaQzNYbkZPYjdTSXhfN1NIeGV5clVJRk5sTHZMajRoNjdwLXZUUVN3SnlGbW5mQmNkcEpXT2UtLVRSUU0yQVpkT2lHNFM4VDloeFVnU2doNFE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Taipei Times",
+      "title": "TSMC to keep core operations in Taiwan - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RR2YzREZaX3VkWWRCc0hJRXFmOU9oUlIwNk5SMXZaQzNYbkZPYjdTSXhfN1NIeGV5clVJRk5sTHZMajRoNjdwLXZUUVN3SnlGbW5mQmNkcEpXT2UtLVRSUU0yQVpkT2lHNFM4VDloeFVnU2doNFE?oc=5",
+      "published": "Thu, 10 Dec 2026 16:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A statement that TSMC will keep core operations in Taiwan bears on Taiwan geopolitical and concentration risk in the thesis, but a reaffirmation of existing footprint is unlikely to change the case by itself without details on new capex or policy changes.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC November revenue NT$561.9bn, +63.5% YoY, -4.3% MoM; Chang says core operations stay in Taiwan",
+      "summary": "November consolidated revenue was NT$561.907bn (US$17bn), up 63.5% YoY and a record for the month, but 4.3% below October's all-time high of NT$586.89bn. Revenue for the first 11 months totaled NT$5.047tn, up 45.3% YoY. In a podcast interview, retired founder Morris Chang said 'the heart' of TSMC stays in Taiwan despite the island's electricity constraints, rejected the 'silicon shield' idea as doubtful in Beijing's eyes, and called AI 'not a bubble'.",
+      "why_it_matters": "The monthly print confirms AI-driven earnings momentum is intact, and the sequential dip looks like noise against a 45% YTD growth rate. Chang's comments are opinion from a retired founder rather than policy, but keeping the leading edge in power-constrained Taiwan leaves concentration and geopolitical risk unchanged.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "November revenue NT$561.907bn, +63.5% YoY, -4.3% vs October's record NT$586.89bn",
+          "quote": "TSMC yesterday reported consolidated revenue of NT$561.907 billion (US$17 billion) for last month, up 63.5 percent from a year earlier, but down 4.3 percent from October’s record high of NT$586.89 billion.",
+          "verified": true
+        },
+        {
+          "claim": "Record November",
+          "quote": "Last month’s figure was the highest ever for November, company data showed.",
+          "verified": true
+        },
+        {
+          "claim": "11-month cumulative revenue NT$5.047tn, +45.3% YoY",
+          "quote": "Cumulative revenue for the first 11 months totaled NT$5.047 trillion, up 45.3 percent from a year earlier.",
+          "verified": true
+        },
+        {
+          "claim": "Chang: core operations stay in Taiwan despite power constraints",
+          "quote": "While it might be beneficial in some ways to move more of TSMC’s operations overseas, given Taiwan’s electricity constraints, the company would keep “the heart” of its operation in Taiwan",
+          "verified": true
+        },
+        {
+          "claim": "Chang doubts TSMC acts as a deterrent against Chinese invasion",
+          "quote": "Chang said he disagreed with a popular perception in the US that TSMC is a shield that could help protect Taiwan from a Chinese invasion because of the company’s strategic value.",
+          "verified": true
+        },
+        {
+          "claim": "Chang does not see AI as a bubble",
+          "quote": "On the artificial intelligence (AI) issue, Chang said it is not a bubble and he expects it “will be with us” for the foreseeable future.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How binding are Taiwan's electricity constraints on the timing and location of next-node and advanced-packaging capacity additions?",
+        "Was November's sequential decline from October's record driven by shipment timing or by any softening in end demand?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Minor: the brief calls Chang a 'retired founder'. The source only says 'founder', so 'retired' is outside knowledge, though accurate and harmless.",
+        "Minor: 'earnings momentum' is inferred from revenue data only; the source gives no earnings figures.",
+        "Omission (not an error): the brief leaves out the bundled TrendForce item on record 74% Q3 foundry share. It recaps an already-reported quarter but supports the competitive-advantage thesis."
+      ],
+      "explanation": "The core new item is TSMC's routine monthly revenue release. November was a record for the month at NT$561.9bn, up 63.5% YoY but down 4.3% MoM, and 11-month revenue was NT$5.047tn, up 45.3%. This confirms AI-driven momentum but is in line with the established trend. The source has no comparison to guidance and no change to guidance, so it is not an earnings surprise. Morris Chang's podcast remarks are opinions from the founder, not company policy or capital decisions. The TrendForce Q3 market-share item recaps an already-reported quarter. The ASML/US export-control item is sector and regulatory context that does not name TSMC. None of this meaningfully changes the long-term case, so worth_a_look is the right tier, not material. Agent A's numbers and quotes all match the source, and its framing is fair."
+    }
+  },
+  "maya-1788714": {
+    "item": {
+      "id": "maya-1788714",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788714",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE notice about dormant shares and a share-count change that doesn't name Menif, so it may be routine; if it does concern Menif, it could signal a capital action or dilution relevant to the thesis and worth verifying.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Menif buys back 2,196 shares at ₪21.398 under existing plan; plan 29.59% executed",
+      "summary": "On 14/12/2026 Menif repurchased 2,196 shares on the exchange at ₪21.398, about ₪47k in total, under the buyback plan reported on 17/11/2026. Treasury shares rise to 682,942, or 1.11% of issued capital. Cumulative execution of the plan now stands at 29.59%.",
+      "why_it_matters": "This is a routine execution under an already-disclosed programme and is immaterial in size. It says nothing new about loan growth, credit quality, funding or capital allocation.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "2,196 shares were repurchased on 14/12/2026.",
+          "quote": "כמות המניות נשוא השינוי: + 2,196",
+          "verified": true
+        },
+        {
+          "claim": "The purchase price was ₪21.398 per share.",
+          "quote": "שער העסקה ב שקל חדש : 21.398",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration was ₪46,990.01.",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 46,990.01",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now total 682,942, equal to 1.11% of issued capital.",
+          "quote": "מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 682,942",
+          "verified": true
+        },
+        {
+          "claim": "The buyback plan is 29.59% executed.",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 29.59",
+          "verified": true
+        },
+        {
+          "claim": "The plan was reported on 17/11/2026.",
+          "quote": "תאריך הדיווח על תכנית הרכישה: 17/11/2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a routine immediate report of a small daily buyback execution. It covers 2,196 shares for about ₪47k, under a plan that was already disclosed on 17/11/2026. Treasury shares rose from 680,746 to 682,942, which is 1.11% of issued capital, and the plan is now 29.59% executed. The buyback programme itself was the capital-allocation news when it was announced. A single small tranche under that programme adds nothing that would change the investment case, so it is noise rather than worth_a_look. Agent A's figures all match the source: the share count, the price of ₪21.398, the total of ₪46,990.01 (stated as about ₪47k), the treasury share count, the 1.11%, the 29.59% and the plan date. The brief contains no unsupported claims."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnRrYm9xTXBZcXd6SEdkRkZjMGdpaGRQVDFwZm1lUzFrMUYtTEFqUFo0VzVEZHZqVElwV2ZwbDQtTy1RbF9aaHpYM3U4ZVNfbml6dC1tZWc2MlhZTGlRSlk5SlhxVlNyLXFrUUVkaHB3OUN4UDVuMEtHUGV1MDhqUWVJS0kwNkVtUDVxbVU4OEY0eW04Z2NzNUVzZ0U3dTloUnR4azRCSVRsV2ZBNTM1Y1ZPMG5PZUNuU0haRA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnRrYm9xTXBZcXd6SEdkRkZjMGdpaGRQVDFwZm1lUzFrMUYtTEFqUFo0VzVEZHZqVElwV2ZwbDQtTy1RbF9aaHpYM3U4ZVNfbml6dC1tZWc2MlhZTGlRSlk5SlhxVlNyLXFrUUVkaHB3OUN4UDVuMEtHUGV1MDhqUWVJS0kwNkVtUDVxbVU4OEY0eW04Z2NzNUVzZ0U3dTloUnR4azRCSVRsV2ZBNTM1Y1ZPMG5PZUNuU0haRA?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "CGTN",
+      "title": "Israeli PM Eisenkot names 2 senior government officials - CGTN",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcnRrYm9xTXBZcXd6SEdkRkZjMGdpaGRQVDFwZm1lUzFrMUYtTEFqUFo0VzVEZHZqVElwV2ZwbDQtTy1RbF9aaHpYM3U4ZVNfbml6dC1tZWc2MlhZTGlRSlk5SlhxVlNyLXFrUUVkaHB3OUN4UDVuMEtHUGV1MDhqUWVJS0kwNkVtUDVxbVU4OEY0eW04Z2NzNUVzZ0U3dTloUnR4azRCSVRsV2ZBNTM1Y1ZPMG5PZUNuU0haRA?oc=5",
+      "published": "Fri, 11 Dec 2026 14:57:46 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Israeli government appointments by the PM and does not mention Bank Leumi, so it is not really about the company; any indirect effect on the thesis's regulation or security watch items is too remote to act on.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02R0JYX254Y3h1SXRqZkhMRS16LVZab2tBOWNIY0R4WS1tOXh1MHRKSVk4Zi0zYUJLaFpCcTFVSzRDU0FVUEg0bGdHYTJKc3o3bXRrag?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02R0JYX254Y3h1SXRqZkhMRS16LVZab2tBOWNIY0R4WS1tOXh1MHRKSVk4Zi0zYUJLaFpCcTFVSzRDU0FVUEg0bGdHYTJKc3o3bXRrag?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Ynetnews",
+      "title": "Eisenkot Appoints Kobi Haber as Prime Minister's Office Director General - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02R0JYX254Y3h1SXRqZkhMRS16LVZab2tBOWNIY0R4WS1tOXh1MHRKSVk4Zi0zYUJLaFpCcTFVSzRDU0FVUEg0bGdHYTJKc3o3bXRrag?oc=5",
+      "published": "Sat, 12 Dec 2026 11:50:23 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns a political appointment at the Prime Minister's Office by Eisenkot, not Bank Leumi; it does not touch the bank's profitability, capital return, credit losses, or regulation, so it is not really about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNkZJb0g1dzROczc1SEw2SXdSOFg4RUhqRDdGczlYTkhXcWJNbENfc0UzdEpxWmJweUxQZnZlWGR4c2FmQ0JCenpMRXB6eEljNVRaZjF5SnMzem82Z2tPT011dzNpMXpkUTNYN203R3hhSUZOUUpJaG0wVkdRNlA4Tm1mcm9HRmhzLURYek5xaHM0YU10TWlIb1hpcC1wOHB5UnBKbF82WQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNkZJb0g1dzROczc1SEw2SXdSOFg4RUhqRDdGczlYTkhXcWJNbENfc0UzdEpxWmJweUxQZnZlWGR4c2FmQ0JCenpMRXB6eEljNVRaZjF5SnMzem82Z2tPT011dzNpMXpkUTNYN203R3hhSUZOUUpJaG0wVkdRNlA4Tm1mcm9HRmhzLURYek5xaHM0YU10TWlIb1hpcC1wOHB5UnBKbF82WQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Daily Beirut",
+      "title": "Eisenkot Names Haber Chief of Staff for Defense Budget - Daily Beirut",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNkZJb0g1dzROczc1SEw2SXdSOFg4RUhqRDdGczlYTkhXcWJNbENfc0UzdEpxWmJweUxQZnZlWGR4c2FmQ0JCenpMRXB6eEljNVRaZjF5SnMzem82Z2tPT011dzNpMXpkUTNYN203R3hhSUZOUUpJaG0wVkdRNlA4Tm1mcm9HRmhzLURYek5xaHM0YU10TWlIb1hpcC1wOHB5UnBKbF82WQ?oc=5",
+      "published": "Sat, 12 Dec 2026 06:57:03 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns an Israeli political appointment for a defense budget and does not mention Bank Leumi, so it is not really about the company even though Israel's security situation is on the watch list.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yRGdCZVJ2dnJaRVUtMk85RHNCREc1M29Ec19mSXVoaFRKa1NMWm43RTgzZjdqOUFFRDJSQzZsRnlXNEswQzNad1FwR0hXY0w2TlQ1SFVOZjM1TjZROEwtb0FaT2RPR1VW?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yRGdCZVJ2dnJaRVUtMk85RHNCREc1M29Ec19mSXVoaFRKa1NMWm43RTgzZjdqOUFFRDJSQzZsRnlXNEswQzNad1FwR0hXY0w2TlQ1SFVOZjM1TjZROEwtb0FaT2RPR1VW?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "תנובה רוצה להיות שטראוס: המספרים שמאחורי השקעת הענק - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yRGdCZVJ2dnJaRVUtMk85RHNCREc1M29Ec19mSXVoaFRKa1NMWm43RTgzZjdqOUFFRDJSQzZsRnlXNEswQzNad1FwR0hXY0w2TlQ1SFVOZjM1TjZROEwtb0FaT2RPR1VW?oc=5",
+      "published": "Wed, 09 Dec 2026 04:04:34 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Tnuva and Strauss, two food companies, and does not appear to be about Bank Leumi or the banking sector, so it falls outside the thesis on profitability, capital return, and credit risk.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tZE9hbjFoeW03QWY2MzZaUmFtdHBLaC1iUFRlMFFiSGtER3F3LWpJYnhRUVhfNUpGd3o0dE02RFZSN1pNZ3Joa1ZNRWhHN2lNYnNzUFd1U2hYcDhyTUlMNG9UTTNkMTRS?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tZE9hbjFoeW03QWY2MzZaUmFtdHBLaC1iUFRlMFFiSGtER3F3LWpJYnhRUVhfNUpGd3o0dE02RFZSN1pNZ3Joa1ZNRWhHN2lNYnNzUFd1U2hYcDhyTUlMNG9UTTNkMTRS?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "היזמת שמכרה חברה ללינקדאין: \"כולם אמרו לי שאין סיכוי שאצליח\" - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tZE9hbjFoeW03QWY2MzZaUmFtdHBLaC1iUFRlMFFiSGtER3F3LWpJYnhRUVhfNUpGd3o0dE02RFZSN1pNZ3Joa1ZNRWhHN2lNYnNzUFd1U2hYcDhyTUlMNG9UTTNkMTRS?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about an entrepreneur who sold a company to LinkedIn and is not about Bank Leumi, its profitability, capital returns, or any of the watch items in the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEX2ItVmhhb3hUWEhFRlllQXdxYWQwNE9PQmpIWGNWMl9UaDJJZTVsQmZqQTA5QnF2RGo4ck0tTF92UWdsN2k5cnlob1FKRi1wMWt6OVZQc1dfSGdsWmh4U0V5NXRLaXVD?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEX2ItVmhhb3hUWEhFRlllQXdxYWQwNE9PQmpIWGNWMl9UaDJJZTVsQmZqQTA5QnF2RGo4ck0tTF92UWdsN2k5cnlob1FKRi1wMWt6OVZQc1dfSGdsWmh4U0V5NXRLaXVD?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "קרן כהן חזון: \"אם לא תהיה תעשייה בישראל, לא תהיה ישראל\" - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEX2ItVmhhb3hUWEhFRlllQXdxYWQwNE9PQmpIWGNWMl9UaDJJZTVsQmZqQTA5QnF2RGo4ck0tTF92UWdsN2k5cnlob1FKRi1wMWt6OVZQc1dfSGdsWmh4U0V5NXRLaXVD?oc=5",
+      "published": "Thu, 10 Dec 2026 20:29:01 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a quote from Keren Cohen Chazon about Israeli industry and does not mention Bank Leumi, its earnings, capital return, credit losses, or regulation, so it is not about the company or the thesis.",
+    "headline_only": true
+  },
+  "maya-1788722": {
+    "item": {
+      "id": "maya-1788722",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788722",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline reports a change in share count tied to dormant shares, which could touch the capital base and per-share metrics in Leumi's buyback and capital-return thesis, but it looks like a routine TASE administrative filing and the headline doesn't confirm it is Leumi's.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi buys back 117,973 shares at NIS 75.778 (~NIS 8.9m); May 2026 program 48.46% executed",
+      "summary": "Leumi repurchased 117,973 shares off-exchange on 14/12/2026 at NIS 75.778, for total consideration of NIS 8,939,757.99, under the buyback program reported on 19/05/2026. Cumulative execution of the program now stands at 48.46%. Treasury (dormant) shares rose to 150,837,423, equal to 9.33% of issued capital, leaving 1,465,808,582 shares for voting and equity rights.",
+      "why_it_matters": "This is routine execution of an already-announced buyback, with no change to its size or policy. Being under half complete roughly seven months in, the program is consistent with ongoing capital return but tells us nothing new about the thesis.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Transaction date and price",
+          "quote": "התאריך בו בוצעה העסקה: 14/12/2026 שער העסקה ב שקל חדש : 75.778",
+          "verified": true
+        },
+        {
+          "claim": "Shares bought and total consideration",
+          "quote": "כמות המניות נשוא השינוי: + 117,973",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration of the purchase",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 8,939,757.99",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative execution of the buyback program",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 48.46",
+          "verified": true
+        },
+        {
+          "claim": "Program reported in May 2026",
+          "quote": "תאריך הדיווח על תכנית הרכישה: 19/05/2026",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares after the purchase",
+          "quote": "מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 150,837,423",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares as a share of issued capital",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 9.33",
+          "verified": true
+        },
+        {
+          "claim": "Shares outstanding for equity rights",
+          "quote": "מספר המניות לחישוב הזכויות בהון: 1,465,808,582",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "With the May 2026 program only 48.46% executed, do you expect to complete it on its original timetable, and is a follow-on program planned?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a routine immediate report on dormant (treasury) shares. On 14/12/2026 Leumi bought 117,973 shares off-exchange at NIS 75.778, for NIS 8,939,757.99. The purchase was made under the buyback program reported on 19/05/2026, which is now 48.46% executed. Treasury shares rose to 150,837,423 (9.33% of issued capital), leaving 1,465,808,582 shares for voting and equity rights. The program's size and policy are unchanged, and the amount is small for a bank of Leumi's size. This is a routine execution notice of an already-announced capital return, not a new capital decision. It does not change the thesis, so it is noise. Agent A's numbers, dates, percentages and share counts all match the source. Its 'roughly seven months in' remark is consistent with the May-to-December gap. Its brief is faithful."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRNHRackJpRWNIa20wdElUN241YWVvUzR5ckJiYzdKMHpjS2swX2wyczhocEJ4Q1ZOUjdGWnhMdFR6RVJhR2g0MWVpU3p2M01xcllfTkhHWUt5Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRNHRackJpRWNIa20wdElUN241YWVvUzR5ckJiYzdKMHpjS2swX2wyczhocEJ4Q1ZOUjdGWnhMdFR6RVJhR2g0MWVpU3p2M01xcllfTkhHWUt5Zw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "דמי החנוכה הגיעו: בנק הפועלים הטעין היום 100 ש\"ח לכרטיסי הילדים של לקוחות פועלים ג'וניור - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRNHRackJpRWNIa20wdElUN241YWVvUzR5ckJiYzdKMHpjS2swX2wyczhocEJ4Q1ZOUjdGWnhMdFR6RVJhR2g0MWVpU3p2M01xcllfTkhHWUt5Zw?oc=5",
+      "published": "Tue, 15 Dec 2026 07:16:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a PR-style promotion about Bank Hapoalim's competitor Bank Hapoalim-branded... actually it concerns Bank Hapoalim's rival Bank Leumi-style? No: the headline names Bank Hapoalim (Hapoalim, not Leumi) loading 100 NIS onto children's Junior cards for Hanukkah, a routine customer promotion with no effect on the thesis of strong profitability, capital return, credit losses, or regulation.",
+    "headline_only": true
+  },
+  "maya-1788702": {
+    "item": {
+      "id": "maya-1788702",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1788702",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE notice of a change in the number of dormant (dormant/unclaimed) shares, which is a routine share-count administrative item for Bank Hapoalim; it could mildly affect share count and per-share metrics relevant to capital return, but is unlikely to change the investment case on its own, and the headline does not clearly name the company, so it is worth a quick check.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim buys back 150,000 shares for ILS 11.3m under existing program; phase A 76.9% complete",
+      "summary": "On 14/12/2026 the bank repurchased 150,000 shares at an average ILS 75.465, totalling ILS 11,319,750, under the four-phase buyback program reported on 16/11/2026. Treasury (dormant) shares rose to 35,442,565, or 2.65% of issued capital. Cumulative execution is 18.15% of the full program and 76.90% of phase A.",
+      "why_it_matters": "This is routine execution of an already-announced buyback and does not change the capital-return thesis. The pace, with phase A nearly done about a month in, points to steady deployment, so the next signal is the move into phase B.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "150,000 shares repurchased on 14/12/2026",
+          "quote": "כמות המניות נשוא השינוי: + 150,000",
+          "verified": true
+        },
+        {
+          "claim": "Average price ILS 75.465",
+          "quote": "שער העסקה ב שקל חדש : 75.465",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration ILS 11,319,750",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 11,319,750",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now 2.65% of issued capital",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 2.65",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative execution of the full program is 18.15%",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 18.15",
+          "verified": true
+        },
+        {
+          "claim": "Phase A of the four-phase program is 76.90% executed",
+          "quote": "שיעור הביצוע המצטבר של שלב א' בתוכנית הרכישה עומד על 76.90%.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What conditions or approvals govern the move from phase A to phase B of the buyback, and is the timing tied to capital ratios or the dividend payout?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "This is a routine daily execution report (תקנה 31(ב)/33(א) dormant-shares form) under the buyback program already announced on 16/11/2026. It covers 150,000 shares for about ILS 11.3m, a trivial amount against roughly 1.34bn issued shares. The program itself, its size and its phases are unchanged, so nothing here alters capital return policy or the thesis. Under the rules, routine execution of an existing program is noise rather than a buyback change, and Agent A's tier is correct. Agent A's numbers all match the source: 150,000 shares, average ILS 75.465, total ILS 11,319,750, 35,442,565 dormant shares at 2.65%, 18.15% cumulative execution of the full program and 76.90% of phase A, with the program reported on 16/11/2026. The 'about a month in' remark is consistent with the dates (16/11 to 14/12). No errors were found."
+    }
   }
 }
