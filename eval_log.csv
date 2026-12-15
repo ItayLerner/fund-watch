@@ -793,3 +793,8 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-15T14:53:24+00:00,TSMC,Google News,Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch. - Yahoo Finance,noise,worth_a_look,1,True,noise,True
 2026-12-15T14:53:43+00:00,Bank Leumi,Google News,"Israeli banks, Jewish Agency launch NIS 175 million fund for war-hit northern businesses - Ynetnews",worth_a_look,noise,1,True,noise,False
 2026-12-15T14:53:59+00:00,Bank Leumi,Google News,הבנקים הגדולים העלו את הריבית על הפיקדונות; ואיזה בנק נותן 6% לשנה - גלובס,worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-15T20:19:52+00:00,TSMC,Google News,Taiwan Semiconductor’s Massive Arizona Expansion Comes With a Price—Is It Worth It? - Yahoo Finance,worth_a_look,material,1,True,worth_a_look,True
+2026-12-15T20:20:07+00:00,Bank Leumi,Maya,"Possible issuance of contingent convertible bonds (CoCos), bonds and commercial paper",worth_a_look,material,1,True,worth_a_look,True
+2026-12-15T20:20:24+00:00,Bank Leumi,Maya,"מידרוג קובעת דירוג Aaa.il באופק יציב, לגיוס אג""ח סד' 188 בסך של עד 1,000מ'שח ע.נ., דירוג P-1.il לגיו",worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-15T20:20:43+00:00,Bank Leumi,Maya,"בחינת הרחבת כתבי התחייבות נדחים 407 ואג""ח 188 והנפקת נע""מ נע""מ 16 -מצ""ב תנאי נע""מ 16",worth_a_look,material,1,True,worth_a_look,True
+2026-12-15T20:21:03+00:00,Bank Hapoalim,Maya,דוח מיידי על דירוג,worth_a_look,worth_a_look,1,True,worth_a_look,True

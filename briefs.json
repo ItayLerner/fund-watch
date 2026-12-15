@@ -37168,5 +37168,529 @@
     "tier": "noise",
     "reason": "The headline is a Hebrew-language daily stock price-move story (Enlight 'fell in the elevator, rose in the elevator' phrasing from Sponsor), which is a short-term price move with no project, financing, guidance, or policy content bearing on the thesis of pipeline growth in Israel, Europe and the US.",
     "headline_only": true
+  },
+  "maya-1788953": {
+    "item": {
+      "id": "maya-1788953",
+      "company": "Navitas Petroleum",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "אירועים ועסקאות",
+      "url": "https://maya.tase.co.il/he/reports/1788953",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Hebrew TASE category label ('Events and transactions') with no identifiable reference to Navitas Petroleum, Shenandoah, Sea Lion, or any thesis-relevant event, so it cannot be judged as material and is treated as noise pending the underlying filing.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40aGFqLXRxRFRLcG8wd05jRzZmZlRwaHlvTzRBeDd4YnZUeU11dHo1VFhxNzQzaDg0ZUtNa0Q1Z3lDc2ZiNzBsVlplTVJFazRfLXl1aA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40aGFqLXRxRFRLcG8wd05jRzZmZlRwaHlvTzRBeDd4YnZUeU11dHo1VFhxNzQzaDg0ZUtNa0Q1Z3lDc2ZiNzBsVlplTVJFazRfLXl1aA?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Nova Ltd (NMR.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40aGFqLXRxRFRLcG8wd05jRzZmZlRwaHlvTzRBeDd4YnZUeU11dHo1VFhxNzQzaDg0ZUtNa0Q1Z3lDc2ZiNzBsVlplTVJFazRfLXl1aA?oc=5",
+      "published": "Fri, 11 Dec 2026 08:27:27 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance stock quote and history page for Nova Ltd with no new company-specific event, so it gives no information bearing on Nova's AI-driven process-control demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYkxKME5VS3lhS3VpVlNtSk1wNFlMM2wxa1ZHSFNEV3dUMHRodlJOSVdwMUtRX2xjcVhlVlBoYTBEVWtOSUszaGtVT21HV1MzTlM1d05uWTFJLS1ZMENGSl9KM0VrZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYkxKME5VS3lhS3VpVlNtSk1wNFlMM2wxa1ZHSFNEV3dUMHRodlJOSVdwMUtRX2xjcVhlVlBoYTBEVWtOSUszaGtVT21HV1MzTlM1d05uWTFJLS1ZMENGSl9KM0VrZw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 430.000 put (NVMI270219P00430000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iYkxKME5VS3lhS3VpVlNtSk1wNFlMM2wxa1ZHSFNEV3dUMHRodlJOSVdwMUtRX2xjcVhlVlBoYTBEVWtOSUszaGtVT21HV1MzTlM1d05uWTFJLS1ZMENGSl9KM0VrZw?oc=5",
+      "published": "Tue, 15 Dec 2026 05:57:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Feb 2027 put option on NVMI (Nova), a price-and-quote listing with no news about guidance, orders, export rules, China exposure, or competition that bears on the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJZWNEQjJXaFJibU5ORHJBT0xERU5zYjhMbWRmS0UxUTNTYzNnRnFUVU1pSFM4RTV3b3VSZzNLdjNwaGk5U2UxUWcwcWwyWmhNQ18wWQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJZWNEQjJXaFJibU5ORHJBT0xERU5zYjhMbWRmS0UxUTNTYzNnRnFUVU1pSFM4RTV3b3VSZzNLdjNwaGk5U2UxUWcwcWwyWmhNQ18wWQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSFA.F) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJZWNEQjJXaFJibU5ORHJBT0xERU5zYjhMbWRmS0UxUTNTYzNnRnFUVU1pSFM4RTV3b3VSZzNLdjNwaGk5U2UxUWcwcWwyWmhNQ18wWQ?oc=5",
+      "published": "Mon, 14 Dec 2026 17:35:40 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic quote and price-history page for TSMC's OTC listing with no new fundamental, competitive, geopolitical, or capital-allocation content bearing on the AI advanced-chip thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclJ6cWxXcTgtVTFYeENzd0JQemZRcXBqTkFxRmlNZ1h1dENWUkxCOXpCTnJRTnEwSzl1YzBsLUVQRnZOU0xpbUw3VGdLQWZIM2dqTVVkcmg4bi1GUmJhUi1hWF9FUGRYNWRYaGVOZUMxaVh0aUJUN0NJbnY1ZnhwT1h2TWlSd3FNeXRGbS1zcFo0VG9jV0lKbGxaVVgtaXR1cnlQQVJLMFBNX3lDclY4TXF2Rk8tdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclJ6cWxXcTgtVTFYeENzd0JQemZRcXBqTkFxRmlNZ1h1dENWUkxCOXpCTnJRTnEwSzl1YzBsLUVQRnZOU0xpbUw3VGdLQWZIM2dqTVVkcmg4bi1GUmJhUi1hWF9FUGRYNWRYaGVOZUMxaVh0aUJUN0NJbnY1ZnhwT1h2TWlSd3FNeXRGbS1zcFo0VG9jV0lKbGxaVVgtaXR1cnlQQVJLMFBNX3lDclY4TXF2Rk8tdw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Is Taiwan Semiconductor Manufacturing (TSM) Undervalued After Record November Revenue? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNclJ6cWxXcTgtVTFYeENzd0JQemZRcXBqTkFxRmlNZ1h1dENWUkxCOXpCTnJRTnEwSzl1YzBsLUVQRnZOU0xpbUw3VGdLQWZIM2dqTVVkcmg4bi1GUmJhUi1hWF9FUGRYNWRYaGVOZUMxaVh0aUJUN0NJbnY1ZnhwT1h2TWlSd3FNeXRGbS1zcFo0VG9jV0lKbGxaVVgtaXR1cnlQQVJLMFBNX3lDclY4TXF2Rk8tdw?oc=5",
+      "published": "Tue, 15 Dec 2026 17:10:05 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a valuation-opinion piece recapping November revenue that was already reported, adding no new information on advanced-node demand, capex, or the thesis, so it is a repeated stories item rather than a material development.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRndyQkpFN25KMHdYdHZUMTBMSkxmbHlVUm45b210ZUQ4a2t4aTd5VjhaZWpGVG92QkdxLUxOY2prT3NsTFNnQ2pFMVVPdHFfV3VDY2ota2EwbkZUdTV1Mm1LekFVOUhMcUlFd1prangxTmdGV05TZkVBbHoyWDV4anlPOHRvOFNTaktHSmlTZGR1WUJpaWlsNkI1LXlSbmYzZDVaYlJaSGlHdWs?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRndyQkpFN25KMHdYdHZUMTBMSkxmbHlVUm45b210ZUQ4a2t4aTd5VjhaZWpGVG92QkdxLUxOY2prT3NsTFNnQ2pFMVVPdHFfV3VDY2ota2EwbkZUdTV1Mm1LekFVOUhMcUlFd1prangxTmdGV05TZkVBbHoyWDV4anlPOHRvOFNTaktHSmlTZGR1WUJpaWlsNkI1LXlSbmYzZDVaYlJaSGlHdWs?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor’s Massive Arizona Expansion Comes With a Price—Is It Worth It? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRndyQkpFN25KMHdYdHZUMTBMSkxmbHlVUm45b210ZUQ4a2t4aTd5VjhaZWpGVG92QkdxLUxOY2prT3NsTFNnQ2pFMVVPdHFfV3VDY2ota2EwbkZUdTV1Mm1LekFVOUhMcUlFd1prangxTmdGV05TZkVBbHoyWDV4anlPOHRvOFNTaktHSmlTZGR1WUJpaWlsNkI1LXlSbmYzZDVaYlJaSGlHdWs?oc=5",
+      "published": "Wed, 09 Dec 2026 13:10:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Opinion/analysis piece on TSMC's Arizona fab expansion costs, touching on capex plans and advanced-node capacity relevant to the AI chip thesis, but the headline alone signals commentary rather than a new disclosed capex change or earnings impact.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC breaks ground on fifth Arizona fab; Arizona plan held at ~$265B, overseas margin dilution seen widening to 3–4pp",
+      "summary": "TSMC broke ground on its fifth advanced fab in Phoenix in early December and dedicated an expanded South Campus, with Apple, Broadcom and AMD executives attending. Management reiterated that the Arizona investment plan remains around $265 billion, covering 4nm, 3nm, 2nm and A14 nodes. Overseas expansion is projected to dilute gross margin by about 2pp in 2026, widening to 3–4pp as production scales.",
+      "why_it_matters": "This is execution on an already-announced plan with no change to capex, so it adds little new. The point to track is margin dilution rising from 2pp to 3–4pp as US capacity scales, and whether TSMC can pass those costs on given customers' clear appetite for US-made leading-edge nodes.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC held a groundbreaking for its fifth advanced fab in Phoenix and dedicated an expanded South Campus.",
+          "quote": "In early December, TSMC held a groundbreaking ceremony for its fifth advanced fabrication facility in Phoenix, Arizona. This event, which included the dedication of an expanded South Campus, signals a strategic shift toward greater U.S. semiconductor manufacturing.",
+          "verified": true
+        },
+        {
+          "claim": "The Arizona investment plan is unchanged at about $265B.",
+          "quote": "Management recently clarified that TSMC's Arizona investment plan remains steady at around $265 billion, addressing market noise that had speculated on different capital figures.",
+          "verified": true
+        },
+        {
+          "claim": "The Arizona plan covers 4nm through A14.",
+          "quote": "This allocation aims to bring 4-nanometer, 3-nanometer, 2-nanometer, and upcoming A14 technologies to U.S. soil.",
+          "verified": true
+        },
+        {
+          "claim": "Overseas gross margin dilution is guided at ~2pp in 2026, rising to 3–4pp.",
+          "quote": "Management projections suggest the company's overseas expansion will dilute gross margins by about two percentage points in 2026, potentially widening to three to four percentage points in the coming years as production scales.",
+          "verified": true
+        },
+        {
+          "claim": "Executives from key customers attended the ceremonies.",
+          "quote": "Executives from major clients like Apple (NASDAQ: AAPL), Broadcom (NASDAQ: AVGO), and Advanced Micro Devices (NASDAQ: AMD) attended the recent Arizona ceremonies.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much of the 3–4pp overseas margin dilution do you expect to recover through premium pricing on US-made wafers, and are customers already contracting at those prices?",
+        "What is the timeline for A14 and advanced packaging in Arizona relative to Taiwan, and does the $265B plan include packaging capacity?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is an analysis piece, not new company disclosure. The fifth Arizona fab groundbreaking carries out a previously announced investment plan, and management explicitly held that plan at about $265B, so there is no change to capex, capital allocation or the balance sheet. The overseas margin guidance (about 2pp in 2026, widening to 3–4pp) is relevant to long-term earnings power and worth tracking. The article presents it as an existing management projection, not a new guidance change. Customers attending the ceremonies is supportive colour, not a contract win. None of this changes the AI leading-edge thesis on its own, so worth_a_look is right rather than material. Agent A's brief matches the source on every number and fact: the fifth fab, the South Campus, $265B, nodes from 4nm to A14, 2pp rising to 3–4pp, and Apple, Broadcom and AMD attending. 'Clear appetite' slightly strengthens the source's 'customer interest', but this is interpretive framing, not a factual error."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRDJfc0JMeWZvZURoRG5RcGloUGctU2NSdldzMG84LXJuYWl5WWtjdk9RYjdBZ0I0QU0yblBnVFI4d21qcWllM0Jrc3YxUU9MY1RjMmIxZ0Rwak5ib1FtUVF6QlZrRGg4QzNYTVFxZ1oxYnhVQW1pMGw5ekFxV2ZWMUFsY1RITXROTHZ5b0dxR1llYmNnT3hnQUtkSUU2b05TNHI0bFo2TlR4c1JvLWdHZ2s2WVRzRTJMSlNRcUx3aDZaSkZrdW12X3dRZWduRzBoN1ZPM2l0a19KZGE5anp5Y3J6blpjOVRMMkM4Q1ZNZFBXRWpmODJEakhpN1B5cWdLMWlj?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRDJfc0JMeWZvZURoRG5RcGloUGctU2NSdldzMG84LXJuYWl5WWtjdk9RYjdBZ0I0QU0yblBnVFI4d21qcWllM0Jrc3YxUU9MY1RjMmIxZ0Rwak5ib1FtUVF6QlZrRGg4QzNYTVFxZ1oxYnhVQW1pMGw5ekFxV2ZWMUFsY1RITXROTHZ5b0dxR1llYmNnT3hnQUtkSUU2b05TNHI0bFo2TlR4c1JvLWdHZ2s2WVRzRTJMSlNRcUx3aDZaSkZrdW12X3dRZWduRzBoN1ZPM2l0a19KZGE5anp5Y3J6blpjOVRMMkM4Q1ZNZFBXRWpmODJEakhpN1B5cWdLMWlj?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "The Tel-Aviv Stock Exchange (TASE) Entry into Agreements for the Acquisition of Shares in Bank Clearing Center Ltd. - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRDJfc0JMeWZvZURoRG5RcGloUGctU2NSdldzMG84LXJuYWl5WWtjdk9RYjdBZ0I0QU0yblBnVFI4d21qcWllM0Jrc3YxUU9MY1RjMmIxZ0Rwak5ib1FtUVF6QlZrRGg4QzNYTVFxZ1oxYnhVQW1pMGw5ekFxV2ZWMUFsY1RITXROTHZ5b0dxR1llYmNnT3hnQUtkSUU2b05TNHI0bFo2TlR4c1JvLWdHZ2s2WVRzRTJMSlNRcUx3aDZaSkZrdW12X3dRZWduRzBoN1ZPM2l0a19KZGE5anp5Y3J6blpjOVRMMkM4Q1ZNZFBXRWpmODJEakhpN1B5cWdLMWlj?oc=5",
+      "published": "Tue, 15 Dec 2026 17:16:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns the Tel-Aviv Stock Exchange and a share acquisition in Bank Clearing Center Ltd., not Bank Leumi, so it does not bear on Leumi's profitability, capital return, credit losses, or regulatory exposure as the thesis requires.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jUzduQ2RLRGtOYlltWVdRaXJkcklLM0pBM0Zuam91M0tPZnZsTmc2SWpWbWVTS19xc3RNOHZHckZ4UGpKcF9vNkZKYXU2dlpKLXFuNmctakYxMF8tOUU5NUN4TnB1WVVrd2FIdEJJTzBhb3pNeUM0dmFxMA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jUzduQ2RLRGtOYlltWVdRaXJkcklLM0pBM0Zuam91M0tPZnZsTmc2SWpWbWVTS19xc3RNOHZHckZ4UGpKcF9vNkZKYXU2dlpKLXFuNmctakYxMF8tOUU5NUN4TnB1WVVrd2FIdEJJTzBhb3pNeUM0dmFxMA?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "The Jerusalem Post",
+      "title": "Gadi Eisenkot appoints Kobi Haber as Prime Minister's Office director-general - The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jUzduQ2RLRGtOYlltWVdRaXJkcklLM0pBM0Zuam91M0tPZnZsTmc2SWpWbWVTS19xc3RNOHZHckZ4UGpKcF9vNkZKYXU2dlpKLXFuNmctakYxMF8tOUU5NUN4TnB1WVVrd2FIdEJJTzBhb3pNeUM0dmFxMA?oc=5",
+      "published": "Fri, 11 Dec 2026 19:28:21 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Gadi Eisenkot appointing a Prime Minister's Office director-general, which has no direct link to Bank Leumi's profitability, capital return, credit losses, or regulation, so it is not really about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzNDY3hkUHFMb3RvLU91UEppU29zMUdrR3JfdVdKM3dpM1VkYTgyeVN2X3FHd2c4RmFtMUZEYm05X2lJS0ZSNU1fYXlaSkhXdTVLTm1SNmNfMU5wTzREWUgzR3ZVXzhqd2UweTVrU0RPbEpENXJsT3Q4VFI5VllqLTZEbUJybTNiSWxpOURscDFZM1NqeW41SmwtMUxlRllESUZmX3NhZmMzWUdHTC1wR1BCalZ0ai02OUdBOEJR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzNDY3hkUHFMb3RvLU91UEppU29zMUdrR3JfdVdKM3dpM1VkYTgyeVN2X3FHd2c4RmFtMUZEYm05X2lJS0ZSNU1fYXlaSkhXdTVLTm1SNmNfMU5wTzREWUgzR3ZVXzhqd2UweTVrU0RPbEpENXJsT3Q4VFI5VllqLTZEbUJybTNiSWxpOURscDFZM1NqeW41SmwtMUxlRllESUZmX3NhZmMzWUdHTC1wR1BCalZ0ai02OUdBOEJR?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "The Tel-Aviv Stock Exchange Agrees to Acquire 37.5% of Masav - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTzNDY3hkUHFMb3RvLU91UEppU29zMUdrR3JfdVdKM3dpM1VkYTgyeVN2X3FHd2c4RmFtMUZEYm05X2lJS0ZSNU1fYXlaSkhXdTVLTm1SNmNfMU5wTzREWUgzR3ZVXzhqd2UweTVrU0RPbEpENXJsT3Q4VFI5VllqLTZEbUJybTNiSWxpOURscDFZM1NqeW41SmwtMUxlRllESUZmX3NhZmMzWUdHTC1wR1BCalZ0ai02OUdBOEJR?oc=5",
+      "published": "Tue, 15 Dec 2026 17:16:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns the Tel-Aviv Stock Exchange acquiring a stake in Masav, an Israeli interbank payments clearing company, and does not name Bank Leumi, so it is not really about the company's thesis (profitability, capital return, credit losses) and is not an item the analyst should act on.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WLWZHTlFQVzJfWnMyNzNQR2lUME1vb2pGcjRiRno1VmJWdTdac3dHMjlXbmJIeG01RXY1TGdOWEFkclBlejdJMXNWZmZCWXBET0I1MVhBUVE3NFVmZkJFcDI4bTJqUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WLWZHTlFQVzJfWnMyNzNQR2lUME1vb2pGcjRiRno1VmJWdTdac3dHMjlXbmJIeG01RXY1TGdOWEFkclBlejdJMXNWZmZCWXBET0I1MVhBUVE3NFVmZkJFcDI4bTJqUQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "היום",
+      "title": "הבורסה נכנסת לתחום הסליקה הבנקאית: מה זה אומר לצרכנים? - היום",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WLWZHTlFQVzJfWnMyNzNQR2lUME1vb2pGcjRiRno1VmJWdTdac3dHMjlXbmJIeG01RXY1TGdOWEFkclBlejdJMXNWZmZCWXBET0I1MVhBUVE3NFVmZkJFcDI4bTJqUQ?oc=5",
+      "published": "Tue, 15 Dec 2026 19:40:05 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns the Tel Aviv stock exchange entering banking payment clearing and consumer implications, not Bank Leumi specifically; it does not touch Leumi's profitability, capital return, leverage, or competitive position in any direct, actionable way, so it is not really about this company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xR0NDQVdBT2FWNlA3cXRSN2lUakpYUEdETFRJRktrODBtVDF5RFRaQnAtODcyVDVCeHM2MWxJc2puVU1EZi1rX3dhakpLNktvcjVCcnc5UlVkWlVwWEhrUTBTOA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xR0NDQVdBT2FWNlA3cXRSN2lUakpYUEdETFRJRktrODBtVDF5RFRaQnAtODcyVDVCeHM2MWxJc2puVU1EZi1rX3dhakpLNktvcjVCcnc5UlVkWlVwWEhrUTBTOA?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "הבורסה רוכשת את השליטה בחברת הסליקה מס\"ב ב-146 מיליון שקל - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xR0NDQVdBT2FWNlA3cXRSN2lUakpYUEdETFRJRktrODBtVDF5RFRaQnAtODcyVDVCeHM2MWxJc2puVU1EZi1rX3dhakpLNktvcjVCcnc5UlVkWlVwWEhrUTBTOA?oc=5",
+      "published": "Tue, 15 Dec 2026 17:27:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about the Tel Aviv Stock Exchange acquiring control of the clearing company Mas B for NIS 146 million, which does not involve Bank Leumi, so it does not bear on the thesis of Leumi's profitability, capital return, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5idkJFUTd1dDNyenZsM1JYU2lPcEFvYnJBYjRpTFNvZmp2ZnVOb185VjZUVS03TWlzUTBJbXNGVV9wMVkwdzdXMXBIT1hFRFZNVGQzOVVabzBPak50ZlNSaDUxdHEzQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5idkJFUTd1dDNyenZsM1JYU2lPcEFvYnJBYjRpTFNvZmp2ZnVOb185VjZUVS03TWlzUTBJbXNGVV9wMVkwdzdXMXBIT1hFRFZNVGQzOVVabzBPak50ZlNSaDUxdHEzQQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "הבורסה קונה מניות מס”ב מלאומי וממזרחי טפחות ב-146 מיליון שקל - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5idkJFUTd1dDNyenZsM1JYU2lPcEFvYnJBYjRpTFNvZmp2ZnVOb185VjZUVS03TWlzUTBJbXNGVV9wMVkwdzdXMXBIT1hFRFZNVGQzOVVabzBPak50ZlNSaDUxdHEzQQ?oc=5",
+      "published": "Tue, 15 Dec 2026 16:57:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a sponsored item about an exchange-traded fund buying shares of Leumi and Mizrahi Tefahot (a sector-level, ETF-flow story with no company-specific change in capital, dividends, or buybacks), so it does not affect Leumi's profitability or capital return thesis and should be treated as noise.",
+    "headline_only": true
+  },
+  "maya-1788946": {
+    "item": {
+      "id": "maya-1788946",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "Possible issuance of contingent convertible bonds (CoCos), bonds and commercial paper",
+      "url": "https://maya.tase.co.il/he/reports/1788946",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A possible issuance of contingent convertible bonds (CoCos) by Bank Leumi is a capital decision that could add dilution or leverage and affects the balance sheet and capital-return thesis, so it warrants immediate review.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi plans to expand its CoCo (Series 407) and bond (Series 188) series and issue new commercial paper (Series 16); size not yet set",
+      "summary": "Leumi is weighing a public offering that would expand its CoCo Series 407 and bond Series 188 and launch a new Commercial Paper Series 16 off its existing shelf prospectus. A tender for commitments from classified investors is set for December 16, 2026, with early commitment fees of 0.5%, 0.6% and 0.05% respectively. Size, structure, terms and timing are undetermined, and board and TASE approvals are still pending.",
+      "why_it_matters": "This looks like routine wholesale and Tier 2 funding through tap issues rather than equity dilution, so it should have little effect on earnings power or the capital-return case. The final size and CoCo pricing will show whether Leumi is topping up total capital to support continued distributions.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi is considering expanding existing CoCo and bond series and issuing a new commercial paper series.",
+          "quote": "The Bank is examining the possibility of conducting a public offering of the Bank’s contingent convertible bonds (CoCos), by way of an expansion of the series of contingent convertible bonds (CoCos) (Series 407) and the series of bonds (Series 188), which are traded on the Tel Aviv Stock Exchange Ltd.; as well as an issuance of commercial paper by way of issuing a new series (Commercial Paper (Series 16))",
+          "verified": true
+        },
+        {
+          "claim": "The institutional tender is scheduled for December 16, 2026, with early commitment fees of 0.5% (CoCos), 0.6% (bonds) and 0.05% (CP).",
+          "quote": "The Bank intends to conduct on Wednesday, December 16, 2026, a tender for commitments from Classified Investors 2, with an early commitment fee at rates of 0.5%, 0.6% and 0.05% of the total consideration to be received in respect of the contingent convertible bonds (CoCos) (Series 407), bonds (Series 188), and the commercial paper (Series 16), respectively",
+          "verified": true
+        },
+        {
+          "claim": "The commercial paper will be priced as a margin over the Bank of Israel rate.",
+          "quote": "by way of a tender on the annual margin rate above the Bank of Israel interest rate (in respect of the commercial paper (Series 16))",
+          "verified": true
+        },
+        {
+          "claim": "Scope, terms and timing are not yet determined and depend on market conditions and approvals.",
+          "quote": "the execution of the Offering, the structure of the Offering, its scope, terms and timing have not yet been determined, and are subject to the Bank’s discretion and are contingent, inter alia, upon the existence of suitable market conditions and upon obtaining all approvals required by law",
+          "verified": true
+        },
+        {
+          "claim": "The offering would be made under the shelf prospectus dated May 29, 2024, which has been extended to August 28, 2027.",
+          "quote": "under the Bank’s shelf prospectus dated May 29, 2024, the validity of which has been extended until August 28, 2027",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the target size of the CoCo tap, and is it refinancing maturing Tier 2 or adding total-capital headroom to support higher dividends and buybacks?",
+        "How does the clearing spread on Series 407 compare with prior taps, and has funding cost moved since Israel's rating and security backdrop shifted?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing is a preliminary notice that Leumi may tap an existing CoCo series (407) and bond series (188) and launch a new commercial paper series (16). It would use the existing shelf prospectus, with an institutional commitment tender on Dec 16, 2026. Size, terms and timing are undetermined, and approvals have not been obtained. For a large Israeli bank this is routine wholesale and regulatory-capital funding, not an equity raise. With no size disclosed, it gives no evidence of a meaningful change in leverage, dilution or the capital-return case. That makes it worth_a_look rather than material; the final size and CoCo pricing are worth monitoring. Agent A's figures (fees of 0.5%, 0.6% and 0.05%, the Dec 16 tender, shelf dated May 29, 2024 and extended to Aug 28, 2027, CP margin over the Bank of Israel rate) and its caveats on undetermined scope and pending approvals all match the source. Calling the CoCos 'Tier 2' is interpretation, not stated in the source, but it is reasonable and not a factual error."
+    }
+  },
+  "maya-1788952": {
+    "item": {
+      "id": "maya-1788952",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מידרוג קובעת דירוג Aaa.il באופק יציב, לגיוס אג\"ח סד' 188 בסך של עד 1,000מ'שח ע.נ., דירוג P-1.il לגיוס נע\"מ סד' 16, בסך של עד 500מ'שח ע.נ., ודירוג (Aa2.il(hyb באופק יציב לגיוס CoCo  (סדרה 407) בסך של עד 600מ'שח ע.נ.",
+      "url": "https://maya.tase.co.il/he/reports/1788952",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Midroog assigned ratings to new Leumi bond, short-term note, and CoCo issuances (up to about NIS 2.1bn in total) at unchanged stable outlooks, which is routine funding and a rating affirmation rather than a change to the thesis of strong profitability and capital return, though the CoCo adds to capital and is worth tracking.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Midroog assigns Leumi ratings for up to ILS 2.1bn of new issuance: Aaa.il senior, Aa2.il(hyb) CoCo, P-1.il CP; outlooks stable",
+      "summary": "Midroog rated three new Leumi issues: an expansion of senior bond series 188 of up to ILS 1,000m at Aaa.il (stable), commercial paper series 16 of up to ILS 500m at P-1.il, and an expansion of CoCo series 407 of up to ILS 600m at Aa2.il(hyb) (stable). The CoCo sits one notch below the bank's aa1.il standalone assessment (BCA). Midroog added no further notch for point-of-non-viability risk, citing Leumi's current and expected capital adequacy and its liquidity profile. All ratings are in line with the existing structure, and no rating changed.",
+      "why_it_matters": "This is routine funding and Tier 2 capital top-up with the standalone credit view unchanged, so it neither strengthens nor weakens the capital-return thesis. The ILS 600m CoCo is small relative to Leumi's capital base, but it signals continued subordinated issuance to support capital ratios alongside distributions.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Senior bond series 188 expansion of up to ILS 1,000m rated Aaa.il, stable outlook.",
+          "quote": "מידרוג קובעת דירוג Aaa.il באופק יציב, לגיוס אג\"ח (סדרה 188) בסך של עד 1,000 מיליון ₪ ע.נ.",
+          "verified": true
+        },
+        {
+          "claim": "Commercial paper series 16 of up to ILS 500m rated P-1.il.",
+          "quote": "דירוג P-1.il לגיוס ניירות ערך מסחריים (סדרה 16), בסך של עד 500 מיליון ₪ ע.נ.",
+          "verified": true
+        },
+        {
+          "claim": "CoCo series 407 expansion of up to ILS 600m rated Aa2.il(hyb), stable outlook.",
+          "quote": "ודירוג (Aa2.il(hyb באופק יציב לגיוס CoCo (סדרה 407) בסך של עד 600 מיליון ₪ ע.נ.",
+          "verified": true
+        },
+        {
+          "claim": "Bank's standalone financial strength assessment (BCA) is aa1.il.",
+          "quote": "הערכת איתנות פיננסית של הבנק (BCA ) aa1.il",
+          "verified": true
+        },
+        {
+          "claim": "CoCo is notched one level below the BCA.",
+          "quote": "רמת דירוג אחת (נוטש)",
+          "verified": true
+        },
+        {
+          "claim": "Midroog cites current and expected capital adequacy as the basis for not applying an additional notch.",
+          "quote": "ברמת הלימות ההון הקיימת והצפויה",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What CET1 and total capital targets is the ILS 600m CoCo tap supporting, and does continued Tier 2 issuance constrain or enable the planned dividend and buyback payout?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 2.1"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The flagged 'ILS 2.1bn' is not an error. It is the correct sum of the three issues (1,000m + 500m + 600m = 2,100m), although the source never states a total.",
+        "Minor unsupported inference: the brief calls the CoCo a 'Tier 2 capital top-up', but the source does not say Tier 2. It only describes subordinated notes with a contractual loss-absorption mechanism."
+      ],
+      "explanation": "Midroog assigned ratings to three Leumi series expansions: up to ILS 1,000m senior bond series 188 at Aaa.il (stable), up to ILS 500m CP series 16 at P-1.il, and up to ILS 600m CoCo series 407 at Aa2.il(hyb) (stable). The CoCo is one notch below the aa1.il BCA, with no extra notch because of capital adequacy and liquidity. These ratings match the existing issuer rating structure, so the item works like an affirmed, unchanged rating. That makes it worth_a_look, not material. The issuance is routine bank funding and does not dilute shareholders. Agent A's figures, ratings, outlooks and notching rationale all match the source. The 2.1bn total is correct arithmetic, not a misstatement. The only quibble is the unsourced 'Tier 2' label, which does not change the substance. Both agents agree on the tier."
+    }
+  },
+  "maya-1788925": {
+    "item": {
+      "id": "maya-1788925",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "בחינת הרחבת כתבי התחייבות נדחים 407 ואג\"ח 188 והנפקת נע\"מ נע\"מ 16 -מצ\"ב תנאי נע\"מ 16",
+      "url": "https://maya.tase.co.il/he/reports/1788925",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Examining an expansion of Tier 2 subordinated notes and a new NAM 16 issuance is a capital and debt decision that changes Leumi's balance sheet and leverage, which the thesis and watch list call out.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi weighs reopening Tier 2 sub notes (Series 407) and bonds (Series 188) plus new one-year floating CP (Series 16); size not disclosed",
+      "summary": "Leumi plans a public offering that would reopen subordinated notes Series 407 and bonds Series 188 and launch new commercial paper Series 16. The CP pays the Bank of Israel rate plus a tendered spread and matures in a single payment on 22 December 2027. A classified-investor tender is set with commitment fees of 0.5%, 0.6% and 0.05% respectively; size, structure, terms and timing are not yet set.",
+      "why_it_matters": "This looks like routine wholesale funding and Tier 2 capital management, with no equity dilution and no new covenant limiting dividends or buybacks. The open point is size: a large subordinated tranche could signal capital buffer building or headroom for distributions.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Possible issuance covers subordinated notes, bonds and commercial paper.",
+          "quote": "הנפקה אפשרית של כתבי התחייבות נדחים, אגרות חוב וניירות ערך מסחריים",
+          "verified": true
+        },
+        {
+          "claim": "The new CP Series 16 is repaid in one payment on 22 December 2027.",
+          "quote": "לפירעון בתשלום אחד ביום   22 בדצמבר 2027",
+          "verified": true
+        },
+        {
+          "claim": "Early commitment fees to classified investors are 0.5%, 0.6% and 0.05% for the sub notes, bonds and CP respectively.",
+          "quote": "בשיעור של  0.5%  ,0.6%   ו-0.05%",
+          "verified": true
+        },
+        {
+          "claim": "Execution, structure, size, terms and timing have not been determined.",
+          "quote": "כי ביצוע ההנפקה, מבנה ההנפקה, היקפה, תנאיה ועיתוי ה  טרם נקבעו",
+          "verified": true
+        },
+        {
+          "claim": "CP terms impose no additional restriction on dividends or share buybacks beyond the Companies Law and Directive 332.",
+          "quote": "לא חלה על   הבנק   כל מגבלה נוספת מכוח נוסח תנאי ניירות הערך המסחריים",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How large is the Series 407 Tier 2 reopening, and is it refinancing maturing sub debt or adding to total capital ahead of higher distributions?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "'Tier 2' is an inference. The source only says subordinated notes (כתבי התחייבות נדחים) and never states the regulatory capital classification.",
+        "The why_it_matters line says there is 'no new covenant limiting dividends or buybacks' as if it covers the whole offering. The source discloses this only for the draft Series 16 CP terms, not for the Series 407 or 188 reopenings."
+      ],
+      "explanation": "The filing is a notice of a possible public debt offering by Bank Leumi. It would reopen existing subordinated notes (Series 407) and bonds (Series 188) and launch new commercial paper (Series 16), maturing 22 Dec 2027, at the Bank of Israel rate plus a tendered spread. A classified-investor tender is planned for 16 Dec 2026, with commitment fees of 0.5%, 0.6% and 0.05%. Size, structure, terms and timing are not set, and approvals are pending. For a large bank this is routine wholesale funding under an existing shelf prospectus. It involves no equity dilution and shows no covenant stress, and nothing indicates an unusual size or a change in capital policy. It is relevant context on funding and capital structure but does not by itself change the investment case, so worth_a_look rather than material. Agent A's brief accurately reflects the source's numbers, dates and caveats; the problems are minor scoping and inference issues."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MbjNZVDJ1Rzdsdnd0eWhVUXcyU09jZTBiblVNRVJndVZOQmpGbHlObi1qVmdSeE5HWXZBVHI4WUk3X0ZuSENLeVlyTUo3YnpRWkMza2FLdGZ5Mmh3NmYyaFR5WTJtdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MbjNZVDJ1Rzdsdnd0eWhVUXcyU09jZTBiblVNRVJndVZOQmpGbHlObi1qVmdSeE5HWXZBVHI4WUk3X0ZuSENLeVlyTUo3YnpRWkMza2FLdGZ5Mmh3NmYyaFR5WTJtdw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "היום",
+      "title": "מדד המחירים רשם ירידה קלה, אך מחירי השכירות עולים | זו המשמעות לכיס של כולנו - היום",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MbjNZVDJ1Rzdsdnd0eWhVUXcyU09jZTBiblVNRVJndVZOQmpGbHlObi1qVmdSeE5HWXZBVHI4WUk3X0ZuSENLeVlyTUo3YnpRWkMza2FLdGZ5Mmh3NmYyaFR5WTJtdw?oc=5",
+      "published": "Tue, 15 Dec 2026 15:27:04 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general consumer-price and rent story (CPI dipped slightly while rents rise) that does not name Bank Hapoalim or a direct change in interest-rate policy, bank regulation, or Israel's credit rating, so it does not bear on the bank's thesis in any actionable way.",
+    "headline_only": true
+  },
+  "maya-1788968": {
+    "item": {
+      "id": "maya-1788968",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "דוח מיידי על דירוג",
+      "url": "https://maya.tase.co.il/he/reports/1788968",
+      "published": "2026-12-15",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A TASE immediate rating report is usually filed when a rating actually changes, which bears on the thesis's balance sheet and leverage watch; the headline doesn't say whether the change is up or down, so confirm the direction and whether Israel's sovereign rating is involved.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Moody's affirms Hapoalim at Baa1/P-2, stable; report flags 15% loan growth and a thin CET1 cushion over target",
+      "summary": "Moody's affirmed Bank Hapoalim's Baa1 long-term and P-2 short-term ratings with a stable outlook, unchanged since the February 2026 outlook upgrade. The accompanying credit opinion shows loan growth accelerating to 15% YoY, with lending to financial services up 60%. It also shows NIM slipping to 2.4% after four BoI cuts to 3.25%, and CET1 at 11.6%, 60bp above the bank's 11.0% internal target.",
+      "why_it_matters": "The affirmation changes nothing, but balance-sheet growth is outpacing deposits (gross loans/deposits up to 88.5% from 78.6% at end-2024) and is absorbing capital. That leaves little CET1 headroom for higher distributions just as the 2027 levy roll-off (NIS950m to NIS40m) should be lifting distributable earnings. Moody's flags declining expected trends for asset risk and profitability, consistent with peak-cycle earnings and rising credit risk from fast, unseasoned lending growth.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Moody's affirmed the long-term Baa1 rating with a stable outlook and the short-term P-2 rating.",
+          "quote": "הערה: Moody's אשררה את דירוג הבנק לטווח הארוך (Baa1) באופק יציב ולטווח הקצר ברמה של (P-2).",
+          "verified": true
+        },
+        {
+          "claim": "Loan growth accelerated to 15% YoY, which Moody's says adds unseasoned risk.",
+          "quote": "Loan growth remained strong at 15% as of September 2026 year over year (2025: 13%; 2024: 8%; 2023: 5%), driving some unseasoned risk.",
+          "verified": true
+        },
+        {
+          "claim": "Lending to financial services grew 60% YoY and rose to 14% of total credit.",
+          "quote": "Financial services was a key driver, with lending to the sector growing 60% year over year as of September 2026 and increasing its share of total credit to 14%, from 10% at year-end 2024.",
+          "verified": true
+        },
+        {
+          "claim": "CET1 stands at 11.6%, versus a 10.2% regulatory minimum and an 11.0% internal target.",
+          "quote": "Bank Hapoalim reported a Common Equity Tier 1 (CET1) ratio of 11.6% as of September 2026, exceeding the 10.2% minimum regulatory requirement and the bank's own internal target of 11.0%.",
+          "verified": true
+        },
+        {
+          "claim": "The bank levy falls from NIS950m in 2026 to NIS40m in 2027.",
+          "quote": "The bank expects the bank levy to amount to NIS950 million in 2026 and NIS40 million in 2027.",
+          "verified": true
+        },
+        {
+          "claim": "The BoI cut rates four times in 2026, to 3.25%, and NIM compressed to 2.4%.",
+          "quote": "The BoI cut interest rates four times over the course of 2026 to 3.25% from 4.25%.",
+          "verified": true
+        },
+        {
+          "claim": "Retail deposit growth has stalled, and deposit growth now comes mainly from institutional clients.",
+          "quote": "Retail deposit growth has recently stalled, because of a shift by individuals to higher-yielding money market funds and to the capital markets and deposit growth has been driven predominantly by institutional clients.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "With CET1 only 60bp above your 11.0% target and loans growing 15%, how will you split the 2027 levy savings between distributions and RWA growth?",
+        "What is driving the 60% growth in financial-services lending (securities lending, credit providers), and what risk weights and loss assumptions sit behind it?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Agent B quote not found in source: Bank Hapoalim's Baa1 long-term deposit ratings reflect the bank's\nbaa2 Baseline "
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing reports Moody's affirming Bank Hapoalim at Baa1/P-2 with a stable outlook. The rating and outlook are unchanged since the outlook was raised on 3 February 2026. Under the rules an affirmed, unchanged rating is worth_a_look, not material. The credit opinion adds useful context for the thesis: loan growth has accelerated to 15%, lending to financial services is up 60%, the gross loans-to-deposits ratio has risen to 88.5% from 78.6%, CET1 is 11.6% against an 11.0% internal target, and Moody's expects asset risk and profitability to trend down. None of this changes the case by itself. Every figure in Agent A's brief matches the source: 15%, 60%, 14% vs 10%, CET1 11.6%/10.2%/11.0%, NIS950m to NIS40m, 3.25% from 4.25%, NIM 2.4%, 88.5% vs 78.6%, and the ↓↓/↓ expected trends. Phrases such as 'thin cushion' and 'little headroom for distributions' are reasonable interpretation, not misstatements. The flagged quote problem is in Agent B's material, not Agent A's. Agent B dropped 'B.M. (Bank Hapoalim)' from its quote, but the fact itself is in the source."
+    }
   }
 }
