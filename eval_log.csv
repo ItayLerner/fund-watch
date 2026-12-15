@@ -788,3 +788,8 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-15T10:44:12+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
 2026-12-15T10:44:22+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
 2026-12-15T10:44:33+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-15T14:53:08+00:00,TSMC,Google News,What happens next for TSMC’s proposed Brazos County chip plant? - KBTX News 3,worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-15T14:53:13+00:00,TSMC,Google News,Taiwan's TSMC reaches record 74% global foundry market share - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-15T14:53:24+00:00,TSMC,Google News,Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch. - Yahoo Finance,noise,worth_a_look,1,True,noise,True
+2026-12-15T14:53:43+00:00,Bank Leumi,Google News,"Israeli banks, Jewish Agency launch NIS 175 million fund for war-hit northern businesses - Ynetnews",worth_a_look,noise,1,True,noise,False
+2026-12-15T14:53:59+00:00,Bank Leumi,Google News,הבנקים הגדולים העלו את הריבית על הפיקדונות; ואיזה בנק נותן 6% לשנה - גלובס,worth_a_look,worth_a_look,1,True,worth_a_look,True

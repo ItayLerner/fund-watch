@@ -36679,5 +36679,494 @@
       "problems": [],
       "explanation": "This is a routine daily execution report (תקנה 31(ב)/33(א) dormant-shares form) under the buyback program already announced on 16/11/2026. It covers 150,000 shares for about ILS 11.3m, a trivial amount against roughly 1.34bn issued shares. The program itself, its size and its phases are unchanged, so nothing here alters capital return policy or the thesis. Under the rules, routine execution of an existing program is noise rather than a buyback change, and Agent A's tier is correct. Agent A's numbers all match the source: 150,000 shares, average ILS 75.465, total ILS 11,319,750, 35,442,565 dormant shares at 2.65%, 18.15% cumulative execution of the full program and 76.90% of phase A, with the program reported on 16/11/2026. The 'about a month in' remark is consistent with the dates (16/11 to 14/12). No errors were found."
     }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lOXZIWDQxYTFMbVlUTkFxUUlTVmM1QzAzS05Ec2JoVGhIU3JpZmJKNkY1ZGJEQmlhLTNuZ3kzY1FhRTF3WWJ4YnNBSzFoQkFsVEtJWWpsZ2ZuU2FEMEl1MV90bHhpdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lOXZIWDQxYTFMbVlUTkFxUUlTVmM1QzAzS05Ec2JoVGhIU3JpZmJKNkY1ZGJEQmlhLTNuZ3kzY1FhRTF3WWJ4YnNBSzFoQkFsVEtJWWpsZ2ZuU2FEMEl1MV90bHhpdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 180.000 call (NVMI261218C00180000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lOXZIWDQxYTFMbVlUTkFxUUlTVmM1QzAzS05Ec2JoVGhIU3JpZmJKNkY1ZGJEQmlhLTNuZ3kzY1FhRTF3WWJ4YnNBSzFoQkFsVEtJWWpsZ2ZuU2FEMEl1MV90bHhpdw?oc=5",
+      "published": "Mon, 14 Dec 2026 23:04:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Dec 2026 call option on NVMI (Nova), offering no new fundamental information on guidance, orders, export controls, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZkhYX01NMW1Wb2RBUjNKQ1BPRDRPdmdlRFVrdVZ1Y2NOTzd5ZDNQbzBpUHdZMUUtb0x6SkZFNENEN3dxcWlNRm11S0IxUW01a2lTY1hZbXdRdU1ITGlFMg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZkhYX01NMW1Wb2RBUjNKQ1BPRDRPdmdlRFVrdVZ1Y2NOTzd5ZDNQbzBpUHdZMUUtb0x6SkZFNENEN3dxcWlNRm11S0IxUW01a2lTY1hZbXdRdU1ITGlFMg?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "NVMI270219C00590000 Interactive Stock Chart | NVMI Feb 2027 590.000 call Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vZkhYX01NMW1Wb2RBUjNKQ1BPRDRPdmdlRFVrdVZ1Y2NOTzd5ZDNQbzBpUHdZMUUtb0x6SkZFNENEN3dxcWlNRm11S0IxUW01a2lTY1hZbXdRdU1ITGlFMg?oc=5",
+      "published": "Sun, 13 Dec 2026 01:19:43 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options contract stock-chart page for an NVMI Feb 2027 590 call, a price-quote page rather than news about Nova's semiconductor process-control business, guidance, orders, export exposure, or competition, so it has no bearing on the AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5leGs4MzZ4SkFpREh5VEtXOVBMdzlxRnhUVUxxQ3MwUXRNY3AwWU9LZlpQMmk1MEs2U2prMDZPVy1haDhwYXF3ZXNpdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5leGs4MzZ4SkFpREh5VEtXOVBMdzlxRnhUVUxxQ3MwUXRNY3AwWU9LZlpQMmk1MEs2U2prMDZPVy1haDhwYXF3ZXNpdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "זמן ישראל",
+      "title": "ועדת החקירה ל-7 באוקטובר תחקור מ-2014 ועד 2026, כולל ההחלטות על עסקאות החטופים - זמן ישראל",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5leGs4MzZ4SkFpREh5VEtXOVBMdzlxRnhUVUxxQ3MwUXRNY3AwWU9LZlpQMmk1MEs2U2prMDZPVy1haDhwYXF3ZXNpdw?oc=5",
+      "published": "Mon, 14 Dec 2026 11:25:31 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns an Israeli October 7 inquiry commission and hostage deal decisions, not Nova (semiconductor process-control) or anything touching AI demand, guidance, big-customer orders, export restrictions, China exposure, or competition, so it is not about the company and is noise.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekV5WEFvLWFkVWxESHhmaTJINUM5a1NKT0Nkel9lMlJaQ1k1cm9ua3NldjNhVUQ5WU5kczhsSlNoMkJXZGZPUUJldThwbXhpeEY2Tnpydm9wVHlJMHlnZjVwRldTTnVMelFOd19ZVC10SUl3bXA2a192LW9iX2lBX1ZHS2dvaENDdmUzWk1kT3lET0NvZzZqdzdEQlJYSXBzTnNyakU4eXlzenhXWUY5bmM1a1Y?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekV5WEFvLWFkVWxESHhmaTJINUM5a1NKT0Nkel9lMlJaQ1k1cm9ua3NldjNhVUQ5WU5kczhsSlNoMkJXZGZPUUJldThwbXhpeEY2Tnpydm9wVHlJMHlnZjVwRldTTnVMelFOd19ZVC10SUl3bXA2a192LW9iX2lBX1ZHS2dvaENDdmUzWk1kT3lET0NvZzZqdzdEQlJYSXBzTnNyakU4eXlzenhXWUY5bmM1a1Y?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "scanx.trade",
+      "title": "B. Riley cuts Camtek price target to $138; Needham at $130 - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNekV5WEFvLWFkVWxESHhmaTJINUM5a1NKT0Nkel9lMlJaQ1k1cm9ua3NldjNhVUQ5WU5kczhsSlNoMkJXZGZPUUJldThwbXhpeEY2Tnpydm9wVHlJMHlnZjVwRldTTnVMelFOd19ZVC10SUl3bXA2a192LW9iX2lBX1ZHS2dvaENDdmUzWk1kT3lET0NvZzZqdzdEQlJYSXBzTnNyakU4eXlzenhXWUY5bmM1a1Y?oc=5",
+      "published": "Tue, 15 Dec 2026 00:30:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Analyst price target cuts from B. Riley and Needham are analyst rating changes on Camtek, relevant sentiment context for the advanced-packaging inspection thesis but unlikely to change the long-term case by themselves without a fundamental change in guidance or orders.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3hPRm5nVV93Yks3dzBhM3ZmRzBVWlJOcmJ4dV9wUTUxNnBSWWttOWVtOG5TOEZkOFBkTl9kOGtyYV84QmpYdUo0SXR5TnU1ajB1cDVjQzF4MGVENG9BWWVncGVjWnU2NGNidGxPNlNZdnBKWjNiM09hdnJndk9uMkdJUFJiQ1l5TFNpWThEOW93czc1?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3hPRm5nVV93Yks3dzBhM3ZmRzBVWlJOcmJ4dV9wUTUxNnBSWWttOWVtOG5TOEZkOFBkTl9kOGtyYV84QmpYdUo0SXR5TnU1ajB1cDVjQzF4MGVENG9BWWVncGVjWnU2NGNidGxPNlNZdnBKWjNiM09hdnJndk9uMkdJUFJiQ1l5TFNpWThEOW93czc1?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "What happens next for TSMC’s proposed Brazos County chip plant? - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc3hPRm5nVV93Yks3dzBhM3ZmRzBVWlJOcmJ4dV9wUTUxNnBSWWttOWVtOG5TOEZkOFBkTl9kOGtyYV84QmpYdUo0SXR5TnU1ajB1cDVjQzF4MGVENG9BWWVncGVjWnU2NGNidGxPNlNZdnBKWjNiM09hdnJndk9uMkdJUFJiQ1l5TFNpWThEOW93czc1?oc=5",
+      "published": "Sat, 12 Dec 2026 01:54:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline concerns TSMC's proposed Brazos County, Texas chip plant and its next steps; this touches US capacity expansion tied to the advanced-chip thesis, but the headline alone does not show a decision, milestone, or capex change, so it is context rather than a case-changing event.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC's proposed Brazos County, Texas fab clears school-tax vote; no build decision yet, county abatement vote likely late January",
+      "summary": "College Station ISD trustees voted 6-0 to approve a JETI school-tax agreement and designate a ~3,232-acre reinvestment zone for a proposed TSMC fab. The deal taxes half of eligible property value for M&O for 10 years, still needs the governor's sign-off, and a separate county abatement vote is expected no earlier than late January. TSMC has not committed to the site but reportedly aims to break ground by year-end to meet the federal manufacturing tax credit deadline of Dec. 31, 2026.",
+      "why_it_matters": "A second US fab site beyond Arizona would add to US capex and deepen onshoring, which hedges tariff and Taiwan risk but likely carries higher build costs and margin dilution. The rush to start construction before the federal credit deadline points to subsidy timing driving capital allocation, though the local incentives here are small next to fab-scale capex.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "School board approved the JETI agreement and a reinvestment zone of about 3,232 acres.",
+          "quote": "In a separate 6-0 vote, also with one recusal, the board designated a reinvestment zone covering approximately 3,232 acres.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC has not committed to the site.",
+          "quote": "TSMC has not announced a final decision to build in Brazos County.",
+          "verified": true
+        },
+        {
+          "claim": "The incentive taxes half of eligible property value for M&O over 10 years.",
+          "quote": "College Station ISD would tax half of the eligible property's value for maintenance and operations, or M&O, for 10 years.",
+          "verified": false
+        },
+        {
+          "claim": "The comptroller recommended the application; the governor must still approve.",
+          "quote": "The Texas comptroller has recommended the application. The governor must also agree before the company, governor and school district can execute the agreement.",
+          "verified": true
+        },
+        {
+          "claim": "The county abatement vote could come in late January.",
+          "quote": "Kacal said he believes commissioners could vote as early as late January after a 30-day notice.",
+          "verified": true
+        },
+        {
+          "claim": "Timing is tied to the federal tax credit construction deadline.",
+          "quote": "Under one federal manufacturing tax credit, qualifying construction must begin by Dec. 31, 2026, but a groundbreaking ceremony alone does not guarantee eligibility.",
+          "verified": true
+        },
+        {
+          "claim": "Infrastructure cost responsibilities remain unresolved.",
+          "quote": "The city said no final infrastructure responsibilities or financial commitments have been approved.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is a Texas fab incremental to the existing US capex plan or a reallocation from Arizona, and what node or packaging capacity would it host?",
+        "How dependent is the Brazos County decision on securing the federal manufacturing tax credit, and what happens to the project if the Dec. 31, 2026 construction-start test is missed?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Agent A quote not found in source: College Station ISD would tax half of the eligible property's value for maintena"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The flagged quote is a false positive. Agent A's text matches the source word for word. The only difference is a straight apostrophe in \"property's\" where the source uses a curly one. The substance is accurate: half of eligible property value is taxed for M&O over 10 years. All other claims check out against the source: the 6-0 votes, the ~3,232-acre reinvestment zone, no final TSMC decision, comptroller recommendation pending the governor's approval, a possible county vote in late January, the year-end groundbreaking goal tied to the Dec. 31, 2026 federal credit deadline, and unresolved infrastructure commitments. This is an early local incentive step for a proposed, uncommitted fab, and the local tax amounts are small relative to fab capex. It is relevant context on US expansion and capex direction but does not by itself change the investment case, so worth_a_look is the right tier, as both agents concluded."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblkwOVN5U0R6YXVxUWpROXpCTl9BQ1FDQ3BSMEhVV1VzRnJ3Q0lkSTdUNFdtUHp4aW5QdUN4NVlIWFkwT1A2eHF0ZEVsNmlXVGtnR2FKSXpkalU2cE4xZ1NSX3RGbXBBbk4tOHhGTDViOWdscE5fNW1RUU5RU3BiLW93YWlXRWxOWkI0cUxHLWFOUzZRMUE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblkwOVN5U0R6YXVxUWpROXpCTl9BQ1FDQ3BSMEhVV1VzRnJ3Q0lkSTdUNFdtUHp4aW5QdUN4NVlIWFkwT1A2eHF0ZEVsNmlXVGtnR2FKSXpkalU2cE4xZ1NSX3RGbXBBbk4tOHhGTDViOWdscE5fNW1RUU5RU3BiLW93YWlXRWxOWkI0cUxHLWFOUzZRMUE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan's TSMC reaches record 74% global foundry market share - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblkwOVN5U0R6YXVxUWpROXpCTl9BQ1FDQ3BSMEhVV1VzRnJ3Q0lkSTdUNFdtUHp4aW5QdUN4NVlIWFkwT1A2eHF0ZEVsNmlXVGtnR2FKSXpkalU2cE4xZ1NSX3RGbXBBbk4tOHhGTDViOWdscE5fNW1RUU5RU3BiLW93YWlXRWxOWkI0cUxHLWFOUzZRMUE?oc=5",
+      "published": "Tue, 15 Dec 2026 01:06:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Record 74% foundry share reinforces TSMC's competitive dominance in advanced chips for AI, a thesis point, but it is a market-share update that is unlikely to change the investment case by itself and may partly repeat known data.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TrendForce: TSMC hit a record 74% foundry share in 3Q, with Samsung Foundry slipping to 5.4%",
+      "summary": "TrendForce puts TSMC's 3Q revenue at $46.70bn, up 16.2% q/q, lifting its share of the top-10 foundry market to 74% from 72.5% in 2Q. The drivers were higher ASPs, new iPhone volumes and AI/HPC demand. Samsung Foundry fell to 5.4% from 5.9% and SMIC to 5.1% from 5.4%, and TrendForce expects 5nm/4nm-and-below capacity at TSMC and Samsung to run full in 4Q, with 8-inch capacity in structural shortage.",
+      "why_it_matters": "The data shows TSMC's lead is still widening and that it has pricing power, with no sign that Samsung or SMIC are closing the gap at the leading edge. One watchpoint is Samsung's HBM4-linked 4nm base-die volumes, a niche where it is gaining advanced-logic traction.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "TSMC's global foundry share rose to a record 74% in 3Q from 72.5% in 2Q.",
+          "quote": "took a record 74% of the global foundry market in the third quarter, up from 72.5% in the second",
+          "verified": true
+        },
+        {
+          "claim": "TSMC's 3Q revenue was $46.70bn, up 16.2% q/q, driven by ASP, new iPhones and AI demand.",
+          "quote": "a higher average selling price (ASP), the new iPhone models and strong appetite for chips powering the latest artificial intelligence (AI) platforms lifted TSMC's revenue to $46.70bn, a quarter-on-quarter gain of 16.2%.",
+          "verified": true
+        },
+        {
+          "claim": "Top-10 foundry revenue hit a record $60.94bn, up 13.9% q/q.",
+          "quote": "combined third-quarter revenue among the 10 biggest foundries worldwide hit an all-time high of $60.94bn, up 13.9% on the quarter before",
+          "verified": true
+        },
+        {
+          "claim": "Samsung Foundry's share fell to 5.4% from 5.9%, although its revenue grew 5.2% to $3.43bn, helped by HBM4 4nm base dies.",
+          "quote": "South Korea's Samsung Foundry lost share, down from 5.9% in the previous quarter, although its revenue grew 5.2% to $3.43bn.",
+          "verified": true
+        },
+        {
+          "claim": "SMIC's share slipped to 5.1% from 5.4% on revenue of $3.19bn.",
+          "quote": "Revenue at China's Semiconductor Manufacturing International Corp (SMIC) grew 6.1% to $3.19bn, putting it in third place, though its share slipped from 5.4% to 5.1%.",
+          "verified": true
+        },
+        {
+          "claim": "TrendForce expects advanced nodes at TSMC and Samsung to run at full capacity in 4Q.",
+          "quote": "TrendForce expects HPC demand to keep every advanced process from 5-nanometre and 4-nanometre onwards at TSMC and Samsung Foundry running at full capacity.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "With leading-edge capacity running full, how much further ASP increase is embedded in 2027 pricing, and does capex need to rise to protect share?",
+        "Is Samsung's HBM4 4nm base-die win a competitive threat to TSMC's base-die and advanced-packaging position with memory makers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3hQSUowcHlERm9yaE5nNXc2MzNUd3pyQ00yb0lpRzVQWG5iSTQ4WDlyMGJ6dWVGV3lZTUxubzBZMWZjRC02QUhObnpWckJ6MkRvSTBaTzFhWGxMQXZlRDJzYnBRVUZ3QnQyNU5mV0ZNb0NXQlNDa2ttcW9hRm1JRUhra3p6aFlmdk9jTTlSV1pVMGd1M1dlWGtGSE5KUjMzSnZkY3B3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3hQSUowcHlERm9yaE5nNXc2MzNUd3pyQ00yb0lpRzVQWG5iSTQ4WDlyMGJ6dWVGV3lZTUxubzBZMWZjRC02QUhObnpWckJ6MkRvSTBaTzFhWGxMQXZlRDJzYnBRVUZ3QnQyNU5mV0ZNb0NXQlNDa2ttcW9hRm1JRUhra3p6aFlmdk9jTTlSV1pVMGd1M1dlWGtGSE5KUjMzSnZkY3B3?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor (TSM) Posted a Record November. Here’s the Catch. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa3hQSUowcHlERm9yaE5nNXc2MzNUd3pyQ00yb0lpRzVQWG5iSTQ4WDlyMGJ6dWVGV3lZTUxubzBZMWZjRC02QUhObnpWckJ6MkRvSTBaTzFhWGxMQXZlRDJzYnBRVUZ3QnQyNU5mV0ZNb0NXQlNDa2ttcW9hRm1JRUhra3p6aFlmdk9jTTlSV1pVMGd1M1dlWGtGSE5KUjMzSnZkY3B3?oc=5",
+      "published": "Tue, 15 Dec 2026 14:15:48 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Monthly revenue hit a record for November, which is a watched metric for the AI-chip thesis, but the headline's 'catch' implies a caveat that may be a recap of already-reported monthly sales rather than new information affecting the advantage or earnings power.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hedge-fund listicle ranks TSMC 6th; recaps November revenue of NT$561.91bn (+63.5% YoY, -4.3% MoM)",
+      "summary": "An Insider Monkey-style list ranks TSMC 6th among hedge-fund favourites, with 236 holders. It repeats the November revenue figure released on December 10: NT$561.91bn, up 63.5% YoY and a record November, but 4.3% below October. It also restates Q3 results and Q4 guidance of $52.3–54.3bn revenue at a 65–67% gross margin, alongside market colour on an AI-financing selloff, a Fed hike to 4–4.25%, and an unnamed cloud provider pausing a West Virginia AI data center.",
+      "why_it_matters": "Nothing new for the thesis. The monthly print and guidance were already public, and the ranking is not a signal. The only thread worth tracking is the secondhand chatter about AI capex financing strain and possible 'right-sizing' of spending plans, which would be the main risk to advanced-node and packaging demand if it shows up in customer orders.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "November revenue rose 63.5% YoY to NT$561.91bn, a record November but down 4.3% from October; originally reported December 10.",
+          "quote": "reported on December 10 that November revenue rose 63.5% from a year earlier to NT$561.91 billion. It was a record for any November, although the figure was 4.3% below October.",
+          "verified": true
+        },
+        {
+          "claim": "Q4 guidance is $52.3–54.3bn revenue with a 65–67% gross margin.",
+          "quote": "management guided for $52.3 billion to $54.3 billion in the fourth quarter",
+          "verified": true
+        },
+        {
+          "claim": "Q4 gross margin guidance range.",
+          "quote": "Gross margin guidance for the fourth quarter is 65% to 67%.",
+          "verified": true
+        },
+        {
+          "claim": "Q3 2026 revenue grew 41.2% to $46.72bn at a 66.4% gross margin.",
+          "quote": "Third-quarter 2026 revenue rose 41.2% to $46.72 billion with a gross margin of 66.4%",
+          "verified": true
+        },
+        {
+          "claim": "An unnamed private cloud provider paused construction of an AI data center.",
+          "quote": "a private cloud provider said it was pausing construction of a West Virginia data center that was intended to supply computing power to an artificial intelligence developer",
+          "verified": true
+        },
+        {
+          "claim": "A fund CIO expects AI capex plans to be right-sized in February.",
+          "quote": "He also expects that February will likely bring some right-sizing of those spending plans.",
+          "verified": true
+        },
+        {
+          "claim": "The ranking is based on hedge-fund holder count.",
+          "quote": "Taiwan Semiconductor made it to our list because it had 236 hedge fund holders.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Are you seeing any customers defer or trim 2027 advanced-node or CoWoS allocations as AI infrastructure financing tightens?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a hedge-fund listicle that ranks TSMC 6th by holder count. Every company fact in it was already public: November revenue was reported December 10, and the Q3 results, Q4 guidance and C.C. Wei's comment date from the October earnings call. The rest is market-wrap colour (the AI-financing selloff, the Fed hike, an unnamed cloud provider pausing a data center, a CIO's opinion on capex right-sizing). None of it is new, TSMC-specific information that bears on competitive position, capital decisions, leverage or earnings power. Under the recap and market-wrap rules this is noise. Agent A's brief matches the source on every number and quote. It correctly flags AI capex financing as the one thread to watch while treating it as secondhand chatter. Calling the list 'Insider Monkey-style' is a hedged description, not a factual claim."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0NuU1YtQVRsTHlweG1sTTJEal9Zbl9mdWhSVDk5UkJjZzJLRU1wZmMxTlo0bGkwM0hTaHpRMlQ0MU5HNzhsOThxdGhDR29kMG44Tlh1OXFYcHV2UFlYZXA1eHZ5cERicDFRZGwxUm9hOHZPb0wtc3ZJWVNteUVsWW4yR0F3a0szanhj?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0NuU1YtQVRsTHlweG1sTTJEal9Zbl9mdWhSVDk5UkJjZzJLRU1wZmMxTlo0bGkwM0hTaHpRMlQ0MU5HNzhsOThxdGhDR29kMG44Tlh1OXFYcHV2UFlYZXA1eHZ5cERicDFRZGwxUm9hOHZPb0wtc3ZJWVNteUVsWW4yR0F3a0szanhj?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Fri: Stock indices rise, shekel weakens - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0NuU1YtQVRsTHlweG1sTTJEal9Zbl9mdWhSVDk5UkJjZzJLRU1wZmMxTlo0bGkwM0hTaHpRMlQ0MU5HNzhsOThxdGhDR29kMG44Tlh1OXFYcHV2UFlYZXA1eHZ5cERicDFRZGwxUm9hOHZPb0wtc3ZJWVNteUVsWW4yR0F3a0szanhj?oc=5",
+      "published": "Sun, 13 Dec 2026 08:04:46 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic market wrap about stock indices and the shekel with no Bank Leumi-specific news, so it does not bear on the bank's profitability, capital return, or credit outlook.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ia2I2TTZLNXQ1WnpzNG1kSmUxU3ItSnYzTXF5MHpRVGtiUDJKVkV2UWJGUGNudy1QLU5EUk5KMFF0Sm82eTZSMjRELTJLdWUwN1NvV2tkdlZZUEhFbE01ZEln?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ia2I2TTZLNXQ1WnpzNG1kSmUxU3ItSnYzTXF5MHpRVGtiUDJKVkV2UWJGUGNudy1QLU5EUk5KMFF0Sm82eTZSMjRELTJLdWUwN1NvV2tkdlZZUEhFbE01ZEln?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Ynetnews",
+      "title": "Israeli banks, Jewish Agency launch NIS 175 million fund for war-hit northern businesses - Ynetnews",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ia2I2TTZLNXQ1WnpzNG1kSmUxU3ItSnYzTXF5MHpRVGtiUDJKVkV2UWJGUGNudy1QLU5EUk5KMFF0Sm82eTZSMjRELTJLdWUwN1NvV2tkdlZZUEhFbE01ZEln?oc=5",
+      "published": "Mon, 14 Dec 2026 06:50:39 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Israeli banks including Leumi are jointly launching a NIS 175 million fund for war-hit northern businesses, a sector-wide initiative that touches the security-situation watch item and credit exposure in the north, but it is unlikely to change Leumi's profitability, capital return or case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Israeli banks fund ILS 175m grant program for northern businesses at Knesset Finance Committee's request",
+      "summary": "Israel's banking sector, the Jewish Agency and the Association of Banks launched a ILS 175m grant fund for northern small businesses hit by Operation Roaring Lion. It pays ILS 5,000–40,000 per business in two rounds, ILS 75m now and ILS 100m in 2027. The banks adopted the program at the Knesset Finance Committee's proposal; it follows a ILS 100m program two years ago, and Leumi's own share is not disclosed.",
+      "why_it_matters": "The direct cost is negligible against sector earnings. The recurring, Knesset-prompted contributions show continued political pressure on bank profitability, which bears on the bank-tax and regulation risk to Leumi's capital return.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Sector-wide fund totals ILS 175m for northern small businesses affected by the operation.",
+          "quote": "Israel's banking sector, the Jewish Agency for Israel and the Association of Banks in Israel launched a 175 million shekel grant fund on Sunday to support small businesses in northern Israel whose operations were affected by Operation Roaring Lion.",
+          "verified": true
+        },
+        {
+          "claim": "Grants of ILS 5,000–40,000 per business.",
+          "quote": "The fund will provide one-time grants ranging from 5,000 to 40,000 shekels per business",
+          "verified": true
+        },
+        {
+          "claim": "Paid in two phases: ILS 75m now, ILS 100m in 2027.",
+          "quote": "The first, totaling 75 million shekels, opened for applications on December 13, while a second round of 100 million shekels is expected during 2027.",
+          "verified": true
+        },
+        {
+          "claim": "The program originated with the Knesset Finance Committee.",
+          "quote": "The fund was established after Israel's banking sector adopted an initiative proposed by the Knesset Finance Committee to support the economic recovery of northern communities.",
+          "verified": true
+        },
+        {
+          "claim": "It repeats an earlier ILS 100m banking-sector program.",
+          "quote": "It follows a previous initiative launched by the banking sector and the Jewish Agency two years ago, which provided 100 million shekels in grants to business owners serving in the military reserves.",
+          "verified": true
+        },
+        {
+          "claim": "Leumi's chairman also heads the Association of Banks.",
+          "quote": "Bank Leumi Chairman and Association of Banks President Uri Alon",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is Leumi's share of the ILS 175m, and when will it be expensed?",
+        "Do you see these Knesset-driven contributions as a substitute for, or a prelude to, a formal bank levy or excess-profits tax?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": false,
+      "problems": [
+        "The headline says 'Israeli banks fund ILS 175m'. The source says the banking sector, the Jewish Agency and the Association of Banks jointly launched the fund, and it does not say the banks alone fund the full amount.",
+        "why_it_matters calls the contributions 'recurring, Knesset-prompted'. Only the current fund is described as a Knesset Finance Committee initiative; the earlier ILS 100m program is not said to be Knesset-prompted.",
+        "The claimed 'political pressure on bank profitability' and the link to bank-tax or regulation risk are not in the source. They are speculative inference presented as the reason the item matters.",
+        "The headline calls it the Knesset Finance Committee's 'request'. The source says 'initiative proposed', which is a minor softening."
+      ],
+      "explanation": "This is a sector-wide corporate social responsibility grant program of ILS 175m, split ILS 75m now and ILS 100m in 2027 and co-run with the Jewish Agency. Leumi's share is undisclosed and, at a fraction of the total over two years, is immaterial to the earnings of a bank making billions of shekels a year. The item does not affect competitive position, leverage, capital return or management quality. Leumi's chairman attending in his Association of Banks role is PR. The political-pressure angle is the analyst's own extrapolation, not supported by the source. Agent A's key facts and quotes are accurate, but its case for worth_a_look rests on an unsupported framing of the contributions as recurring and Knesset-driven. Noise is the correct tier."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wNm50dTdHRUFweXM1OFpHVkt4QmNZajRkU3ZGSjlEQnFZX0dKRkhHQ3B4SW1xOWtuQ01MclhvcENkT0RzendHWWpNSUJfd3B3S1lxUndlSnd6SXZLc2kxNnQ3blR1U2RH?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wNm50dTdHRUFweXM1OFpHVkt4QmNZajRkU3ZGSjlEQnFZX0dKRkhHQ3B4SW1xOWtuQ01MclhvcENkT0RzendHWWpNSUJfd3B3S1lxUndlSnd6SXZLc2kxNnQ3blR1U2RH?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הבנקים הגדולים העלו את הריבית על הפיקדונות; ואיזה בנק נותן 6% לשנה - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wNm50dTdHRUFweXM1OFpHVkt4QmNZajRkU3ZGSjlEQnFZX0dKRkhHQ3B4SW1xOWtuQ01MclhvcENkT0RzendHWWpNSUJfd3B3S1lxUndlSnd6SXZLc2kxNnQ3blR1U2RH?oc=5",
+      "published": "Mon, 14 Dec 2026 20:20:52 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says the big banks raised deposit rates, which is sector-wide competitive pressure on funding costs and net interest margin for Leumi; it's a sector item, not a Leumi-specific decision, so it's context to monitor against the interest rate and profitability thesis rather than a case-changing event.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi raised 6–12M deposit rate to 3.74% in November; deposit competition building ahead of Esh and Revolut entry",
+      "summary": "Bank of Israel data show Leumi's average 6–12 month deposit rate rose to 3.74% from 3.69% in October, while Hapoalim's rose to 3.84% from 3.77%. The system average is 3.62%, and the one-year Makam yields about 3.04%, so the large banks are paying well above the sovereign short rate for term money. Leumi's average consumer loan rate is 7.35%, versus 8.16% at Hapoalim, and the sector is preparing for more competition from the digital bank Esh and Revolut's Israel launch.",
+      "why_it_matters": "Rising term-deposit pricing while the BoI is cutting points to margin pressure on Leumi's funding side. The cheap, mostly non-interest-bearing ILS 236bn private current-account base is the moat to watch as digital entrants arrive; the move so far is small.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Leumi's average 6–12M deposit rate rose to 3.74% in November from 3.69%.",
+          "quote": "ואילו בבנק לאומי הריבית עלתה ל-3.74% לעומת 3.69% בחודש הקודם.",
+          "verified": true
+        },
+        {
+          "claim": "Hapoalim raised its rate more, to 3.84% from 3.77%.",
+          "quote": "בנק הפועלים הציע ריבית ממוצעת של 3.84%, לעומת 3.77% באוקטובר",
+          "verified": true
+        },
+        {
+          "claim": "The one-year BoI Makam yields about 3.04%.",
+          "quote": "מי שקונה היום מלווה קצר מועד (מק\"מ) של בנק ישראל לשנה, מקבל ריבית של כ-3.04% בשנה בלבד",
+          "verified": true
+        },
+        {
+          "claim": "Banks are bracing for more competition from the digital bank Esh and Revolut.",
+          "quote": "נערכים במערכת הבנקאית לעלייה נוספת בתחרות עם כניסתם הצפויה של הבנק הדיגיטלי \"אש\", ולהשקת פעילותה בישראל של ענקית הפינטק הבריטית רבולוט",
+          "verified": true
+        },
+        {
+          "claim": "One Zero offers 6% on one-year deposits.",
+          "quote": "מציע ריבית ממוצעת של 6% לפיקדון של שנה",
+          "verified": true
+        },
+        {
+          "claim": "Private current-account balances totaled ILS 236bn in October, mostly non-interest-bearing.",
+          "quote": "יתרות הזכות של לקוחות פרטיים בחשבונות העו\"ש בבנקים הסתכמו באוקטובר, החודש האחרון שעליו פרסם בנק ישראל נתונים, ב-236 מיליארד שקל. רוב הכסף הזה לא נושא ריבית ללקוחות.",
+          "verified": true
+        },
+        {
+          "claim": "Leumi's average consumer loan rate is 7.35%, below Hapoalim's 8.16%.",
+          "quote": "בלאומי עמדה הריבית הממוצעת על 7.35% ובפועלים על 8.16%.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What deposit beta and NIM trajectory are you assuming through the BoI easing cycle, given term-deposit rates are rising and sit well above the Makam?",
+        "Are you seeing any migration of non-interest-bearing current-account balances to digital entrants or money-market funds, and how will you defend that base once Esh and Revolut launch?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 12"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Minor: why_it_matters can read as if the ILS 236bn mostly non-interest-bearing current-account balance belongs to Leumi. The source gives it as a system-wide figure for private customers across all banks."
+      ],
+      "explanation": "The flagged '12' comes from '6–12M', which restates the source's 'half a year to one year' deposit term; it is not a fabricated number. Agent A's figures all match the source: Leumi 3.74% vs 3.69%, Hapoalim 3.84% vs 3.77%, system average 3.62%, Makam about 3.04%, One Zero 6%, and consumer loan rates of 7.35% (Leumi) vs 8.16% (Hapoalim). The source also supports the competition point about Esh/Ash and Revolut and mentions the BoI rate decline. The 'well above Makam' remark is a reasonable inference. The only issue is the loose framing of the system-wide current-account balance as Leumi's moat. On materiality, this is monthly sector deposit and lending rate data showing small rate rises and building competition. It is a flag for funding costs and competition, not a company-specific event that changes the thesis by itself, so worth_a_look is the right tier."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kbEtMUFJzbFprWFdpbFVqTHcwRHBYV0tnVk85ZW9ySkFhcVVTeUJub0RNcjRYUGlzaWt5NF83RnJzNnRUR1NkVEVESWlHT0d6eFkxVDRwU2JOVHB5YXRqbHo1dndmM2c2R2VRaWR4RmRFczk1OEFhMXFRSQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kbEtMUFJzbFprWFdpbFVqTHcwRHBYV0tnVk85ZW9ySkFhcVVTeUJub0RNcjRYUGlzaWt5NF83RnJzNnRUR1NkVEVESWlHT0d6eFkxVDRwU2JOVHB5YXRqbHo1dndmM2c2R2VRaWR4RmRFczk1OEFhMXFRSQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "YNET",
+      "title": "הבורסה בתל אביב או בוול סטריט: מהם ההבדלים ביניהן - המדריך המלא למשקיע המתחיל - YNET",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kbEtMUFJzbFprWFdpbFVqTHcwRHBYV0tnVk85ZW9ySkFhcVVTeUJub0RNcjRYUGlzaWt5NF83RnJzNnRUR1NkVEVESWlHT0d6eFkxVDRwU2JOVHB5YXRqbHo1dndmM2c2R2VRaWR4RmRFczk1OEFhMXFRSQ?oc=5",
+      "published": "Tue, 15 Dec 2026 10:10:41 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a generic educational explainer comparing the Tel Aviv and Wall Street exchanges for beginners; it is not about Bank Leumi, its profitability, capital returns, or any of the watch items in the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9velF6eXk4ZjZMZ0dxSmltSy1nS2xTZzRnLXd5anpDOWdwRnhZYTJQMzk3WGU2anNyNXREZldaTlo0SUhGODRDVWJFa0FVR29xc3hPUVA5YjFiTUdBMjBZWWtIbHM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9velF6eXk4ZjZMZ0dxSmltSy1nS2xTZzRnLXd5anpDOWdwRnhZYTJQMzk3WGU2anNyNXREZldaTlo0SUhGODRDVWJFa0FVR29xc3hPUVA5YjFiTUdBMjBZWWtIbHM?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "בנק הפועלים מחלק כסף: זה הסכום שחיכה הבוקר בחשבון של עשרות לקוחות - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9velF6eXk4ZjZMZ0dxSmltSy1nS2xTZzRnLXd5anpDOWdwRnhZYTJQMzk3WGU2anNyNXREZldaTlo0SUhGODRDVWJFa0FVR29xc3hPUVA5YjFiTUdBMjBZWWtIbHM?oc=5",
+      "published": "Tue, 15 Dec 2026 12:28:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a consumer-oriented story about customers finding unclaimed or refunded money in their Hapoalim accounts, with no change to the bank's dividend, buyback, capital, or earnings outlook that would affect the thesis of strong profitability and capital return.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0s0WUUyY2xpRTh2OHktTHBVZnRra0dJQTlxX2RjOGVFNzMxZFRYTS1wNnhvakRVU3hLeWdMVC1mUGFUa0pnSk1ETHBRYnktVEU5UUpNaUpMdmtDSDV3MFNsdUs3TTlWTTlIRWVIVTVBRVNXTGV3ME1iY3JFbklMbg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0s0WUUyY2xpRTh2OHktTHBVZnRra0dJQTlxX2RjOGVFNzMxZFRYTS1wNnhvakRVU3hLeWdMVC1mUGFUa0pnSk1ETHBRYnktVEU5UUpNaUpMdmtDSDV3MFNsdUs3TTlWTTlIRWVIVTVBRVNXTGV3ME1iY3JFbklMbg?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "אנלייט אנרגיה ירדה במעלית עולה במעלית - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0s0WUUyY2xpRTh2OHktTHBVZnRra0dJQTlxX2RjOGVFNzMxZFRYTS1wNnhvakRVU3hLeWdMVC1mUGFUa0pnSk1ETHBRYnktVEU5UUpNaUpMdmtDSDV3MFNsdUs3TTlWTTlIRWVIVTVBRVNXTGV3ME1iY3JFbklMbg?oc=5",
+      "published": "Tue, 15 Dec 2026 10:31:04 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew-language daily stock price-move story (Enlight 'fell in the elevator, rose in the elevator' phrasing from Sponsor), which is a short-term price move with no project, financing, guidance, or policy content bearing on the thesis of pipeline growth in Israel, Europe and the US.",
+    "headline_only": true
   }
 }
