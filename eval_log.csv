@@ -781,3 +781,6 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-14T14:57:15+00:00,Bank Hapoalim,Google News,הממשלה התמכרה למס הבנקים. האם היא תיגמל עד 2027? - כלכליסט,worth_a_look,material,2,True,worth_a_look,True
 2026-12-14T20:19:57+00:00,Shufersal,Google News,"נדחתה הייצוגית נגד שופרסל בפרשת ""ישיר למהדרין"" - אמס",worth_a_look,material,1,True,worth_a_look,True
 2026-12-14T20:20:01+00:00,TSMC,Google News,"Elon Musk's TeraFab and TSMC move to poach chip engineers from Samsung's Texas operations — $200,000",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-15T05:42:48+00:00,Camtek,Google News,"Camtek: Much Better Entry Point Now, But Still Not Good Enough For Me - Seeking Alpha",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-15T05:42:49+00:00,TSMC,Google News,"TSMC: The Risks Are Piling Up, Literally - Seeking Alpha",noise,noise,0,False,noise,True
+2026-12-15T05:43:04+00:00,Bank Leumi,Google News,המערכת הבנקאית והסוכנות היהודית יסייעו ב-175 מיליון שקל לעסקים שנפגעו במלחמה - YNET,noise,noise,1,True,noise,True
