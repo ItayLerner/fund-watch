@@ -38594,5 +38594,736 @@
       "problems": [],
       "explanation": "The filing is a routine daily execution report under a buyback program already announced on 16/11/2026. It shows 147,324 shares bought at an average ILS 74.24, about ILS 10.94m in total. The program's size, terms and phases are unchanged, so it adds nothing new to the capital-return case and fits the noise tier for routine notices. Agent B's worth_a_look rating overstates it. Agent A's numbers all match the source: share count, average price, ILS 73.61–75.23 range, total consideration, 35,589,889 dormant shares at 2.66% of issued capital, 19.24% cumulative execution of the four-phase program and 81.53% of phase A. The remark that phase A is over 80% done within about a month is a fair inference from the 16/11/2026 program report date."
     }
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHR053ZGdBR3dyWmlWSkx3NURJWmZ6eXYzVHh4UE5pUm5UWG8zdjhiUU00OHQtaXVwNWU3ejlJajJ0bGptU0VtM3Z2WFR2ODdYQ01BN1ZzWllUSHNMMTJrbmdRanNEWW14UW10YmdyUUU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHR053ZGdBR3dyWmlWSkx3NURJWmZ6eXYzVHh4UE5pUm5UWG8zdjhiUU00OHQtaXVwNWU3ejlJajJ0bGptU0VtM3Z2WFR2ODdYQ01BN1ZzWllUSHNMMTJrbmdRanNEWW14UW10YmdyUUU?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "ר.ג.א הכירה בהכנסה כבר ב-2024, אבל עכשיו היא פונה להוצל\"פ נגד דאלית אל-כרמל - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHR053ZGdBR3dyWmlWSkx3NURJWmZ6eXYzVHh4UE5pUm5UWG8zdjhiUU00OHQtaXVwNWU3ejlJajJ0bGptU0VtM3Z2WFR2ODdYQ01BN1ZzWllUSHNMMTJrbmdRanNEWW14UW10YmdyUUU?oc=5",
+      "published": "Wed, 16 Dec 2026 11:24:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns the Israel Tax Authority's collection action against Dalit El-Carmel, not Shufersal, so it has no bearing on the company's margins, online growth, or other thesis drivers.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjZ0SUdYdnhiMUpPbWlITHVuZzlJMlRBb09VSG9KcjltaGZjVTVsbTRmSTBkUHR1d2JsNGRydmh6dkdUbHdnNURMb1BoVkxJR1VneTRfOHNySmR1OFFzNjlxU2hpQm9NY00xcnZ5V0lGdnRlbUdlRmotSVJLcVBKSWlKZU5MLUpUVnBSV0ZMdTdxcVhXejdkZmpGNHdFT2FsSkxrOEExY0NsdGRPWDVlLUEtS0diTVFGeFozYUEtMTZ4eVZN?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjZ0SUdYdnhiMUpPbWlITHVuZzlJMlRBb09VSG9KcjltaGZjVTVsbTRmSTBkUHR1d2JsNGRydmh6dkdUbHdnNURMb1BoVkxJR1VneTRfOHNySmR1OFFzNjlxU2hpQm9NY00xcnZ5V0lGdnRlbUdlRmotSVJLcVBKSWlKZU5MLUpUVnBSV0ZMdTdxcVhXejdkZmpGNHdFT2FsSkxrOEExY0NsdGRPWDVlLUEtS0diTVFGeFozYUEtMTZ4eVZN?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Nova (NASDAQ:NVMI) Stock Price Target Lowered at Cantor Fitzgerald - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjZ0SUdYdnhiMUpPbWlITHVuZzlJMlRBb09VSG9KcjltaGZjVTVsbTRmSTBkUHR1d2JsNGRydmh6dkdUbHdnNURMb1BoVkxJR1VneTRfOHNySmR1OFFzNjlxU2hpQm9NY00xcnZ5V0lGdnRlbUdlRmotSVJLcVBKSWlKZU5MLUpUVnBSV0ZMdTdxcVhXejdkZmpGNHdFT2FsSkxrOEExY0NsdGRPWDVlLUEtS0diTVFGeFozYUEtMTZ4eVZN?oc=5",
+      "published": "Wed, 16 Dec 2026 13:18:43 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst price-target cut from Cantor Fitzgerald is an analyst rating change, which is relevant sentiment context for the AI process-control thesis but unlikely to change the long-term case by itself, unless the cut reflects new guidance or customer information.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Cantor cuts Nova target to $360 from $400, keeps Overweight; fourth broker cut since October",
+      "summary": "Cantor Fitzgerald lowered its Nova price target to $360 from $400 and kept an Overweight rating, implying 21.5% upside; the source gives no reason for the cut. It follows Needham ($420 to $400), Barclays ($600 to $500) and Citi's October downgrade to Neutral ($550 to $415), while the stock at $296.30 is down by about half from its $615.99 52-week high. Fundamentals cited are stale: the November Q3 beat (EPS $2.86, revenue $287.84M, +28.2% YoY), Q4 EPS guidance of $3.03-3.18, and the September $200M buyback authorization.",
+      "why_it_matters": "Brokers keep cutting targets but none has turned negative on reported growth, so the de-rating looks like multiple compression or caution on the cycle and China rather than broken earnings. The real test of AI-driven process-control demand is the Q4 print and 2027 outlook, not this note.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Cantor Fitzgerald cut its price target to $360 from $400.",
+          "quote": "had its target price cut by research analysts at Cantor Fitzgerald from $400.00 to $360.00 in a research note issued on Wednesday",
+          "verified": true
+        },
+        {
+          "claim": "Barclays cut its target to $500 from $600 in November.",
+          "quote": "Barclays lowered their target price on Nova from $600.00 to $500.00 and set an \"overweight\" rating for the company in a research note on Friday, November 6th.",
+          "verified": true
+        },
+        {
+          "claim": "Citigroup downgraded Nova to Neutral in October and cut its target to $415.",
+          "quote": "Citigroup lowered Nova from a \"buy\" rating to a \"neutral\" rating and dropped their target price for the stock from $550.00 to $415.00 in a research report on Thursday, October 8th.",
+          "verified": true
+        },
+        {
+          "claim": "The stock is well below its 52-week high.",
+          "quote": "Nova has a 52-week low of $270.69 and a 52-week high of $615.99.",
+          "verified": true
+        },
+        {
+          "claim": "Q4 2026 EPS guidance is $3.03-3.18.",
+          "quote": "Nova has set its Q4 2026 guidance at 3.030-3.180 EPS.",
+          "verified": true
+        },
+        {
+          "claim": "A $200M buyback was authorized in September.",
+          "quote": "Nova declared that its board has approved a stock buyback plan on Wednesday, September 2nd that allows the company to repurchase $200 million in shares.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "With the stock about half its 52-week high, how much of the $200M authorization has been executed, and will you speed it up?",
+        "Are brokers' target cuts reflecting order pushouts, China export-restriction exposure or competitive pricing, and what is your visibility into 2027 demand from leading-edge and AI-related customers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YR09UU2tUZDRqNzVRcUItZi1ldGJDS0l5RThBaFJUWno3T2x3dHhXNHpVUldsUHNQbFcwOC01NDRYeDRackE0d29Xb004aXU1S3dlSy0zbHE4bFRxRmNoNHRnTmRvQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YR09UU2tUZDRqNzVRcUItZi1ldGJDS0l5RThBaFJUWno3T2x3dHhXNHpVUldsUHNQbFcwOC01NDRYeDRackE0d29Xb004aXU1S3dlSy0zbHE4bFRxRmNoNHRnTmRvQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 470.000 put (NVMI271217P00470000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YR09UU2tUZDRqNzVRcUItZi1ldGJDS0l5RThBaFJUWno3T2x3dHhXNHpVUldsUHNQbFcwOC01NDRYeDRackE0d29Xb004aXU1S3dlSy0zbHE4bFRxRmNoNHRnTmRvQQ?oc=5",
+      "published": "Sun, 13 Dec 2026 11:15:37 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price and quote listing with no company news, so it adds nothing to the AI process-control demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yeTlwNm1QRk1OcGJCQ1RXSTVLemxhLWdkTjY0MWZZeHBzdmxhTlBJVUlqMmhLTHFkTmhqTHJud2tqZlJxUEptVjgxM00zYVRBaFFLalU4ZWVDaHZQMmNHR0lLWWNUTGFjWjBvUkFB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yeTlwNm1QRk1OcGJCQ1RXSTVLemxhLWdkTjY0MWZZeHBzdmxhTlBJVUlqMmhLTHFkTmhqTHJud2tqZlJxUEptVjgxM00zYVRBaFFLalU4ZWVDaHZQMmNHR0lLWWNUTGFjWjBvUkFB?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2027 330.000 put (NVMI271217P00330000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yeTlwNm1QRk1OcGJCQ1RXSTVLemxhLWdkTjY0MWZZeHBzdmxhTlBJVUlqMmhLTHFkTmhqTHJud2tqZlJxUEptVjgxM00zYVRBaFFLalU4ZWVDaHZQMmNHR0lLWWNUTGFjWjBvUkFB?oc=5",
+      "published": "Tue, 15 Dec 2026 18:59:17 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options price chart page for a Nova (NVMI) put contract, containing no new company fundamentals, guidance, customer, export, or competitive information relevant to the AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNFpGYWFKYW1YTVoydHk0YjhpNTg3Q3ZaMVR6T2pBR05kSWMxdkhDc3ctSEVpNGQ3ZUR6NjdISVl0SHh3eERaT2l0dXlfaWJSUHJJZDdOMkJkaTVUcUw2VzIxMy0tWm9XQlNtWkxn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNFpGYWFKYW1YTVoydHk0YjhpNTg3Q3ZaMVR6T2pBR05kSWMxdkhDc3ctSEVpNGQ3ZUR6NjdISVl0SHh3eERaT2l0dXlfaWJSUHJJZDdOMkJkaTVUcUw2VzIxMy0tWm9XQlNtWkxn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 185.000 put (NVMI270219P00185000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZNFpGYWFKYW1YTVoydHk0YjhpNTg3Q3ZaMVR6T2pBR05kSWMxdkhDc3ctSEVpNGQ3ZUR6NjdISVl0SHh3eERaT2l0dXlfaWJSUHJJZDdOMkJkaTVUcUw2VzIxMy0tWm9XQlNtWkxn?oc=5",
+      "published": "Tue, 15 Dec 2026 23:07:35 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is just a Yahoo Finance options chart page for an NVMI put contract, with no company news, guidance, orders, export or competition developments that bear on Nova's AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQmRHVENyMTlGcEJYTFdEYi1sQkVMbDdHaUVYaUVsdDF3SFpXNzRnSXNvWTZaY0RoY2k5Zk5kT0VHX1JiVFluazVKTmJiUHVOMmVaTFIyR2h2Yno2NVZZVHlUeVRXV3JI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQmRHVENyMTlGcEJYTFdEYi1sQkVMbDdHaUVYaUVsdDF3SFpXNzRnSXNvWTZaY0RoY2k5Zk5kT0VHX1JiVFluazVKTmJiUHVOMmVaTFIyR2h2Yno2NVZZVHlUeVRXV3JI?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "ת\"א 35 מתחזק בהובלת מניות השבבים, הירידות בנדל\"ן ובנפט וגז מעמיקות - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQmRHVENyMTlGcEJYTFdEYi1sQkVMbDdHaUVYaUVsdDF3SFpXNzRnSXNvWTZaY0RoY2k5Zk5kT0VHX1JiVFluazVKTmJiUHVOMmVaTFIyR2h2Yno2NVZZVHlUeVRXV3JI?oc=5",
+      "published": "Wed, 16 Dec 2026 06:17:25 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a Tel Aviv 35 index market wrap mentioning chip stocks in passing; it is not specifically about Nova's process-control business, its guidance, customers, or export exposure, so it does not bear on the AI-driven demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE5sZE9ubThId1ZHQ3dwT1d4TEszckItN3IxYXhMRzBaRFNSRmJCclQyN1h3eHVDYU1DdDBNUncyeHR0U3JPSDFnZ2VvLVY2NkJLTjNWZkVUSHZod2lsYk9YT1NHZlpJbTB1dTlhSHBhbmhFZ9IBekFVX3lxTE9Ocm9WUllxVDNUY2JrT25ZN21rbVpZc3BsUjFuR2hJQUtjVkd4NXBWNlgzY0JoZGJVT2V5eVY2UXZVcnZUbFNhdnpmX2pMWGdOZjRDMDQxa1d6Q0RQNE9DTkxiNDh1eXVfOUtQb3ZuZG5OWU5XOTRpT0Zn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sZE9ubThId1ZHQ3dwT1d4TEszckItN3IxYXhMRzBaRFNSRmJCclQyN1h3eHVDYU1DdDBNUncyeHR0U3JPSDFnZ2VvLVY2NkJLTjNWZkVUSHZod2lsYk9YT1NHZlpJbTB1dTlhSHBhbmhFZ9IBekFVX3lxTE9Ocm9WUllxVDNUY2JrT25ZN21rbVpZc3BsUjFuR2hJQUtjVkd4NXBWNlgzY0JoZGJVT2V5eVY2UXZVcnZUbFNhdnpmX2pMWGdOZjRDMDQxa1d6Q0RQNE9DTkxiNDh1eXVfOUtQb3ZuZG5OWU5XOTRpT0Zn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "כיפה",
+      "title": "ניצול נובה זכה ב-16 מיליון שקלים: כך הוא מתכנן להשתמש בכסף - כיפה",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sZE9ubThId1ZHQ3dwT1d4TEszckItN3IxYXhMRzBaRFNSRmJCclQyN1h3eHVDYU1DdDBNUncyeHR0U3JPSDFnZ2VvLVY2NkJLTjNWZkVUSHZod2lsYk9YT1NHZlpJbTB1dTlhSHBhbmhFZ9IBekFVX3lxTE9Ocm9WUllxVDNUY2JrT25ZN21rbVpZc3BsUjFuR2hJQUtjVkd4NXBWNlgzY0JoZGJVT2V5eVY2UXZVcnZUbFNhdnpmX2pMWGdOZjRDMDQxa1d6Q0RQNE9DTkxiNDh1eXVfOUtQb3ZuZG5OWU5XOTRpT0Zn?oc=5",
+      "published": "Wed, 16 Dec 2026 09:50:38 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline refers to a survivor of the Nova music festival attack (ניצול נובה, a personal compensation story), not Nova Ltd. the semiconductor process-control company, so it has no bearing on the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vdVgxRDRCTHVOZ29WR2h2QW9QQkhJOS00TEdnODNQTnJxZlFsQUFMbmpJRVdrbW1JcjlUSVFLcVZWU1k3NEtXcmFNcDdOc1FnRUE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vdVgxRDRCTHVOZ29WR2h2QW9QQkhJOS00TEdnODNQTnJxZlFsQUFMbmpJRVdrbW1JcjlUSVFLcVZWU1k3NEtXcmFNcDdOc1FnRUE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "וואלה",
+      "title": "ניצול מסיבת הנובה זכה ב-16 מיליון שקלים בלוטו: \"הכי חשוב לי לדאוג להוריי\" - וואלה",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vdVgxRDRCTHVOZ29WR2h2QW9QQkhJOS00TEdnODNQTnJxZlFsQUFMbmpJRVdrbW1JcjlUSVFLcVZWU1k3NEtXcmFNcDdOc1FnRUE?oc=5",
+      "published": "Wed, 16 Dec 2026 08:04:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew lottery-winner story where 'Nova' refers to the Nova telecom/party brand, not Nova Ltd. the semiconductor process-control company, so it is unrelated to the AI-driven process-control thesis and has no bearing on guidance, customers, export controls, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxONi1GcUFNY3l2ZWhlUEZfVXJ2MHhCbXdkbDRUdUNzcVUyV0NmMDJxN21LbE5IbkZrcWoyakV3WkVIOGZOQmt1TllMcjVhcE1CS0Z1UERoaGNNaUN3Z1pwR2h1STNTMTBWeHhmNm5wdmRCXy1nbVFKWE9LTnU5amJGbG9sWm1DbnZXaEdyOGY0cnhxdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONi1GcUFNY3l2ZWhlUEZfVXJ2MHhCbXdkbDRUdUNzcVUyV0NmMDJxN21LbE5IbkZrcWoyakV3WkVIOGZOQmt1TllMcjVhcE1CS0Z1UERoaGNNaUN3Z1pwR2h1STNTMTBWeHhmNm5wdmRCXy1nbVFKWE9LTnU5amJGbG9sWm1DbnZXaEdyOGY0cnhxdw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "CAMT Price Target Cut to $100 by Cantor Fitzgerald - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONi1GcUFNY3l2ZWhlUEZfVXJ2MHhCbXdkbDRUdUNzcVUyV0NmMDJxN21LbE5IbkZrcWoyakV3WkVIOGZOQmt1TllMcjVhcE1CS0Z1UERoaGNNaUN3Z1pwR2h1STNTMTBWeHhmNm5wdmRCXy1nbVFKWE9LTnU5amJGbG9sWm1DbnZXaEdyOGY0cnhxdw?oc=5",
+      "published": "Wed, 16 Dec 2026 12:36:23 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst price target cut by Cantor Fitzgerald is an analyst rating change, which is relevant sentiment context for Camtek's AI-driven advanced packaging inspection thesis but unlikely to change the investment case by itself unless it reflects a guidance or demand shift.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzVuc3NuZUNZeTJON1U5cl9XODFXbUNNOVZhTEFxSjNyZTBZRTgxQk5ZbzEtanl3MkQ1aDJwUnIxeHpLUjBMa2tYc0tjZ250a29lYXlybFE0NzBDS3JMRG5sRy16cEpneFRkRm1jOWZJTi15SzdaMGhRZFZFb3JvbmF5QlpfeVczSDFxSTBLVjN3S2JX?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzVuc3NuZUNZeTJON1U5cl9XODFXbUNNOVZhTEFxSjNyZTBZRTgxQk5ZbzEtanl3MkQ1aDJwUnIxeHpLUjBMa2tYc0tjZ250a29lYXlybFE0NzBDS3JMRG5sRy16cEpneFRkRm1jOWZJTi15SzdaMGhRZFZFb3JvbmF5QlpfeVczSDFxSTBLVjN3S2JX?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Quiver Quantitative",
+      "title": "New Analyst Forecast: $CAMT Given $100 Price Target - Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzVuc3NuZUNZeTJON1U5cl9XODFXbUNNOVZhTEFxSjNyZTBZRTgxQk5ZbzEtanl3MkQ1aDJwUnIxeHpLUjBMa2tYc0tjZ250a29lYXlybFE0NzBDS3JMRG5sRy16cEpneFRkRm1jOWZJTi15SzdaMGhRZFZFb3JvbmF5QlpfeVczSDFxSTBLVjN3S2JX?oc=5",
+      "published": "Wed, 16 Dec 2026 12:21:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A new analyst price target on CAMT is sell-side sentiment context rather than a change in the company's fundamentals, so it is unlikely to alter the AI advanced-packaging inspection thesis by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Cantor's Muse sets $100 CAMT target, the lowest of six recent Street targets; insider selling continues",
+      "summary": "C.J. Muse at Cantor Fitzgerald set a $100 price target on CAMT. That is the lowest of six targets issued in the past six months, against a $117.5 median and a range up to $138 (B. Riley). The aggregator also lists 13 insider sales and zero purchases over six months, including the CEO, COO and CFO, each roughly $0.7–1.1M; no rating, estimate changes or rationale are given.",
+      "why_it_matters": "A sub-median target from a semicap-focused analyst may signal Street caution on the advanced-packaging inspection cycle, but without the reasoning or estimate revisions it does not test the AI-packaging demand thesis. The insider sales are small relative to the CEO, COO and CFO roles and do not by themselves signal a change in management conviction.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Cantor Fitzgerald's C.J. Muse set a $100 price target on CAMT on 12/16/2026.",
+          "quote": "C.J. Muse from Cantor Fitzgerald set a target price of $100.0 on 12/16/2026",
+          "verified": true
+        },
+        {
+          "claim": "Six analysts issued targets in the past six months, with a median of $117.5.",
+          "quote": "We have seen 6 analysts offer price targets for $CAMT in the last 6 months, with a median target of $117.5.",
+          "verified": true
+        },
+        {
+          "claim": "The highest recent target is $138, from B. Riley.",
+          "quote": "Craig Ellis from B. Riley Securities set a target price of $138.0 on 11/09/2026",
+          "verified": true
+        },
+        {
+          "claim": "Insiders made 13 open-market sales and no purchases over six months.",
+          "quote": "Of those trades, 0 have been purchases and 13 have been sales.",
+          "verified": true
+        },
+        {
+          "claim": "The CEO sold about $1.07M of stock.",
+          "quote": "RAFI AMIT (Chief Executive Officer) sold 6,250 shares for an estimated $1,065,750",
+          "verified": true
+        },
+        {
+          "claim": "The CFO sold about $0.71M of stock across two sales.",
+          "quote": "MOSHE EISENBERG (Chief Financial Officer) has made 0 purchases and 2 sales selling 4,404 shares for an estimated $713,024.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "noise",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said noise"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Minor: describing C.J. Muse as a 'semicap-focused analyst' is not stated in the source.",
+        "Minor: the headline says insider selling 'continues', but the source only gives a six-month tally with no prior trend.",
+        "The brief omits the institutional-holder activity (87 adds vs 160 decreases; Phoenix and UBS large adds; Wasatch trim), though this does not change the tier."
+      ],
+      "explanation": "The source is an auto-generated Quiver aggregator post. Its only new item is Cantor's $100 price target, the lowest of six recent targets (median $117.5, range $100–$138). An analyst target or rating action is worth_a_look under the rubric, not noise, though it is not material. The source gives no rating change, estimate revision or rationale. The insider sales are small (about $0.7–1.1M each for the CEO, COO and CFO) and are not a 5%+ holder change. Agent A's numbers all match the source: $100 is the lowest target, B. Riley's $138 is the high, there were 13 sales and 0 purchases, the CEO sold $1,065,750, the COO $1,100,621 and the CFO $713,024. Its framing that the item does not test the advanced-packaging thesis is appropriate. Only minor unsupported characterizations remain."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE01emU3VzB5WHdidHBneE4yQTlUMDk2YjdhT1Bja2puSHA2dWhUTG9ZSXU2UDRva0liNmhnQzFRRDNmc0l4cm1zYjBvOHg5NWVYMF9aYWc5el92RVZPTGJfMXJqVkVuYi1PMHVBOFdsVUg0WERrQ2c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01emU3VzB5WHdidHBneE4yQTlUMDk2YjdhT1Bja2puSHA2dWhUTG9ZSXU2UDRva0liNmhnQzFRRDNmc0l4cm1zYjBvOHg5NWVYMF9aYWc5el92RVZPTGJfMXJqVkVuYi1PMHVBOFdsVUg0WERrQ2c?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Singapore",
+      "title": "CAMT May 2027 115.000 call (CAMT270521C00115000) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE01emU3VzB5WHdidHBneE4yQTlUMDk2YjdhT1Bja2puSHA2dWhUTG9ZSXU2UDRva0liNmhnQzFRRDNmc0l4cm1zYjBvOHg5NWVYMF9aYWc5el92RVZPTGJfMXJqVkVuYi1PMHVBOFdsVUg0WERrQ2c?oc=5",
+      "published": "Thu, 10 Dec 2026 00:16:57 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for a May 2027 call option on Camtek, a routine price and options-data page with no new information about advanced packaging demand, customer orders, export or China exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ29zWGZfbnV5RnhrQjYyUjFiRGxpWjM0UUs5emhhd1hULUtPNHVzcktiaTJaUnZ1c3J0STdaaXJvVXpzTmJNYzdXTTdnTjRJMG1ubG04NFN5M2hIQTg0Ui1PajVILUlyUmpYbWJKMkJCUHZyZGpiT2hhUzlzR1BMQmZhTE5GTlB1TFdxZ0pNd0taaGFocElTVGxKd3hlUjdvMjh5WWhVX0txZEhoRHRPNQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ29zWGZfbnV5RnhrQjYyUjFiRGxpWjM0UUs5emhhd1hULUtPNHVzcktiaTJaUnZ1c3J0STdaaXJvVXpzTmJNYzdXTTdnTjRJMG1ubG04NFN5M2hIQTg0Ui1PajVILUlyUmpYbWJKMkJCUHZyZGpiT2hhUzlzR1BMQmZhTE5GTlB1TFdxZ0pNd0taaGFocElTVGxKd3hlUjdvMjh5WWhVX0txZEhoRHRPNQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Community Impact Newspaper",
+      "title": "Abbott announces TSMC’s Brazos County investment - Community Impact Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ29zWGZfbnV5RnhrQjYyUjFiRGxpWjM0UUs5emhhd1hULUtPNHVzcktiaTJaUnZ1c3J0STdaaXJvVXpzTmJNYzdXTTdnTjRJMG1ubG04NFN5M2hIQTg0Ui1PajVILUlyUmpYbWJKMkJCUHZyZGpiT2hhUzlzR1BMQmZhTE5GTlB1TFdxZ0pNd0taaGFocElTVGxKd3hlUjdvMjh5WWhVX0txZEhoRHRPNQ?oc=5",
+      "published": "Wed, 16 Dec 2026 01:10:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline suggests a TSMC investment announcement in Brazos County, Texas (likely the Arizona/US footprint expansion context), which touches US manufacturing capex and the thesis on advanced-chip capacity, but the headline alone gives no amount, timing, or node detail, so it is unlikely to change the case by itself without confirmation.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC confirms Brazos County, Texas for proposed $22.6bn manufacturing campus; state grants total ~$261.5m",
+      "summary": "Gov. Abbott announced Dec. 15 that TSMC has officially chosen Brazos County for a proposed $22.6bn semiconductor campus, with 2,099 jobs in phase one; C.C. Wei tied the expansion to demand for advanced semiconductors. Texas has awarded a $230m Semiconductor Innovation Fund grant and a $31.5m Texas Enterprise Fund grant. The JETI tax-limitation application is still pending with the governor's office, county commissioners vote on an economic development agreement in January, and roadwork could start in early 2027 if all is approved.",
+      "why_it_matters": "A second US manufacturing location adds to TSMC's onshore footprint against tariff and geopolitical risk, and management frames it as a response to advanced-chip demand, but it commits heavy capex to a higher-cost region where state grants cover about 1% of the headline spend. Margin dilution from US fabs and the pace of capex deployment are the thesis variables to watch.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC selected Brazos County for a proposed $22.6bn campus, with 2,099 jobs in the first phase.",
+          "quote": "Taiwan Semiconductor Manufacturing Co., or TSMC, has officially chosen Brazos County for its proposed $22.6 billion semiconductor manufacturing campus. The project is expected to create 2,099 jobs in its first phase.",
+          "verified": true
+        },
+        {
+          "claim": "The CEO framed the expansion as meeting demand for advanced semiconductors.",
+          "quote": "TSMC Chairman and CEO C.C. Wei said the company plans to expand in Brazos County to meet demand for advanced semiconductors",
+          "verified": true
+        },
+        {
+          "claim": "State incentives are $230m and $31.5m in grants, plus JETI eligibility.",
+          "quote": "The state has awarded TSMC a $230 million grant through the Texas Semiconductor Innovation Fund and a $31.5 million Texas Enterprise Fund grant",
+          "verified": true
+        },
+        {
+          "claim": "The site covers about 3,232 acres designated as a reinvestment zone.",
+          "quote": "designate about 3,232 acres in south Brazos County as a reinvestment zone for TSMC",
+          "verified": true
+        },
+        {
+          "claim": "The JETI decision is still pending.",
+          "quote": "Officials with TSMC and CSISD are still waiting for a decision from the governor’s office regarding TSMC’s JETI application",
+          "verified": true
+        },
+        {
+          "claim": "Site work is at an early stage; roadwork could start in early 2027.",
+          "quote": "TSMC said on Dec. 7 that roadwork near the site could begin in early 2027 if all is approved.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $22.6bn Texas campus incremental to existing US investment commitments, and which nodes or advanced packaging capacity will it host?",
+        "How does adding a second US site change the expected gross margin dilution from overseas fabs and the multi-year capex trajectory?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 261.5"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "The flagged figure ~$261.5m is not an error. It is the correct sum of the two grants stated in the source ($230m + $31.5m), and the ~1% of $22.6bn comparison is also arithmetically correct (~1.2%).",
+        "Minor: 'A second US manufacturing location' and the framing around tariff risk and US-fab margin dilution rely on outside knowledge (e.g., Arizona), not the source. They are analysis rather than sourced fact."
+      ],
+      "explanation": "The source confirms TSMC's official selection of Brazos County, Texas, for a proposed $22.6bn semiconductor campus. It also reports $261.5m in combined state grants, a pending JETI decision and a January county vote. This is a major capital allocation and project milestone tied to advanced-chip demand, so it is material for the thesis. Agent A's facts and quotes match the source. The code-check flag on 261.5 is a derived total, not a misstatement. The only stretch is unsourced context about this being a second US site, which does not misstate anything in the source."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0FiUlQxbUtJbFN3R2ZHQ3VMN0ZRWmcyVlYxbVVfeGVRVGlPbkRQWE9qclE4YnpNaW1pWWlZVnlrdFp6Y3FLRmF6MTU3V2ZfMHdLMEh2czVZRTlFb2V0N1ZTSUthS09adXZrLUdRYU5ncFFUakJncnFKRk9jbVljUXJoNEJYYjRSQjM3X01iNkotVHdQQ3N6S0FzYUNWOFJBOWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0FiUlQxbUtJbFN3R2ZHQ3VMN0ZRWmcyVlYxbVVfeGVRVGlPbkRQWE9qclE4YnpNaW1pWWlZVnlrdFp6Y3FLRmF6MTU3V2ZfMHdLMEh2czVZRTlFb2V0N1ZTSUthS09adXZrLUdRYU5ncFFUakJncnFKRk9jbVljUXJoNEJYYjRSQjM3X01iNkotVHdQQ3N6S0FzYUNWOFJBOWc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "TSMC expands U.S. footprint with $22.6B Texas manufacturing campus - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0FiUlQxbUtJbFN3R2ZHQ3VMN0ZRWmcyVlYxbVVfeGVRVGlPbkRQWE9qclE4YnpNaW1pWWlZVnlrdFp6Y3FLRmF6MTU3V2ZfMHdLMEh2czVZRTlFb2V0N1ZTSUthS09adXZrLUdRYU5ncFFUakJncnFKRk9jbVljUXJoNEJYYjRSQjM3X01iNkotVHdQQ3N6S0FzYUNWOFJBOWc?oc=5",
+      "published": "Wed, 16 Dec 2026 07:30:08 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A $22.6B expansion of TSMC's U.S. manufacturing campus is a major capital allocation decision that bears on capex plans, advanced-node capacity, and the Taiwan and US tariff risk the thesis tracks.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlp6eWhqNW82Q0NXdndtV1dkcG5kdFJTYTEyT2Q4UjZ5b1cyZTlRUV9JZ2dBb1RNaFdQa3ZPdHlpLXpoVEdHa0FCalpOZmZFWnZvWWhaMVFPZE9sLUJ0SlhRRkVKN0lWUWVsQUZfeTMwWUlueDI2bkVoSWNuMzB2VjRueEF4aVZPU3Z2VDM2dXNBNzJEa1JGdUVTYVlkNnNmRXlZSk5DNHhfTC1wakxuNTlGbGxPdHpzeTYwSQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlp6eWhqNW82Q0NXdndtV1dkcG5kdFJTYTEyT2Q4UjZ5b1cyZTlRUV9JZ2dBb1RNaFdQa3ZPdHlpLXpoVEdHa0FCalpOZmZFWnZvWWhaMVFPZE9sLUJ0SlhRRkVKN0lWUWVsQUZfeTMwWUlueDI2bkVoSWNuMzB2VjRueEF4aVZPU3Z2VDM2dXNBNzJEa1JGdUVTYVlkNnNmRXlZSk5DNHhfTC1wakxuNTlGbGxPdHpzeTYwSQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Shareholders’ Meeting Resolutions of TSMC Arizona Corporation, a major subsidiary of TSMC - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMlp6eWhqNW82Q0NXdndtV1dkcG5kdFJTYTEyT2Q4UjZ5b1cyZTlRUV9JZ2dBb1RNaFdQa3ZPdHlpLXpoVEdHa0FCalpOZmZFWnZvWWhaMVFPZE9sLUJ0SlhRRkVKN0lWUWVsQUZfeTMwWUlueDI2bkVoSWNuMzB2VjRueEF4aVZPU3Z2VDM2dXNBNzJEa1JGdUVTYVlkNnNmRXlZSk5DNHhfTC1wakxuNTlGbGxPdHpzeTYwSQ?oc=5",
+      "published": "Wed, 16 Dec 2026 12:29:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Shareholder resolutions at TSMC Arizona, a major subsidiary building advanced-node capacity for AI chips, are a routine governance filing that could hint at capital or structure changes but is unlikely to alter the thesis by itself.",
+    "headline_only": true
+  },
+  "0001046179-26-000876": {
+    "item": {
+      "id": "0001046179-26-000876",
+      "company": "TSMC",
+      "source": "SEC EDGAR",
+      "publisher": "SEC",
+      "title": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+      "published": "2026-12-16",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Routine 6-K reporting that TSMC Arizona shareholders re-elected the existing directors by written consent, with the board unchanged; it does not affect TSMC's advanced-node leadership, capex, leverage, or capital decisions in any way the thesis depends on.",
+    "headline_only": false
+  },
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk4xVkxkTE95MXJyMzdjUHJ1eDdhRUxzZ3JIRFdYZnZaQVc2SXVxMjVFdlNweE96Z1hWUm9RcjlVZlZmQTF5RXNpczBOUXVlc1FsMUJRWXRzSzkzM3BGRmh1bU5JSW5JSUgycmhIc0xITDJkM3NTa3pmV0U3T255bERqbnU3bWl2aVl4TTNVVTFhdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk4xVkxkTE95MXJyMzdjUHJ1eDdhRUxzZ3JIRFdYZnZaQVc2SXVxMjVFdlNweE96Z1hWUm9RcjlVZlZmQTF5RXNpczBOUXVlc1FsMUJRWXRzSzkzM3BGRmh1bU5JSW5JSUgycmhIc0xITDJkM3NTa3pmV0U3T255bERqbnU3bWl2aVl4TTNVVTFhdw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Briefs Finance",
+      "title": "TASE to Buy 37.5% of Bank Clearing Center - Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk4xVkxkTE95MXJyMzdjUHJ1eDdhRUxzZ3JIRFdYZnZaQVc2SXVxMjVFdlNweE96Z1hWUm9RcjlVZlZmQTF5RXNpczBOUXVlc1FsMUJRWXRzSzkzM3BGRmh1bU5JSW5JSUgycmhIc0xITDJkM3NTa3pmV0U3T255bERqbnU3bWl2aVl4TTNVVTFhdw?oc=5",
+      "published": "Wed, 16 Dec 2026 13:34:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline concerns the Tel Aviv Stock Exchange buying a 37.5% stake in a bank clearing center, which is infrastructure news about market plumbing rather than a direct Bank Leumi capital, dividend, or leverage event, so it is relevant sector context but unlikely to change the Leumi case on its own.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi and Mizrahi agree to sell their combined 37.5% Masav stake to TASE; price undisclosed",
+      "summary": "On Dec. 15, 2026, TASE signed agreements to buy Bank Leumi's and Mizrahi-Tefahot's full holdings in Bank Clearing Center (Masav), together 37.5% of its share capital, and said it intends to gain control of the company. The source gives no price, no split between the two banks and no timetable. Closing depends on due diligence, TASE reaching deals with Masav's other shareholders, and conditions including regulatory approvals.",
+      "why_it_matters": "This is a non-core exit from interbank payments infrastructure. Leumi's share is less than 37.5% and is unlikely to move capital or earnings power, though any one-off gain could modestly support distributable capital. If TASE takes control, Israeli banks lose some influence over a clearing utility, which bears watching alongside regulators' push to open payments to competitors.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TASE signed agreements on Dec. 15, 2026 to acquire 37.5% of Masav.",
+          "quote": "On Dec. 15, 2026 the Tel-Aviv Stock Exchange Ltd. (TASE: TASE) signed agreements to acquire 37.5% of the issued share capital of Bank Clearing Center Ltd., known as Masav.",
+          "verified": true
+        },
+        {
+          "claim": "Leumi and Mizrahi are the sellers and are selling their full holdings; TASE intends to gain control.",
+          "quote": "The sellers are Bank Leumi Le-Israel Ltd. and Bank Mizrahi-Tefahot Ltd.; TASE says the purchase covers the full holdings those two banks hold in Masav and that it intends to gain control of the company.",
+          "verified": true
+        },
+        {
+          "claim": "Closing risks include due diligence, deals with other Masav shareholders, and regulatory approvals.",
+          "quote": "not reaching agreements with other Masav shareholders needed to complete the purchase, and failing to satisfy the transaction's Suspending Conditions, for example not receiving required regulatory approvals.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is Leumi's share of the 37.5% stake, what is the consideration, and what book gain or CET1 impact do you expect at closing?",
+        "Was the exit driven by regulators, and will Leumi's access terms or costs for Masav clearing change under TASE control?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdHpiM1NYblBLMVNIZGk2ZUN0XzZ0cnFXVVN0eUhRX0k3YmFOR0RGY1FCRnUtaVpjQnMyS2lfN2V1em1qVEtKbGpRc1A4aHFFaW1iRXVhTFVGN3hPTExlVnMwTm4yZVAtWnc3ckVxOExieWpWQTlCNnFROFBqU3hhMV9jYnFBWVBSVzBSV05UVQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdHpiM1NYblBLMVNIZGk2ZUN0XzZ0cnFXVVN0eUhRX0k3YmFOR0RGY1FCRnUtaVpjQnMyS2lfN2V1em1qVEtKbGpRc1A4aHFFaW1iRXVhTFVGN3hPTExlVnMwTm4yZVAtWnc3ckVxOExieWpWQTlCNnFROFBqU3hhMV9jYnFBWVBSVzBSV05UVQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "JFeed",
+      "title": "Tel Aviv Stock Exchange to Buy 37.5% of Masav From Leumi,… - JFeed",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdHpiM1NYblBLMVNIZGk2ZUN0XzZ0cnFXVVN0eUhRX0k3YmFOR0RGY1FCRnUtaVpjQnMyS2lfN2V1em1qVEtKbGpRc1A4aHFFaW1iRXVhTFVGN3hPTExlVnMwTm4yZVAtWnc3ckVxOExieWpWQTlCNnFROFBqU3hhMV9jYnFBWVBSVzBSV05UVQ?oc=5",
+      "published": "Wed, 16 Dec 2026 11:16:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A divestment of a 37.5% stake in Masav, a payments clearing subsidiary, from Leumi is a non-core portfolio move that is unlikely to change the banking thesis on profitability or capital return by itself, though it touches Leumi's capital decisions and may carry a modest gain or capital effect worth checking.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TASE agrees to buy Leumi's 25% Masav stake for NIS 97.5m; deal hinges on other banks selling",
+      "summary": "Leumi signed to sell its 25% of Masav, Israel's interbank clearing center, to the Tel Aviv Stock Exchange for NIS 97.5m, part of a NIS 146.25m deal with Mizrahi-Tefahot that values Masav at NIS 390m (about 23x 2025 net profit of NIS 16.8m, roughly 1.8x September equity of about NIS 215m). TASE can walk away within 80 days unless it gets another 12.51% from Hapoalim, Discount or International to reach control, and closing needs Competition Authority, ISA and Bank of Israel approvals. Sellers get an earn-out if control is sold or floated above NIS 390m within three years, plus seven years of compensation for Masav tariff increases above inflation.",
+      "why_it_matters": "The proceeds and any book gain are immaterial to Leumi's earnings and capital, and the stake looks like a regulatory-driven exit, since the Competition Authority signaled it won't extend the banks' restrictive-arrangement exemption. The longer-term point is that a core payments rail moves to a profit-seeking owner, so Leumi's clearing costs are capped against above-inflation tariff hikes only for seven years.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi holds 25% of Masav and will receive NIS 97.5m; Mizrahi-Tefahot gets NIS 48.75m for 12.5%.",
+          "quote": "Bank Leumi holds 25% of Masav and will receive NIS 97.5 million, while Mizrahi-Tefahot holds 12.5% and will receive NIS 48.75 million, Israel Hayom reported.",
+          "verified": true
+        },
+        {
+          "claim": "The deal values Masav at NIS 390m, and TASE can cancel within 80 days if it can't reach a majority.",
+          "quote": "The NIS 146.25 million deal values the payments infrastructure company at NIS 390 million, but the exchange can cancel it within 80 days if it cannot line up enough other sellers to reach a majority.",
+          "verified": true
+        },
+        {
+          "claim": "Masav's 2025 financials.",
+          "quote": "Masav's revenue was NIS 106.4 million in 2025, with a net profit of NIS 16.8 million.",
+          "verified": true
+        },
+        {
+          "claim": "Masav's recent profitability and equity.",
+          "quote": "In the first nine months of 2026, revenue was NIS 80.1 million and profit NIS 17 million, and equity stood at about NIS 215 million at the end of September.",
+          "verified": true
+        },
+        {
+          "claim": "Sellers have an earn-out and tariff protection.",
+          "quote": "The sellers would receive more if the exchange sells or floats control of Masav within three years at a value above NIS 390 million, and the exchange would compensate them for seven years for tariff increases beyond inflation.",
+          "verified": true
+        },
+        {
+          "claim": "The Competition Authority does not intend to extend the banks' exemption.",
+          "quote": "the authority told them two years ago it does not intend to extend it when it expires.",
+          "verified": true
+        },
+        {
+          "claim": "Closing requires regulatory approvals.",
+          "quote": "Completion also depends on approvals from the Competition Authority, the Israel Securities Authority and the Bank of Israel, where required, according to Israel Hayom.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is Masav's carrying value on Leumi's books, and what gain do you expect to book at closing?",
+        "Once the seven-year tariff protection expires, how exposed is Leumi to higher clearing costs under a for-profit Masav owner, and do you have alternatives?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 1.8",
+        "Number in brief not found in source: 23"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The flagged numbers 23x and 1.8x are correct ratios derived from source figures: NIS 390m / NIS 16.8m 2025 net profit ≈ 23.2x, and NIS 390m / about NIS 215m equity ≈ 1.81x. They are labelled as approximations and are not errors. All other figures match the source: the 25% stake, NIS 97.5m, NIS 146.25m, NIS 390m valuation, 80-day cancellation, 12.51% needed, regulatory approvals, three-year earn-out and seven-year tariff compensation. Two points in the brief are inference, not stated fact. Calling the sale a 'regulatory-driven exit' is a reasonable reading of the Globes note that the Competition Authority won't extend the exemption. Describing the tariff compensation as a 'cap' on clearing costs is an acceptable paraphrase. The tier is worth_a_look. A roughly NIS 97.5m divestment of a minority stake in a clearing utility is small relative to Leumi's earnings and capital, and the deal is still conditional. It does not change the profitability and capital-return thesis, though the shift of a core payments rail to a for-profit owner is useful context."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWdXcE4tMGQ4TEhnZ0hQWVkzN2FaMjFOSEJXOXBxeFgzaFg0R2Q0Y2tWa2RWdDFueWRRMWw5YlFBUVc1cElDTU1HNWhlemlqc1pad2R2MmZiMW9ZdDhxU3p6TEJ4Yy1GNG9mbkNpeW1xeWpEMkl4UGJpTUhLTzdwcTlxNGg0aTlDVTV4cy1oUUozZnVQN0xDNVBDMWVPcVJCYmhLUndFWTcyVWpRNW9COGJFT281bG1KWnBaSEVB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWdXcE4tMGQ4TEhnZ0hQWVkzN2FaMjFOSEJXOXBxeFgzaFg0R2Q0Y2tWa2RWdDFueWRRMWw5YlFBUVc1cElDTU1HNWhlemlqc1pad2R2MmZiMW9ZdDhxU3p6TEJ4Yy1GNG9mbkNpeW1xeWpEMkl4UGJpTUhLTzdwcTlxNGg0aTlDVTV4cy1oUUozZnVQN0xDNVBDMWVPcVJCYmhLUndFWTcyVWpRNW9COGJFT281bG1KWnBaSEVB?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Bank Leumi stock: Bank weighs CoCo, bond and paper offerings - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWdXcE4tMGQ4TEhnZ0hQWVkzN2FaMjFOSEJXOXBxeFgzaFg0R2Q0Y2tWa2RWdDFueWRRMWw5YlFBUVc1cElDTU1HNWhlemlqc1pad2R2MmZiMW9ZdDhxU3p6TEJ4Yy1GNG9mbkNpeW1xeWpEMkl4UGJpTUhLTzdwcTlxNGg0aTlDVTV4cy1oUUozZnVQN0xDNVBDMWVPcVJCYmhLUndFWTcyVWpRNW9COGJFT281bG1KWnBaSEVB?oc=5",
+      "published": "Wed, 16 Dec 2026 09:44:59 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A possible CoCo (contingent convertible), bond and paper offering by Bank Leumi signals a capital raise that could mean dilution or added leverage, bearing on the thesis's capital decisions and balance sheet; the headline is vague, so the details need checking.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi weighs tap of CoCo Series 407 and bond Series 188 plus new CP Series 16; size undisclosed",
+      "summary": "Leumi filed on Dec 15 that it is examining a public offering that would expand CoCo Series 407 and bond Series 188 and launch a new commercial paper Series 16. An institutional tender was planned for Dec 16, with early commitment fees of 0.5% on the CoCos, 0.6% on the bonds and 0.05% on the CP. No issue size is given, and the offering remains subject to market conditions and bank and TASE approvals.",
+      "why_it_matters": "These look like routine taps of existing series for funding and regulatory capital, with no common equity dilution, so the capital-return case is unaffected unless the CoCo tranche turns out large enough to signal pressure on capital ratios. Size and pricing will show whether Leumi is building capital headroom for growth or buybacks, or shoring up its ratios.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "The plan expands existing CoCo and bond series and adds a new CP series.",
+          "quote": "The plan covers an expansion of CoCo Series 407, an expansion of bond Series 188 and a new commercial paper Series 16.",
+          "verified": true
+        },
+        {
+          "claim": "A classified-investor tender was set for Dec 16, 2026.",
+          "quote": "Bank Leumi said it intends to hold a tender for commitments from classified investors on Wednesday, December 16, 2026.",
+          "verified": true
+        },
+        {
+          "claim": "Early commitment fees by instrument.",
+          "quote": "Early commitment fees are set at 0.5% for the CoCos, 0.6% for the bonds and 0.05% for the commercial paper, based on the total consideration received.",
+          "verified": true
+        },
+        {
+          "claim": "The issuance is not assured and depends on approvals and market conditions.",
+          "quote": "The bank said its scope, structure, terms and timing remain subject to its discretion, suitable market conditions and required approvals, including approval by the competent bank bodies and the Tel Aviv Stock Exchange for listing.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much was raised in the CoCo tap, at what spread, and how does it move total capital and CET1 headroom against regulatory minimums?",
+        "Is the new capital meant to fund loan growth, or to protect room for continued buybacks and payouts?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQelZDUXJScFY5RV9FdlRfS3V3NUxETGVjb3NLNExwMjl3NUN2OWExU2lSSUpzYW0taW9zNmNScFpXQ25pcjEzUHctOWFrWkVUTU1YM2J2dTNDUzRFRjRUYWNQVnkwdlBZQjVKTzRiLVY3XzZmNGRJaEJyYzU2ODA2dkZ2b1FyWkxJNWNmekRCUzlrOGVleGxmNXUwV3I3Y2xFTkpZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQelZDUXJScFY5RV9FdlRfS3V3NUxETGVjb3NLNExwMjl3NUN2OWExU2lSSUpzYW0taW9zNmNScFpXQ25pcjEzUHctOWFrWkVUTU1YM2J2dTNDUzRFRjRUYWNQVnkwdlBZQjVKTzRiLVY3XzZmNGRJaEJyYzU2ODA2dkZ2b1FyWkxJNWNmekRCUzlrOGVleGxmNXUwV3I3Y2xFTkpZ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "5 מיליארד שקל: קופת הגמל של בנק לאומי עוברת לניהול מנורה מבטחים - שוק ההון - TheMarker - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQelZDUXJScFY5RV9FdlRfS3V3NUxETGVjb3NLNExwMjl3NUN2OWExU2lSSUpzYW0taW9zNmNScFpXQ25pcjEzUHctOWFrWkVUTU1YM2J2dTNDUzRFRjRUYWNQVnkwdlBZQjVKTzRiLVY3XzZmNGRJaEJyYzU2ODA2dkZ2b1FyWkxJNWNmekRCUzlrOGVleGxmNXUwV3I3Y2xFTkpZ?oc=5",
+      "published": "Wed, 16 Dec 2026 10:36:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says Bank Leumi's provident fund (about NIS 5 billion) is moving to Menora Mivtachim management, a fee-business and asset-management shift that touches Leumi's earnings mix and capital-light income, but it is unlikely to change the core banking case by itself.",
+    "headline_only": true
+  },
+  "maya-1789114": {
+    "item": {
+      "id": "maya-1789114",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "English Translation of Rating Report published by Midroog",
+      "url": "https://maya.tase.co.il/he/reports/1789114",
+      "published": "2026-12-16",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A rating report from Midroog on Bank Leumi could signal a change to its credit standing that bears on the balance-sheet and leverage thesis, but the headline alone does not reveal whether the rating was affirmed or changed; if unchanged, it is only context.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Midroog affirms Leumi at Aaa.il/stable ahead of up to NIS 2.1bn in senior, CP and CoCo issuance",
+      "summary": "Midroog affirmed Aaa.il (stable) on up to NIS 1,000m of Series 188 bonds, P-1.il on up to NIS 500m of Series 16 commercial paper, and Aa2.il(hyb) (stable) on up to NIS 600m of Series 407 CoCo notes, all via expansions of existing series. The CoCo rating sits one notch below the aa1.il BCA. Midroog skipped an additional notch because it judges the probability of a non-viability trigger low, given current and projected capital adequacy and liquidity.",
+      "why_it_matters": "The affirmation and Midroog's comfort on capital and liquidity support the capacity for continued capital return. The issuance is routine funding and loss-absorbing capital, with no sign of balance-sheet stress or rising leverage.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Senior bond issuance of up to NIS 1bn affirmed at Aaa.il, stable outlook.",
+          "quote": "Midroog affirms Aaa.il Rating in stable outlook, for the issuance of bonds (Series 188), in the amount of up to NIS 1,000 million par value, through an expansion of the existing series",
+          "verified": true
+        },
+        {
+          "claim": "Commercial paper issuance of up to NIS 500m rated P-1.il.",
+          "quote": "P-1.il rating for the issuance of commercial paper (Series 16) in an amount of up to NIS 500 million par value",
+          "verified": true
+        },
+        {
+          "claim": "CoCo issuance of up to NIS 600m affirmed at Aa2.il(hyb), stable outlook.",
+          "quote": "Midroog affirms Aa2.il(hyb) rating, with a stable outlook, for the issuance of subordinated notes with a contractual loss-absorption mechanism (CoCo notes) (Series 407) in an amount of up to NIS 600 million par value",
+          "verified": true
+        },
+        {
+          "claim": "Baseline Credit Assessment stands at aa1.il.",
+          "quote": "aa1.il Baseline Credit Assessment (BCA)",
+          "verified": true
+        },
+        {
+          "claim": "Midroog sees low risk of a non-viability trigger, given capital adequacy and liquidity, so it applied only a one-notch CoCo markdown.",
+          "quote": "we estimate that the uncertainty regarding the probability of reaching a \"Non-Viability Trigger Event\" is low; therefore, an additional notch markdown was not applied",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the NIS 600m CoCo expansion refinancing maturing capital instruments, or building buffer to support a higher buyback or dividend payout?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 2.1"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The flagged figure of NIS 2.1bn is a correct sum of the three issuance caps in the source: NIS 1,000m in Series 188 bonds, NIS 500m in Series 16 commercial paper and NIS 600m in Series 407 CoCo notes. It is a derived total, not an invented number. Every other claim in Agent A's brief matches the source. The ratings are Aaa.il stable, P-1.il and Aa2.il(hyb) stable. The CoCo rating is one notch below the aa1.il BCA, and no additional notch was deducted because Midroog judges the probability of a non-viability trigger low, citing capital adequacy and liquidity. This is an affirmed, unchanged rating attached to routine debt and CoCo issuance through expansions of existing series. It involves no equity dilution and shows no sign of stress or of leverage rising meaningfully. Under the rules, an affirmed, unchanged credit rating is worth_a_look, not material."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05R1ZIWkJSMkZBUm1sZHR0dkhMWDVyd0t6NDFiTFBZR050c0RyQndudElkZXg2NzVIU0tjQ2FhMHBqc0xJUWJRRlFTRXhXdllNQWRPbHMzUlM4Wjh6U21aUkd1SURVZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05R1ZIWkJSMkZBUm1sZHR0dkhMWDVyd0t6NDFiTFBZR050c0RyQndudElkZXg2NzVIU0tjQ2FhMHBqc0xJUWJRRlFTRXhXdllNQWRPbHMzUlM4Wjh6U21aUkd1SURVZw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "בנק הפועלים: בנק ישראל ימתין עם הורדת הריבית לאור החלשות השקל - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05R1ZIWkJSMkZBUm1sZHR0dkhMWDVyd0t6NDFiTFBZR050c0RyQndudElkZXg2NzVIU0tjQ2FhMHBqc0xJUWJRRlFTRXhXdllNQWRPbHMzUlM4Wjh6U21aUkd1SURVZw?oc=5",
+      "published": "Wed, 16 Dec 2026 12:40:29 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline on Bank of Israel delaying a rate cut due to shekel weakness; relevant macro context for Hapoalim's interest-rate sensitivity and a watch item, but it is a sponsored/market-commentary piece and unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim economists expect BoI to hold despite 1.4% annual CPI; market prices a cut to 3.0%",
+      "summary": "November CPI fell 0.2%, in line with forecasts, leaving annual inflation at 1.4%, below the midpoint of the Bank of Israel target range. The market has moved to price a cut to 3.0% at one of the coming decisions after the government was formed. Hapoalim's economists expect the BoI to wait, citing shekel weakness, a feared high 2027 deficit, strong activity and a tight labour market, and keep their 12-month inflation forecast at 2.5%.",
+      "why_it_matters": "A slower easing path than the market prices would support Hapoalim's net interest margin and profitability for longer. The flagged tax increases and removal of exemptions to fund defense spending need monitoring for any renewed bank levy.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "November CPI fell 0.2%, in line with forecasts; annual inflation is 1.4%.",
+          "quote": "מדד המחירים לצרכן לחודש נובמבר שפורסם אתמול הצביע על ירידה של 0.2% בהתאם לתחזיות, אך בחישוב שנתי קצב האינפלציה עלה ב-1.4%",
+          "verified": true
+        },
+        {
+          "claim": "Markets are pricing a possible cut to 3.0% at one of the coming decisions.",
+          "quote": "בעקבות הקמת הממשלה, השווקים עברו לתמחר אפשרות של הפחתת ריבית באחת מההחלטות הקרובות לרמה של 3.0%",
+          "verified": true
+        },
+        {
+          "claim": "Hapoalim economists expect the BoI to wait because of shekel weakness and deficit concerns.",
+          "quote": "אנו סבורים כי לאור היחלשות השקל, והחשש מגירעון תקציבי גבוה בשנה הבאה, בנק ישראל יעדיף להמתין בשלב זה",
+          "verified": true
+        },
+        {
+          "claim": "Fed members expect two more hikes.",
+          "quote": "וחברי הפד צופים עוד שתי העלאות ריבית",
+          "verified": true
+        },
+        {
+          "claim": "Defense budget funding measures are likely to include tax increases and removal of exemptions.",
+          "quote": "סביר שהצעדים יכללו עליית מסים וביטול פטורים ממסים",
+          "verified": true
+        },
+        {
+          "claim": "The bank keeps its 12-month inflation forecast at 2.5%.",
+          "quote": "אנו מותירים את תחזית האינפלציה ל- 12 החודשים הקרובים על שיעור של 2.5%",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the current NII sensitivity to a 25bp BoI cut, and how much of it is offset by deposit repricing?",
+        "Do you see any risk that the defense funding package includes a renewed or higher levy on bank profits?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Number in brief not found in source: 2027"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": false,
+      "problems": [
+        "The brief says 'a feared high 2027 deficit', but the source only says 'a high budget deficit next year' (גירעון תקציבי גבוה בשנה הבאה). The year 2027 is not in the source and the article date is not given, so the specific year is an unsupported inference.",
+        "The bank-levy point in why_it_matters is speculative. The source mentions tax increases and removal of tax exemptions to fund defense spending, but never mentions a bank levy. It is framed as something to monitor, so this is minor."
+      ],
+      "explanation": "The item is macro commentary from Hapoalim's own economists. They see November CPI at -0.2% month on month and 1.4% annually, the market pricing a cut to 3.0%, and the BoI likely to wait. They keep their 12-month inflation forecast at 2.5%. The rate path matters for an Israeli bank's net interest margin and profitability, so this is relevant context. It is not a company event such as earnings, capital return, management change or regulation naming the bank, so worth_a_look is the right tier, matching both agents. Agent A's brief is otherwise accurate and its quotes check out, but it states a specific year (2027) that the source does not contain."
+    }
   }
 }

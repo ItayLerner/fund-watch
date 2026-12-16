@@ -805,3 +805,11 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-16T09:52:45+00:00,Bank Leumi,Google News,אחרי 92 שנה: לאומי נפרד מקופת הגמל של עובדיו שמנהלת כמעט 5 מיליארד שקל - כלכליסט,noise,worth_a_look,1,True,noise,True
 2026-12-16T09:53:01+00:00,Bank Leumi,Google News,סוף עידן בבנק לאומי: מנורה משתלטת על קופות הגמל תמורת 70 מיליון שקל - אייס,noise,worth_a_look,1,True,noise,True
 2026-12-16T09:53:12+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-16T13:57:30+00:00,Nova,Google News,Nova (NASDAQ:NVMI) Stock Price Target Lowered at Cantor Fitzgerald - MarketBeat,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-16T13:57:43+00:00,Camtek,Google News,New Analyst Forecast: $CAMT Given $100 Price Target - Quiver Quantitative,worth_a_look,noise,1,True,worth_a_look,True
+2026-12-16T13:57:57+00:00,TSMC,Google News,Abbott announces TSMC’s Brazos County investment - Community Impact Newspaper,material,material,1,True,material,True
+2026-12-16T13:58:01+00:00,Bank Leumi,Google News,TASE to Buy 37.5% of Bank Clearing Center - Briefs Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-16T13:58:14+00:00,Bank Leumi,Google News,"Tel Aviv Stock Exchange to Buy 37.5% of Masav From Leumi,… - JFeed",worth_a_look,worth_a_look,2,True,worth_a_look,True
+2026-12-16T13:58:18+00:00,Bank Leumi,Google News,"Bank Leumi stock: Bank weighs CoCo, bond and paper offerings - AD HOC NEWS",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-16T13:58:30+00:00,Bank Leumi,Maya,English Translation of Rating Report published by Midroog,worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-16T13:58:42+00:00,Bank Hapoalim,Google News,בנק הפועלים: בנק ישראל ימתין עם הורדת הריבית לאור החלשות השקל - ספונסר,worth_a_look,worth_a_look,1,True,worth_a_look,False
