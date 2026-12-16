@@ -798,3 +798,5 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-15T20:20:24+00:00,Bank Leumi,Maya,"מידרוג קובעת דירוג Aaa.il באופק יציב, לגיוס אג""ח סד' 188 בסך של עד 1,000מ'שח ע.נ., דירוג P-1.il לגיו",worth_a_look,worth_a_look,1,True,worth_a_look,True
 2026-12-15T20:20:43+00:00,Bank Leumi,Maya,"בחינת הרחבת כתבי התחייבות נדחים 407 ואג""ח 188 והנפקת נע""מ נע""מ 16 -מצ""ב תנאי נע""מ 16",worth_a_look,material,1,True,worth_a_look,True
 2026-12-15T20:21:03+00:00,Bank Hapoalim,Maya,דוח מיידי על דירוג,worth_a_look,worth_a_look,1,True,worth_a_look,True
+2026-12-16T04:44:10+00:00,TSMC,Google News,Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate ,material,material,0,False,material,True
+2026-12-16T04:44:14+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True

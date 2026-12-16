@@ -37692,5 +37692,360 @@
       "problems": [],
       "explanation": "The filing reports Moody's affirming Bank Hapoalim at Baa1/P-2 with a stable outlook. The rating and outlook are unchanged since the outlook was raised on 3 February 2026. Under the rules an affirmed, unchanged rating is worth_a_look, not material. The credit opinion adds useful context for the thesis: loan growth has accelerated to 15%, lending to financial services is up 60%, the gross loans-to-deposits ratio has risen to 88.5% from 78.6%, CET1 is 11.6% against an 11.0% internal target, and Moody's expects asset risk and profitability to trend down. None of this changes the case by itself. Every figure in Agent A's brief matches the source: 15%, 60%, 14% vs 10%, CET1 11.6%/10.2%/11.0%, NIS950m to NIS40m, 3.25% from 4.25%, NIM 2.4%, 88.5% vs 78.6%, and the ↓↓/↓ expected trends. Phrases such as 'thin cushion' and 'little headroom for distributions' are reasonable interpretation, not misstatements. The flagged quote problem is in Agent B's material, not Agent A's. Agent B dropped 'B.M. (Bank Hapoalim)' from its quote, but the fact itself is in the source."
     }
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wY1JwQ3Z3dUJVZzlMMkpXMVE3ZFp4RkhGdDZ2UkN3TDNYVVFaRDVsZ3hDR2xQLVFJd1ZFTXMtc204RmZOOVk3WmxpWkstNGFKVG9aYnVWdUdjdXAzdXh2dE9KUU5kbllqZHVSaw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wY1JwQ3Z3dUJVZzlMMkpXMVE3ZFp4RkhGdDZ2UkN3TDNYVVFaRDVsZ3hDR2xQLVFJd1ZFTXMtc204RmZOOVk3WmxpWkstNGFKVG9aYnVWdUdjdXAzdXh2dE9KUU5kbllqZHVSaw?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "40 שנה של מלחמות מחירים בישראל - והצרכן עדיין משלם את החשבון | ד\"ר חזי גור מזרחי - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wY1JwQ3Z3dUJVZzlMMkpXMVE3ZFp4RkhGdDZ2UkN3TDNYVVFaRDVsZ3hDR2xQLVFJd1ZFTXMtc204RmZOOVk3WmxpWkstNGFKVG9aYnVWdUdjdXAzdXh2dE9KUU5kbllqZHVSaw?oc=5",
+      "published": "Wed, 16 Dec 2026 04:00:39 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general opinion piece on Israeli price wars over 40 years and consumer costs, not news specific to Shufersal's margins, online growth, or controlling shareholder; any relevance to the thesis is indirect context at most, so it is not really about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94NkNtZzFQYmJfVVBSMmZUbkNIQWZjWXhSZlRCVldJSVFrelc0RkpCaXhaZWJkaV9aeUpMRkVBRFJaUE9rd2JXNEpTRjFfM2tq?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94NkNtZzFQYmJfVVBSMmZUbkNIQWZjWXhSZlRCVldJSVFrelc0RkpCaXhaZWJkaV9aeUpMRkVBRFJaUE9rd2JXNEpTRjFfM2tq?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "StockTitan",
+      "title": "Nova Ltd. (NVMI) Stock Chart - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94NkNtZzFQYmJfVVBSMmZUbkNIQWZjWXhSZlRCVldJSVFrelc0RkpCaXhaZWJkaV9aeUpMRkVBRFJaUE9rd2JXNEpTRjFfM2tq?oc=5",
+      "published": "Tue, 15 Dec 2026 18:34:44 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is just a generic stock chart page for Nova Ltd. (NVMI) with no news content, so it contains no new information about the AI-driven process-control demand thesis, guidance, customer orders, export restrictions, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vbzQzdUJSei1zdlB4T3JPNThzRmswakN6V01uRFU0U3dJTmR4cEEwQ0J2b0l1NUt1Q211ZUhmcWQtcDJHQWVuZW94YTlDSFZZZWhGMWJXZUNYNWFTUlNoNWNreVRuUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vbzQzdUJSei1zdlB4T3JPNThzRmswakN6V01uRFU0U3dJTmR4cEEwQ0J2b0l1NUt1Q211ZUhmcWQtcDJHQWVuZW94YTlDSFZZZWhGMWJXZUNYNWFTUlNoNWNreVRuUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 240.000 put (NVMI261218P00240000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vbzQzdUJSei1zdlB4T3JPNThzRmswakN6V01uRFU0U3dJTmR4cEEwQ0J2b0l1NUt1Q211ZUhmcWQtcDJHQWVuZW94YTlDSFZZZWhGMWJXZUNYNWFTUlNoNWNreVRuUQ?oc=5",
+      "published": "Tue, 15 Dec 2026 10:42:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price-data listing with no new company information, so it does not bear on Nova's AI process-control demand, customer orders, export or China exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rTnl5Zmw0SzZrMjhMVVJYMXcyeURPSkNtLTVzZnVrY3lraVlNRWVBVmFLQ3NhdVNQOEtFUk85ZEk1RUpCbktZZ2VScHd5NmFTZWdRVm4zTzNqRWhucndIVnpRcFN2QQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rTnl5Zmw0SzZrMjhMVVJYMXcyeURPSkNtLTVzZnVrY3lraVlNRWVBVmFLQ3NhdVNQOEtFUk85ZEk1RUpCbktZZ2VScHd5NmFTZWdRVm4zTzNqRWhucndIVnpRcFN2QQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "NVMI Dec 2026 260.000 call (NVMI261218C00260000) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rTnl5Zmw0SzZrMjhMVVJYMXcyeURPSkNtLTVzZnVrY3lraVlNRWVBVmFLQ3NhdVNQOEtFUk85ZEk1RUpCbktZZ2VScHd5NmFTZWdRVm4zTzNqRWhucndIVnpRcFN2QQ?oc=5",
+      "published": "Tue, 15 Dec 2026 13:11:29 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price and quote listing with no news about Nova's guidance, customer orders, export restrictions, competition, or capital decisions that bears on the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE95eXRJSmhFX2VDQ2VrTHR0RDZuaUJsQ2JSbXdhckN0UnJwbWJfTlNmdmNIWFNpV0MtLTlaUjBFQ0lMMGtJTVMyZ1QwNnhjWEttSG5WSGNZekJFaFNEazRpMFctYndjM2xPTTZITkd4R2s?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95eXRJSmhFX2VDQ2VrTHR0RDZuaUJsQ2JSbXdhckN0UnJwbWJfTlNmdmNIWFNpV0MtLTlaUjBFQ0lMMGtJTVMyZ1QwNnhjWEttSG5WSGNZekJFaFNEazRpMFctYndjM2xPTTZITkd4R2s?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "נייס תרד בפתיחה 1.8%, נובה תעלה 1.2% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95eXRJSmhFX2VDQ2VrTHR0RDZuaUJsQ2JSbXdhckN0UnJwbWJfTlNmdmNIWFNpV0MtLTlaUjBFQ0lMMGtJTVMyZ1QwNnhjWEttSG5WSGNZekJFaFNEazRpMFctYndjM2xPTTZITkd4R2s?oc=5",
+      "published": "Wed, 16 Dec 2026 04:02:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This Hebrew headline is a daily market-open price-move story (NICE down 1.8%, Nova up 1.2%) with no company-specific news about Nova's AI process-control demand, guidance, customers, export rules, or competition, so it has no bearing on the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tQkxOLVpmVWhVYnB3d2N4eGZUc3pGWFJkZXNBYWktV3NSS3p5aFFMUTQtcmk1MUJNWjFWRXVIMjlzOUV0cGFJbEJVVU5VQmR3ZkJwMWxfZFpBZGFQRm9fSzVBclZwQnc4a1ZhVGZ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tQkxOLVpmVWhVYnB3d2N4eGZUc3pGWFJkZXNBYWktV3NSS3p5aFFMUTQtcmk1MUJNWjFWRXVIMjlzOUV0cGFJbEJVVU5VQmR3ZkJwMWxfZFpBZGFQRm9fSzVBclZwQnc4a1ZhVGZ3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "CAMT Feb 2027 60.000 put (CAMT270219P00060000) interactive stock chart - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tQkxOLVpmVWhVYnB3d2N4eGZUc3pGWFJkZXNBYWktV3NSS3p5aFFMUTQtcmk1MUJNWjFWRXVIMjlzOUV0cGFJbEJVVU5VQmR3ZkJwMWxfZFpBZGFQRm9fSzVBclZwQnc4a1ZhVGZ3?oc=5",
+      "published": "Fri, 11 Dec 2026 01:23:25 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance stock chart page for a Camtek options contract with no company-specific news, so it carries nothing about advanced packaging demand, guidance, customer orders, export or China exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlHSAdoBQVVfeXFMUFEwZGJHdGpGX2hLWjdtbGZEVVJOOWUwbEo0dmJxN2c2aF9HcE5oVUd3TE1VbEJZSUxhNGZieElLdGJsVUNDSnYzb0Z3QUZXMUlrOWZhZ0ItM0w3VmtrcWxvbklrUFRvdmdMNzFjVHV0RnhGMzBqOXQ3dDY4REQySE1MeGU3LTRwdTNwc1VEOWhudW5Pand6YWFLV3JTR2M4cDVPMzBMS1IwaUJ3XzdpNFhiVE9aZG9TenVvSzNHaVNhVF9RRW84NnVNRzdnZllSc05FTGZLRFhSTHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlHSAdoBQVVfeXFMUFEwZGJHdGpGX2hLWjdtbGZEVVJOOWUwbEo0dmJxN2c2aF9HcE5oVUd3TE1VbEJZSUxhNGZieElLdGJsVUNDSnYzb0Z3QUZXMUlrOWZhZ0ItM0w3VmtrcWxvbklrUFRvdmdMNzFjVHV0RnhGMzBqOXQ3dDY4REQySE1MeGU3LTRwdTNwc1VEOWhudW5Pand6YWFLV3JTR2M4cDVPMzBMS1IwaUJ3XzdpNFhiVE9aZG9TenVvSzNHaVNhVF9RRW84NnVNRzdnZllSc05FTGZLRFhSTHc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlHSAdoBQVVfeXFMUFEwZGJHdGpGX2hLWjdtbGZEVVJOOWUwbEo0dmJxN2c2aF9HcE5oVUd3TE1VbEJZSUxhNGZieElLdGJsVUNDSnYzb0Z3QUZXMUlrOWZhZ0ItM0w3VmtrcWxvbklrUFRvdmdMNzFjVHV0RnhGMzBqOXQ3dDY4REQySE1MeGU3LTRwdTNwc1VEOWhudW5Pand6YWFLV3JTR2M4cDVPMzBMS1IwaUJ3XzdpNFhiVE9aZG9TenVvSzNHaVNhVF9RRW84NnVNRzdnZllSc05FTGZLRFhSTHc?oc=5",
+      "published": "Tue, 15 Dec 2026 23:54:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "TSMC selecting Brazos County, Texas for a new US facility signals expansion of advanced-chip capacity and capex plans central to the AI manufacturing thesis, though it is still at the agreement-to-negotiate stage.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC picks Brazos County, Texas for $22.6B first-phase fab campus; state offers $261M+ in grants",
+      "summary": "Gov. Abbott announced TSMC has selected Brazos County, Texas for a new semiconductor manufacturing campus, a $22.6 billion first-phase investment creating 2,099 jobs on a site of roughly 3,200 acres. Texas is offering more than $261 million in grants ($31.485M Texas Enterprise Fund, $230M Texas Semiconductor Innovation Fund), with JETI eligibility but no final sign-off. The county has not voted on TSMC's tax abatement application, which may come up in late January amid organized local opposition to the site's location.",
+      "why_it_matters": "A second US manufacturing hub beyond Arizona deepens TSMC's tariff and Taiwan-risk hedge and its tie-in with US AI customers, but adds more high-cost US capacity, and the state grants offset only about 1% of the outlay, a likely drag on corporate gross margin. The key thesis questions are whether this sits within or on top of the existing US capex commitment, and what node and packaging mix it will carry.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC selected Brazos County for a new campus; $22.6B investment, 2,099 jobs in the first phase.",
+          "quote": "The governor’s office says the $22.6 billion investment will create 2,099 jobs in the first phase.",
+          "verified": true
+        },
+        {
+          "claim": "Texas offered more than $261M in grants.",
+          "quote": "Texas has offered TSMC more than $261 million in grants for its planned semiconductor manufacturing campus in Brazos County",
+          "verified": true
+        },
+        {
+          "claim": "Grant package breakdown.",
+          "quote": "The package includes a $31.485 million Texas Enterprise Fund grant, with a $30,000 bonus for jobs created for veterans. It also includes a $230 million Texas Semiconductor Innovation Fund grant.",
+          "verified": true
+        },
+        {
+          "claim": "JETI eligibility is not yet formally approved.",
+          "quote": "it stopped short of saying the governor had officially signed off on the agreement",
+          "verified": true
+        },
+        {
+          "claim": "The county tax abatement is still pending, with a possible vote in January.",
+          "quote": "Kacal told KBTX he believes commissioners could take it up at their last meeting in January, after a 30-day notice.",
+          "verified": true
+        },
+        {
+          "claim": "The site is large; the state filing proposed at least one fab.",
+          "quote": "TSMC’s state filing proposed at least one fab on just over 3,200 acres in Precinct 1.",
+          "verified": true
+        },
+        {
+          "claim": "CEO signals a multi-phase, long-term commitment.",
+          "quote": "“We are committed to expand in Brazos County, Texas, responsibly and sustainably, for generations to come,” Wei said.",
+          "verified": true
+        },
+        {
+          "claim": "Local opposition centers on location.",
+          "quote": "“We’re saying no to TSMC for a variety of reasons. The main one being this area is totally inappropriate for something that size,” Garitano said.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $22.6B Texas first phase part of the existing US investment commitment or incremental, and how does it change the multi-year capex envelope and long-term gross margin guidance?",
+        "Which nodes and advanced packaging capacity will Brazos County host, and which customers are anchoring the demand?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Bloomberg",
+      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+      "published": "Wed, 16 Dec 2026 01:42:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "TSMC selecting a site for a $22.6B Texas chipmaking plant is a major capex and capacity decision that affects its advanced-node footprint, US tariff and export exposure, and long-term earnings power in the AI chip thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUnpOWDlWSF9OMkV6WU1sWndLemNlOTdrY00yLXJiWFEwcDBmSUtSMW1jcW13OHdwcW4tTE55cmRNeWVOZVAxUU1VTmdELVUyZWx4dWVBWXhOZl9oMWE3dUVmMWx5bk9vbEhOX05EUzJ2VlFsVGl0aXpvQ0pVX2swcUlycWxOblMtLUp6cUt4NU43Z3h6OFhPa25GMFV1aWIzbUNxSm05UHpYU2ZnNUZIVjBmSXhVaWVCaTRBTTAwaDJtc1FqWlBTYw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUnpOWDlWSF9OMkV6WU1sWndLemNlOTdrY00yLXJiWFEwcDBmSUtSMW1jcW13OHdwcW4tTE55cmRNeWVOZVAxUU1VTmdELVUyZWx4dWVBWXhOZl9oMWE3dUVmMWx5bk9vbEhOX05EUzJ2VlFsVGl0aXpvQ0pVX2swcUlycWxOblMtLUp6cUt4NU43Z3h6OFhPa25GMFV1aWIzbUNxSm05UHpYU2ZnNUZIVjBmSXhVaWVCaTRBTTAwaDJtc1FqWlBTYw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "24/7 Wall St.",
+      "title": "Billionaire Philippe Laffont Made Taiwan Semiconductor His #1 Holding and I’m Following - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUnpOWDlWSF9OMkV6WU1sWndLemNlOTdrY00yLXJiWFEwcDBmSUtSMW1jcW13OHdwcW4tTE55cmRNeWVOZVAxUU1VTmdELVUyZWx4dWVBWXhOZl9oMWE3dUVmMWx5bk9vbEhOX05EUzJ2VlFsVGl0aXpvQ0pVX2swcUlycWxOblMtLUp6cUt4NU43Z3h6OFhPa25GMFV1aWIzbUNxSm05UHpYU2ZnNUZIVjBmSXhVaWVCaTRBTTAwaDJtc1FqWlBTYw?oc=5",
+      "published": "Tue, 15 Dec 2026 12:15:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A billionaire fund's stake in TSMC as a top holding is a 13F-style portfolio-tilt story with no new company fundamentals, capex, node, packaging, or geopolitical information relevant to the AI-chip leadership thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTU5nTXZFeTVqSEM1RnVIdXA4WF8wMHNaMmppeVFISWpMUldGdFM0MTNDTS1IQmxCVE1MZ3pKc2Z4WV81VTJJN0UxWjV6VldrZThScUw2Y3pNbHd4TmJlVEpiSkRwcms5ZkZHZnFMOHY1SUlsMlJmdkI3VW5CMEFfN0w3RWk4SDVDbEdzZ3RJNGlVV3NiWVF3TEJyekN4WDVqcjBPMzdQdmdKbzVBbmotbExNMnU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTU5nTXZFeTVqSEM1RnVIdXA4WF8wMHNaMmppeVFISWpMUldGdFM0MTNDTS1IQmxCVE1MZ3pKc2Z4WV81VTJJN0UxWjV6VldrZThScUw2Y3pNbHd4TmJlVEpiSkRwcms5ZkZHZnFMOHY1SUlsMlJmdkI3VW5CMEFfN0w3RWk4SDVDbEdzZ3RJNGlVV3NiWVF3TEJyekN4WDVqcjBPMzdQdmdKbzVBbmotbExNMnU?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Moomoo",
+      "title": "Bernstein remains bullish on Taiwan Semiconductor (TSM.US): Q4 revenue may be 2% below market expectations - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTU5nTXZFeTVqSEM1RnVIdXA4WF8wMHNaMmppeVFISWpMUldGdFM0MTNDTS1IQmxCVE1MZ3pKc2Z4WV81VTJJN0UxWjV6VldrZThScUw2Y3pNbHd4TmJlVEpiSkRwcms5ZkZHZnFMOHY1SUlsMlJmdkI3VW5CMEFfN0w3RWk4SDVDbEdzZ3RJNGlVV3NiWVF3TEJyekN4WDVqcjBPMzdQdmdKbzVBbmotbExNMnU?oc=5",
+      "published": "Thu, 10 Dec 2026 12:38:47 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A Bernstein analyst note says Q4 revenue may land 2% below expectations, which bears on the monthly revenue watch item, but it is a broker estimate that is only modestly below consensus and does not by itself change the long-term AI advanced-node thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRW9CMjZXN3RlamM4TzNZbnVlanlhd3NSd2VVdThtLTZZZDc5Y2NIclpMenl6STZpdmdiSnRmaEJRaXNWcFBHRk5EUTdiOWRFa0ozQXhNWkJOMmp5bmVSOTNkQllfb0pDS0kyU0c5dDU2RGpuT09haTQtMTZ5OE43S3JFNEdJSHFrelZaQ0NYbWtVVWt0Q1ZmeUl4eVRVa1NZYzFGcUFLRQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRW9CMjZXN3RlamM4TzNZbnVlanlhd3NSd2VVdThtLTZZZDc5Y2NIclpMenl6STZpdmdiSnRmaEJRaXNWcFBHRk5EUTdiOWRFa0ozQXhNWkJOMmp5bmVSOTNkQllfb0pDS0kyU0c5dDU2RGpuT09haTQtMTZ5OE43S3JFNEdJSHFrelZaQ0NYbWtVVWt0Q1ZmeUl4eVRVa1NZYzFGcUFLRQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRW9CMjZXN3RlamM4TzNZbnVlanlhd3NSd2VVdThtLTZZZDc5Y2NIclpMenl6STZpdmdiSnRmaEJRaXNWcFBHRk5EUTdiOWRFa0ozQXhNWkJOMmp5bmVSOTNkQllfb0pDS0kyU0c5dDU2RGpuT09haTQtMTZ5OE43S3JFNEdJSHFrelZaQ0NYbWtVVWt0Q1ZmeUl4eVRVa1NZYzFGcUFLRQ?oc=5",
+      "published": "Tue, 15 Dec 2026 20:09:45 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Record 74% foundry share driven by AI demand supports the thesis of TSMC as the leading advanced-chip maker, but a market-share headline from a secondary source adds context rather than a new material change to capex, margins, or leverage.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC hits record 74% global foundry share in Q3, driven by HPC and new iPhone advanced-node volumes",
+      "summary": "TSMC took a record 74% of the global foundry market in Q3, with advanced-node output for HPC and the latest iPhones as the main volume driver. The source does not name the data provider and gives no figures on revenue, utilisation or competitor shares. This is a third-party recap of a quarter TSMC has already reported, packaged with promotional content.",
+      "why_it_matters": "A record share shows no competitive erosion at the leading edge and supports pricing power on AI and premium-smartphone work. It also shows how heavily earnings depend on a few leading-edge customers and nodes, so any order shift or new competing capacity would hit hard.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "TSMC reached a record 74% share of the global foundry market in Q3.",
+          "quote": "Taiwan Semiconductor Manufacturing (NYSE:TSM) reached a record 74% share of the global foundry market in Q3.",
+          "verified": true
+        },
+        {
+          "claim": "Advanced-node production for HPC and the latest iPhones drove volumes.",
+          "quote": "Advanced node chip production for high performance computing applications and latest generation iPhones was the main volume driver.",
+          "verified": true
+        },
+        {
+          "claim": "The article flags customer and process concentration as the bear case.",
+          "quote": "Heavy reliance on a handful of leading edge customers and processes increases sensitivity to any shift in orders, competing capacity or technology missteps",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How are leading-edge utilisation and the AI-versus-smartphone revenue mix expected to trend through 2027, and how concentrated is advanced-node demand among the top customers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVlZaSnBVbUF2eHBrb2pqNHlxY0RESEJiekR5MGhWTl9xX0l2ZDM0ZFFpaEV4WW5Mc19CMDRYWGxQUUM3aW9EWU9SQWc1VGdJYjU3aGxOWmRtUlMzNEdMdDBQYWp2YU54Y2ZwZnM5SDF5TW5QOFFKc3lmSHpteDdzN1FBcnllTTdrMnZycTdmeC1rTktFcUFPLUNBUGdrTmN2Q09pdVNqSjBERDM4djhhRnVHWjhwLU1vcjBYOWZqY3RIZk1aRzl0ekw3T3ZyTzdNVEVQc2FfVUstTzREWGhqcmJyVGIteURqLV9QUzM2Y3JwOTF3a21XMW9qWDBObDQ2Y0lCZUI3dXJxV0RYcWwxWHdHbFAyTFFqQmNRWk5KbEdraUFySmtoNFZSaDZ1Y0VNX1pWb0ZFQlVYbUk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVlZaSnBVbUF2eHBrb2pqNHlxY0RESEJiekR5MGhWTl9xX0l2ZDM0ZFFpaEV4WW5Mc19CMDRYWGxQUUM3aW9EWU9SQWc1VGdJYjU3aGxOWmRtUlMzNEdMdDBQYWp2YU54Y2ZwZnM5SDF5TW5QOFFKc3lmSHpteDdzN1FBcnllTTdrMnZycTdmeC1rTktFcUFPLUNBUGdrTmN2Q09pdVNqSjBERDM4djhhRnVHWjhwLU1vcjBYOWZqY3RIZk1aRzl0ekw3T3ZyTzdNVEVQc2FfVUstTzREWGhqcmJyVGIteURqLV9QUzM2Y3JwOTF3a21XMW9qWDBObDQ2Y0lCZUI3dXJxV0RYcWwxWHdHbFAyTFFqQmNRWk5KbEdraUFySmtoNFZSaDZ1Y0VNX1pWb0ZFQlVYbUk?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Globe and Mail",
+      "title": "Taiwan Semiconductor Is Down 21% in Six Months Despite a Reported 10% Price Hike Plan. What Will It Take to Get TSM Stock Back to $400? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPVlZaSnBVbUF2eHBrb2pqNHlxY0RESEJiekR5MGhWTl9xX0l2ZDM0ZFFpaEV4WW5Mc19CMDRYWGxQUUM3aW9EWU9SQWc1VGdJYjU3aGxOWmRtUlMzNEdMdDBQYWp2YU54Y2ZwZnM5SDF5TW5QOFFKc3lmSHpteDdzN1FBcnllTTdrMnZycTdmeC1rTktFcUFPLUNBUGdrTmN2Q09pdVNqSjBERDM4djhhRnVHWjhwLU1vcjBYOWZqY3RIZk1aRzl0ekw3T3ZyTzdNVEVQc2FfVUstTzREWGhqcmJyVGIteURqLV9QUzM2Y3JwOTF3a21XMW9qWDBObDQ2Y0lCZUI3dXJxV0RYcWwxWHdHbFAyTFFqQmNRWk5KbEdraUFySmtoNFZSaDZ1Y0VNX1pWb0ZFQlVYbUk?oc=5",
+      "published": "Mon, 14 Dec 2026 16:11:23 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A price-move and stock-recovery opinion piece about TSM's share price; the only operational detail (a reported 10% price hike plan) is a secondhand report with no confirmed change to pricing, capex, or advanced-node demand, so it doesn't change the AI-chip leadership thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMihAJBVV95cUxQc0ZGLWxRdXdNZHJVcmxDVTZLU0NTbElVZ0RtTUZMUGN6WERSbGh2dVhBQy1PUmtJUW9UamFKZXM3bkhzU0dHVGY5WklPaWlwcnhneUM3ZUJ5MlVZaFo0UlpsSm90SkdoSVFpbmtfdWRtVHdxVGdMall6NTFud3pXd1VVZ2txUW5GMHZrRDNsRGhiLVNkTmJDUnhQTFFHcEVBcDlxSnFuWlBLTmxFVzEtN1NMcUpyR2cwYkk4WWtzc3R2a3pKbzMyb1NFTmoyUWdXMUZFb0h6dDBMWDdWTWNTN0JtWlg2OEFtamhSLW02WGpZeG5qOFVHVnFQRTE2SW1qb0JkMw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQc0ZGLWxRdXdNZHJVcmxDVTZLU0NTbElVZ0RtTUZMUGN6WERSbGh2dVhBQy1PUmtJUW9UamFKZXM3bkhzU0dHVGY5WklPaWlwcnhneUM3ZUJ5MlVZaFo0UlpsSm90SkdoSVFpbmtfdWRtVHdxVGdMall6NTFud3pXd1VVZ2txUW5GMHZrRDNsRGhiLVNkTmJDUnhQTFFHcEVBcDlxSnFuWlBLTmxFVzEtN1NMcUpyR2cwYkk4WWtzc3R2a3pKbzMyb1NFTmoyUWdXMUZFb0h6dDBMWDdWTWNTN0JtWlg2OEFtamhSLW02WGpZeG5qOFVHVnFQRTE2SW1qb0JkMw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "24/7 Wall St.",
+      "title": "Taiwan Semiconductor Is Down 21% in Six Months Despite a Reported 10% Price Hike Plan. What Will It Take to Get TSM Stock Back to $400? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQc0ZGLWxRdXdNZHJVcmxDVTZLU0NTbElVZ0RtTUZMUGN6WERSbGh2dVhBQy1PUmtJUW9UamFKZXM3bkhzU0dHVGY5WklPaWlwcnhneUM3ZUJ5MlVZaFo0UlpsSm90SkdoSVFpbmtfdWRtVHdxVGdMall6NTFud3pXd1VVZ2txUW5GMHZrRDNsRGhiLVNkTmJDUnhQTFFHcEVBcDlxSnFuWlBLTmxFVzEtN1NMcUpyR2cwYkk4WWtzc3R2a3pKbzMyb1NFTmoyUWdXMUZFb0h6dDBMWDdWTWNTN0JtWlg2OEFtamhSLW02WGpZeG5qOFVHVnFQRTE2SW1qb0JkMw?oc=5",
+      "published": "Mon, 14 Dec 2026 15:57:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a stock price-performance and opinion piece about TSM's share price decline and a reported price hike plan, which is a short-term price move rather than a change to TSMC's competitive advantage, capital decisions, or long-term earnings power for the AI-chip thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUE9CRmNBdVpETUxjTFpheHRzVkVSTFhXSU1pUzlGZVBfX09xVE1CWjFFWmtuV1lQd0IyVXR0eU5taDFja2FyLVQ4c1AyTDhoSTZTSmlRaFVkbXFERU1UeWNjZ01qbS02NlhWYTZKMllBRGZxOGVubUxraEZqZnpzcVBlMDlJblR3TmtNZkgtcDhvUXhRVTJaMmt2ZEdlMzdxbHdNVEFuTENzcjdWMEtFQXhNMVVWVFo0MTV4Yw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUE9CRmNBdVpETUxjTFpheHRzVkVSTFhXSU1pUzlGZVBfX09xVE1CWjFFWmtuV1lQd0IyVXR0eU5taDFja2FyLVQ4c1AyTDhoSTZTSmlRaFVkbXFERU1UeWNjZ01qbS02NlhWYTZKMllBRGZxOGVubUxraEZqZnpzcVBlMDlJblR3TmtNZkgtcDhvUXhRVTJaMmt2ZEdlMzdxbHdNVEFuTENzcjdWMEtFQXhNMVVWVFo0MTV4Yw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "TA-35 Closes 0.66% Lower at 4,201.23 as Banks Weigh - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUE9CRmNBdVpETUxjTFpheHRzVkVSTFhXSU1pUzlGZVBfX09xVE1CWjFFWmtuV1lQd0IyVXR0eU5taDFja2FyLVQ4c1AyTDhoSTZTSmlRaFVkbXFERU1UeWNjZ01qbS02NlhWYTZKMllBRGZxOGVubUxraEZqZnpzcVBlMDlJblR3TmtNZkgtcDhvUXhRVTJaMmt2ZEdlMzdxbHdNVEFuTENzcjdWMEtFQXhNMVVWVFo0MTV4Yw?oc=5",
+      "published": "Tue, 15 Dec 2026 21:49:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily market wrap on the TA-35 index moving 0.66% with banks weighing, a short-term price move that does not change Bank Leumi's profitability, capital return, or balance sheet thesis, and the headline does not show any Leumi-specific news.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE02UmRzZ0ZZbVFKdUc2WVRQRFZIRzNVQmhjd0lhU29UakNaVEhNNXFaamd5LWNwd21vSnRnbmtCdnpWRUQ3WVRYV3Eydm9uZURVSDQ1UjgyQm9PZ2NUbWNnYlFqNktzN0syd0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02UmRzZ0ZZbVFKdUc2WVRQRFZIRzNVQmhjd0lhU29UakNaVEhNNXFaamd5LWNwd21vSnRnbmtCdnpWRUQ3WVRYV3Eydm9uZURVSDQ1UjgyQm9PZ2NUbWNnYlFqNktzN0syd0E?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "הבורסה רוכשת את השליטה בחברת הסליקה מס\"ב ב-146 מיליון שקל - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02UmRzZ0ZZbVFKdUc2WVRQRFZIRzNVQmhjd0lhU29UakNaVEhNNXFaamd5LWNwd21vSnRnbmtCdnpWRUQ3WVRYV3Eydm9uZURVSDQ1UjgyQm9PZ2NUbWNnYlFqNktzN0syd0E?oc=5",
+      "published": "Tue, 15 Dec 2026 17:27:44 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about the Tel Aviv Stock Exchange acquiring control of clearing firm Mas Av (Meitav/MSB) for NIS 146 million, which does not appear to involve Bank Leumi, so it does not bear on the thesis of strong profitability and capital return at Leumi.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DSG9SUktvbWpPajRPQmozaDJhRThDVlcwZ01QNm1Gck9QYjJ1dmZrTWJPYTAtZFI5a2xMenFnand2aFRObndDZWlzbFZYc1plX2poaG51MVhwZmJUb2VmMld2V2liamRsVWdV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DSG9SUktvbWpPajRPQmozaDJhRThDVlcwZ01QNm1Gck9QYjJ1dmZrTWJPYTAtZFI5a2xMenFnand2aFRObndDZWlzbFZYc1plX2poaG51MVhwZmJUb2VmMld2V2liamRsVWdV?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "הבורסה רוכשת את השליטה בחברת הסליקה מס\"ב ב-146 מיליון שקל - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DSG9SUktvbWpPajRPQmozaDJhRThDVlcwZ01QNm1Gck9QYjJ1dmZrTWJPYTAtZFI5a2xMenFnand2aFRObndDZWlzbFZYc1plX2poaG51MVhwZmJUb2VmMld2V2liamRsVWdV?oc=5",
+      "published": "Tue, 15 Dec 2026 17:27:44 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about the Tel Aviv Stock Exchange acquiring control of payments clearing firm Mas Av (Masav) for NIS 146 million, which does not appear to involve Bank Leumi directly; it is at most sector context for Israeli banking and does not touch the thesis on Leumi's profitability, capital return, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmV1cm83dEFpTm9VaVAzSzBJS0FjMnZLV0w3WFo4U1NGUG8tWlRPcnBrWjY0SkIzdHI0OWFPWkRRX0FuZmNoY2JQVEgxT3RTclJFY1pSTTFtcndUSDdHTVNjOTFmSkZFbTJXZFBGVUtjNk9Ea3FEMGVmS1FRbW5ta0tlMUNwR1h5cDZDbTIyc3A5UzlQTHJoVGVyeUs1azhzT3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmV1cm83dEFpTm9VaVAzSzBJS0FjMnZLV0w3WFo4U1NGUG8tWlRPcnBrWjY0SkIzdHI0OWFPWkRRX0FuZmNoY2JQVEgxT3RTclJFY1pSTTFtcndUSDdHTVNjOTFmSkZFbTJXZFBGVUtjNk9Ea3FEMGVmS1FRbW5ta0tlMUNwR1h5cDZDbTIyc3A5UzlQTHJoVGVyeUs1azhzT3c?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Mercom Capital Group",
+      "title": "Linea Energy Secures $350 Million Corporate Credit Facility from Six Banks - Mercom Capital Group",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmV1cm83dEFpTm9VaVAzSzBJS0FjMnZLV0w3WFo4U1NGUG8tWlRPcnBrWjY0SkIzdHI0OWFPWkRRX0FuZmNoY2JQVEgxT3RTclJFY1pSTTFtcndUSDdHTVNjOTFmSkZFbTJXZFBGVUtjNk9Ea3FEMGVmS1FRbW5ta0tlMUNwR1h5cDZDbTIyc3A5UzlQTHJoVGVyeUs1azhzT3c?oc=5",
+      "published": "Tue, 15 Dec 2026 12:39:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Linea Energy's $350M credit facility from six banks, not Bank Hapoalim, so it does not bear on the bank's profitability, capital return, or balance sheet thesis.",
+    "headline_only": true
   }
 }

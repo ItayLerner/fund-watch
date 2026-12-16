@@ -12,12 +12,12 @@
     "text": "Needham cut its Nova target to $400 from $420 and kept Buy, the fourth sell-side target cut since October after Barclays ($500), Jefferies ($460) and a Citigroup downgrade to Neutral ($415); no reasons are given. The stock opened at $323.10, well below its 52-week high of $615.99."
   },
   "Camtek": {
-    "key": "22aede1c1ade9e25eba95075eb01c87fe04facda",
-    "text": "Sentiment turned negative: Goldman reportedly downgraded Camtek to Sell with a $105 target (several headlines agree), and Needham, while keeping Buy, cut its target to $120. Separately, the proposed MATCH Act could reach Camtek's China inspection and service business (49% of 2025 revenue), while Priortech bought about $16M of stock."
+    "key": "bcd3fe296c93f79651491a97669b33ad693a7535",
+    "text": "Street turned more cautious: Goldman downgraded Camtek to Sell with a $105 target (headlines), and Needham, while keeping Buy, cut its target to $120. Priortech, the controlling holder, bought about $16M of stock near lows, lifting its stake to 20.94%, even as insiders sold."
   },
   "TSMC": {
-    "key": "0ce312c926cc50e765569f18b01ca85661fdeb0a",
-    "text": "TSMC broke ground on its fifth Phoenix fab with Trump attending, taking the White House's stated US investment total to $265bn; November revenue rose 63.5% YoY to NT$561.91bn. Separately, College Station ISD approved JETI terms for a proposed $22.6B Texas fab, though TSMC has not committed."
+    "key": "dbe4d0ba7cab55f1b7c78a739505b31b4a4b9ac2",
+    "text": "TSMC broke ground on its fifth Phoenix fab, adding $100bn for a total US commitment above $265bn, including at least two advanced packaging fabs; one headline says TSMC clarified the total stays at $265bn. November revenue rose 63.5% YoY, and TSMC filed a Texas JETI application for a potential $22.6B Brazos County fab."
   },
   "Menif Financial Services": {
     "key": "cf0bdcd5c6e1d1a99410ed625e8ccaae67f54642",
@@ -28,8 +28,8 @@
     "text": "Leumi Partners is in advanced talks to buy ~10% of Tnuva at ~NIS 12bn; several headlines say an MOU was signed for NIS 1.2bn. Leumi cancelled CEO Friedman's Leumi Partners-linked options after the Supervisor's clarification; ratings were affirmed or assigned unchanged, and Leumi is planning CoCo, bond and CP issuance of up to ILS 2.1bn."
   },
   "Bank Hapoalim": {
-    "key": "ee6457106a9c77f4ec6631469cfba273e8221e91",
-    "text": "Bit will raise its receiving fee to 1.1% from 0.8% from 1 January 2027, its second hike in eight months, while Paybox accuses Hapoalim of stalling interoperability and the Bank of Israel examines the dispute over Hapoalim's bid to charge for the link. Moody's affirmed Baa1/P-2, stable, noting 15% loan growth and CET1 only 60bp above target; Bit head Zeev Hugi is leaving."
+    "key": "6b47c96388add1a5e78dcd93c8948e4c7fb1bef7",
+    "text": "Bit will lift its receiving fee to 1.1% from 1 January 2027, its second hike in eight months, hitting about 9% of users; Bit head Zeev Hugi is leaving. Moody's affirmed Baa1/stable, flagging 15% loan growth, NIM at 2.4% and CET1 only 60bp above target."
   },
   "Enlight Renewable Energy": {
     "key": "4b9b6c640181a3a289aa327e2249a1ca5ff8e371",
