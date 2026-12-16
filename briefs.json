@@ -38047,5 +38047,552 @@
     "tier": "noise",
     "reason": "The headline concerns Linea Energy's $350M credit facility from six banks, not Bank Hapoalim, so it does not bear on the bank's profitability, capital return, or balance sheet thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb241Y1U2ZmFxSGc3VkhUNEJiTzVBWnBzNjNpTlZRc2hsOEN2c09PdzUwb3Uxbm1FM2pPRUNPRUxGM3pIb3hVSml1eHg3MEY3dTdYN3pQUlRQamVUNnY3NFppRDVpQVUwZm9IeVpzdWY3bTdYdE5Qai1mMlZBbFBNZ1BZUEc1WDZ0MzBQaEZ2dHpRMUVVMjNnc3drbnJaUHV0dTFmSkNpS29ZRmdxR0pISXY2Q0plMWwzem1zMWJ5ckRQMGw4NElINVlDZGZLVkNmRFBnX05EYmQyLV9zZWpV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb241Y1U2ZmFxSGc3VkhUNEJiTzVBWnBzNjNpTlZRc2hsOEN2c09PdzUwb3Uxbm1FM2pPRUNPRUxGM3pIb3hVSml1eHg3MEY3dTdYN3pQUlRQamVUNnY3NFppRDVpQVUwZm9IeVpzdWY3bTdYdE5Qai1mMlZBbFBNZ1BZUEc1WDZ0MzBQaEZ2dHpRMUVVMjNnc3drbnJaUHV0dTFmSkNpS29ZRmdxR0pISXY2Q0plMWwzem1zMWJ5ckRQMGw4NElINVlDZGZLVkNmRFBnX05EYmQyLV9zZWpV?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "1News.az",
+      "title": "\"Falklands vs Malvinas\": AnewZ TV channel makes documentary about oil standoff in the South Atlantic - VIDEO - 1News.az",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb241Y1U2ZmFxSGc3VkhUNEJiTzVBWnBzNjNpTlZRc2hsOEN2c09PdzUwb3Uxbm1FM2pPRUNPRUxGM3pIb3hVSml1eHg3MEY3dTdYN3pQUlRQamVUNnY3NFppRDVpQVUwZm9IeVpzdWY3bTdYdE5Qai1mMlZBbFBNZ1BZUEc1WDZ0MzBQaEZ2dHpRMUVVMjNnc3drbnJaUHV0dTFmSkNpS29ZRmdxR0pISXY2Q0plMWwzem1zMWJ5ckRQMGw4NElINVlDZGZLVkNmRFBnX05EYmQyLV9zZWpV?oc=5",
+      "published": "Tue, 15 Dec 2026 05:19:09 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A documentary on the Falklands/Malvinas oil standoff touches the Sea Lion development thesis through sovereignty and political tension, but it is media commentary and does not itself change project financing, timing, or legal risk.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Falklands documentary recaps Sea Lion legal fight: ITLOS rejected Argentina's drilling-ban request on Nov 28; Milei government plans new criminal suits against project executives",
+      "summary": "AnewZ's documentary trailer on the UK–Argentina dispute restates that Navitas targets first oil at Sea Lion in March 2028, with harbor dredging and worker housing already underway in Port Stanley. It notes the International Tribunal for the Law of the Sea rejected Argentina's request for a temporary drilling ban on November 28 but left sovereignty open. On December 10 the Milei administration said it intends to file new criminal lawsuits against the heads of the participating companies.",
+      "why_it_matters": "The ITLOS ruling removes the near-term injunction risk to the 2028 first-oil schedule. The renewed criminal-suit threat aimed at executives and partners mainly matters for Sea Lion financing, lender and contractor appetite, and partner cohesion, not for the physical schedule.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Navitas plans first oil at Sea Lion in March 2028; preparatory work has started in Port Stanley.",
+          "quote": "Navitas Petroleum plans to begin oil production there in March 2028. Preparatory work is already underway in Port Stanley: the harbor bottom is being dredged and housing for workers is being arranged.",
+          "verified": true
+        },
+        {
+          "claim": "ITLOS rejected Argentina's request for a provisional drilling ban on Nov 28 and left sovereignty unresolved; on Dec 10 Argentina announced plans for new criminal lawsuits against company heads.",
+          "quote": "After the International Tribunal for the Law of the Sea rejected Argentina's request for a temporary ban on drilling on November 28 (leaving the question of sovereignty open), the administration of President Javier Milei announced on December 10 its intention to file new criminal lawsuits against the heads of the companies participating in the project.",
+          "verified": true
+        },
+        {
+          "claim": "Argentina holds that drilling without its consent is illegal because the field sits on its continental shelf.",
+          "quote": "Argentina's position: the Sea Lion field is located on the Argentine continental shelf, and therefore drilling without the consent of Buenos Aires is illegal.",
+          "verified": true
+        },
+        {
+          "claim": "An Argentine former defense official said previous governments failed to enforce sanctions, which allowed the project to advance.",
+          "quote": "previous governments failed to ensure proper enforcement of sanctions, allowing the project to move forward",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have the Argentine criminal suits or sanctions threats affected lender, contractor or FPSO-provider terms or willingness to participate in Sea Lion financing?",
+        "Is March 2028 first oil still the base case, and what contractual protections are in place if Argentina escalates against partners or service providers?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a trailer for a TV documentary. It restates events that were already public: the ITLOS rejection of Argentina's provisional drilling-ban request on Nov 28, the Milei government's Dec 10 announcement of new criminal suits against company heads, and Navitas's March 2028 first-oil target. It reports no new ruling, contract, financing or schedule change, so it does not reach material under the recap rule. It is still useful context on the main thesis risk to Sea Lion, namely the Argentine legal and political pressure on executives and partners, so worth_a_look fits better than noise. Agent A's key facts and quotes match the source. Its why_it_matters reads the ITLOS rejection as removing near-term injunction risk, which is reasonable interpretation rather than a factual claim. Its reference to the suits targeting 'executives and partners' is a loose but fair paraphrase of 'heads of the companies participating in the project.' The brief contains no wrong numbers and no invented claims."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQkZmaXMxWDhpREhDYmJrRmxJVlc3cjNQNWh4Y3dheVpiTEljZnhwODdJbjhyU0xYcDhfQ25xQmZSZ2tsS2lTZThPdzAycEtDYVgxNmtMeUNHLVluUWhvYmxsT3BTOFYxaS10cUQ4X2lXbFZEQXo2bUh5akRMQllSWDZTVUdPc2t4Z2FFVXdhVGUwZzlWNWI0SFZVcjA5RE1HSjBBMg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQkZmaXMxWDhpREhDYmJrRmxJVlc3cjNQNWh4Y3dheVpiTEljZnhwODdJbjhyU0xYcDhfQ25xQmZSZ2tsS2lTZThPdzAycEtDYVgxNmtMeUNHLVluUWhvYmxsT3BTOFYxaS10cUQ4X2lXbFZEQXo2bUh5akRMQllSWDZTVUdPc2t4Z2FFVXdhVGUwZzlWNWI0SFZVcjA5RE1HSjBBMg?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Around Prague",
+      "title": "UK Falklands Retaliation Plan Against Argentina: What Is Reported - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQkZmaXMxWDhpREhDYmJrRmxJVlc3cjNQNWh4Y3dheVpiTEljZnhwODdJbjhyU0xYcDhfQ25xQmZSZ2tsS2lTZThPdzAycEtDYVgxNmtMeUNHLVluUWhvYmxsT3BTOFYxaS10cUQ4X2lXbFZEQXo2bUh5akRMQllSWDZTVUdPc2t4Z2FFVXdhVGUwZzlWNWI0SFZVcjA5RE1HSjBBMg?oc=5",
+      "published": "Fri, 11 Dec 2026 15:13:09 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline concerns a UK-Falklands-Argentina dispute, which could bear on Sea Lion development risk, but it is a vague, unverified item from a low-quality source that does not name Navitas Petroleum and gives no clear new regulatory, legal, or financing development.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3FjV0pqYTVTUlYyM0puZ241bUw1c1FRcV9xWU5HTnhONFgxc2FmX3ZHNTkwY0RiRUVFRldkTDA3NnFtN19JclVHcEFKNF9OVktkbnhEWVk0VHNLblhlQU1pU2Q5cWxkUms3VFNwRVJlbFc4Y1VuQU1QejN4Z2x5emdpMHhWMXJQQVpOUkZXczZyWThicTBxVE44dktSR1F1UFhhYlUzbnpDZ3RiLUE1WFljaw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3FjV0pqYTVTUlYyM0puZ241bUw1c1FRcV9xWU5HTnhONFgxc2FmX3ZHNTkwY0RiRUVFRldkTDA3NnFtN19JclVHcEFKNF9OVktkbnhEWVk0VHNLblhlQU1pU2Q5cWxkUms3VFNwRVJlbFc4Y1VuQU1QejN4Z2x5emdpMHhWMXJQQVpOUkZXczZyWThicTBxVE44dktSR1F1UFhhYlUzbnpDZ3RiLUE1WFljaw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "scanx.trade",
+      "title": "Nova Ltd Q3 revenue rises 28% to $287.8M on strong memory demand - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ3FjV0pqYTVTUlYyM0puZ241bUw1c1FRcV9xWU5HTnhONFgxc2FmX3ZHNTkwY0RiRUVFRldkTDA3NnFtN19JclVHcEFKNF9OVktkbnhEWVk0VHNLblhlQU1pU2Q5cWxkUms3VFNwRVJlbFc4Y1VuQU1QejN4Z2x5emdpMHhWMXJQQVpOUkZXczZyWThicTBxVE44dktSR1F1UFhhYlUzbnpDZ3RiLUE1WFljaw?oc=5",
+      "published": "Tue, 15 Dec 2026 02:55:08 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Nova's Q3 revenue up 28% to $287.8M on strong memory demand is an earnings result that bears directly on the AI-driven process-control demand thesis and the company's long-term earnings power, though the headline alone does not show whether it beat guidance or expectations.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVXItRWoxLUlheG1mWENmUlhJRGlTeFBSY3o1c0F2N0QtSnVsZ0ZsOTBQV184U21CNjFUSEhNaU5nT2x3RER5VmxKMmhIc1lMX3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVXItRWoxLUlheG1mWENmUlhJRGlTeFBSY3o1c0F2N0QtSnVsZ0ZsOTBQV184U21CNjFUSEhNaU5nT2x3RER5VmxKMmhIc1lMX3c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "kalkine.ca",
+      "title": "(: -NOVA LTD) Share Price, -NOVA LTD Stock News, -NOVA LTD Share Price & Updates - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiVXItRWoxLUlheG1mWENmUlhJRGlTeFBSY3o1c0F2N0QtSnVsZ0ZsOTBQV184U21CNjFUSEhNaU5nT2x3RER5VmxKMmhIc1lMX3c?oc=5",
+      "published": "Fri, 11 Dec 2026 20:48:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock-quote and price-update page for NOVA LTD from kalkine.ca with no substantive news on the company's AI process-control demand, guidance, customers, export controls, or competition, so it is not actionable for the Nova thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHd1pVWnJKWFNhS1U1VTRlS1JVbU05UnI0N21NZGtwS0h1T1pRaVlvYk9wQlFadXN3bFZBVlhXWE95VEcyNTFsZVNRMWV6aXFsYlEtbF9laTMzaHFPUWVFZVQ5dTB0b1hjWXZ4MTRiZ2tHSzMxX3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHd1pVWnJKWFNhS1U1VTRlS1JVbU05UnI0N21NZGtwS0h1T1pRaVlvYk9wQlFadXN3bFZBVlhXWE95VEcyNTFsZVNRMWV6aXFsYlEtbF9laTMzaHFPUWVFZVQ5dTB0b1hjWXZ4MTRiZ2tHSzMxX3c?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 160.000 call (NVMI261218C00160000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHd1pVWnJKWFNhS1U1VTRlS1JVbU05UnI0N21NZGtwS0h1T1pRaVlvYk9wQlFadXN3bFZBVlhXWE95VEcyNTFsZVNRMWV6aXFsYlEtbF9laTMzaHFPUWVFZVQ5dTB0b1hjWXZ4MTRiZ2tHSzMxX3c?oc=5",
+      "published": "Tue, 15 Dec 2026 22:53:51 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for an NVMI options contract, a routine price-chart page with no news on Nova's process-control business, guidance, orders, export exposure, or competition relevant to the AI-driven semiconductor thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nankxSzd1bE5JNWhyWHZQS0lNR2htZDNpVy1FUDJDQjJ4S0RocGNJNXdCaFY5M1BQUVdFbnpRMEpmNGxhWF9xRUFFdnRqclhDcm5vVENrb0xHSkxkN1NoUWlBUE1oXzc3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nankxSzd1bE5JNWhyWHZQS0lNR2htZDNpVy1FUDJDQjJ4S0RocGNJNXdCaFY5M1BQUVdFbnpRMEpmNGxhWF9xRUFFdnRqclhDcm5vVENrb0xHSkxkN1NoUWlBUE1oXzc3?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "ועדת חקירה? משרד מבקר המדינה עדיין חוקר את המוכנות לנובה ולהגנת העוטף - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nankxSzd1bE5JNWhyWHZQS0lNR2htZDNpVy1FUDJDQjJ4S0RocGNJNXdCaFY5M1BQUVdFbnpRMEpmNGxhWF9xRUFFdnRqclhDcm5vVENrb0xHSkxkN1NoUWlBUE1oXzc3?oc=5",
+      "published": "Wed, 16 Dec 2026 09:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline's 'Nova' refers to the Nova festival attacked on October 7 in the State Comptroller's preparedness probe, not Nova Ltd., so it has no bearing on the semiconductor process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXpYWDJRbXhDZG1mS0Q2cUplNExsMXpxbTVjNzYwUHg0NlVMSjRVNVRKZW5aUlFMSjNIdTBhbWFvbmR4NWFzT0xBc2hkMWRYekJ0QkVlbFRLdG81SjZtZTZ0UXJjSE80VWZRaGZxUnNCZHRCbjJiS2hYa3BtU0ZKeEt1cURVbnRVbUFBQUQ5X3VQZEhjUDJZVTFRRjNJU2hfZ3dYa1diX1k5TUlDb1F4TEJUTDZtVm9IeXZzeXRnN0NGaGFlVFdZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXpYWDJRbXhDZG1mS0Q2cUplNExsMXpxbTVjNzYwUHg0NlVMSjRVNVRKZW5aUlFMSjNIdTBhbWFvbmR4NWFzT0xBc2hkMWRYekJ0QkVlbFRLdG81SjZtZTZ0UXJjSE80VWZRaGZxUnNCZHRCbjJiS2hYa3BtU0ZKeEt1cURVbnRVbUFBQUQ5X3VQZEhjUDJZVTFRRjNJU2hfZ3dYa1diX1k5TUlDb1F4TEJUTDZtVm9IeXZzeXRnN0NGaGFlVFdZ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Stock Traders Daily",
+      "title": "CAMT Breaks Below $94.05 Support - Stock Traders Daily",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXpYWDJRbXhDZG1mS0Q2cUplNExsMXpxbTVjNzYwUHg0NlVMSjRVNVRKZW5aUlFMSjNIdTBhbWFvbmR4NWFzT0xBc2hkMWRYekJ0QkVlbFRLdG81SjZtZTZ0UXJjSE80VWZRaGZxUnNCZHRCbjJiS2hYa3BtU0ZKeEt1cURVbnRVbUFBQUQ5X3VQZEhjUDJZVTFRRjNJU2hfZ3dYa1diX1k5TUlDb1F4TEJUTDZtVm9IeXZzeXRnN0NGaGFlVFdZ?oc=5",
+      "published": "Wed, 16 Dec 2026 06:02:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a technical price-move headline about CAMT stock breaking a support level, which is a short-term price move with no change to Camtek's advanced-packaging inspection thesis, competitive position, guidance, or balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrMFlfeURUTkJyalFfS3JZTFNFWTNjMFFCLXMxMGJjSC1YOHh3QWNxUlZYWmdJRUxTb2lmUGFtRERMVURDMGxJMUd3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrMFlfeURUTkJyalFfS3JZTFNFWTNjMFFCLXMxMGJjSC1YOHh3QWNxUlZYWmdJRUxTb2lmUGFtRERMVURDMGxJMUd3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "חדשות 04",
+      "title": "חדשות 04 - בון תור קונה מתחרה מהצפון ב-130 מיליון שקל - חדשות 04",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrMFlfeURUTkJyalFfS3JZTFNFWTNjMFFCLXMxMGJjSC1YOHh3QWNxUlZYWmdJRUxTb2lmUGFtRERMVURDMGxJMUd3?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is in Hebrew about Bon Tour buying a northern competitor for 130 million shekels, a consumer/food-retail story unrelated to Camtek's semiconductor inspection business, so it does not bear on the advanced-packaging thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Reuters",
+      "title": "TSMC picks Texas for new $22.6 billion chip campus, governor says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
+      "published": "Wed, 16 Dec 2026 03:32:02 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A new $22.6 billion US chip campus is a major capital allocation and project milestone that bears directly on TSMC's capex plans and its advanced-node and packaging capacity in the US, which also ties into the US tariff and export-policy context the thesis watches.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "WSJ",
+      "title": "TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
+      "published": "Wed, 16 Dec 2026 08:59:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A $22.6 billion Texas chipmaking campus is a major capex and capacity decision that bears on TSMC's advanced-chip leadership for AI, US footprint against tariff and export pressure, and long-term capital commitments.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnhvYjVWYWw0YlAtRElGSjRUdWk4aWQxTzNxTzJ2WFFIeWJFT2JnM2I5bmhLTTQwNndvVUc1ZEM4N0dsRExfVE1wV0JsUUs4dWtrTS1kbGJjMWZkS3dWX3FpcnZLcWZ3eVdnRkhnMEJ2TDMxYTJWR3BUbE5CRDJ3Mlp4cUwtUkVWT0FQT2F3TVc0eHdtN3M4aXM5bVI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnhvYjVWYWw0YlAtRElGSjRUdWk4aWQxTzNxTzJ2WFFIeWJFT2JnM2I5bmhLTTQwNndvVUc1ZEM4N0dsRExfVE1wV0JsUUs4dWtrTS1kbGJjMWZkS3dWX3FpcnZLcWZ3eVdnRkhnMEJ2TDMxYTJWR3BUbE5CRDJ3Mlp4cUwtUkVWT0FQT2F3TVc0eHdtN3M4aXM5bVI?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVnhvYjVWYWw0YlAtRElGSjRUdWk4aWQxTzNxTzJ2WFFIeWJFT2JnM2I5bmhLTTQwNndvVUc1ZEM4N0dsRExfVE1wV0JsUUs4dWtrTS1kbGJjMWZkS3dWX3FpcnZLcWZ3eVdnRkhnMEJ2TDMxYTJWR3BUbE5CRDJ3Mlp4cUwtUkVWT0FQT2F3TVc0eHdtN3M4aXM5bVI?oc=5",
+      "published": "Fri, 11 Dec 2026 21:45:03 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Zacks-style price-performance piece about TSMC's stock returns, a short-term price move with no new information on advanced-node demand, capex, geopolitics, or the company's competitive position in AI chips.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15QlQwWm1SUkpQYkhSamNlRmVQSVY3a1psUkJwVkxCU1FMaWJfTTgxLU1nQ3p5SkNXUnF3TWN0UnNFRUVtMHVXUEkwV2F3d0ZZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15QlQwWm1SUkpQYkhSamNlRmVQSVY3a1psUkJwVkxCU1FMaWJfTTgxLU1nQ3p5SkNXUnF3TWN0UnNFRUVtMHVXUEkwV2F3d0ZZ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Singapore",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15QlQwWm1SUkpQYkhSamNlRmVQSVY3a1psUkJwVkxCU1FMaWJfTTgxLU1nQ3p5SkNXUnF3TWN0UnNFRUVtMHVXUEkwV2F3d0ZZ?oc=5",
+      "published": "Tue, 15 Dec 2026 05:57:13 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock quote and history landing page with no new news, so it gives no information about TSMC's advanced-node demand, capex, geopolitics, or balance sheet that bears on the AI manufacturing thesis.",
+    "headline_only": true
+  },
+  "maya-1789029": {
+    "item": {
+      "id": "maya-1789029",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1789029",
+      "published": "2026-12-16",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE notice of a share-count change, which could reflect a capital action affecting dilution, but it does not name Menif, so confirm it concerns Menif before treating it as a capital-raise or dilution signal for the non-bank lender thesis.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Menif buys back 4,500 shares at ILS 21.71 (ILS 97.7k); program 30.57% executed",
+      "summary": "On 15/12/2026 Menif bought 4,500 of its own shares on-exchange at ILS 21.71, for total consideration of ILS 97,695, under the repurchase program reported on 17/11/2026. Treasury (dormant) shares rose from 682,942 to 687,442, or 1.11% of issued capital. Cumulative execution of the program now stands at 30.57%.",
+      "why_it_matters": "This is routine execution of a buyback already disclosed and is immaterial in size relative to the capital base. It has no bearing on loan book growth, funding or capital adequacy.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Repurchase price per share was ILS 21.71.",
+          "quote": "שער העסקה ב שקל חדש : 21.710",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration was ILS 97,695.",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 97,695",
+          "verified": true
+        },
+        {
+          "claim": "4,500 shares were repurchased.",
+          "quote": "כמות המניות נשוא השינוי: + 4,500",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now total 687,442.",
+          "quote": "מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 687,442",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares equal 1.11% of issued capital.",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 1.11",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative execution of the buyback program is 30.57%.",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 30.57",
+          "verified": true
+        },
+        {
+          "claim": "The buyback program was reported on 17/11/2026.",
+          "quote": "תאריך הדיווח על תכנית הרכישה: 17/11/2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing is a routine immediate report of one day's execution under a buyback program already disclosed on 17/11/2026. Menif bought 4,500 shares at ILS 21.71, for ILS 97,695 in total. That is about 0.007% of the 61,750,050 issued shares. Treasury shares rose from 682,942 to 687,442 (1.11%), and the program is now 30.57% executed. Nothing changes buyback policy or size, capital allocation, leverage or the lending business, so this is noise, not worth_a_look. All of Agent A's figures match the source exactly, and its characterisation is accurate."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IX2pWVTExZDlJaTFiclJFbU5PbXUwMmNqMlg0aWdMZUx2ajNFOUhWTG81MldrNkhVRzhiMGFtSjN0cDBzYmttNE1jdUQwUV9Da01fOXh3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IX2pWVTExZDlJaTFiclJFbU5PbXUwMmNqMlg0aWdMZUx2ajNFOUhWTG81MldrNkhVRzhiMGFtSjN0cDBzYmttNE1jdUQwUV9Da01fOXh3?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "Bank Leumi le- Israel B.M. (LUMI.TA) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IX2pWVTExZDlJaTFiclJFbU5PbXUwMmNqMlg0aWdMZUx2ajNFOUhWTG81MldrNkhVRzhiMGFtSjN0cDBzYmttNE1jdUQwUV9Da01fOXh3?oc=5",
+      "published": "Tue, 15 Dec 2026 18:07:40 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance quote and price-history page for Bank Leumi with no new event, so it carries no information about the strong-profitability and capital-return thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "בנק הפועלים ובנק לאומי דיווחו על רכישות מניות בכ-20.3 מיליון שקל יחד - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16cTFtMXB3QjBlNmNpVGRLTkV4cmE3SlBueS04blFEOWI1OHlxOVZaVmhDWEZxekdyZUdBazhQcEh2SWJTSUxsSnh0cWd6cjBP?oc=5",
+      "published": "Wed, 16 Dec 2026 05:35:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Reported share purchases of about NIS 20.3M across Leumi and Hapoalim are a modest, likely insider-type signal of management confidence, relevant to the capital-decisions part of the thesis but unlikely to change the case alone.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcDA0OU5zQVFuQzRrcXlwd1pqb3A3RGM2UmwyT09lTVNRX0UyQnc1ZkliZHVqRG9zN1RkYkFpWWRqMjFWTUpRMDNmU3Z4S2FpQUlwUUVmLWctaktpLUlBUWlEY0Y2Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcDA0OU5zQVFuQzRrcXlwd1pqb3A3RGM2UmwyT09lTVNRX0UyQnc1ZkliZHVqRG9zN1RkYkFpWWRqMjFWTUpRMDNmU3Z4S2FpQUlwUUVmLWctaktpLUlBUWlEY0Y2Zw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "אחרי 92 שנה: לאומי נפרד מקופת הגמל של עובדיו שמנהלת כמעט 5 מיליארד שקל - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcDA0OU5zQVFuQzRrcXlwd1pqb3A3RGM2UmwyT09lTVNRX0UyQnc1ZkliZHVqRG9zN1RkYkFpWWRqMjFWTUpRMDNmU3Z4S2FpQUlwUUVmLWctaktpLUlBUWlEY0Y2Zw?oc=5",
+      "published": "Wed, 16 Dec 2026 09:03:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Leumi is exiting management of its employees' provident fund (about NIS 5bn), a small, non-core fee-business change that is unlikely to move the profitability or capital-return thesis on its own.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi sells 92-year-old employee provident fund (~₪5bn AUM) to Menora; consideration estimated at ₪50–70m",
+      "summary": "Menora Mivtachim Pension & Gemel is buying Leumi's employee severance and provident fund, which managed almost ₪5bn at end-October; closing is expected in 2027. The price is undisclosed, and market estimates based on past deals put it at ₪50–70m. Leumi has carried the fund's management costs, so members paid 0% fees; after the transfer they face up to 0.35%, with the fee benefit preserved for ten years.",
+      "why_it_matters": "The estimated proceeds and the end of Leumi absorbing the fund's running costs are immaterial against the bank's earnings base. Nothing here touches the profitability or capital return thesis.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Menora is acquiring Leumi's employee provident fund, which had almost ₪5bn under management at end-October.",
+          "quote": "מנורה מבטחים פנסיה וגמל רוכשת את הקופה, שנכון לסוף אוקטובר מנוהלים בה כמעט 5 מיליארד שקל.",
+          "verified": true
+        },
+        {
+          "claim": "The consideration is undisclosed; market estimates put it at ₪50–70m.",
+          "quote": "תמורת המכירה אינה ידועה לכלכליסט, אולם על פי הערכות בשוק ובהתבסס על עסקאות עבר, מדובר בסכום שנע בין 50 מיליון שקל ל-70 מיליון שקל.",
+          "verified": true
+        },
+        {
+          "claim": "Closing is expected in 2027.",
+          "quote": "העסקה צפויה לצאת לפועל ב-2027.",
+          "verified": true
+        },
+        {
+          "claim": "Leumi has historically borne the fund's management costs.",
+          "quote": "במשך יותר מתשעה עשורים היא פעלה כקופה מפעלית, כשהבנק נושא בהוצאות ניהולה והעובדים נהנים מפטור מלא מדמי ניהול.",
+          "verified": true
+        },
+        {
+          "claim": "Members will move from 0% fees to up to 0.35% of assets.",
+          "quote": "לאחר המעבר למנורה מבטחים הם צפויים לשלם דמי ניהול של עד 0.35% מהצבירה.",
+          "verified": true
+        },
+        {
+          "claim": "The fund had net outflows of about ₪459m in the first ten months of 2026.",
+          "quote": "בעשרת החודשים הראשונים של 2026 נרשמה בקופה צבירה שלילית של כ-459 מיליון שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "Leumi is selling its employee provident fund (about ₪5bn AUM) to Menora for an estimated ₪50–70m, with closing expected in 2027. This is an employee-benefit vehicle, not a revenue line of the bank. The estimated proceeds and the end of Leumi carrying the fund's running costs are trivial against Leumi's earnings base. Nothing here affects competitive position, leverage, capital return or long-term earnings power, and most of the article is about the challenges Menora inherits. Noise is appropriate. Agent A's brief matches the source on every number checked: ₪5bn AUM, ₪50–70m estimate, 2027 closing, fees moving from 0% to up to 0.35%, the ten-year fee benefit, ₪459m net outflows, and the founding 92 years ago in 1934. It contains no unsupported claims."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xSS1FaDM3T2ZEQWFBMXlLN0E2ZmNHYU1SNkwwUkZWS1Eta2ZiMVc4SERXZ09DQ2tiQ3M3MldTZm1nMnZQVUtYaXlJejU1RHpKVEJibzROcFdBMF84Vmo0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xSS1FaDM3T2ZEQWFBMXlLN0E2ZmNHYU1SNkwwUkZWS1Eta2ZiMVc4SERXZ09DQ2tiQ3M3MldTZm1nMnZQVUtYaXlJejU1RHpKVEJibzROcFdBMF84Vmo0?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "סוף עידן בבנק לאומי: מנורה משתלטת על קופות הגמל תמורת 70 מיליון שקל - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9xSS1FaDM3T2ZEQWFBMXlLN0E2ZmNHYU1SNkwwUkZWS1Eta2ZiMVc4SERXZ09DQ2tiQ3M3MldTZm1nMnZQVUtYaXlJejU1RHpKVEJibzROcFdBMF84Vmo0?oc=5",
+      "published": "Wed, 16 Dec 2026 09:37:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Leumi is selling its provident-fund (gemel) business to Menora for about NIS 70 million, a small divestiture that trims fee income and slightly shifts its business mix, with little effect on the thesis of strong profitability and capital return.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi sells 92-year-old employee provident fund (~NIS 5bn AUM) to Menora for an estimated NIS 50-70m",
+      "summary": "Leumi is selling its employees' and retirees' severance and provident fund, with almost NIS 5bn under management, to Menora Mivtachim Pension & Gemel; closing is expected during 2027. The price is undisclosed, and the NIS 50-70m figure is a market estimate based on prior deals. The bank had borne the fund's management costs, and the article also recaps Leumi Partners' earlier MOU to buy 10% of Tnuva for about NIS 1.2bn.",
+      "why_it_matters": "Even at the top of the estimate, the gain is immaterial to Leumi's earnings and capital. The only thesis-relevant angle is a small reduction in the bank's operating costs from no longer funding the fund's administration. The Tnuva stake is a prior, already-reported capital-allocation item, not new information.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi is selling its employee and retiree provident fund to Menora Mivtachim.",
+          "quote": "בנק לאומי מוכר את קופת התגמולים והפיצויים של עובדיו וגמלאיו למנורה מבטחים פנסיה וגמל",
+          "verified": true
+        },
+        {
+          "claim": "The deal is expected to close during 2027 and is valued at roughly NIS 50-70m.",
+          "quote": "העסקה, שצפויה לצאת לפועל במהלך 2027, מוערכת בכ- 50 ל-70 מיליון שקל",
+          "verified": true
+        },
+        {
+          "claim": "The fund manages almost NIS 5bn.",
+          "quote": "המהלך מביא למנורה פעילות המנהלת כמעט 5 מיליארד שקל",
+          "verified": true
+        },
+        {
+          "claim": "The bank historically bore the fund's management costs.",
+          "quote": "הבנק נשא בהוצאות ניהולה והעמיתים נהנו מדמי ניהול אפסיים",
+          "verified": true
+        },
+        {
+          "claim": "The existing fee benefit, estimated at about 0.6%, will be preserved for ten years.",
+          "quote": "ההטבה בדמי הניהול - שנאמדת בשוק בכ-0.6% - תישמר למשך עשר שנים",
+          "verified": true
+        },
+        {
+          "claim": "Recap: Leumi Partners will invest about NIS 1.2bn for 10% of Tnuva, implying a NIS 12bn valuation.",
+          "quote": "במסגרת העסקה ישקיע הבנק כ-1.2 מיליארד שקל - סכום המשקף לתנובה שווי חברה של 12 מיליארד שקל",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does Leumi retain any cost obligation for the preserved ~0.6% fee benefit over the ten-year period, and what is the net annual expense saving from exiting the fund's administration?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "Leumi is selling its employees' and retirees' provident fund to Menora for an estimated NIS 50-70m, with closing expected in 2027. Against a bank of Leumi's size, that is negligible for earnings, capital and the thesis on profitability and capital return. The fund's roughly NIS 5bn belongs to the employee members, not to the bank. The outflow trends and the 0.35% fee mainly matter to Menora, the buyer. The only Leumi-relevant angle is a small saving on the fund's administration costs. The Tnuva MOU is explicitly a recap of an earlier item, and the 25 role cuts are minor. Agent A's brief matches the source: the 92-year history, the ~NIS 5bn under management, the 2027 closing, the 50-70m market estimate, the bank having borne management costs, and the ~0.6% fee benefit kept for ten years are all accurate. A omits the outflow data and the 0.35% fee, but those details concern the buyer. Noise is the appropriate tier."
+    }
+  },
+  "maya-1789028": {
+    "item": {
+      "id": "maya-1789028",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1789028",
+      "published": "2026-12-16",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a generic TASE notice about dormant shares and a share-count change with no indication it concerns Bank Leumi, so it does not bear on the thesis of profitability, capital return, or the watch items.",
+    "headline_only": true
+  },
+  "maya-1789003": {
+    "item": {
+      "id": "maya-1789003",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1789003",
+      "published": "2026-12-16",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline (Hebrew, roughly 'dormant shares – change in number of shares', TASE notice) suggests a change in share count for Bank Hapoalim, which could bear on dilution or capital return, but the headline alone does not show whether it is material or merely administrative.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim buys back 147,324 shares for ILS 10.9m; program 19.24% executed, phase A at 81.53%",
+      "summary": "On 15/12/2026 Bank Hapoalim repurchased 147,324 shares on the TASE at an average ILS 74.24 (range ILS 73.61–75.23), totalling ILS 10.94m, under the buyback program reported on 16/11/2026. Treasury (dormant) shares rose to 35,589,889, or 2.66% of issued capital. Cumulative execution stands at 19.24% of the full four-phase program and 81.53% of phase A.",
+      "why_it_matters": "This is a routine daily execution under an already-announced program and does not change the capital-return picture. The one useful signal is pace: phase A is over 80% done within about a month, so watch for the move to phase B as confirmation that capital return is continuing.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shares bought on 15/12/2026 at an average price of ILS 74.24",
+          "quote": "שער העסקה ב שקל חדש : 74.240",
+          "verified": true
+        },
+        {
+          "claim": "147,324 shares repurchased",
+          "quote": "כמות המניות נשוא השינוי: + 147,324",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration about ILS 10.94m",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 10,937,333.76",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now total 35,589,889, equal to 2.66% of issued capital",
+          "quote": "מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 35,589,889",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative execution of the full program is 19.24%",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 19.24",
+          "verified": true
+        },
+        {
+          "claim": "Phase A of the four-phase program is 81.53% executed",
+          "quote": "שיעור הביצוע המצטבר של שלב א' בתוכנית הרכישה עומד על 81.53%.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What conditions (capital ratios, regulatory approval) govern the move from phase A to phase B of the buyback, and what is the expected timing?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing is a routine daily execution report under a buyback program already announced on 16/11/2026. It shows 147,324 shares bought at an average ILS 74.24, about ILS 10.94m in total. The program's size, terms and phases are unchanged, so it adds nothing new to the capital-return case and fits the noise tier for routine notices. Agent B's worth_a_look rating overstates it. Agent A's numbers all match the source: share count, average price, ILS 73.61–75.23 range, total consideration, 35,589,889 dormant shares at 2.66% of issued capital, 19.24% cumulative execution of the four-phase program and 81.53% of phase A. The remark that phase A is over 80% done within about a month is a fair inference from the 16/11/2026 program report date."
+    }
   }
 }
