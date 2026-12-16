@@ -39325,5 +39325,568 @@
       ],
       "explanation": "The item is macro commentary from Hapoalim's own economists. They see November CPI at -0.2% month on month and 1.4% annually, the market pricing a cut to 3.0%, and the BoI likely to wait. They keep their 12-month inflation forecast at 2.5%. The rate path matters for an Israeli bank's net interest margin and profitability, so this is relevant context. It is not a company event such as earnings, capital return, management change or regulation naming the bank, so worth_a_look is the right tier, matching both agents. Agent A's brief is otherwise accurate and its quotes check out, but it states a specific year (2027) that the source does not contain."
     }
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNi16M3drdFlPSmtPNEtxelE4aHNmVVdwdkJaTDFFcmM5Qi16Wm1nZ2hxb284cFJLYzZ5ODV0X3llUEZadHJVYnFlRkRhZ0lmT0U0dE1td2cxZGt0Q0NVMEM5NjNCMlNSM2UtNl80RkdmVnhKcGFwT2p6NXhBTUdWa21uWWRtYWFTV2RmaG1zRlFvdERaQXFMWUljY0NaakhoYWFVTVI1bmFidXM0NFFEeEY1c0lJdVRnbnd4NGZOMXhvNzgxNlNR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNi16M3drdFlPSmtPNEtxelE4aHNmVVdwdkJaTDFFcmM5Qi16Wm1nZ2hxb284cFJLYzZ5ODV0X3llUEZadHJVYnFlRkRhZ0lmT0U0dE1td2cxZGt0Q0NVMEM5NjNCMlNSM2UtNl80RkdmVnhKcGFwT2p6NXhBTUdWa21uWWRtYWFTV2RmaG1zRlFvdERaQXFMWUljY0NaakhoYWFVTVI1bmFidXM0NFFEeEY1c0lJdVRnbnd4NGZOMXhvNzgxNlNR?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Navitas Petroleum stock sets December 21 bond conversion deadline - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNi16M3drdFlPSmtPNEtxelE4aHNmVVdwdkJaTDFFcmM5Qi16Wm1nZ2hxb284cFJLYzZ5ODV0X3llUEZadHJVYnFlRkRhZ0lmT0U0dE1td2cxZGt0Q0NVMEM5NjNCMlNSM2UtNl80RkdmVnhKcGFwT2p6NXhBTUdWa21uWWRtYWFTV2RmaG1zRlFvdERaQXFMWUljY0NaakhoYWFVTVI1bmFidXM0NFFEeEY1c0lJdVRnbnd4NGZOMXhvNzgxNlNR?oc=5",
+      "published": "Wed, 16 Dec 2026 15:52:36 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A bond conversion deadline on December 21 could bring dilution or a capital-structure change relevant to the balance sheet and leverage thesis, but the headline alone does not show whether it is material, so it needs checking against the terms and the size of the conversion.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Navitas Series 4 convertible bonds: conversion window closes Dec 21, unconverted principal repaid Dec 31",
+      "summary": "Navitas filed a notice on Dec 15, 2026 setting Dec 21 as the last day to convert Series 4 bonds into participating units, at ILS 26.18372 of principal per unit after the dividend adjustment. Unconverted bonds are repaid on Dec 31, and the last trading day is Dec 16. The filing does not disclose the outstanding principal or expected conversion uptake.",
+      "why_it_matters": "This is a scheduled maturity of an existing instrument, so the outcome is either modest unit dilution or a cash outflow that cuts gross debt, depending on where units trade against the conversion price. The thesis is unaffected unless the outstanding amount is large relative to liquidity alongside Shenandoah and Sea Lion funding needs.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Series 4 bonds can be converted into participating units through December 21, 2026.",
+          "quote": "Bondholders can convert Series 4 bonds into participating units through December 21, 2026.",
+          "verified": true
+        },
+        {
+          "claim": "The conversion ratio is ILS 26.18372 of principal per participating unit, after the dividend adjustment.",
+          "quote": "every 26.18372 Israeli shekels of Series 4 bond principal can be converted into one participating unit after the dividend adjustment",
+          "verified": true
+        },
+        {
+          "claim": "Unconverted bonds are repaid at year-end.",
+          "quote": "Unconverted bonds are due for repayment on December 31, 2026.",
+          "verified": true
+        },
+        {
+          "claim": "The last trading day for the bonds is December 16, 2026.",
+          "quote": "The final trading day for the bonds is December 16, 2026.",
+          "verified": true
+        },
+        {
+          "claim": "The notice concerns only the maturity timetable, not the operating outlook.",
+          "quote": "The notice concerns the maturity and conversion timetable for Navitas Petroleum's Series 4 bonds rather than a change to the partnership's operating outlook.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much Series 4 principal was outstanding at the deadline, and how much converted versus was repaid in cash?",
+        "Was the cash repayment funded from existing liquidity or new debt, and how does it affect headroom for Sea Lion development spending?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a scheduled maturity and conversion-timetable notice for an existing Series 4 convertible bond. It sets out a conversion deadline of Dec 21, a repayment date of Dec 31, a last trading day of Dec 16, and a conversion price of ILS 26.18372 per unit. The source itself says it does not change the operating outlook. It does not disclose the outstanding principal or expected uptake, so neither the dilution nor the cash outflow can be sized. That makes this a routine event under pre-existing terms, not a new capital raise, a debt problem or a change in capital policy. It is still more than noise, because the outcome affects leverage or unit count, which is relevant to Sea Lion funding headroom. worth_a_look is appropriate. Agent B's material tier overstates a scheduled event with no new decision or unexpected outcome. Agent A's brief accurately reflects all dates, the conversion ratio and the filing date. It correctly notes the missing principal amount, and its implications are reasonable inferences rather than invented facts."
+    }
+  },
+  "maya-1789223": {
+    "item": {
+      "id": "maya-1789223",
+      "company": "Navitas Petroleum",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",
+      "url": "https://maya.tase.co.il/he/reports/1789223",
+      "published": "2026-12-16",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "A TASE filing on conversion of Series D bonds into participation units changes the capital structure, causing dilution and a shift in leverage, which bears on the balance-sheet and debt-and-refinancing watch items in the thesis, though the headline does not name the company.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Navitas: 5.87M par of Series D convertibles converted into 224,084 units; dilution about 0.2%",
+      "summary": "Between 10-15 Dec 2026, holders converted 5,867,362 par of Series D convertible bonds into 224,084 participation units. Units outstanding rose from 126,076,041 to 126,300,125. Series D outstanding fell from 24,291,089 to 18,423,727 par, and Series F, G and H bonds are unchanged.",
+      "why_it_matters": "The conversion slightly reduces debt for negligible dilution. It does not bear on Shenandoah production, Sea Lion financing or the broader leverage picture.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Conversions took place over 10-15 Dec 2026.",
+          "quote": "מתאריך 10/12/2026 עד תאריך 15/12/2026",
+          "verified": true
+        },
+        {
+          "claim": "Units outstanding rose from 126,076,041 to 126,300,125.",
+          "quote": "יתרת המחזיק בני\"ע בדיווח האחרון: 126,076,041 יתרת המחזיק בני\"ע זה לאחר השינוי: 126,300,125",
+          "verified": true
+        },
+        {
+          "claim": "224,084 new units were issued.",
+          "quote": "סך כמות ני\"ע, בה חל קיטון/גידול: 224,084",
+          "verified": true
+        },
+        {
+          "claim": "5,867,362 par of Series D convertibles was converted.",
+          "quote": "סך כמות ני\"ע, בה חל קיטון/גידול: 5,867,362",
+          "verified": true
+        },
+        {
+          "claim": "18,423,727 par of Series D remains outstanding.",
+          "quote": "יתרת המחזיק בני\"ע זה לאחר השינוי: 18,423,727",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The filing is a routine capital-register update. Between 10 and 15 Dec 2026, 5,867,362 units of Series D convertible bonds were converted into 224,084 participation units. Units outstanding rose from 126,076,041 to 126,300,125, about 0.18% dilution. Series D fell from 24,291,089 to 18,423,727. Series F, G and H (about 2.47 billion combined) and the employee options and RSUs are unchanged. This is a mechanical conversion of a small residual convertible. The debt reduction is negligible against total bonds outstanding, and the dilution is immaterial. It carries no information on Shenandoah, Sea Lion, guidance or capital policy, so it is noise. Agent A's numbers, dates and description all match the source, and its roughly 0.2% dilution figure is a fair rounding."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWpOVEIxRkdZdEM3RzU5Vmc2c2RhanhLNzVROW9zTlVzZ3dOcEpGZVRLVDJHQ3RFNE52ZzduX213N2NxR1lsQTNLb05kNFY1c0lwOGE2ZjV6RTlQZzJ2NGNpQm1Sc3BFajMybzRKNzNtLTZQd0RYNzh0Zm5JbWZwd0JGZEttc1FSWGx6SUJId0hmUXpQdVVFU2hGNllVbnpUQk1vcg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWpOVEIxRkdZdEM3RzU5Vmc2c2RhanhLNzVROW9zTlVzZ3dOcEpGZVRLVDJHQ3RFNE52ZzduX213N2NxR1lsQTNLb05kNFY1c0lwOGE2ZjV6RTlQZzJ2NGNpQm1Sc3BFajMybzRKNzNtLTZQd0RYNzh0Zm5JbWZwd0JGZEttc1FSWGx6SUJId0hmUXpQdVVFU2hGNllVbnpUQk1vcg?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "נערכים להנפקה: ניצן גולדברג ימונה למנכ\"ל ישרקו, זרוע הסחר של טיב טעם - קמעונות וצרכנות - TheMarker - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWpOVEIxRkdZdEM3RzU5Vmc2c2RhanhLNzVROW9zTlVzZ3dOcEpGZVRLVDJHQ3RFNE52ZzduX213N2NxR1lsQTNLb05kNFY1c0lwOGE2ZjV6RTlQZzJ2NGNpQm1Sc3BFajMybzRKNzNtLTZQd0RYNzh0Zm5JbWZwd0JGZEttc1FSWGx6SUJId0hmUXpQdVVFU2hGNllVbnpUQk1vcg?oc=5",
+      "published": "Wed, 16 Dec 2026 15:58:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Yishrakru, the trade arm of Tiv Taam, a different Israeli retailer, not Shufersal; it is not about Shufersal's margins, online growth, or management, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yT00ya1VVeEdfZWNWeUdCUGswbk9fOHBfWnpDSFhheUI5WFV1YXhRMC1menFwbEs0U05ubXNUT3kyMWNNR3dXYWxzbEk2TmtiN1EwV3FkdVg5M2Y2dzA5RjRCRlRSdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yT00ya1VVeEdfZWNWeUdCUGswbk9fOHBfWnpDSFhheUI5WFV1YXhRMC1menFwbEs0U05ubXNUT3kyMWNNR3dXYWxzbEk2TmtiN1EwV3FkdVg5M2Y2dzA5RjRCRlRSdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 740.000 call (NVMI270219C00740000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yT00ya1VVeEdfZWNWeUdCUGswbk9fOHBfWnpDSFhheUI5WFV1YXhRMC1menFwbEs0U05ubXNUT3kyMWNNR3dXYWxzbEk2TmtiN1EwV3FkdVg5M2Y2dzA5RjRCRlRSdw?oc=5",
+      "published": "Wed, 16 Dec 2026 14:18:32 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI Feb 2027 call option, a price and quote listing with no new fundamental information about Nova's process-control equipment business, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QbVJFb2VsR2haaHhtbENoZzlISVBNTWQ1YzViRXNaSzhCc0ZjeEM0YmxySXI2RHc1TmVkQ0VMV1ZYZW5adEYyUDNhRkZLTWticmQ3RERfWWJzVl9pTEZGWlctQnNGUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QbVJFb2VsR2haaHhtbENoZzlISVBNTWQ1YzViRXNaSzhCc0ZjeEM0YmxySXI2RHc1TmVkQ0VMV1ZYZW5adEYyUDNhRkZLTWticmQ3RERfWWJzVl9pTEZGWlctQnNGUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 860.000 call (NVMI270219C00860000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QbVJFb2VsR2haaHhtbENoZzlISVBNTWQ1YzViRXNaSzhCc0ZjeEM0YmxySXI2RHc1TmVkQ0VMV1ZYZW5adEYyUDNhRkZLTWticmQ3RERfWWJzVl9pTEZGWlctQnNGUQ?oc=5",
+      "published": "Wed, 16 Dec 2026 00:51:28 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract (Feb 2027 860 call), a price and quote listing with no news about Nova's guidance, customer orders, export rules, China exposure, or competition that bears on the process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HdWltVm5jZGxrR1o3ODRRNkZFZDI5WWRkaEpRc1N5RE8zVm12R0puUnowem9SLWZqWXBkblE2Y0h3MWhDTUROeg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HdWltVm5jZGxrR1o3ODRRNkZFZDI5WWRkaEpRc1N5RE8zVm12R0puUnowem9SLWZqWXBkblE2Y0h3MWhDTUROeg?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ערוץ 7",
+      "title": "ניצול מסיבת הנובה זכה ב-16 מיליון שקל בלוטו: \"אקנה להוריי בית בלי שידעו\" - ערוץ 7",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5HdWltVm5jZGxrR1o3ODRRNkZFZDI5WWRkaEpRc1N5RE8zVm12R0puUnowem9SLWZqWXBkblE2Y0h3MWhDTUROeg?oc=5",
+      "published": "Wed, 16 Dec 2026 09:19:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a Nova party-goer winning a lottery prize (Hebrew: a Nova festival attendee won 16 million shekels in Lotto), not about Nova Ltd. the semiconductor process-control company, so it has no bearing on AI-driven demand, guidance, customers, export controls, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0lnTDhqb1B1blE4N0NkNjRxWkdEZUlVMzJEUXpyMjBmTHVVeGJhcDh0MHBWR1hxc0JMQTA4Vi1UMl9KQ1lMWUNvWGJkVlNPSGRSb2hyNk5TbDk4THhVZ1N4UzhnWnNLOU44OUhFYUJJcm1oTEg5S200bmp5TGE3c2NzZVhrZWVLZ2pKLVRxVGhrTjEzR3NtZWx3dVlaUTBtdXVwT0JLZ09RUnJydmktTGYzRUxsR21YQnlfTGVvRlpQNmJMVmxQRVJyZ0k3Z1hVVHM3MmNhSjNHa3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0lnTDhqb1B1blE4N0NkNjRxWkdEZUlVMzJEUXpyMjBmTHVVeGJhcDh0MHBWR1hxc0JMQTA4Vi1UMl9KQ1lMWUNvWGJkVlNPSGRSb2hyNk5TbDk4THhVZ1N4UzhnWnNLOU44OUhFYUJJcm1oTEg5S200bmp5TGE3c2NzZVhrZWVLZ2pKLVRxVGhrTjEzR3NtZWx3dVlaUTBtdXVwT0JLZ09RUnJydmktTGYzRUxsR21YQnlfTGVvRlpQNmJMVmxQRVJyZ0k3Z1hVVHM3MmNhSjNHa3c?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Cantor Fitzgerald maintains Camtek at Neutral, lowers price target to $100 from $125 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM0lnTDhqb1B1blE4N0NkNjRxWkdEZUlVMzJEUXpyMjBmTHVVeGJhcDh0MHBWR1hxc0JMQTA4Vi1UMl9KQ1lMWUNvWGJkVlNPSGRSb2hyNk5TbDk4THhVZ1N4UzhnWnNLOU44OUhFYUJJcm1oTEg5S200bmp5TGE3c2NzZVhrZWVLZ2pKLVRxVGhrTjEzR3NtZWx3dVlaUTBtdXVwT0JLZ09RUnJydmktTGYzRUxsR21YQnlfTGVvRlpQNmJMVmxQRVJyZ0k3Z1hVVHM3MmNhSjNHa3c?oc=5",
+      "published": "Wed, 16 Dec 2026 11:40:22 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Cantor Fitzgerald kept a Neutral rating but cut its price target to $100 from $125; this is an analyst rating/target change with no new company fundamentals, so it is sector-level context for the AI advanced-packaging inspection thesis rather than a case-changing event.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnZ3RGpLMjdPNHFSNG43SUY0SkpjVTZ0ZzJ6SG9ITm8xYzBjbGZYMW0yb01rVC1nN09nS2g0QzdqMmFUSWJvOVlYRjVyT28zRlA3ZXlKLTUxYmtXemR0UVh1OUdKT3VKU2I4VEtJYnVsb1BfUGhEVC1ENUprenJyNndDUjh0V1NuWVd3UnVXd0ZTWXV1NnZaQWhTeDd1T1k4elk3MnN0a0diOGJhTXkxaVdlZkM?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnZ3RGpLMjdPNHFSNG43SUY0SkpjVTZ0ZzJ6SG9ITm8xYzBjbGZYMW0yb01rVC1nN09nS2g0QzdqMmFUSWJvOVlYRjVyT28zRlA3ZXlKLTUxYmtXemR0UVh1OUdKT3VKU2I4VEtJYnVsb1BfUGhEVC1ENUprenJyNndDUjh0V1NuWVd3UnVXd0ZTWXV1NnZaQWhTeDd1T1k4elk3MnN0a0diOGJhTXkxaVdlZkM?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "StreetInsider",
+      "title": "Increasing unusual put option volume: FUN LAES ABSI BHP CAMT - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnZ3RGpLMjdPNHFSNG43SUY0SkpjVTZ0ZzJ6SG9ITm8xYzBjbGZYMW0yb01rVC1nN09nS2g0QzdqMmFUSWJvOVlYRjVyT28zRlA3ZXlKLTUxYmtXemR0UVh1OUdKT3VKU2I4VEtJYnVsb1BfUGhEVC1ENUprenJyNndDUjh0V1NuWVd3UnVXd0ZTWXV1NnZaQWhTeDd1T1k4elk3MnN0a0diOGJhTXkxaVdlZkM?oc=5",
+      "published": "Tue, 15 Dec 2026 14:55:38 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A generic StreetInsider list of tickers with unusual put option volume is a short-term trading signal with no fundamental news on Camtek's advanced packaging inspection demand, competition, China exposure, or guidance.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTVhlRElhNjRXVTVtVXUxOXA0aVJUb25zTFk5OVJPTzB1V2ltajBJZ0tGTU9HenB4QlBZaGFlNm9SWGpIRmxDOWw5WWhJMjZ1RXhHZkg3Qm9LcXllZEVYZ2Etcm9IZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTVhlRElhNjRXVTVtVXUxOXA0aVJUb25zTFk5OVJPTzB1V2ltajBJZ0tGTU9HenB4QlBZaGFlNm9SWGpIRmxDOWw5WWhJMjZ1RXhHZkg3Qm9LcXllZEVYZ2Etcm9IZw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Feb 2027 60.000 put (CAMT270219P00060000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTVhlRElhNjRXVTVtVXUxOXA0aVJUb25zTFk5OVJPTzB1V2ltajBJZ0tGTU9HenB4QlBZaGFlNm9SWGpIRmxDOWw5WWhJMjZ1RXhHZkg3Qm9LcXllZEVYZ2Etcm9IZw?oc=5",
+      "published": "Wed, 16 Dec 2026 13:20:23 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract, containing no company news, guidance, orders, export or competition developments relevant to the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16NzVTY29EU2FqWjRLb3pZNm9mQ0w0N0E2bHl2OVhwNU04RkdDblI0Mm80bVIwdGNVWkhFd1lJUVE4d1o0QTM5YzgwTDRHTVdNcGdxYmRyUGN2SE4xMDJvSWc4WEk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16NzVTY29EU2FqWjRLb3pZNm9mQ0w0N0E2bHl2OVhwNU04RkdDblI0Mm80bVIwdGNVWkhFd1lJUVE4d1o0QTM5YzgwTDRHTVdNcGdxYmRyUGN2SE4xMDJvSWc4WEk?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance France",
+      "title": "Graphique interactif des capital-actions CAMT270115C00035000| Capital-actions CAMT Jan 2027 35.000 call - Yahoo Finance France",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16NzVTY29EU2FqWjRLb3pZNm9mQ0w0N0E2bHl2OVhwNU04RkdDblI0Mm80bVIwdGNVWkhFd1lJUVE4d1o0QTM5YzgwTDRHTVdNcGdxYmRyUGN2SE4xMDJvSWc4WEk?oc=5",
+      "published": "Tue, 15 Dec 2026 14:27:54 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance France options chart page for a Camtek January 2027 35 call, a derivatives quote page with no new information on advanced packaging demand, orders, guidance, export controls, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkRuU2luNm5FSnRBeFZPV291S1pBNzBTZndXVk4tLU41NGVUSkRmWDFJNFExSElpQ3Fpa1dfSWxLZHBvbkZ1SHkwU21kcDFwX2t4a3IxZGZuYmg1d1pRbVNyXzlabm94MjJJcWFuRGsxQnFEdFduX1VpWUVNMFl2UQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkRuU2luNm5FSnRBeFZPV291S1pBNzBTZndXVk4tLU41NGVUSkRmWDFJNFExSElpQ3Fpa1dfSWxLZHBvbkZ1SHkwU21kcDFwX2t4a3IxZGZuYmg1d1pRbVNyXzlabm94MjJJcWFuRGsxQnFEdFduX1VpWUVNMFl2UQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "טאואר בטירוף , נראה אם קמטק תצטרף - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkRuU2luNm5FSnRBeFZPV291S1pBNzBTZndXVk4tLU41NGVUSkRmWDFJNFExSElpQ3Fpa1dfSWxLZHBvbkZ1SHkwU21kcDFwX2t4a3IxZGZuYmg1d1pRbVNyXzlabm94MjJJcWFuRGsxQnFEdFduX1VpWUVNMFl2UQ?oc=5",
+      "published": "Wed, 16 Dec 2026 19:12:29 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a vague Hebrew sponsored piece about Tower Semiconductor's stock moves and speculation on whether Camtek will join; it contains no concrete Camtek news on guidance, orders, export rules, or competition, so it does not bear on the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BLUkwcmV0Sm9LcmxmY192SFd5TlJBS194MVYwdjRGb0U2YWg0NXdJbTRqR2dRNHhIbjRvczZSTDc0M1NvS0RIQVQwNzNlRmFhVFlndmhZMHp4WkZPZVUxOUxKOWk5dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BLUkwcmV0Sm9LcmxmY192SFd5TlJBS194MVYwdjRGb0U2YWg0NXdJbTRqR2dRNHhIbjRvczZSTDc0M1NvS0RIQVQwNzNlRmFhVFlndmhZMHp4WkZPZVUxOUxKOWk5dw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "מהפך במדיניות השבבים של טראמפ? הדיווח שמספק רוח גבית לסקטור - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BLUkwcmV0Sm9LcmxmY192SFd5TlJBS194MVYwdjRGb0U2YWg0NXdJbTRqR2dRNHhIbjRvczZSTDc0M1NvS0RIQVQwNzNlRmFhVFlndmhZMHp4WkZPZVUxOUxKOWk5dw?oc=5",
+      "published": "Wed, 16 Dec 2026 14:06:50 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline is a Hebrew-language report on a possible shift in Trump's chip policy that could tailwind the semiconductor sector, which touches the thesis on export restrictions and China exposure, but it does not name Camtek and is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Chinese readout says Trump willing to export more US chips to China; no specifics, no White House confirmation",
+      "summary": "Per China's foreign ministry and Xinhua, Trump said at a 15 Dec 2026 dinner with Xi that the US is \"ready to export more chips to China.\" The readout gave no chip types, volumes or timeline, and the White House had not confirmed the Chinese version as of the reports. Camtek rose ~4% in local trading, Nova ~5%, and AMD ~7% pre-market.",
+      "why_it_matters": "The item concerns chip exports, not inspection equipment, and it is an unconfirmed signal facing bipartisan congressional pressure to tighten controls, so it does not yet change Camtek's China revenue risk. If it becomes actual easing, it would reduce the export-restriction overhang on Camtek's China exposure.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Trump reportedly told Xi the US is willing to export more chips to China.",
+          "quote": "\"ארצות הברית מוכנה לייצא יותר שבבים לסין\"",
+          "verified": true
+        },
+        {
+          "claim": "The readout did not specify chip types, quantities or timelines.",
+          "quote": "ההודעה הסינית לא פירטה אילו סוגי שבבים מדובר",
+          "verified": true
+        },
+        {
+          "claim": "The White House had not formally confirmed the Chinese account.",
+          "quote": "בית הלבן לא פרסם (נכון למועד הדיווחים) אישור רשמי מפורט לגרסה הסינית של השיחה.",
+          "verified": true
+        },
+        {
+          "claim": "There is bipartisan pressure in Congress to tighten export restrictions.",
+          "quote": "בארה\"ב קיימת לחץ דו-מפלגתי בקונגרס להחמיר מגבלות ייצוא",
+          "verified": true
+        },
+        {
+          "claim": "Camtek rose about 4% and Nova about 5% on the news.",
+          "quote": "בשוק המקומי נובה עולה בכ-5%, קמטק מטפסת בכ-4%.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What share of current revenue and backlog is China, and have any orders been delayed or lost to licensing restrictions?",
+        "Would looser US chip-export policy change licensing for your tools at Chinese OSAT and fab customers, or are equipment controls on a separate track?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVBZUUtoQVFVOVdQTVpPQ0cxb29nLWNPVDd6U2pKWDFoNTBGVTJDcGRaVHU0MlhpWXUxMkIzOTBzMjZueDdycjhSeHVJTGlrbi1NcGx4SXNMUmhhblR0RUZPakhFQXcza1lDekVPVXRQOGhVLXBmV2lVTFJzSGVvUU1XQmNFMFZLOENtcmw5VTJLeWdTTXc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVBZUUtoQVFVOVdQTVpPQ0cxb29nLWNPVDd6U2pKWDFoNTBGVTJDcGRaVHU0MlhpWXUxMkIzOTBzMjZueDdycjhSeHVJTGlrbi1NcGx4SXNMUmhhblR0RUZPakhFQXcza1lDekVPVXRQOGhVLXBmV2lVTFJzSGVvUU1XQmNFMFZLOENtcmw5VTJLeWdTTXc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC Picks Texas’s Brazos County for Its Next $22.6 Billion Chip Campus - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMVBZUUtoQVFVOVdQTVpPQ0cxb29nLWNPVDd6U2pKWDFoNTBGVTJDcGRaVHU0MlhpWXUxMkIzOTBzMjZueDdycjhSeHVJTGlrbi1NcGx4SXNMUmhhblR0RUZPakhFQXcza1lDekVPVXRQOGhVLXBmV2lVTFJzSGVvUU1XQmNFMFZLOENtcmw5VTJLeWdTTXc?oc=5",
+      "published": "Wed, 16 Dec 2026 13:22:07 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A $22.6 billion new US campus site selection is a major capex and project milestone that directly bears on TSMC's capex plans and the US tariff/geopolitical diversification thesis for advanced-node capacity.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC confirms $22.6B Brazos County, Texas campus; Texas commits >$261M in grants, but no node, schedule or fab count",
+      "summary": "Gov. Abbott announced on Dec. 15 that TSMC chose Brazos County for a $22.6B manufacturing campus with 2,099 first-phase jobs, backed by $261M+ in state grants ($230M of it from the Texas Semiconductor Innovation Fund). The site had been signaled in state filings since late November; what is new is the official commitment, the grants and C.C. Wei's public backing, which he tied to 'immense market demand for advanced silicon.' No construction schedule, production start, process node or fab count was given, the JETI tax-limitation value is undisclosed, and the county tax abatement vote may not come until late January.",
+      "why_it_matters": "A second US manufacturing hub beyond the $265B Arizona commitment deepens TSMC's US footprint against tariff and Taiwan-concentration risk, but it adds to a capex burden that carries structurally higher US costs. Without node or timing, the effect on capacity, margins and long-term earnings power can't yet be assessed.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "TSMC chose Brazos County, Texas, for a $22.6B campus with 2,099 first-phase jobs.",
+          "quote": "Taiwan Semiconductor Manufacturing (NYSE:TSM) chose Brazos County, in the College Station area, for a $22.6 billion semiconductor manufacturing campus. The state expects 2,099 new jobs in the first phase.",
+          "verified": true
+        },
+        {
+          "claim": "State grants total more than $261M, including $230M from the semiconductor fund.",
+          "quote": "Texas awarded a $31,485,000 Texas Enterprise Fund grant, a $30,000 Veteran Created Job Bonus and a $230 million Texas Semiconductor Innovation Fund grant, which together come to more than $261 million.",
+          "verified": true
+        },
+        {
+          "claim": "No schedule, node or fab count was disclosed.",
+          "quote": "The announcement included no construction schedule, production start date, process node (the chip generation being made), or fab count.",
+          "verified": true
+        },
+        {
+          "claim": "The earlier filing proposed at least one fab on about 3,200 acres.",
+          "quote": "TSMC's earlier state filing proposed at least one fab on just over 3,200 acres.",
+          "verified": true
+        },
+        {
+          "claim": "The county tax abatement is still pending.",
+          "quote": "The county has not yet voted on TSMC's tax abatement, which could come up in late January after a 30-day notice period.",
+          "verified": true
+        },
+        {
+          "claim": "The Arizona commitment is unchanged.",
+          "quote": "TSMC's official Arizona investment remains at $265 billion.",
+          "verified": true
+        },
+        {
+          "claim": "The site was already expected from state filings.",
+          "quote": "State filings had pointed to this site since late November, so the location was expected.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $22.6B Texas campus incremental to current capex guidance and the $265B Arizona plan, or a reallocation, and what node and packaging mix is it intended for?",
+        "What US cost premium and subsidy offsets do you expect in Texas, and how do they change long-term gross margin dilution from overseas fabs?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVl9YRmFqS2NGUkQ3ZWlQOW42U3Yxd3FUNkJMU25GVzJqNnpRSklqa0tOTTFVZFY1aGpNTzVsQWxkRU8ydGVpbmZ3dmJaU2gzUXJFMnFUM2Q2Y1ZCT2xOVzE1T3M1UXNDUHNTUnNvZUJQRGdSWVRFSGl3ZXkxa2czQUItMGpwNHVqZXdGRDBBNkg2MXozMnhBM1dn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVl9YRmFqS2NGUkQ3ZWlQOW42U3Yxd3FUNkJMU25GVzJqNnpRSklqa0tOTTFVZFY1aGpNTzVsQWxkRU8ydGVpbmZ3dmJaU2gzUXJFMnFUM2Q2Y1ZCT2xOVzE1T3M1UXNDUHNTUnNvZUJQRGdSWVRFSGl3ZXkxa2czQUItMGpwNHVqZXdGRDBBNkg2MXozMnhBM1dn?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "Investors Heavily Search Taiwan Semiconductor Manufacturing Company Ltd. (TSM): Here is What You Need to Know - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVl9YRmFqS2NGUkQ3ZWlQOW42U3Yxd3FUNkJMU25GVzJqNnpRSklqa0tOTTFVZFY1aGpNTzVsQWxkRU8ydGVpbmZ3dmJaU2gzUXJFMnFUM2Q2Y1ZCT2xOVzE1T3M1UXNDUHNTUnNvZUJQRGdSWVRFSGl3ZXkxa2czQUItMGpwNHVqZXdGRDBBNkg2MXozMnhBM1dn?oc=5",
+      "published": "Wed, 16 Dec 2026 13:00:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic 'heavily searched' stock-attention piece with no new fundamental information about TSMC's advanced-node leadership, capex, Taiwan risk, or capital decisions, so it does not bear on the AI-chip manufacturing thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbm9zTHI5azdGZ3FqRnd2Ri1Bdl9KaFpoanRzZ3FHR3RnVXpTUHctNnFtSWdDZGpJRklqanV3WWFFcndmS25Gbnl3Z1ZlQTFaNERjQWk3TVd0cUQxQ1A1WFBDSEJIcW9fTm56ckhiU00wYXpKenoxUTIzWTdWTGM1TnkzRXFOUnFRVl8zTFlObEhIcFV1LTFFdGpxOXphQjdtaXN0UlJkLXREbmxRZlluMXcyb21yTnk5VlFUNFBhM1JUTU8wbEcyY3BuTQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbm9zTHI5azdGZ3FqRnd2Ri1Bdl9KaFpoanRzZ3FHR3RnVXpTUHctNnFtSWdDZGpJRklqanV3WWFFcndmS25Gbnl3Z1ZlQTFaNERjQWk3TVd0cUQxQ1A1WFBDSEJIcW9fTm56ckhiU00wYXpKenoxUTIzWTdWTGM1TnkzRXFOUnFRVl8zTFlObEhIcFV1LTFFdGpxOXphQjdtaXN0UlJkLXREbmxRZlluMXcyb21yTnk5VlFUNFBhM1JUTU8wbEcyY3BuTQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Benzinga",
+      "title": "Here's How Much $1,000 Invested In Taiwan Semiconductor 20 Years Ago Would Be Worth Today - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbm9zTHI5azdGZ3FqRnd2Ri1Bdl9KaFpoanRzZ3FHR3RnVXpTUHctNnFtSWdDZGpJRklqanV3WWFFcndmS25Gbnl3Z1ZlQTFaNERjQWk3TVd0cUQxQ1A1WFBDSEJIcW9fTm56ckhiU00wYXpKenoxUTIzWTdWTGM1TnkzRXFOUnFRVl8zTFlObEhIcFV1LTFFdGpxOXphQjdtaXN0UlJkLXREbmxRZlluMXcyb21yTnk5VlFUNFBhM1JUTU8wbEcyY3BuTQ?oc=5",
+      "published": "Fri, 11 Dec 2026 15:40:15 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a hypothetical backward-looking price-return piece with no new fundamentals, capex, guidance, or thesis-relevant development for TSMC's AI leadership, so it does not affect the long-term case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBQTYwT2tzdEJ0TmprT0ZwbzV3Vkk4cUtqd3ZPV1FvbmttT1RxNE5wQlRqUUdULUtPaEVBTkZzcGtWSG8wVFdET0RJZkVieGZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBQTYwT2tzdEJ0TmprT0ZwbzV3Vkk4cUtqd3ZPV1FvbmttT1RxNE5wQlRqUUdULUtPaEVBTkZzcGtWSG8wVFdET0RJZkVieGZw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "אחרי 92 שנה, קופת הגמל של עובדי לאומי, המנהלת כ-4.75 מיליארד שקל, עוברת למנורה מבטחים - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBQTYwT2tzdEJ0TmprT0ZwbzV3Vkk4cUtqd3ZPV1FvbmttT1RxNE5wQlRqUUdULUtPaEVBTkZzcGtWSG8wVFdET0RJZkVieGZw?oc=5",
+      "published": "Wed, 16 Dec 2026 09:14:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi loses the management of its employees' provident fund (about NIS 4.75 billion) to Menora Mivtachim, a small fee-income loss that is unlikely to change the thesis of strong profitability and capital return on its own, though it is a minor signal of asset-management competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MT1FNcy03aF85Szl3Um5FQkVzc2lGclFuaFlnakdzQVE1bzlYN1Q2bjdBUGtvQTdQTlNuQ2tpeVJpV25lWmJJNDJZaGFNMFJ0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MT1FNcy03aF85Szl3Um5FQkVzc2lGclFuaFlnakdzQVE1bzlYN1Q2bjdBUGtvQTdQTlNuQ2tpeVJpV25lWmJJNDJZaGFNMFJ0?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "כלכלני בנק הפועלים: תחזית מדד המחירים לצרכן ב 12 החודשים הקרובים - תחזית חודשית - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MT1FNcy03aF85Szl3Um5FQkVzc2lGclFuaFlnakdzQVE1bzlYN1Q2bjdBUGtvQTdQTlNuQ2tpeVJpV25lWmJJNDJZaGFNMFJ0?oc=5",
+      "published": "Wed, 16 Dec 2026 12:45:33 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a routine Funder monthly CPI forecast citing Bank Hapoalim economists (the Hebrew text refers to Bank Hapoalim, not Bank Hapoalim's own results, dividends, or capital), so it is macro commentary with no new company-specific information affecting the thesis on profitability, capital return, or credit losses.",
+    "headline_only": true
+  },
+  "maya-1789242": {
+    "item": {
+      "id": "maya-1789242",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "הנפקה לעובדים",
+      "url": "https://maya.tase.co.il/he/reports/1789242",
+      "published": "2026-12-16",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline ('Issuance to employees', TASE-published) suggests a share or option allotment to staff, which is probably routine compensation with small dilution, so it's worth checking the size against the thesis's capital-decisions focus but unlikely to change the case by itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3NiMWU2S3FCWE1GckMtQ3BxRVVodmRiM0tfazZvQU5WY3JWV2NCRVJYNHEwVWp5dEdtTUk1ZlAwYUtJNmhvNWFfVzZrSlFXS0Q4NkFER3NMMmlDSEM3cTRDMnZDREttU0JFNTQ3SE1FZld6eGMycURkLVIxUG9wWlFWUmZ3OVhMcjJZSHVtS1l1dGNCbnM4WDlmMXdjTkVTTnYwNFdKTFJVWlJPQ2Q4RmFYemFzd2w2MjBqLXJ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3NiMWU2S3FCWE1GckMtQ3BxRVVodmRiM0tfazZvQU5WY3JWV2NCRVJYNHEwVWp5dEdtTUk1ZlAwYUtJNmhvNWFfVzZrSlFXS0Q4NkFER3NMMmlDSEM3cTRDMnZDREttU0JFNTQ3SE1FZld6eGMycURkLVIxUG9wWlFWUmZ3OVhMcjJZSHVtS1l1dGNCbnM4WDlmMXdjTkVTTnYwNFdKTFJVWlJPQ2Q4RmFYemFzd2w2MjBqLXJ3?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Courier & Press",
+      "title": "Here's what's going on with data centers in the Evansville area - Courier & Press",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN3NiMWU2S3FCWE1GckMtQ3BxRVVodmRiM0tfazZvQU5WY3JWV2NCRVJYNHEwVWp5dEdtTUk1ZlAwYUtJNmhvNWFfVzZrSlFXS0Q4NkFER3NMMmlDSEM3cTRDMnZDREttU0JFNTQ3SE1FZld6eGMycURkLVIxUG9wWlFWUmZ3OVhMcjJZSHVtS1l1dGNCbnM4WDlmMXdjTkVTTnYwNFdKTFJVWlJPQ2Q4RmFYemFzd2w2MjBqLXJ3?oc=5",
+      "published": "Wed, 16 Dec 2026 15:44:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns data center developments in the Evansville area and does not appear to involve Enlight Renewable Energy, its renewable pipeline in Israel, Europe or the US, or any of the watched items, so it is not really about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PdnhFb3c2c3Z6Rl9Ta0hsZF9yLVRfY3FJS3lGY3F6bV9xbkh4SjFNdjhFOUlrSUhSdXVWaHZXQ2JGMW5VTXppd0lhWkRaX0poWnBoV0ZGclg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PdnhFb3c2c3Z6Rl9Ta0hsZF9yLVRfY3FJS3lGY3F6bV9xbkh4SjFNdjhFOUlrSUhSdXVWaHZXQ2JGMW5VTXppd0lhWkRaX0poWnBoV0ZGclg?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Israel Defense",
+      "title": "Experts Warn Israel Was on the Brink of a Severe Energy Crisis - Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PdnhFb3c2c3Z6Rl9Ta0hsZF9yLVRfY3FJS3lGY3F6bV9xbkh4SjFNdjhFOUlrSUhSdXVWaHZXQ2JGMW5VTXppd0lhWkRaX0poWnBoV0ZGclg?oc=5",
+      "published": "Wed, 16 Dec 2026 17:00:11 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a general Israeli energy-security story about a near-miss crisis and does not name Enlight Renewable Energy or any of its projects, financing, or tax-credit and subsidy policy, so it is not really about the company's pipeline thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmMyTDg1VlNfblg5NmhXX0x6dmR1SkRaUkFJRkZGZXd3WVUzSF9ldzRMWFg3XzJDc2FWbjdqcHBGeUJ3SC1wQVBPYVhrdW9mZ2ZjSnhaN3pZM2pZXzV0WmhmRkZ3bGdXR3h0SmFGeTd1OHRHZllZWi1BdGxEdkhlZU9JRGRuNm1lZ3Rn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmMyTDg1VlNfblg5NmhXX0x6dmR1SkRaUkFJRkZGZXd3WVUzSF9ldzRMWFg3XzJDc2FWbjdqcHBGeUJ3SC1wQVBPYVhrdW9mZ2ZjSnhaN3pZM2pZXzV0WmhmRkZ3bGdXR3h0SmFGeTd1OHRHZllZWi1BdGxEdkhlZU9JRGRuNm1lZ3Rn?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "InvestorPlace",
+      "title": "Dell Technologies Upgraded, MetLife Downgraded: Updated Rankings on Top Blue-Chip Stocks - InvestorPlace",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNmMyTDg1VlNfblg5NmhXX0x6dmR1SkRaUkFJRkZGZXd3WVUzSF9ldzRMWFg3XzJDc2FWbjdqcHBGeUJ3SC1wQVBPYVhrdW9mZ2ZjSnhaN3pZM2pZXzV0WmhmRkZ3bGdXR3h0SmFGeTd1OHRHZllZWi1BdGxEdkhlZU9JRGRuNm1lZ3Rn?oc=5",
+      "published": "Mon, 14 Dec 2026 21:24:53 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic blue-chip stock ranking covering Dell and MetLife, with no connection to Enlight Renewable Energy's Israel, Europe and US renewable pipeline, so it is not about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWpTSFdqS2ZNVUZzU1Vsek1vQ3NnOHRpZnp6YzFaMnliSjFqVkpMVHJ3MUc3bUJaYzR0UGFqQ182TEwxRGp5YXc4aElidUVSdzdnZDZScjdhVFIxcXlvQ0FLQkdYR21LOF9aRVB6dTR2MEJWaV83U2xMRl9QWDNiZGpJXzdTa3E0RkZzYlYzcW1sbVlkU3p3UU5NbHVOQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWpTSFdqS2ZNVUZzU1Vsek1vQ3NnOHRpZnp6YzFaMnliSjFqVkpMVHJ3MUc3bUJaYzR0UGFqQ182TEwxRGp5YXc4aElidUVSdzdnZDZScjdhVFIxcXlvQ0FLQkdYR21LOF9aRVB6dTR2MEJWaV83U2xMRl9QWDNiZGpJXzdTa3E0RkZzYlYzcW1sbVlkU3p3UU5NbHVOQQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Quantisnow",
+      "title": "Ormat Tech upgraded by Analyst with a new price target - Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOWpTSFdqS2ZNVUZzU1Vsek1vQ3NnOHRpZnp6YzFaMnliSjFqVkpMVHJ3MUc3bUJaYzR0UGFqQ182TEwxRGp5YXc4aElidUVSdzdnZDZScjdhVFIxcXlvQ0FLQkdYR21LOF9aRVB6dTR2MEJWaV83U2xMRl9QWDNiZGpJXzdTa3E0RkZzYlYzcW1sbVlkU3p3UU5NbHVOQQ?oc=5",
+      "published": "Mon, 14 Dec 2026 15:25:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Ormat Technologies, a different geothermal company, not Enlight Renewable Energy, so it is not about the company's Israel, Europe or US pipeline; at most it is a peer analyst rating change, which would be worth_a_look only if it were about a competitor, and Ormat is not a close competitor in the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtaDVhanFEMzBaTE84SGV3cFYxX0ttZmUxTXgxbm1heVZVejlhQ044MTlKUTNJLThPVDRBYUxETEI5aDRJd1dHTEpXaXhrQVJNZnpUd0FiVzNMbEpmMHBqUTB6U1ZFTjMzOUkwS2lGMXk2Ri1TMDloUUp5OWZxQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtaDVhanFEMzBaTE84SGV3cFYxX0ttZmUxTXgxbm1heVZVejlhQ044MTlKUTNJLThPVDRBYUxETEI5aDRJd1dHTEpXaXhrQVJNZnpUd0FiVzNMbEpmMHBqUTB6U1ZFTjMzOUkwS2lGMXk2Ri1TMDloUUp5OWZxQQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Wed: Tower leads TASE higher - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtaDVhanFEMzBaTE84SGV3cFYxX0ttZmUxTXgxbm1heVZVejlhQ044MTlKUTNJLThPVDRBYUxETEI5aDRJd1dHTEpXaXhrQVJNZnpUd0FiVzNMbEpmMHBqUTB6U1ZFTjMzOUkwS2lGMXk2Ri1TMDloUUp5OWZxQQ?oc=5",
+      "published": "Wed, 16 Dec 2026 16:45:35 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic TASE market-wrap headline about Tower Semiconductor leading the index, not about Enlight Renewable Energy or its renewable project pipeline, so it is not actionable for the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFAybE5DZk9zZzVXRmlob29ocG1Vb19yY1dwQi10bDBGU0dhaGtyUmRNZ3k1NWxEdGtFcTNBa1VtUEE2bi1pcXJ5dUxSOEJtVExXWmNLWnBtb2VmUzdqWGdhU3g2dVZmNm5pSTAwTTBUcEJyV3Q4N0FkVlB3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAybE5DZk9zZzVXRmlob29ocG1Vb19yY1dwQi10bDBGU0dhaGtyUmRNZ3k1NWxEdGtFcTNBa1VtUEE2bi1pcXJ5dUxSOEJtVExXWmNLWnBtb2VmUzdqWGdhU3g2dVZmNm5pSTAwTTBUcEJyV3Q4N0FkVlB3?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Tue: Banks push TASE down - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAybE5DZk9zZzVXRmlob29ocG1Vb19yY1dwQi10bDBGU0dhaGtyUmRNZ3k1NWxEdGtFcTNBa1VtUEE2bi1pcXJ5dUxSOEJtVExXWmNLWnBtb2VmUzdqWGdhU3g2dVZmNm5pSTAwTTBUcEJyV3Q4N0FkVlB3?oc=5",
+      "published": "Tue, 15 Dec 2026 17:10:53 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Headline is a generic Tel Aviv Stock Exchange market wrap about bank shares, not specific to Enlight Renewable Energy or its project pipeline, financing, or policy drivers.",
+    "headline_only": true
   }
 }

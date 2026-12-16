@@ -813,3 +813,7 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-16T13:58:18+00:00,Bank Leumi,Google News,"Bank Leumi stock: Bank weighs CoCo, bond and paper offerings - AD HOC NEWS",worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-16T13:58:30+00:00,Bank Leumi,Maya,English Translation of Rating Report published by Midroog,worth_a_look,worth_a_look,1,True,worth_a_look,True
 2026-12-16T13:58:42+00:00,Bank Hapoalim,Google News,בנק הפועלים: בנק ישראל ימתין עם הורדת הריבית לאור החלשות השקל - ספונסר,worth_a_look,worth_a_look,1,True,worth_a_look,False
+2026-12-16T19:38:12+00:00,Navitas Petroleum,Google News,Navitas Petroleum stock sets December 21 bond conversion deadline - AD HOC NEWS,worth_a_look,material,1,True,worth_a_look,True
+2026-12-16T19:38:25+00:00,Navitas Petroleum,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",noise,worth_a_look,1,True,noise,True
+2026-12-16T19:38:29+00:00,Camtek,Google News,מהפך במדיניות השבבים של טראמפ? הדיווח שמספק רוח גבית לסקטור - ספונסר,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-16T19:38:35+00:00,TSMC,Google News,TSMC Picks Texas’s Brazos County for Its Next $22.6 Billion Chip Campus - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
