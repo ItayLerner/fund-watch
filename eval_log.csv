@@ -840,3 +840,7 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-17T13:59:52+00:00,Enlight Renewable Energy,Google News,Enlight acquires German renewables developer for €370m - Globes - Israel Business News,material,material,0,False,material,True
 2026-12-17T13:59:53+00:00,Enlight Renewable Energy,Google News,אנלייט רוכשת חברה גרמנית בתחום הרוח ב-370 מיליון אירו - פורום שוק ההון הישראלי - ספונסר,noise,noise,0,False,noise,True
 2026-12-17T14:00:08+00:00,Enlight Renewable Energy,SEC EDGAR,6-K,material,material,1,True,material,True
+2026-12-17T19:41:21+00:00,Navitas Petroleum,Google News,Navitas Petroleum stock records Series 4 bond conversion - AD HOC NEWS,worth_a_look,material,1,True,worth_a_look,False
+2026-12-17T19:41:34+00:00,TSMC,Google News,"'Immense Market Demand for Advanced Silicon,' Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose",material,material,1,True,material,True
+2026-12-17T19:41:37+00:00,Bank Leumi,Google News,Bank Leumi stock: Midroog confirms larger issue limits - AD HOC NEWS,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-17T19:41:43+00:00,Enlight Renewable Energy,Google News,"Enlight Renewable Energy Ltd (ENLT) EEF Erneuerbare Energien Fabrik GmbH, - M&A Call - Slideshow - S",material,worth_a_look,1,True,material,True

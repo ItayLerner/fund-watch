@@ -42609,5 +42609,487 @@
       ],
       "explanation": "A signed SPA for a ~€374m acquisition of a 2.5 GW German development platform is M&A that directly expands the European leg of the pipeline thesis and raises leverage, so it is material. The flagged '2.06' is not an error: it is the sum of 791 MW advanced development and 1,266 MW development stage (2,057 MW ≈ 2.06 GW), so it is correctly derived. The other figures check out against the source: the €72m + €302m split, 85/314 MW stages, ~€324m net debt vs ~€336m assets, the ~€72m net debt increase since end-2025, the 10% founder stake with a five-year lock-up and put/call options, Q1 2027 closing subject to lender and EU merger clearances, and nominal seller liability with W&I recourse. The only quibble is the 'debt-funded' shorthand in the headline, which is a slight simplification rather than a misstatement."
     }
+  },
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVVWam9Ma2hHdXJBS3lpSDJOelZpX2dIRTB3bEp0OVBRbkE3RzBYSEFDcEhmdHVGaEJ4WnpEUFUxZ2pBeElhLXpnMG9yZ2o1eXNUWWdjRHh4UEJxYXBfbUoyS2pRdTFnQlNRNHlCNkVHdWhYOGtkVG9xZy1EMmVRejBhdFNvRkJGSGdfcEdCR01BZVNuajM5Sk5tcjdVdmI4QTFBd2hoTG9wcTBwaE9lYVZFSlZCTEp3UFFz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVVWam9Ma2hHdXJBS3lpSDJOelZpX2dIRTB3bEp0OVBRbkE3RzBYSEFDcEhmdHVGaEJ4WnpEUFUxZ2pBeElhLXpnMG9yZ2o1eXNUWWdjRHh4UEJxYXBfbUoyS2pRdTFnQlNRNHlCNkVHdWhYOGtkVG9xZy1EMmVRejBhdFNvRkJGSGdfcEdCR01BZVNuajM5Sk5tcjdVdmI4QTFBd2hoTG9wcTBwaE9lYVZFSlZCTEp3UFFz?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Navitas Petroleum stock records Series 4 bond conversion - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeVVWam9Ma2hHdXJBS3lpSDJOelZpX2dIRTB3bEp0OVBRbkE3RzBYSEFDcEhmdHVGaEJ4WnpEUFUxZ2pBeElhLXpnMG9yZ2o1eXNUWWdjRHh4UEJxYXBfbUoyS2pRdTFnQlNRNHlCNkVHdWhYOGtkVG9xZy1EMmVRejBhdFNvRkJGSGdfcEdCR01BZVNuajM5Sk5tcjdVdmI4QTFBd2hoTG9wcTBwaE9lYVZFSlZCTEp3UFFz?oc=5",
+      "published": "Thu, 17 Dec 2026 15:57:10 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline suggests a Series 4 bond conversion into equity, which could mean dilution or a balance-sheet change for Navitas Petroleum, but the headline alone lacks size or terms, so it needs verification against the filing before judging its effect on the Shenandoah and Sea Lion thesis and leverage.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Navitas records Series 4 convertible conversions into units ahead of 31 Dec maturity; size not disclosed",
+      "summary": "A TASE filing dated 16 Dec 2026 records conversion of Navitas' Series 4 bonds into participating units. Holders can convert through 21 Dec, and unconverted bonds are repaid on 31 Dec; the bonds last traded on 16 Dec. The item gives no converted amount, no number of new units and no residual principal to be repaid in cash.",
+      "why_it_matters": "This is the mechanical end of a known convertible: each converted bond lowers debt and adds unit dilution, and each unconverted bond is a cash outflow at a time when Sea Lion funding needs are rising. The effect on leverage and per-unit value cannot be sized until Navitas reports the final conversion take-up after 21 Dec.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TASE filing dated 16 Dec records conversion of Series 4 bonds into participating units.",
+          "quote": "A Tel Aviv Stock Exchange filing dated December 16 records the conversion of Series 4 bonds into participating units.",
+          "verified": true
+        },
+        {
+          "claim": "The conversion window runs to 21 Dec 2026.",
+          "quote": "It follows the partnership's earlier notice that holders could convert the bonds through Monday, December 21, 2026.",
+          "verified": true
+        },
+        {
+          "claim": "Unconverted bonds are repaid on 31 Dec 2026.",
+          "quote": "securities that remain unconverted after the final conversion date are due for repayment on Thursday, December 31, 2026.",
+          "verified": true
+        },
+        {
+          "claim": "The Series 4 bonds' last trading day was 16 Dec.",
+          "quote": "The Series 4 bonds had their last trading day on Wednesday, December 16, according to the exchange's corporate-action records.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What share of Series 4 principal converted, and what is the resulting increase in participating units?",
+        "How is the cash repayment of unconverted Series 4 principal on 31 Dec being funded, and does it change liquidity headroom or financing plans for Sea Lion?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": false,
+      "problems": [
+        "why_it_matters asserts that 'Sea Lion funding needs are rising'. The source says nothing about Sea Lion funding needs or their trend; it only mentions Sea Lion as part of the broader investment case. This is an unsupported claim presented as fact."
+      ],
+      "explanation": "The source describes the scheduled, mechanical end of an existing Series 4 convertible. Holders can convert through 21 Dec, unconverted bonds are repaid on 31 Dec, and the bonds last traded on 16 Dec. It gives no converted amount, no number of new units and no cash repayment figure, so neither the dilution nor the change in leverage can be sized. The article itself says this is not a new exploration or production announcement. Because the event was pre-announced and unquantified, it does not by itself change the investment case. It is worth monitoring for the final take-up and the cash outflow, which supports worth_a_look over material. Agent A's facts, quotes and dates match the source, and A correctly notes that no size is disclosed. However, A's statement that Sea Lion funding needs are rising does not appear anywhere in the source."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UR3ZIWTdvUWxic05lVTA5VjdYc2JSUEdHR2d6cmphQlh3cHpoNy1UdmlCMnZTTGpxZnR0U21Gc21IcWJoS0xYdWRxZXltOGJ5dlpRZnBwOUgySEhackwxenpiTVEzQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UR3ZIWTdvUWxic05lVTA5VjdYc2JSUEdHR2d6cmphQlh3cHpoNy1UdmlCMnZTTGpxZnR0U21Gc21IcWJoS0xYdWRxZXltOGJ5dlpRZnBwOUgySEhackwxenpiTVEzQQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Jan 2027 310.000 put (NVMI270115P00310000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UR3ZIWTdvUWxic05lVTA5VjdYc2JSUEdHR2d6cmphQlh3cHpoNy1UdmlCMnZTTGpxZnR0U21Gc21IcWJoS0xYdWRxZXltOGJ5dlpRZnBwOUgySEhackwxenpiTVEzQQ?oc=5",
+      "published": "Thu, 17 Dec 2026 13:01:11 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract (a Jan 2027 put), a price and quote listing with no news about Nova's guidance, orders, export exposure, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JQ29EVWdSWm9aOC1RUFAzSmY4b3hhdU41SWpFNWtic2ZRZ0VlU25LLWtWVllZWUtqenc0Y1RBMTNHb3JHYjVNVVN2dFA0S1JHUW5yTEZ1WWNzUlZrY0pZeEJkTUsyZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JQ29EVWdSWm9aOC1RUFAzSmY4b3hhdU41SWpFNWtic2ZRZ0VlU25LLWtWVllZWUtqenc0Y1RBMTNHb3JHYjVNVVN2dFA0S1JHUW5yTEZ1WWNzUlZrY0pZeEJkTUsyZw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 370.000 call (NVMI270219C00370000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JQ29EVWdSWm9aOC1RUFAzSmY4b3hhdU41SWpFNWtic2ZRZ0VlU25LLWtWVllZWUtqenc0Y1RBMTNHb3JHYjVNVVN2dFA0S1JHUW5yTEZ1WWNzUlZrY0pZeEJkTUsyZw?oc=5",
+      "published": "Wed, 16 Dec 2026 23:00:08 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract, a price and trading data page with no new corporate, guidance, customer, export, or competitive information bearing on Nova's process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlVQQmVqNThwTTU5VUlGWHR2SlNEV2ItQ1pRaWJQMlZicXYtZEFCcnJuUERJYk5kd3l2M3JFdjduTjVpTTEwZzBxamN1WklXZ2lTcFdITjBNMWl0S1lmMW5adDY0eTJJUENTaE45T1JMWW1NRGRiZExDRVlqZy1Qa1lWTnZDZUJpZHFPellLb0FFaTE5eUctLTl5dC1jbDROcWJkRjRKTV96SEJZWXNkcVdSU1k3YnpXcXIxVk96Zw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlVQQmVqNThwTTU5VUlGWHR2SlNEV2ItQ1pRaWJQMlZicXYtZEFCcnJuUERJYk5kd3l2M3JFdjduTjVpTTEwZzBxamN1WklXZ2lTcFdITjBNMWl0S1lmMW5adDY0eTJJUENTaE45T1JMWW1NRGRiZExDRVlqZy1Qa1lWTnZDZUJpZHFPellLb0FFaTE5eUctLTl5dC1jbDROcWJkRjRKTV96SEJZWXNkcVdSU1k3YnpXcXIxVk96Zw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Will Rising Semiconductor Complexity Boost KLAC's Long-Term Growth? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUlVQQmVqNThwTTU5VUlGWHR2SlNEV2ItQ1pRaWJQMlZicXYtZEFCcnJuUERJYk5kd3l2M3JFdjduTjVpTTEwZzBxamN1WklXZ2lTcFdITjBNMWl0S1lmMW5adDY0eTJJUENTaE45T1JMWW1NRGRiZExDRVlqZy1Qa1lWTnZDZUJpZHFPellLb0FFaTE5eUctLTl5dC1jbDROcWJkRjRKTV96SEJZWXNkcVdSU1k3YnpXcXIxVk96Zw?oc=5",
+      "published": "Thu, 17 Dec 2026 14:12:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about KLA Corporation (KLAC), not Camtek, and is a general opinion piece on semiconductor complexity, so it is not about Camtek's inspection-equipment thesis or its guidance, customers, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXlkZXQ0enhDa3YzUFpSZ2FLVy04OU1jd1kzd2V6VmFZMFNuUlVnYzJKajVTMWRqYU1vQXlQRFJDSWh0bzlsWHRfTGppR0tKX3FaYkdnT0M4c1ZldU5Wc2xqX2NpSjdmcFJ1NEdxOWdpcWExZEdLeFRaUnQ0UzZGVQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXlkZXQ0enhDa3YzUFpSZ2FLVy04OU1jd1kzd2V6VmFZMFNuUlVnYzJKajVTMWRqYU1vQXlQRFJDSWh0bzlsWHRfTGppR0tKX3FaYkdnT0M4c1ZldU5Wc2xqX2NpSjdmcFJ1NEdxOWdpcWExZEdLeFRaUnQ0UzZGVQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "קמטק גרף יומי - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXlkZXQ0enhDa3YzUFpSZ2FLVy04OU1jd1kzd2V6VmFZMFNuUlVnYzJKajVTMWRqYU1vQXlQRFJDSWh0bzlsWHRfTGppR0tKX3FaYkdnT0M4c1ZldU5Wc2xqX2NpSjdmcFJ1NEdxOWdpcWExZEdLeFRaUnQ0UzZGVQ?oc=5",
+      "published": "Thu, 17 Dec 2026 15:40:43 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew-language daily price chart from a sponsored stock-chart feed, a short-term price-move item with no new fundamentals on Camtek's AI-driven advanced packaging inspection demand, guidance, orders, export restrictions or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GekV3cmV3cFF4V0FuMVRoUGowa1VYeGVzUi1tRG8xYmxaUm1qTFBTWThocm9ZYmpTVUxOdy1iNGh3eDU5RXB1amxRWWVFNVZHNkdMSlVWSTd6TUs3OXIzdUQwaE1kZ0QxODdOVQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GekV3cmV3cFF4V0FuMVRoUGowa1VYeGVzUi1tRG8xYmxaUm1qTFBTWThocm9ZYmpTVUxOdy1iNGh3eDU5RXB1amxRWWVFNVZHNkdMSlVWSTd6TUs3OXIzdUQwaE1kZ0QxODdOVQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "טאואר קופצת ב־9%, קמטק עם 8% וסול־ג׳ל עולה ב־6%; הנאסד״ק מזנק ב־4% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GekV3cmV3cFF4V0FuMVRoUGowa1VYeGVzUi1tRG8xYmxaUm1qTFBTWThocm9ZYmpTVUxOdy1iNGh3eDU5RXB1amxRWWVFNVZHNkdMSlVWSTd6TUs3OXIzdUQwaE1kZ0QxODdOVQ?oc=5",
+      "published": "Thu, 17 Dec 2026 13:24:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Israeli market wrap headline about a daily share-price jump for Camtek alongside Tower and Sol-Gel and a Nasdaq rally; a short-term price move with no guidance, orders, export, competition, or balance-sheet content tied to the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15NnZGTFlsUVZZbHdEQ2J3RlkyMDBOUDZhbXVVRm1yTWRqWml5cjd4ekVRamF3M1hhbmYxWUVLOWxqT2dMZTQ1S3VLODF4eG5GUlRBYk9QbGNablJuRkY4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15NnZGTFlsUVZZbHdEQ2J3RlkyMDBOUDZhbXVVRm1yTWRqWml5cjd4ekVRamF3M1hhbmYxWUVLOWxqT2dMZTQ1S3VLODF4eG5GUlRBYk9QbGNablJuRkY4?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "הבורסה: טאואר מזנקת ב-14.4% בתוך יומיים, אלקטרה צונחת ב-5.75% - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15NnZGTFlsUVZZbHdEQ2J3RlkyMDBOUDZhbXVVRm1yTWRqWml5cjd4ekVRamF3M1hhbmYxWUVLOWxqT2dMZTQ1S3VLODF4eG5GUlRBYk9QbGNablJuRkY4?oc=5",
+      "published": "Thu, 17 Dec 2026 16:14:01 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This Hebrew headline is a Tel Aviv market wrap about Tower and Electra price moves and does not concern Camtek or its advanced packaging inspection thesis, so it is not actionable for the fund.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVV3dVZrTjlYTjNGX3loOHpvUzJRQ1dhdUFwd3BnOWh1UHJKaDdMaEtwTnVCVF9ENnZpNTJhTjk4R0FCc3dyRk1PUkVXNG9xQWx2VzNLd3BCQ3R5MDRGVzkxQjRoM1J2eW0xclhnQXBibkVhczhSekk0OEdnM0VmYzUyVG1wakpncVVvcWREQno0ZmM1SHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVV3dVZrTjlYTjNGX3loOHpvUzJRQ1dhdUFwd3BnOWh1UHJKaDdMaEtwTnVCVF9ENnZpNTJhTjk4R0FCc3dyRk1PUkVXNG9xQWx2VzNLd3BCQ3R5MDRGVzkxQjRoM1J2eW0xclhnQXBibkVhczhSekk0OEdnM0VmYzUyVG1wakpncVVvcWREQno0ZmM1SHc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "CoinMarketCap",
+      "title": "Taiwan Semiconductor Manufacturing Co Ltd (Derivatives) price today, 2330 to USD live price, marketcap and chart - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVV3dVZrTjlYTjNGX3loOHpvUzJRQ1dhdUFwd3BnOWh1UHJKaDdMaEtwTnVCVF9ENnZpNTJhTjk4R0FCc3dyRk1PUkVXNG9xQWx2VzNLd3BCQ3R5MDRGVzkxQjRoM1J2eW0xclhnQXBibkVhczhSekk0OEdnM0VmYzUyVG1wakpncVVvcWREQno0ZmM1SHc?oc=5",
+      "published": "Thu, 17 Dec 2026 06:23:49 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic live price and market-cap quote page for TSMC's derivatives listing, a price-level item with no new fundamentals, capex, advanced-node demand, or geopolitical content bearing on the long-term AI-chip thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMijwJBVV95cUxORFFqd0pIcFJ6VFdrZ2UxZ0VCTzV5LTdtTk5XZ3U1WWlRUVY3NTJjUGRWdnlaSFF5el9PQXZmTEdLYURWaTBLanpXbXlncmlxOXcwODdZVXlBc3dTbExqcElacVlvb3FQWHFEWEpJQVZsZU0xQUtzUkh2d1FpLUlKb1cwMHpvQ2lHWVViSlQ0cGtZMkhaZ0NNSnZ6THRMb05tUjlWc2Z5QmI2U0poLS02Y0U4UGdadk5haUtEQ1hwc0JhejNsUjF6ajdROHBFWW5kd2Z2bGkwMTdwMmFKYk9ic29KbDBLa1JYa0pNY1RBdnNEaFJDaTRKUWdtbWVaNGVCQmRYMGZXWUlxNXNxN1E0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORFFqd0pIcFJ6VFdrZ2UxZ0VCTzV5LTdtTk5XZ3U1WWlRUVY3NTJjUGRWdnlaSFF5el9PQXZmTEdLYURWaTBLanpXbXlncmlxOXcwODdZVXlBc3dTbExqcElacVlvb3FQWHFEWEpJQVZsZU0xQUtzUkh2d1FpLUlKb1cwMHpvQ2lHWVViSlQ0cGtZMkhaZ0NNSnZ6THRMb05tUjlWc2Z5QmI2U0poLS02Y0U4UGdadk5haUtEQ1hwc0JhejNsUjF6ajdROHBFWW5kd2Z2bGkwMTdwMmFKYk9ic29KbDBLa1JYa0pNY1RBdnNEaFJDaTRKUWdtbWVaNGVCQmRYMGZXWUlxNXNxN1E0?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "24/7 Wall St.",
+      "title": "'Immense Market Demand for Advanced Silicon,' Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700 - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORFFqd0pIcFJ6VFdrZ2UxZ0VCTzV5LTdtTk5XZ3U1WWlRUVY3NTJjUGRWdnlaSFF5el9PQXZmTEdLYURWaTBLanpXbXlncmlxOXcwODdZVXlBc3dTbExqcElacVlvb3FQWHFEWEpJQVZsZU0xQUtzUkh2d1FpLUlKb1cwMHpvQ2lHWVViSlQ0cGtZMkhaZ0NNSnZ6THRMb05tUjlWc2Z5QmI2U0poLS02Y0U4UGdadk5haUtEQ1hwc0JhejNsUjF6ajdROHBFWW5kd2Z2bGkwMTdwMmFKYk9ic29KbDBLa1JYa0pNY1RBdnNEaFJDaTRKUWdtbWVaNGVCQmRYMGZXWUlxNXNxN1E0?oc=5",
+      "published": "Wed, 16 Dec 2026 14:57:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Analyst price target raise by Goldman Sachs plus CEO commentary on immense advanced-node demand supports the AI chip thesis, but a target change and a 3% share move are sentiment items that do not by themselves change the investment case.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC picks Brazos County, Texas for $22.6B new fab campus; no build or production timeline given",
+      "summary": "Texas Governor Abbott announced on Dec 15 that TSMC chose Brazos County for a $22.6B semiconductor manufacturing campus, with 2,099 first-phase jobs and $261.5M in state grants ($230M TSIF plus $31.485M TEF), but no construction or production schedule. C.C. Wei framed it as driven by 'immense market demand for advanced silicon', echoing his October line that demand is 'far above our capability to supply'. Separately, Goldman raised its ADR target to $700 from $660, estimating capex rising from $64B in 2026 to $123B by 2029, while a reported Trump–Xi chip-cooperation pledge lifted the sector ahead of Lutnick's Dec 17 export-control testimony.",
+      "why_it_matters": "A new US site deepens TSMC's on-shore footprint against tariff and geopolitical risk and signals management's confidence in sustained AI demand, but it adds to an escalating overseas capex load that management has already said will dilute gross margin. The returns on this wave of capital, and what the site will make, are now the key variables for long-term earnings power.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC selected Brazos County, Texas for a $22.6B manufacturing campus, announced Dec 15.",
+          "quote": "the company picked Brazos County, Texas, for a new semiconductor manufacturing campus worth $22.6 billion",
+          "verified": true
+        },
+        {
+          "claim": "First-phase hiring is 2,099 jobs, with no construction or production timeline.",
+          "quote": "Governor Greg Abbott’s announcement put first-phase hiring at 2,099 jobs[1] but gave no timeline for construction or production.",
+          "verified": true
+        },
+        {
+          "claim": "Texas is providing a $230M grant plus a $31.485M grant.",
+          "quote": "the State of Texas is backing the project with a $230 million[1] grant from the Texas Semiconductor Innovation Fund. A $31.485 million[1] Texas Enterprise Fund grant from the State of Texas adds to that support.",
+          "verified": true
+        },
+        {
+          "claim": "CEO ties the decision to demand.",
+          "quote": "“This milestone reflects our customers’ deep trust and the immense market demand for advanced silicon.”",
+          "verified": true
+        },
+        {
+          "claim": "Goldman raised its target to $700 from $660, Buy reiterated, at 11x estimated 2028 earnings.",
+          "quote": "Goldman Sachs raised its price target on the U.S.-listed shares of Taiwan Semiconductor to $700[2] from $660 and repeated its Buy rating.",
+          "verified": true
+        },
+        {
+          "claim": "Goldman estimates capex rising from $64B in 2026 to $123B by 2029.",
+          "quote": "Goldman Sachs estimating Taiwan Semiconductor’s outlays will climb from $64 billion[2] in 2026 to $123 billion by 2029",
+          "verified": true
+        },
+        {
+          "claim": "Management has warned that overseas fabs will dilute gross margin.",
+          "quote": "the company warned on its October 15[3] call that overseas fabs would dilute its gross margin",
+          "verified": true
+        },
+        {
+          "claim": "Trump and Xi reportedly agreed to chip-sector cooperation; Lutnick testifies on export controls Dec 17.",
+          "quote": "Commerce Secretary Howard Lutnick testifies on export controls before the Senate Banking Committee on December 17",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What will the Brazos County campus produce (leading-edge node vs. advanced packaging), when does construction start, and is it incremental to existing US commitments or a reallocation?",
+        "How much additional gross-margin dilution should we expect as the overseas fab footprint expands, and what pricing or subsidy offsets do you expect for US capacity?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 261.5"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A $22.6B new fab campus is a major capital-allocation decision that bears on long-term earnings power and margins, so the item is material. Both agents agree. The flagged figure, $261.5M, is not in the source as written, but it is the correct sum of the two grants in the source ($230M + $31.485M = $261.485M), rounded. It is a faithful aggregation, not an error. The other facts in Agent A's brief match the source: 2,099 jobs, no timeline, the CEO quote, Goldman's $700 target (from $660) at 11x 2028 earnings, the capex path from $64B to $123B, the gross-margin dilution warning, and the Lutnick testimony on Dec 17. The 'mixed' framing reflects the source's caveats about margin dilution and the missing timeline."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjRtX3dEZFJtWnVfamRPaWlqSzI3bFptd3FoaGpqNUJwaklGbGMycEZweElZdG9tZHFhdmswVTlEb2ZvVzBEZmhiYndfQi1ybmRDZUk3LTdGVGZxVjVVLTdHVXQ4enNZZDZYQVg1ck0zYmdnamdFVkVDVjRUeGJrZDRTNnJ5RUJtX3RCVzR3RHpoREYxdFhNZE1Gc3g0a08waEdiQw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjRtX3dEZFJtWnVfamRPaWlqSzI3bFptd3FoaGpqNUJwaklGbGMycEZweElZdG9tZHFhdmswVTlEb2ZvVzBEZmhiYndfQi1ybmRDZUk3LTdGVGZxVjVVLTdHVXQ4enNZZDZYQVg1ck0zYmdnamdFVkVDVjRUeGJrZDRTNnJ5RUJtX3RCVzR3RHpoREYxdFhNZE1Gc3g0a08waEdiQw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Business leaders take stand against anti-Arab incitement - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjRtX3dEZFJtWnVfamRPaWlqSzI3bFptd3FoaGpqNUJwaklGbGMycEZweElZdG9tZHFhdmswVTlEb2ZvVzBEZmhiYndfQi1ybmRDZUk3LTdGVGZxVjVVLTdHVXQ4enNZZDZYQVg1ck0zYmdnamdFVkVDVjRUeGJrZDRTNnJ5RUJtX3RCVzR3RHpoREYxdFhNZE1Gc3g0a08waEdiQw?oc=5",
+      "published": "Thu, 17 Dec 2026 19:01:06 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Israeli business leaders opposing anti-Arab incitement, a social statement that does not concern Bank Leumi's profitability, capital return, credit losses, regulation, or the bank itself, so it does not affect the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeERsRkhSTTNGZlhzQ3JmU0lFN1FlRjhySUY5S3lhbkdDdFNCVkoweFRLUkZDSFNUQi1tMzhybVUzWV9lU082eFpxRUl2b2JwdTRWV3ZEMVdmQndZc0tnamlNY0xwX0VBdlVDS2VmVFpjV0VyMDZEVDFWU1NEWWdWQjVLOWxVRUdaQ3QyRHRSME9yMS1uOHI2U2NxVlJIaVR3SmF6VHh3WFBEaHJCejM4M09rNHg5UHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeERsRkhSTTNGZlhzQ3JmU0lFN1FlRjhySUY5S3lhbkdDdFNCVkoweFRLUkZDSFNUQi1tMzhybVUzWV9lU082eFpxRUl2b2JwdTRWV3ZEMVdmQndZc0tnamlNY0xwX0VBdlVDS2VmVFpjV0VyMDZEVDFWU1NEWWdWQjVLOWxVRUdaQ3QyRHRSME9yMS1uOHI2U2NxVlJIaVR3SmF6VHh3WFBEaHJCejM4M09rNHg5UHc?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Bank Leumi stock: Midroog confirms larger issue limits - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeERsRkhSTTNGZlhzQ3JmU0lFN1FlRjhySUY5S3lhbkdDdFNCVkoweFRLUkZDSFNUQi1tMzhybVUzWV9lU082eFpxRUl2b2JwdTRWV3ZEMVdmQndZc0tnamlNY0xwX0VBdlVDS2VmVFpjV0VyMDZEVDFWU1NEWWdWQjVLOWxVRUdaQ3QyRHRSME9yMS1uOHI2U2NxVlJIaVR3SmF6VHh3WFBEaHJCejM4M09rNHg5UHc?oc=5",
+      "published": "Thu, 17 Dec 2026 15:49:57 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Midroog (Moody's Israel affiliate) affirming Leumi's debt issue limits is an affirmed, unchanged rating action, which per the screening rules is worth_a_look rather than material; it touches the balance-sheet and funding watch item but is unlikely to change the thesis on its own.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Midroog affirms Leumi Aaa.il/P-1.il, stable, on upsized Series 188 bonds (NIS 1.2bn) and Series 16 CP (NIS 700m)",
+      "summary": "Midroog kept Bank Leumi at Aaa.il (stable) for long-term deposits and bonds and P-1.il for deposits and commercial paper, covering larger planned issues. The Series 188 bond tap limit rises to NIS 1.2bn par from NIS 1bn, and Series 16 CP to NIS 700m from NIS 500m. The Baseline Credit Assessment stays at aa1.il and loss-absorbing subordinated notes stay at Aa2.il(hyb).",
+      "why_it_matters": "An unchanged top-tier local rating confirms funding access and standing are intact. The NIS 400m combined upsizing is routine wholesale funding for a bank of Leumi's size and does not signal any change in leverage or capital return capacity.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Ratings affirmed at Aaa.il and P-1.il with stable outlook.",
+          "quote": "Midroog maintained Bank Leumi's Aaa.il and P-1.il ratings with a stable outlook.",
+          "verified": true
+        },
+        {
+          "claim": "Series 188 bond limit raised to NIS 1.2bn from NIS 1bn; Series 16 CP raised to NIS 700m from NIS 500m.",
+          "quote": "The permitted Series 188 amount rises to up to NIS 1.2 billion par value from NIS 1 billion, while the Series 16 commercial-paper amount rises to up to NIS 700 million from NIS 500 million.",
+          "verified": true
+        },
+        {
+          "claim": "Standalone credit assessment unchanged at aa1.il; subordinated loss-absorbing notes remain Aa2.il(hyb).",
+          "quote": "The rating action leaves the bank's Baseline Credit Assessment at aa1.il. Subordinated notes with a contractual loss-absorption mechanism retain an Aa2.il(hyb) rating",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHhibGxLY0ZxcWh6WFlGTEE0X1lmdjhReFVSY2ttWUg5N0QxUGtpT3h0bGw2TTJ5ZFdlb3VtVVR0TW81MjktcUdOTHRJM0E1QldOWmFqblpadEZ2RmQyclUyeEF0dlVLR0pMZTA1eUVIXzJmdVpGTmF6Y2lrNG9HT2J1V0t0QTlFc2pr?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHhibGxLY0ZxcWh6WFlGTEE0X1lmdjhReFVSY2ttWUg5N0QxUGtpT3h0bGw2TTJ5ZFdlb3VtVVR0TW81MjktcUdOTHRJM0E1QldOWmFqblpadEZ2RmQyclUyeEF0dlVLR0pMZTA1eUVIXzJmdVpGTmF6Y2lrNG9HT2J1V0t0QTlFc2pr?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Thu: German acquisition boosts Enlight - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdHhibGxLY0ZxcWh6WFlGTEE0X1lmdjhReFVSY2ttWUg5N0QxUGtpT3h0bGw2TTJ5ZFdlb3VtVVR0TW81MjktcUdOTHRJM0E1QldOWmFqblpadEZ2RmQyclUyeEF0dlVLR0pMZTA1eUVIXzJmdVpGTmF6Y2lrNG9HT2J1V0t0QTlFc2pr?oc=5",
+      "published": "Thu, 17 Dec 2026 17:06:25 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Enlight, a renewable energy company, and a German acquisition; it is not about Bank Hapoalim or its banking thesis, so it does not bear on profitability, capital return, or the bank's credit and regulatory watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Mzh2aWo5akU3SkI3clJaYnpCREZXOUpmRlFsVTlmeFo1aF9seXgxaDg5UFpMWERlcEQtekF6U1ZCLW5zMHAwNWxYeHU1cnQzV2c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Mzh2aWo5akU3SkI3clJaYnpCREZXOUpmRlFsVTlmeFo1aF9seXgxaDg5UFpMWERlcEQtekF6U1ZCLW5zMHAwNWxYeHU1cnQzV2c?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "וואלה כסף",
+      "title": "חוסכים לרכב, ללימודים או לדירה? כך תתכננו את החיסכון - וואלה כסף",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94Mzh2aWo5akU3SkI3clJaYnpCREZXOUpmRlFsVTlmeFo1aF9seXgxaDg5UFpMWERlcEQtekF6U1ZCLW5zMHAwNWxYeHU1cnQzV2c?oc=5",
+      "published": "Thu, 17 Dec 2026 14:30:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic personal-savings article about saving for a car, studies or an apartment and does not concern Bank Hapoalim, its earnings, capital return, leverage, or any watched factor in the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0WFRxTGZyOEpGcDRSbjFLdjltVGNlWHNONGJSNVRPVlJXbGs0by1hTXVEX2JmWVZqLUxqcDF4bUdHbDNnY0xRSC1qNEY5QmxMNW9CUHB4UEcyV0ZueDFCelFROEFSa0Rr?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0WFRxTGZyOEpGcDRSbjFLdjltVGNlWHNONGJSNVRPVlJXbGs0by1hTXVEX2JmWVZqLUxqcDF4bUdHbDNnY0xRSC1qNEY5QmxMNW9CUHB4UEcyV0ZueDFCelFROEFSa0Rr?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "הפרסומת האהובה של השבוע: ביטוח 9 עם אודי כגן והאבא חובב המבצעים - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0WFRxTGZyOEpGcDRSbjFLdjltVGNlWHNONGJSNVRPVlJXbGs0by1hTXVEX2JmWVZqLUxqcDF4bUdHbDNnY0xRSC1qNEY5QmxMNW9CUHB4UEcyV0ZueDFCelFROEFSa0Rr?oc=5",
+      "published": "Thu, 17 Dec 2026 19:10:02 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about an advertisement for an insurance product featuring a presenter, a PR/marketing item that does not concern Bank Hapoalim's profitability, capital return, credit losses, or regulation, so it has no bearing on the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFdIUlN4OTF5U2FBNTVFTHdpd1RIWG1reTZ1NXVnODRvZURUb21UT0xBQXpFSVdWa2RJdllmdkx3YUc5eHVhdEU1NnlQU0xHWmRxbVR1cFJORXQ3elJDb2h3YmNPeFJqVGlNa2EtTHhzT01KU09BY0VjX1N0ZzVOb040SzY1WFNkcmVEbnFzTHpUekVWT2IxbWl5c2JPZEgzdXloV0EzRURMS3dLQjg2bEhoOVNlRzVIdGt3c2w3Yw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFdIUlN4OTF5U2FBNTVFTHdpd1RIWG1reTZ1NXVnODRvZURUb21UT0xBQXpFSVdWa2RJdllmdkx3YUc5eHVhdEU1NnlQU0xHWmRxbVR1cFJORXQ3elJDb2h3YmNPeFJqVGlNa2EtTHhzT01KU09BY0VjX1N0ZzVOb040SzY1WFNkcmVEbnFzTHpUekVWT2IxbWl5c2JPZEgzdXloV0EzRURMS3dLQjg2bEhoOVNlRzVIdGt3c2w3Yw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "Enlight Renewable Energy climbs 8% amid agreement to acquire German developer (ENLT) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFdIUlN4OTF5U2FBNTVFTHdpd1RIWG1reTZ1NXVnODRvZURUb21UT0xBQXpFSVdWa2RJdllmdkx3YUc5eHVhdEU1NnlQU0xHWmRxbVR1cFJORXQ3elJDb2h3YmNPeFJqVGlNa2EtTHhzT01KU09BY0VjX1N0ZzVOb040SzY1WFNkcmVEbnFzTHpUekVWT2IxbWl5c2JPZEgzdXloV0EzRURMS3dLQjg2bEhoOVNlRzVIdGt3c2w3Yw?oc=5",
+      "published": "Thu, 17 Dec 2026 16:11:47 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight agreeing to acquire a German renewable developer is an M&A move that expands its European project pipeline, a core part of the growth thesis, and could change the capital and growth outlook, though the 8% share jump itself is just price action.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk15V2d3M1REUjNHV1J0ZW1uOFRaTExLem5OWEtPNnJ3VE5maTdNQjU5UGdfTzl5XzRfT19udTAtQ3ZCakhtTFlmQ2FyR3Y2YWFwS1RHREtwUGNucXVENkxpYVN4WUxUZkNJOENVNDVWSFZfRzVSRmJMcjlMcDE0S2pTLXVhc0lVNGZYTVEzNlQ0QmJMeUFwWnpKNEpITFphb1hFMkp0dTI1R0EtTjBLaEZLb3J3bmt0ajBILWlSamNCY3lNWElZVEVZV1lKbWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk15V2d3M1REUjNHV1J0ZW1uOFRaTExLem5OWEtPNnJ3VE5maTdNQjU5UGdfTzl5XzRfT19udTAtQ3ZCakhtTFlmQ2FyR3Y2YWFwS1RHREtwUGNucXVENkxpYVN4WUxUZkNJOENVNDVWSFZfRzVSRmJMcjlMcDE0S2pTLXVhc0lVNGZYTVEzNlQ0QmJMeUFwWnpKNEpITFphb1hFMkp0dTI1R0EtTjBLaEZLb3J3bmt0ajBILWlSamNCY3lNWElZVEVZV1lKbWc?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "Enlight Renewable Energy Ltd (ENLT) EEF Erneuerbare Energien Fabrik GmbH, - M&A Call - Slideshow - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVk15V2d3M1REUjNHV1J0ZW1uOFRaTExLem5OWEtPNnJ3VE5maTdNQjU5UGdfTzl5XzRfT19udTAtQ3ZCakhtTFlmQ2FyR3Y2YWFwS1RHREtwUGNucXVENkxpYVN4WUxUZkNJOENVNDVWSFZfRzVSRmJMcjlMcDE0S2pTLXVhc0lVNGZYTVEzNlQ0QmJMeUFwWnpKNEpITFphb1hFMkp0dTI1R0EtTjBLaEZLb3J3bmt0ajBILWlSamNCY3lNWElZVEVZV1lKbWc?oc=5",
+      "published": "Thu, 17 Dec 2026 17:00:31 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "The headline points to an M&A call involving Enlight and EEF Erneuerbare Energien Fabrik, a German renewables firm, which could bear on the Europe pipeline thesis, but it is a slideshow headline with no detail on deal terms, so it is unclear whether it is material.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight holds M&A call on EEF Erneuerbare Energien Fabrik GmbH; deal terms not disclosed in item",
+      "summary": "Enlight published a slide deck for an M&A call concerning EEF Erneuerbare Energien Fabrik GmbH. The item gives no price, structure, funding, or asset details (MW, stage, geography). The GmbH name points to a German-speaking target, which would extend Enlight's European platform.",
+      "why_it_matters": "An acquisition would change Enlight's European pipeline and capital deployment, and could add leverage or dilution depending on how it is funded. The thesis impact depends on price per MW, pipeline quality, and whether the deal is funded with equity, corporate debt, or project finance.",
+      "tier": "material",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Enlight held an M&A call involving EEF Erneuerbare Energien Fabrik GmbH.",
+          "quote": "Enlight Renewable Energy Ltd (ENLT) EEF Erneuerbare Energien Fabrik GmbH, - M&A Call - Slideshow",
+          "verified": true
+        },
+        {
+          "claim": "Enlight published a slide deck for the event.",
+          "quote": "The following slide deck was published by Enlight Renewable Energy Ltd in conjunction with this event.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the consideration, implied price per MW of operating and pipeline capacity, and how is it funded (equity, corporate debt, or project-level financing)?",
+        "How much of EEF's portfolio is near operation versus early-stage, and what return hurdle does the deal clear relative to Enlight's existing European projects?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said material, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a slide deck Enlight published for an M&A call involving EEF Erneuerbare Energien Fabrik GmbH. Under the rubric, M&A involving the company is material. A company calling an M&A event and publishing a deck signals a real transaction, even though the item gives no terms. The deal could reshape Enlight's European pipeline and capital deployment, and it could add leverage or dilution, all of which bear directly on the thesis. Agent A's brief is faithful. Both key facts are quoted correctly. It states plainly that price, structure, funding and asset details are not disclosed. The reading of the GmbH name as a German-speaking target is a reasonable inference, worded as such ('points to'), not a stated fact. The leverage and dilution points are framed as conditional on funding, which fits the fund's mandate. Agent B's worth_a_look understates an M&A event involving the company itself."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVkNTdrbTI2LWhkbnVkVTl2MTlQZ2tZNjRGN0dVN05qRmIwQ3pxSm5oMzVieXpQdVhOakloV0hZc0FSbldIUmJFeElHU0ZkZkdXNDRxcVN6MXlEQXF6V3JDNFNmcWl4cDN0MzJva3lrQS1rb08yX0tlNnR4dlJGSm5NRkZpNWx2MVltcjRNenp1TGxvNVVKYlJmd1JpczdqRlpUMzNXXzJvRXVnUnZfZDhOdTRBeWVMdTdFNkxLbw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVkNTdrbTI2LWhkbnVkVTl2MTlQZ2tZNjRGN0dVN05qRmIwQ3pxSm5oMzVieXpQdVhOakloV0hZc0FSbldIUmJFeElHU0ZkZkdXNDRxcVN6MXlEQXF6V3JDNFNmcWl4cDN0MzJva3lrQS1rb08yX0tlNnR4dlJGSm5NRkZpNWx2MVltcjRNenp1TGxvNVVKYlJmd1JpczdqRlpUMzNXXzJvRXVnUnZfZDhOdTRBeWVMdTdFNkxLbw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Enlight Renewable Energy (NASDAQ:ENLT) Shares Gap Up - Still a Buy? - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVkNTdrbTI2LWhkbnVkVTl2MTlQZ2tZNjRGN0dVN05qRmIwQ3pxSm5oMzVieXpQdVhOakloV0hZc0FSbldIUmJFeElHU0ZkZkdXNDRxcVN6MXlEQXF6V3JDNFNmcWl4cDN0MzJva3lrQS1rb08yX0tlNnR4dlJGSm5NRkZpNWx2MVltcjRNenp1TGxvNVVKYlJmd1JpczdqRlpUMzNXXzJvRXVnUnZfZDhOdTRBeWVMdTdFNkxLbw?oc=5",
+      "published": "Thu, 17 Dec 2026 16:07:22 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a MarketBeat daily price-move story (shares gapping up) with no new fundamental information on Enlight's project pipeline, financing, guidance, or policy exposure, so it does not affect the long-term thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRDZXdms4NV9YeE41T0dFQUxxNVBSc1dQb1NSa045UTBueVBsYVdhTGdCanI2ZE0xZ0ZCbXN4ZW1iLTZLMDN1ejUydXBOQmJvNm5aR0g3bXN6ODhXOVN4S1k2X2ZfXzJ4bld4dDhsR3lfSk43RFNSeGNVeTZZYWlFS19SLTBRMmFjb3lRU0FXLTZ1aXBWZ3ZKTmlEcjdXTm5BVWJQUEw2SF8yYm9mekpMMXZXUzk3T0lheTV1OXN2a3VKRXFGeDJaV0NqdVRuVGtpZzFJVEpLdks1VUVDcHJnYlhCZFctMFZ2Q0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRDZXdms4NV9YeE41T0dFQUxxNVBSc1dQb1NSa045UTBueVBsYVdhTGdCanI2ZE0xZ0ZCbXN4ZW1iLTZLMDN1ejUydXBOQmJvNm5aR0g3bXN6ODhXOVN4S1k2X2ZfXzJ4bld4dDhsR3lfSk43RFNSeGNVeTZZYWlFS19SLTBRMmFjb3lRU0FXLTZ1aXBWZ3ZKTmlEcjdXTm5BVWJQUEw2SF8yYm9mekpMMXZXUzk3T0lheTV1OXN2a3VKRXFGeDJaV0NqdVRuVGtpZzFJVEpLdks1VUVDcHJnYlhCZFctMFZ2Q0E?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "ENLT: EEF adds 2.5 GW and accelerates German wind-and-storage growth - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRDZXdms4NV9YeE41T0dFQUxxNVBSc1dQb1NSa045UTBueVBsYVdhTGdCanI2ZE0xZ0ZCbXN4ZW1iLTZLMDN1ejUydXBOQmJvNm5aR0g3bXN6ODhXOVN4S1k2X2ZfXzJ4bld4dDhsR3lfSk43RFNSeGNVeTZZYWlFS19SLTBRMmFjb3lRU0FXLTZ1aXBWZ3ZKTmlEcjdXTm5BVWJQUEw2SF8yYm9mekpMMXZXUzk3T0lheTV1OXN2a3VKRXFGeDJaV0NqdVRuVGtpZzFJVEpLdks1VUVDcHJnYlhCZFctMFZ2Q0E?oc=5",
+      "published": "Thu, 17 Dec 2026 15:53:21 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline indicates Enlight's EEF platform adding 2.5 GW and accelerating German wind-and-storage growth, which directly advances the thesis of pipeline-driven growth in Europe and could affect long-term earnings power and capital needs for the build-out.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc2NVQVJral9HWE9TNnN6cnF4NkJnVGw1bTN5WWRTeTltYlVKdnZ4aGNyWUtYci1qNTBydnZOY0Y2X1FhNjFzUnBjTjY1SmJuTk8tVnRuRllnNkVmUkJ1N2EybG94U1RBcFl5aGJ3aEFLYzVjQ1ZySG8wS0pORkFLa3FSeHFtb0hXYmxpOTEzakxQNVBVWjBsTHU4NlluTUl5eWFRYnNlQ2hXM25RNkpEeGc2d3JkN2JSamtFNnFia0w5NjBfQmtENlhGLUM0Rk1GSVFGTlJtdG9vSVRnb1E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc2NVQVJral9HWE9TNnN6cnF4NkJnVGw1bTN5WWRTeTltYlVKdnZ4aGNyWUtYci1qNTBydnZOY0Y2X1FhNjFzUnBjTjY1SmJuTk8tVnRuRllnNkVmUkJ1N2EybG94U1RBcFl5aGJ3aEFLYzVjQ1ZySG8wS0pORkFLa3FSeHFtb0hXYmxpOTEzakxQNVBVWjBsTHU4NlluTUl5eWFRYnNlQ2hXM25RNkpEeGc2d3JkN2JSamtFNnFia0w5NjBfQmtENlhGLUM0Rk1GSVFGTlJtdG9vSVRnb1E?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Seeking Alpha",
+      "title": "Enlight Renewable Energy climbs 8% amid agreement to acquire German developer (ENLT) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc2NVQVJral9HWE9TNnN6cnF4NkJnVGw1bTN5WWRTeTltYlVKdnZ4aGNyWUtYci1qNTBydnZOY0Y2X1FhNjFzUnBjTjY1SmJuTk8tVnRuRllnNkVmUkJ1N2EybG94U1RBcFl5aGJ3aEFLYzVjQ1ZySG8wS0pORkFLa3FSeHFtb0hXYmxpOTEzakxQNVBVWjBsTHU4NlluTUl5eWFRYnNlQ2hXM25RNkpEeGc2d3JkN2JSamtFNnFia0w5NjBfQmtENlhGLUM0Rk1GSVFGTlJtdG9vSVRnb1E?oc=5",
+      "published": "Thu, 17 Dec 2026 16:11:47 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight agreeing to acquire a German renewable developer is an M&A action that expands its European project pipeline, a core part of the growth thesis, though the 8% share move alone is just price action.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aOUZ6Y3BNZm5qbFNwQTZuRmVlX1p3NVZTRzlZVTRqODZqWFE3bHIwbEF0eFl1UmNBSGJOX1hHRzlTZEF2M3JxQTZucXBHelZERzg0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aOUZ6Y3BNZm5qbFNwQTZuRmVlX1p3NVZTRzlZVTRqODZqWFE3bHIwbEF0eFl1UmNBSGJOX1hHRzlTZEF2M3JxQTZucXBHelZERzg0?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "PassportNews",
+      "title": "טאואר וקמטק מזנקות, אנלייט מצטרפת לחגיגה: מי הובילו את העליות בבורסה? - PassportNews",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aOUZ6Y3BNZm5qbFNwQTZuRmVlX1p3NVZTRzlZVTRqODZqWFE3bHIwbEF0eFl1UmNBSGJOX1hHRzlTZEF2M3JxQTZucXBHelZERzg0?oc=5",
+      "published": "Thu, 17 Dec 2026 16:15:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a daily market-wrap story about stocks rising on the Tel Aviv exchange (Tower, Kamtek and Enlight joining the rally); it is a short-term price move with no project, financing, guidance, or policy content bearing on Enlight's renewable pipeline thesis.",
+    "headline_only": true
   }
 }
