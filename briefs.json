@@ -39888,5 +39888,764 @@
     "tier": "noise",
     "reason": "Headline is a generic Tel Aviv Stock Exchange market wrap about bank shares, not specific to Enlight Renewable Energy or its project pipeline, financing, or policy drivers.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wTS1LRXhvQ3BqcUtKRkt0TEpFMXVPUUg5aDI4NlRfU1JmdlNOWnpmYXc1Y29ZRVFrRkVYdXVhUjhPTWpYMjd4QlR6VmxoZVRYSGdnbU9CUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wTS1LRXhvQ3BqcUtKRkt0TEpFMXVPUUg5aDI4NlRfU1JmdlNOWnpmYXc1Y29ZRVFrRkVYdXVhUjhPTWpYMjd4QlR6VmxoZVRYSGdnbU9CUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Kalkine",
+      "title": "(: -NOVA LTD) Share Price, -NOVA LTD Stock News, -NOVA LTD Share Price & Updates - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wTS1LRXhvQ3BqcUtKRkt0TEpFMXVPUUg5aDI4NlRfU1JmdlNOWnpmYXc1Y29ZRVFrRkVYdXVhUjhPTWpYMjd4QlR6VmxoZVRYSGdnbU9CUQ?oc=5",
+      "published": "Wed, 16 Dec 2026 13:23:15 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic stock-quote page for NOVA LTD with no substantive news; it gives no information about Nova's AI process-control demand, guidance, customers, export exposure, or competition, so it is a placeholder rather than an actionable item.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGNsc0ZHbVFWNTNtOURFRC1ZTnJ1bk4xNlQyT2NGS3h6ZUhOZjJmWU1hZk5ObUF4bE85ZkRRUGRxVzR2S0RndkV6ODRKODYxQ0JPZ2Y2UlR0Sm9WZ25Pd3c4ZUNvVFVPOTJzQ25XR0sxeXZPOGFKbjkyOXZCSVJwVmx0bl9FY3RDNHpaN1VwY3dKZUdaWmxNemxKT3FieDNXcVBxSGdUM3RuVmI3amVMOG4zRkU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGNsc0ZHbVFWNTNtOURFRC1ZTnJ1bk4xNlQyT2NGS3h6ZUhOZjJmWU1hZk5ObUF4bE85ZkRRUGRxVzR2S0RndkV6ODRKODYxQ0JPZ2Y2UlR0Sm9WZ25Pd3c4ZUNvVFVPOTJzQ25XR0sxeXZPOGFKbjkyOXZCSVJwVmx0bl9FY3RDNHpaN1VwY3dKZUdaWmxNemxKT3FieDNXcVBxSGdUM3RuVmI3amVMOG4zRkU?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "NVMI Maintained Overweight by Cantor Fitzgerald -- Price Target Lowered to $360 - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGNsc0ZHbVFWNTNtOURFRC1ZTnJ1bk4xNlQyT2NGS3h6ZUhOZjJmWU1hZk5ObUF4bE85ZkRRUGRxVzR2S0RndkV6ODRKODYxQ0JPZ2Y2UlR0Sm9WZ25Pd3c4ZUNvVFVPOTJzQ25XR0sxeXZPOGFKbjkyOXZCSVJwVmx0bl9FY3RDNHpaN1VwY3dKZUdaWmxNemxKT3FieDNXcVBxSGdUM3RuVmI3amVMOG4zRkU?oc=5",
+      "published": "Wed, 16 Dec 2026 13:04:31 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Analyst rating change: Cantor Fitzgerald maintained Overweight on Nova (NVMI) but lowered its price target, which is sector-relevant sentiment context for the process-control thesis but unlikely to change the long-term case by itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pX1k2M0V0VEdDMG1KOVp5ZW13RTZmU0hyaGtrSUduUWRzcVRzc1JJbU85emJzUEx4NGt3UURCUVdKMWN1eVFjamRmdjA0OTdMT1JpeVpxZ21kMHBGdmxtYjZUQVRWdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pX1k2M0V0VEdDMG1KOVp5ZW13RTZmU0hyaGtrSUduUWRzcVRzc1JJbU85emJzUEx4NGt3UURCUVdKMWN1eVFjamRmdjA0OTdMT1JpeVpxZ21kMHBGdmxtYjZUQVRWdw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Dec 2026 220.000 put (NVMI261218P00220000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pX1k2M0V0VEdDMG1KOVp5ZW13RTZmU0hyaGtrSUduUWRzcVRzc1JJbU85emJzUEx4NGt3UURCUVdKMWN1eVFjamRmdjA0OTdMT1JpeVpxZ21kMHBGdmxtYjZUQVRWdw?oc=5",
+      "published": "Mon, 14 Dec 2026 11:04:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Nova (NVMI) put option contract, a routine price-quote item with no new information on guidance, orders, export exposure, or competition relevant to the AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGRDRCa0ttT1k3VXV6NmsxcU41eHNLVEU5UjRqU0ZCcHFpV0dKN1FFSXF4a0I4eWM1XzZ6ZDdrVW1vR0xud29nOXJwMHM3OEZDb0NhTWwwZEFXeEVYUU1oUEFrdDY1V3NtTm1FOTd4LWFOb3FQdWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGRDRCa0ttT1k3VXV6NmsxcU41eHNLVEU5UjRqU0ZCcHFpV0dKN1FFSXF4a0I4eWM1XzZ6ZDdrVW1vR0xud29nOXJwMHM3OEZDb0NhTWwwZEFXeEVYUU1oUEFrdDY1V3NtTm1FOTd4LWFOb3FQdWc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Feb 2027 700.000 call (NVMI270219C00700000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGRDRCa0ttT1k3VXV6NmsxcU41eHNLVEU5UjRqU0ZCcHFpV0dKN1FFSXF4a0I4eWM1XzZ6ZDdrVW1vR0xud29nOXJwMHM3OEZDb0NhTWwwZEFXeEVYUU1oUEFrdDY1V3NtTm1FOTd4LWFOb3FQdWc?oc=5",
+      "published": "Wed, 16 Dec 2026 15:18:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance options contract page for an NVMI Feb 2027 call with a seasonal returns chart, a trading or price-chart item with no new information on Nova's AI process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUM1U21xQjhNOFlHX3pxbl9zY0cyejlMM3VURVBuTlN0UjVUTmNyTnhpdE1paXppUWhuWlpROVplWEJNRS1nSTJRSlY3bTdxblVHbFQtVVNFMTdKdUZ3ZmZ6MTJtRU9lQzM3RjN1cEx1cGhJSGc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUM1U21xQjhNOFlHX3pxbl9zY0cyejlMM3VURVBuTlN0UjVUTmNyTnhpdE1paXppUWhuWlpROVplWEJNRS1nSTJRSlY3bTdxblVHbFQtVVNFMTdKdUZ3ZmZ6MTJtRU9lQzM3RjN1cEx1cGhJSGc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 400.000 call (NVMI261218C00400000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUM1U21xQjhNOFlHX3pxbl9zY0cyejlMM3VURVBuTlN0UjVUTmNyTnhpdE1paXppUWhuWlpROVplWEJNRS1nSTJRSlY3bTdxblVHbFQtVVNFMTdKdUZ3ZmZ6MTJtRU9lQzM3RjN1cEx1cGhJSGc?oc=5",
+      "published": "Wed, 16 Dec 2026 20:45:59 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart for an NVMI options contract, a routine price-chart page with no new information on Nova's process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY2N3SUYtZzZSaC1mQXhENWZEZE9KY3JtY0lnSUZkdnVQcFFFek5oQ0JkaWVOcklvSHNYa29mNzlKT0NvMUVQTklSMEhsbjZCSzF5bFJkVG1SY0FJcEZhVlFWeVdsUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY2N3SUYtZzZSaC1mQXhENWZEZE9KY3JtY0lnSUZkdnVQcFFFek5oQ0JkaWVOcklvSHNYa29mNzlKT0NvMUVQTklSMEhsbjZCSzF5bFJkVG1SY0FJcEZhVlFWeVdsUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Australia",
+      "title": "NVMI Feb 2027 185.000 put (NVMI270219P00185000) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YY2N3SUYtZzZSaC1mQXhENWZEZE9KY3JtY0lnSUZkdnVQcFFFek5oQ0JkaWVOcklvSHNYa29mNzlKT0NvMUVQTklSMEhsbjZCSzF5bFJkVG1SY0FJcEZhVlFWeVdsUQ?oc=5",
+      "published": "Tue, 15 Dec 2026 12:32:30 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an NVMI options contract (a Feb 2027 put), which is a price-quote listing with no news on guidance, orders, export rules, China exposure, or competition that bears on Nova's process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42QzIxbjRKbWgyMzJKRVdMQUt2ZmZWckwzNXVKcV9aUzlIdVo4MVJBczN5amNhcjh5ajNSY0JlVUEyQkRHNUhiRnQzbVNsLVJiNmpKVzVmbHZ6WjhwNlp1emp3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42QzIxbjRKbWgyMzJKRVdMQUt2ZmZWckwzNXVKcV9aUzlIdVo4MVJBczN5amNhcjh5ajNSY0JlVUEyQkRHNUhiRnQzbVNsLVJiNmpKVzVmbHZ6WjhwNlp1emp3?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "מעריב",
+      "title": "ניצול הנובה זכה ב-16 מיליון שקל בלוטו: \"הפעם משהו דחף אותי לבחור מספרים אחרים\" - מעריב",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42QzIxbjRKbWgyMzJKRVdMQUt2ZmZWckwzNXVKcV9aUzlIdVo4MVJBczN5amNhcjh5ajNSY0JlVUEyQkRHNUhiRnQzbVNsLVJiNmpKVzVmbHZ6WjhwNlp1emp3?oc=5",
+      "published": "Wed, 16 Dec 2026 09:21:11 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a lottery winner named Nova, not Nova Ltd, the semiconductor process-control company, so it has no bearing on the AI-driven equipment demand thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW5qSHNsaVEzdlR5OEFBN2ZrMTJXbGRpSVNQeWg0TmYtS2VOQVdlVEJ6a1h4YXIxYl90N19WVHY4Nkp0UjN1TmNTZkFwOVE1dFhUYTlHMTVRSmE4SVc1ZTM5Q2Vsb283VW5BRUZYLUpYVGwybFNlSmhvX0xSTjQ2RVlkVUdMSFFkOGdOTEpoTUNmWTVBV1RpaUV3cG9NTGw0ZGNJR3ZCT3JGdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW5qSHNsaVEzdlR5OEFBN2ZrMTJXbGRpSVNQeWg0TmYtS2VOQVdlVEJ6a1h4YXIxYl90N19WVHY4Nkp0UjN1TmNTZkFwOVE1dFhUYTlHMTVRSmE4SVc1ZTM5Q2Vsb283VW5BRUZYLUpYVGwybFNlSmhvX0xSTjQ2RVlkVUdMSFFkOGdOTEpoTUNmWTVBV1RpaUV3cG9NTGw0ZGNJR3ZCT3JGdw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "Camtek Ltd (CAMT) Shares Surge 4.5% -- What GF Score of 89 Tells Investors - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUW5qSHNsaVEzdlR5OEFBN2ZrMTJXbGRpSVNQeWg0TmYtS2VOQVdlVEJ6a1h4YXIxYl90N19WVHY4Nkp0UjN1TmNTZkFwOVE1dFhUYTlHMTVRSmE4SVc1ZTM5Q2Vsb283VW5BRUZYLUpYVGwybFNlSmhvX0xSTjQ2RVlkVUdMSFFkOGdOTEpoTUNmWTVBV1RpaUV3cG9NTGw0ZGNJR3ZCT3JGdw?oc=5",
+      "published": "Thu, 17 Dec 2026 00:14:53 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily share-price move story with a generic GF Score write-up from GuruFocus, containing no new fundamental information on Camtek's advanced packaging inspection demand, guidance, orders, export exposure, or competition that would affect the long-term thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ocDBMMGc3NXVDTGxFaW11cGk4Sm1EMnpqcmxLNzhZTGFFLXZ1amg5V085bi16NnltWE5tT2pMX2lKMVlrSzNJY0pFdDRfWlI1TmtpZ2xQdzJUdnRoX0xLenkxUlRWQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ocDBMMGc3NXVDTGxFaW11cGk4Sm1EMnpqcmxLNzhZTGFFLXZ1amg5V085bi16NnltWE5tT2pMX2lKMVlrSzNJY0pFdDRfWlI1TmtpZ2xQdzJUdnRoX0xLenkxUlRWQQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT May 2027 120.000 call (CAMT270521C00120000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ocDBMMGc3NXVDTGxFaW11cGk4Sm1EMnpqcmxLNzhZTGFFLXZ1amg5V085bi16NnltWE5tT2pMX2lKMVlrSzNJY0pFdDRfWlI1TmtpZ2xQdzJUdnRoX0xLenkxUlRWQQ?oc=5",
+      "published": "Wed, 16 Dec 2026 12:16:24 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek May 2027 call option, a price-quote listing with no new operating, guidance, customer, or balance-sheet information bearing on the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYURPS1RIQWpSTHFYaktKdWo5XzNHSi1OeDFWblJ3NUJ3ZTQycmFqZ1BKVFh1MlE4Um5xZEkzYkNmNVVHZUFPSDNlMEV1WWxEOVB1YWpUbGVRUXo3YndkZVdWc2I5dw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYURPS1RIQWpSTHFYaktKdWo5XzNHSi1OeDFWblJ3NUJ3ZTQycmFqZ1BKVFh1MlE4Um5xZEkzYkNmNVVHZUFPSDNlMEV1WWxEOVB1YWpUbGVRUXo3YndkZVdWc2I5dw?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT May 2027 65.000 call (CAMT270521C00065000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IYURPS1RIQWpSTHFYaktKdWo5XzNHSi1OeDFWblJ3NUJ3ZTQycmFqZ1BKVFh1MlE4Um5xZEkzYkNmNVVHZUFPSDNlMEV1WWxEOVB1YWpUbGVRUXo3YndkZVdWc2I5dw?oc=5",
+      "published": "Wed, 16 Dec 2026 05:34:27 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for a Camtek May 2027 call contract with no news content, so it reveals nothing about advanced packaging demand, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4X2dIV0NfSnpqWEZFZ1g1djVCVVRBSTlnNU13WkdyemtPTGtEMVR4VnlVQndEWDlTcDBKamNqOEZSOG9Za0NkaGplVF9sRGw4aEdSS2dmd2VJdG5GZnR1a1pPcjlnRjVuaGtRNUtjMF83WVNvSHc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4X2dIV0NfSnpqWEZFZ1g1djVCVVRBSTlnNU13WkdyemtPTGtEMVR4VnlVQndEWDlTcDBKamNqOEZSOG9Za0NkaGplVF9sRGw4aEdSS2dmd2VJdG5GZnR1a1pPcjlnRjVuaGtRNUtjMF83WVNvSHc?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Feb 2027 60.000 put (CAMT270219P00060000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4X2dIV0NfSnpqWEZFZ1g1djVCVVRBSTlnNU13WkdyemtPTGtEMVR4VnlVQndEWDlTcDBKamNqOEZSOG9Za0NkaGplVF9sRGw4aEdSS2dmd2VJdG5GZnR1a1pPcjlnRjVuaGtRNUtjMF83WVNvSHc?oc=5",
+      "published": "Wed, 16 Dec 2026 12:47:33 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic options-contract seasonal chart page for a Camtek put option, not company news; it carries no information about Camtek's AI packaging inspection demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LNVdINkd6Q2I1RnJsaGJUelUwUG10M29RN1pqcm5yWC00OE5LQjlUcGUtd0Joa2t6Z3RqQ1ByWVY2WnlTVm1WR2lPM0VXeVNlNm5CMlNBLUhlYXdUTnU0VnhQVDJJR0ZRaW5NQzJ3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LNVdINkd6Q2I1RnJsaGJUelUwUG10M29RN1pqcm5yWC00OE5LQjlUcGUtd0Joa2t6Z3RqQ1ByWVY2WnlTVm1WR2lPM0VXeVNlNm5CMlNBLUhlYXdUTnU0VnhQVDJJR0ZRaW5NQzJ3?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Feb 2027 95.000 put (CAMT270219P00095000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LNVdINkd6Q2I1RnJsaGJUelUwUG10M29RN1pqcm5yWC00OE5LQjlUcGUtd0Joa2t6Z3RqQ1ByWVY2WnlTVm1WR2lPM0VXeVNlNm5CMlNBLUhlYXdUTnU0VnhQVDJJR0ZRaW5NQzJ3?oc=5",
+      "published": "Wed, 16 Dec 2026 02:26:41 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options price chart page for a Feb 2027 put contract, a stock-chart listing with no news, guidance, orders, export or competition content bearing on Camtek's advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YczVmdDFWLWZhMVNxNkdUazl3SGxFaG5yUXJWNWVMR0daY1p4bUNZTUZRZWNRdmR4VW80ejIzYXlQRmZyYTlybFJKZC1leEx4YXk1X1FFYmhKMFVhWTRWTWVDOW5idjNPNWl1RWY0bXo?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YczVmdDFWLWZhMVNxNkdUazl3SGxFaG5yUXJWNWVMR0daY1p4bUNZTUZRZWNRdmR4VW80ejIzYXlQRmZyYTlybFJKZC1leEx4YXk1X1FFYmhKMFVhWTRWTWVDOW5idjNPNWl1RWY0bXo?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Feb 2027 60.000 put (CAMT270219P00060000) stock historical prices and data - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YczVmdDFWLWZhMVNxNkdUazl3SGxFaG5yUXJWNWVMR0daY1p4bUNZTUZRZWNRdmR4VW80ejIzYXlQRmZyYTlybFJKZC1leEx4YXk1X1FFYmhKMFVhWTRWTWVDOW5idjNPNWl1RWY0bXo?oc=5",
+      "published": "Wed, 16 Dec 2026 13:16:57 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance historical price data page for a Camtek options contract, not a company event; it carries no information about Camtek's advanced packaging inspection demand, guidance, orders, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE15Qk1pOUk3NnNXb3lwcTRxVi1uem9ITVJhb2UyUm5BOVBsQXhLZGQ1cmJfc3EwUTNrdDBObzAwV0ZOVzI5aHpjZ0V4VGtpRlhSS3hrcnhVUEhpb05lNlpQamZIZ290SUF2cDRQOFdpNks?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15Qk1pOUk3NnNXb3lwcTRxVi1uem9ITVJhb2UyUm5BOVBsQXhLZGQ1cmJfc3EwUTNrdDBObzAwV0ZOVzI5aHpjZ0V4VGtpRlhSS3hrcnhVUEhpb05lNlpQamZIZ290SUF2cDRQOFdpNks?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "קמטק צפויה לעלות 2.5% ונובה 2%, החוזים על הנאסד\"ק מוסיפים 1% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15Qk1pOUk3NnNXb3lwcTRxVi1uem9ITVJhb2UyUm5BOVBsQXhLZGQ1cmJfc3EwUTNrdDBObzAwV0ZOVzI5aHpjZ0V4VGtpRlhSS3hrcnhVUEhpb05lNlpQamZIZ290SUF2cDRQOFdpNks?oc=5",
+      "published": "Thu, 17 Dec 2026 02:43:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a daily pre-market price-move story (Camtek expected to rise 2.5% alongside Nova and Nasdaq futures), which is a short-term price move with no change to Camtek's AI packaging inspection thesis, guidance, customers, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTS11OXhFVWJ6TF9meDdKdmdsSG54LTFUWG1ucDE4U0hqbVh0emNQS1hjYW1pR2pMZWQyUTVETEFuMHdkdmVnUTNmYlNlZ09BSUN5TDNLcGxZQVVDZGtkRDVQQ2RlYkZveGRFUzFac0lzNU9oNTdEcmNZTTBYemdPUDZCSGp4eEtUQzVjT1RlaTZoUjlIS1h2WkRXM3VDb2s1NkVV?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTS11OXhFVWJ6TF9meDdKdmdsSG54LTFUWG1ucDE4U0hqbVh0emNQS1hjYW1pR2pMZWQyUTVETEFuMHdkdmVnUTNmYlNlZ09BSUN5TDNLcGxZQVVDZGtkRDVQQ2RlYkZveGRFUzFac0lzNU9oNTdEcmNZTTBYemdPUDZCSGp4eEtUQzVjT1RlaTZoUjlIS1h2WkRXM3VDb2s1NkVV?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "AI Magazine",
+      "title": "Inside TSMC’s US$22.6bn Move Into Texas for AI Silicon - AI Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTS11OXhFVWJ6TF9meDdKdmdsSG54LTFUWG1ucDE4U0hqbVh0emNQS1hjYW1pR2pMZWQyUTVETEFuMHdkdmVnUTNmYlNlZ09BSUN5TDNLcGxZQVVDZGtkRDVQQ2RlYkZveGRFUzFac0lzNU9oNTdEcmNZTTBYemdPUDZCSGp4eEtUQzVjT1RlaTZoUjlIS1h2WkRXM3VDb2s1NkVV?oc=5",
+      "published": "Wed, 16 Dec 2026 15:30:51 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline covers TSMC's US$22.6bn Texas investment for AI silicon, which relates to advanced-node capacity and capex plans, but it appears to be a feature or explainer on a previously announced expansion, so it is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC picks Brazos County, Texas for US$22.6bn fab campus, adding a second US state to its footprint",
+      "summary": "Governor Abbott announced TSMC will build a new manufacturing campus in Brazos County, Texas, a US$22.6bn commitment that adds to a reported US$265bn Arizona programme. The White House cites US$365bn of total TSMC US investment; TSMC has said it did not raise its Arizona figure, and the US$100bn gap is unexplained. The article gives no node, packaging, timeline or subsidy detail for Texas, and does not say whether the US$22.6bn sits inside or on top of existing US commitments.",
+      "why_it_matters": "A second US site deepens TSMC's tariff and geopolitical hedge, and lets it serve onshoring-driven demand from its top AI customers. It also locks in more high-cost overseas capacity, a likely drag on gross margin and capital intensity, possibly under political pressure to commit beyond what TSMC has disclosed.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC selected Brazos County, Texas for a new US$22.6bn manufacturing campus.",
+          "quote": "Texas Governor Greg Abbott has announced TSMC selected Brazos County for a new semiconductor manufacturing campus, representing a US$22.6bn investment.",
+          "verified": true
+        },
+        {
+          "claim": "Reported total TSMC investment in Arizona is US$265bn.",
+          "quote": "TSMC's total investment in Arizona is US$265bn, according to reports.",
+          "verified": true
+        },
+        {
+          "claim": "The White House claims US$365bn of total TSMC US investment, which does not match TSMC's own figures.",
+          "quote": "The White House says that President Trump secured a record US$365bn investment in America from TSMC, which it calls \"the largest foreign direct investment in American history\".",
+          "verified": true
+        },
+        {
+          "claim": "TSMC denied raising its Arizona investment.",
+          "quote": "TSMC said it had not increased an investment in a chip production campus in Arizona",
+          "verified": true
+        },
+        {
+          "claim": "Trump links tariff relief directly to US manufacturing.",
+          "quote": "when you make your product in America, your tariff rate is zero",
+          "verified": true
+        },
+        {
+          "claim": "NVIDIA's Vera Rubin systems are in volume shipment on TSMC 5nm, 3nm and CoWoS.",
+          "quote": "NVIDIA announced that its Vera Rubin NVL72 systems and Vera CPUs began volume shipments using TSMC 5nm, 3nm and CoWoS advanced packaging technologies",
+          "verified": true
+        },
+        {
+          "claim": "AMD is ramping EPYC Venice on TSMC 2nm.",
+          "quote": "AMD announced a production ramp for its next-generation EPYC Venice processor on TSMC 2nm process technology",
+          "verified": true
+        },
+        {
+          "claim": "Hyperscalers plan about US$1trn of 2027 capex, mostly on AI.",
+          "quote": "Five major hyperscalers have announced planned capital expenditures of US$1trn for 2027, with the vast majority going to AI infrastructure.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the US$22.6bn Texas campus incremental to the US$265bn US commitment, and how do you reconcile it with the White House's US$365bn figure?",
+        "Which nodes and how much CoWoS/advanced packaging will Texas carry, and what gross-margin dilution do you expect from US capacity once Arizona and Texas ramp?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSmNYT0xzczA1MlpZQWZaVU1Od1g4VjM1UFNBd1g1Q2NyeDZLOS1ybjA5SXdVQ0QtTVhJSzN3WmpNUThrTE1VSVhXMFFFSm9HQWFZSDBCTW5uQlRQdVFsXy1NTWlZdnFJSmVSRU5jNWFhX2FjRlpWaw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSmNYT0xzczA1MlpZQWZaVU1Od1g4VjM1UFNBd1g1Q2NyeDZLOS1ybjA5SXdVQ0QtTVhJSzN3WmpNUThrTE1VSVhXMFFFSm9HQWFZSDBCTW5uQlRQdVFsXy1NTWlZdnFJSmVSRU5jNWFhX2FjRlpWaw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Taipei Times",
+      "title": "TSMC selects Texas for new chip campus - Taipei Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QSmNYT0xzczA1MlpZQWZaVU1Od1g4VjM1UFNBd1g1Q2NyeDZLOS1ybjA5SXdVQ0QtTVhJSzN3WmpNUThrTE1VSVhXMFFFSm9HQWFZSDBCTW5uQlRQdVFsXy1NTWlZdnFJSmVSRU5jNWFhX2FjRlpWaw?oc=5",
+      "published": "Wed, 16 Dec 2026 16:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A new TSMC chip campus site selection in Texas bears on capex plans and US manufacturing footprint, touching the thesis around advanced-node capacity and US tariff and export exposure.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC picks Brazos County, Texas for US$22.6bn fab campus; preliminary plan is 2nm",
+      "summary": "TSMC has selected Brazos County, Texas for a US$22.6bn manufacturing campus, citing major US customers asking for more local capacity. It is preliminarily planned on 2nm, separate from the US$265bn Arizona commitment, where Fab 2 (3nm) starts mass production in 3Q next year. State support totals about US$262m, a rounding error against the cost. Taiwan's economy minister said 1.6nm/1.4nm production will stay exclusively in Taiwan through 2030.",
+      "why_it_matters": "Customer-pulled leading-edge capacity in the US supports AI demand durability and reduces tariff and geopolitical exposure. It also adds to a rising, largely unsubsidized overseas capex bill that structurally dilutes gross margin, while the most advanced nodes stay in Taiwan.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "New Texas campus with US$22.6bn investment",
+          "quote": "Taiwan Semiconductor Manufacturing Co (TSMC, 台積電) has selected Brazos County in Texas for a new semiconductor manufacturing campus involving a US$22.6 billion investment",
+          "verified": true
+        },
+        {
+          "claim": "State grants total roughly US$262m",
+          "quote": "a US$31.49 million Texas Enterprise Fund (TEF) grant, a US$30,000 Veteran Created Job Bonus and a US$230 million Texas Semiconductor Innovation Fund (TSIF) grant",
+          "verified": true
+        },
+        {
+          "claim": "Preliminary plan is to use 2nm",
+          "quote": "TSMC said that under its preliminary plan for the new fab in Texas, it would use its 2-nanometer process",
+          "verified": true
+        },
+        {
+          "claim": "Expansion driven by US customer requests",
+          "quote": "TSMC had been evaluating expansion opportunities outside Arizona after major US customers asked it to increase local manufacturing capacity, zeroing in on Texas.",
+          "verified": true
+        },
+        {
+          "claim": "Separate US$265bn Arizona commitment; Fab 2 3nm mass production in 3Q next year",
+          "quote": "The facility is scheduled to begin mass production using the more advanced 3-nanometer process in the third quarter of next year.",
+          "verified": true
+        },
+        {
+          "claim": "Most advanced nodes to stay in Taiwan through 2030",
+          "quote": "By 2030, production using TSMC’s 1.6-nanometer or 1.4-nanometer processes will remain exclusively in Taiwan. This policy will not change",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the US$22.6bn incremental to current capex guidance and the US$265bn Arizona plan, and what is the expected phasing?",
+        "What gross margin dilution do you expect from US fabs at full ramp including Texas, and are customers paying a price premium for US-made 2nm?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 262"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [
+        "Minor: 'largely unsubsidized overseas capex bill' and 'structurally dilutes gross margin' are analyst inferences. The source gives only Texas state grants, says nothing about federal support for the overall overseas program, and never mentions margins."
+      ],
+      "explanation": "The flagged number US$262m is a correct derived sum of the source figures (US$31.49m + US$0.03m + US$230m ≈ US$261.5m), so it is not an error. All other facts match the source: US$22.6bn in Brazos County, a preliminary 2nm plan, the move prompted by US customer requests, a separate US$265bn Arizona commitment, Arizona Fab 2 starting 3nm mass production in 3Q next year, and 1.6nm/1.4nm staying in Taiwan through 2030. The only weak spots are interpretive comments in why_it_matters, not factual misstatements. A new US$22.6bn leading-edge fab is a major capital allocation decision. It affects TSMC's capex, margins and geopolitical positioning, so the item is material."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGU1Z2lFdTdjOGpuWE0xMUlYWWxsRHlzNjNUVFlaSzdHUWcwU3VJVzFoY05jVmtFU0xXQjRkczB3YkRKcnI2YkpTMS02VHI4a3I3ajZiMUpnaEVYUjJSVWZNWjVLWlpfSmQ0RnR0QUZkaXJyRGkwSEktbTg2VnZNMWFrbUpiTjFnWFE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGU1Z2lFdTdjOGpuWE0xMUlYWWxsRHlzNjNUVFlaSzdHUWcwU3VJVzFoY05jVmtFU0xXQjRkczB3YkRKcnI2YkpTMS02VHI4a3I3ajZiMUpnaEVYUjJSVWZNWjVLWlpfSmQ0RnR0QUZkaXJyRGkwSEktbTg2VnZNMWFrbUpiTjFnWFE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The New York Times",
+      "title": "Texas Flexes Its Computer Chip Muscle With TSMC and Samsung Expansion - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeGU1Z2lFdTdjOGpuWE0xMUlYWWxsRHlzNjNUVFlaSzdHUWcwU3VJVzFoY05jVmtFU0xXQjRkczB3YkRKcnI2YkpTMS02VHI4a3I3ajZiMUpnaEVYUjJSVWZNWjVLWlpfSmQ0RnR0QUZkaXJyRGkwSEktbTg2VnZNMWFrbUpiTjFnWFE?oc=5",
+      "published": "Wed, 16 Dec 2026 22:37:16 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline covers TSMC's Texas fab expansion, which bears on its US manufacturing footprint and capex plans, but it is a general state-level story with no new concrete figures, so it is context rather than a change to the AI advanced-chip thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbFpINGxWR1ZXLWp0Rng0eXZnWWFXQXZDSjQ3Nl9EYnV4aFRvTWppMTRkSzdiSDd1VGtTdGt6WW9LSjRFbE9QNE1kTDZlVU01NDU0S0hFZUpvd1ZQeWFqMEczU09yc0lJVHZpNUIyMTN2dEF4VHI0S2trN1VfYjJwbHFTTG9oRlc0cW43YkswQkhmWUpZQ2xLMnVjWHhkRi1RZS1JNVNiQzNDNExscWJ5Vm9hWExjNzVreE1rMkR1bTkycFdCdURuSlZiaWRQNmg4R3J3SlFuVHlXbHBSUUJwRFJrQXEwNEpYdnNheHRWYlozdVJOdDZjUGtUd2NVSHVLZWVNdUE1b29rSmhUZC16UGZaS1kwdnFYNEE5dDlQcHFaWGNoNUZsTGlmMUZkUWVsNUN5RlU4d0RFUTNzRWc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbFpINGxWR1ZXLWp0Rng0eXZnWWFXQXZDSjQ3Nl9EYnV4aFRvTWppMTRkSzdiSDd1VGtTdGt6WW9LSjRFbE9QNE1kTDZlVU01NDU0S0hFZUpvd1ZQeWFqMEczU09yc0lJVHZpNUIyMTN2dEF4VHI0S2trN1VfYjJwbHFTTG9oRlc0cW43YkswQkhmWUpZQ2xLMnVjWHhkRi1RZS1JNVNiQzNDNExscWJ5Vm9hWExjNzVreE1rMkR1bTkycFdCdURuSlZiaWRQNmg4R3J3SlFuVHlXbHBSUUJwRFJrQXEwNEpYdnNheHRWYlozdVJOdDZjUGtUd2NVSHVLZWVNdUE1b29rSmhUZC16UGZaS1kwdnFYNEE5dDlQcHFaWGNoNUZsTGlmMUZkUWVsNUN5RlU4d0RFUTNzRWc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Tom's Hardware",
+      "title": "TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM — CoWoS roadmap scales to 24 HBM5E stacks on massive interposers over 12,000 mm² - Tom's Hardware",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbFpINGxWR1ZXLWp0Rng0eXZnWWFXQXZDSjQ3Nl9EYnV4aFRvTWppMTRkSzdiSDd1VGtTdGt6WW9LSjRFbE9QNE1kTDZlVU01NDU0S0hFZUpvd1ZQeWFqMEczU09yc0lJVHZpNUIyMTN2dEF4VHI0S2trN1VfYjJwbHFTTG9oRlc0cW43YkswQkhmWUpZQ2xLMnVjWHhkRi1RZS1JNVNiQzNDNExscWJ5Vm9hWExjNzVreE1rMkR1bTkycFdCdURuSlZiaWRQNmg4R3J3SlFuVHlXbHBSUUJwRFJrQXEwNEpYdnNheHRWYlozdVJOdDZjUGtUd2NVSHVLZWVNdUE1b29rSmhUZC16UGZaS1kwdnFYNEE5dDlQcHFaWGNoNUZsTGlmMUZkUWVsNUN5RlU4d0RFUTNzRWc?oc=5",
+      "published": "Mon, 14 Dec 2026 15:37:18 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline describes TSMC's CoWoS advanced-packaging and 3D-stacked SRAM roadmap for AI memory bandwidth through 2029, which bears on the thesis of advanced-packaging demand and AI chip leadership, but it reads as a forward technology target rather than a confirmed contract, capex change, or financial event that would itself alter the investment case.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC roadmap: CoWoS interposers above 14 reticles (>12,000 mm²) with 24 HBM5E stacks by 2029; HBM5 base die moves to N3P",
+      "summary": "At its European OIP workshop, TSMC projected aggregate HBM bandwidth per package rising 34x from 2024 to 2029, with 3D-stacked DRAM at 115x and 3D-stacked SRAM at 830x. The CoWoS roadmap moves from today's 5.5-reticle interposers (12 HBM stacks) to 9.5 reticles next year, 14 reticles in 2028 and more than 14 reticles (over 12,000 mm²) in 2029, carrying 24 compute units and 24 HBM5E stacks. HBM base dies move onto TSMC logic, N12 for HBM4E and N3P for HBM5, which TSMC says doubles bandwidth at the same energy versus HBM4E.",
+      "why_it_matters": "The roadmap pulls more of the AI memory stack into TSMC: HBM base dies, 3D memory-on-logic and ever-larger CoWoS packages all need its advanced logic and integration, which raises its content per accelerator and deepens the packaging moat. This is roadmap intent rather than booked demand, and delivery will depend on large CoWoS capacity spending.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "TSMC projects HBM bandwidth per package up 34x from 2024 to 2029, with 3D DRAM at 115x and 3D SRAM at 830x.",
+          "quote": "In five years, HBM bandwidth at the CoWoS level will increase 34x, and 3D DRAM and SRAM will reach 115x and 830x compared to where we were in 2024.",
+          "verified": true
+        },
+        {
+          "claim": "The CoWoS interposer roadmap scales to 9.5 reticles next year and 14 reticles with 20 HBM5 stacks in 2028.",
+          "quote": "Next year, the company intends to offer 9.5-reticle-sized interposers, whereas in 2028 it plans to introduce 14-reticle-sized interposers that can accommodate up to twenty HBM5 stacks alongside twenty 3D-stacked compute units.",
+          "verified": true
+        },
+        {
+          "claim": "The 2029 target is interposers over 12,000 mm² carrying 24 compute units and 24 HBM5E stacks.",
+          "quote": "By 2029, TSMC expects to offer CoWoS interposers that exceed 14 reticle sizes (over 12,000 mm²) and can accommodate as many as 24 SoIC-based stacked compute units and 24 HBM5E stacks.",
+          "verified": true
+        },
+        {
+          "claim": "HBM base dies are moving from DRAM processes to TSMC logic nodes, N12 for HBM4E and N3P for HBM5.",
+          "quote": "We are able to achieve the [HBM4E] speed target with the N12 base die. Moving forward with HBM5, the base die starts switching to N3P",
+          "verified": true
+        },
+        {
+          "claim": "TSMC says the N3P base die lets HBM5 double bandwidth at the same energy versus HBM4E.",
+          "quote": "This enables HBM5 to double the bandwidth at iso-energy compared to HBM4E.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What CoWoS capex and capacity are planned to support the 9.5-reticle and 14-reticle interposers, and how will much larger packages affect yield and margins?",
+        "How much of the HBM4/HBM5 base-die market do you expect to win versus DRAM makers using their own logic, and what revenue per stack does that represent?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlE?oc=5",
+      "published": "Tue, 15 Dec 2026 23:54:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "TSMC selecting Brazos County, Texas for a new site with commissioners approving an agreement to negotiate signals a US fab/capex expansion milestone relevant to the thesis on advanced-chip capacity and capital deployment, though terms are still under negotiation.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC picks Brazos County, Texas for new $22.6B fab campus; state offers ~$261M in grants, county abatement still pending",
+      "summary": "Gov. Abbott announced TSMC selected Brazos County for a new manufacturing campus, a $22.6 billion first phase with 2,099 jobs, on a site of just over 3,200 acres per TSMC's state filing. Texas grants total more than $261 million ($31.485M Texas Enterprise Fund plus $230M Semiconductor Innovation Fund), and the project qualifies for JETI. Commissioners only approved an NDA-style negotiating agreement; the tax abatement vote may come in late January, and some residents oppose the site.",
+      "why_it_matters": "A second US campus outside Arizona extends TSMC's tariff and geopolitical hedge and lets it serve US AI customers onshore, but it commits more capital to higher-cost US capacity. Disclosed subsidies are about 1% of the first-phase cost, so margin dilution from overseas fabs remains the key long-term earnings risk.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC selected Brazos County for a new semiconductor manufacturing campus, with a $22.6B first phase creating 2,099 jobs.",
+          "quote": "The governor’s office says the $22.6 billion investment will create 2,099 jobs in the first phase.",
+          "verified": true
+        },
+        {
+          "claim": "Texas offered more than $261M in grants.",
+          "quote": "Texas has offered TSMC more than $261 million in grants for its planned semiconductor manufacturing campus in Brazos County",
+          "verified": true
+        },
+        {
+          "claim": "The grant package consists of a $31.485M Texas Enterprise Fund grant and a $230M Texas Semiconductor Innovation Fund grant.",
+          "quote": "It also includes a $230 million Texas Semiconductor Innovation Fund grant.",
+          "verified": true
+        },
+        {
+          "claim": "The project qualifies for JETI, but the governor's office did not say the agreement had been signed off.",
+          "quote": "it stopped short of saying the governor had officially signed off on the agreement",
+          "verified": true
+        },
+        {
+          "claim": "The county tax abatement has not been voted on and could come up in late January.",
+          "quote": "Kacal told KBTX he believes commissioners could take it up at their last meeting in January, after a 30-day notice.",
+          "verified": true
+        },
+        {
+          "claim": "The site is large: TSMC's state filing proposed at least one fab on over 3,200 acres.",
+          "quote": "TSMC’s state filing proposed at least one fab on just over 3,200 acres in Precinct 1.",
+          "verified": true
+        },
+        {
+          "claim": "Some residents oppose the location.",
+          "quote": "The main one being this area is totally inappropriate for something that size",
+          "verified": true
+        },
+        {
+          "claim": "CEO C.C. Wei frames it as a multi-generational commitment.",
+          "quote": "We are committed to expand in Brazos County, Texas, responsibly and sustainably, for generations to come",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the Texas campus incremental to the $165B US commitment or a reallocation of it, and what nodes or advanced packaging will it host and on what timeline?",
+        "How does this change the long-term gross margin dilution guidance from overseas fabs, and which customers are anchoring the capacity?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "CNBC",
+      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5",
+      "published": "Wed, 16 Dec 2026 23:10:47 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline points to TSMC's $22 billion Texas buildout, which bears on US manufacturing capacity and capex plans, but it is a political framing piece with no new company-level figures or decisions, so it is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC confirms $22.6B 2nm fab campus in Brazos County, Texas; Samsung lifts its Texas commitment to $133B the same day",
+      "summary": "TSMC confirmed it will spend $22.6 billion on chip factories at the 2-nanometer node on 3,200 acres in Brazos County, Texas, with 2,099 jobs in phase one. Texas is offering more than $260 million in grants plus an estimated $354 million in property tax breaks over 10 years under JETI, but the incoming governor, Gina Hinojosa, voted against the bill that created JETI and has questioned how Abbott awarded incentives. On the same day Samsung announced three more Texas fabs, bringing its total investment in the state to $133 billion, while Musk's up-to-$119 billion Terafab, with Intel as partner, is also going up in Texas.",
+      "why_it_matters": "A second US 2nm site adds to the overseas leading-edge footprint, which supports customer lock-in and tariff hedging but likely dilutes margins given labor scarcity and $200,000 salary offers. Samsung's scale-up and Intel's role in Terafab put two leading-edge rivals in the same state competing for the same US customers, workers and incentives.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC confirmed a $22.6B investment to build chip factories in Texas.",
+          "quote": "Taiwan Semiconductor Manufacturing Company on Wednesday confirmed what Abbott announced a day earlier, that the world's largest contract chipmaker will spend $22.6 billion to build chip factories in Texas.",
+          "verified": true
+        },
+        {
+          "claim": "The site will produce 2nm chips on 3,200 acres in Brazos County.",
+          "quote": "TSMC plans to make chips at the 2-nanometer node, on 3,200 acres in Brazos County, according to the company's application filed on Nov. 23.",
+          "verified": true
+        },
+        {
+          "claim": "The CEO framed the expansion as a response to structural customer demand.",
+          "quote": "Our expansion in Texas is a direct response to robust, structural market demand and the evolving needs of our customers, who count on us for the most advanced and reliable manufacturing platforms",
+          "verified": true
+        },
+        {
+          "claim": "State incentives total more than $260M in grants plus about $354M in tax breaks.",
+          "quote": "Texas is offering TSMC two grants worth more than $260 million and an estimated $354 million in property tax breaks over 10 years, under the state's Jobs, Energy, Technology and Innovation (JETI) program.",
+          "verified": true
+        },
+        {
+          "claim": "The incoming governor opposed the JETI program as a legislator.",
+          "quote": "As a state representative, Hinojosa voted for the Texas CHIPS Act when it passed in 2023, but voted against the House bill that created the JETI program that same year.",
+          "verified": true
+        },
+        {
+          "claim": "Samsung is expanding in Texas to a $133B total investment.",
+          "quote": "Earlier on Wednesday, South Korean chipmaker Samsung announced it's building three more chip fabrication plants in Texas, for a total investment of $133 billion in the state.",
+          "verified": true
+        },
+        {
+          "claim": "Terafab, with Intel as partner, will cost up to $119B.",
+          "quote": "The campus in Grimes County, Texas, will cost up to $119 billion, and Intel has signed on to help with chip design, fabrication and packaging.",
+          "verified": true
+        },
+        {
+          "claim": "Labor shortages are driving salary offers of $200,000 plus stock options.",
+          "quote": "a problem that TSMC and Terafab have been tackling with $200,000 salary offers and stock options",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $22.6B Texas spend incremental to existing US commitments and the current capex guide, and what is the timing of 2nm output from Brazos County?",
+        "Which customers anchor the Texas 2nm capacity, and what margin dilution do you expect from US fabs given labor costs and the risk that JETI incentives are revisited under the new governor?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0RqXzQybDNkMERJcHBSeVlqVk9iTGIzWHM5bVlHNWFrTDdWbmtSN0xDRDFxMVBxbVRCRDlkRGZFZmxRamx5cnh6U3hIU3NzVzNxc1RmYlJnSDFaLUVzTC1HUm9DT2hrNGdsWUk2bk5GdGxISmNJdXZjQXZDcmU3TlROejlDaWZR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0RqXzQybDNkMERJcHBSeVlqVk9iTGIzWHM5bVlHNWFrTDdWbmtSN0xDRDFxMVBxbVRCRDlkRGZFZmxRamx5cnh6U3hIU3NzVzNxc1RmYlJnSDFaLUVzTC1HUm9DT2hrNGdsWUk2bk5GdGxISmNJdXZjQXZDcmU3TlROejlDaWZR?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Barron's",
+      "title": "TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk’s Terafab. - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0RqXzQybDNkMERJcHBSeVlqVk9iTGIzWHM5bVlHNWFrTDdWbmtSN0xDRDFxMVBxbVRCRDlkRGZFZmxRamx5cnh6U3hIU3NzVzNxc1RmYlJnSDFaLUVzTC1HUm9DT2hrNGdsWUk2bk5GdGxISmNJdXZjQXZDcmU3TlROejlDaWZR?oc=5",
+      "published": "Wed, 16 Dec 2026 15:50:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A $22.6B commitment to a Texas advanced-chip project is a major capex decision that bears directly on TSMC's capital allocation and US footprint, tied to the thesis of advanced AI chip manufacturing and US tariff/export exposure.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSG1Sa2J3T2NOa1RhbEh1Nm5NNlBTaUVaTEZ6VzE5cWw4enRidVRMVHJXUlkxZS1EVDhOTWhCLXREYVlYSDYtVGhSYTFiQnZVNng0cDJ5a3F1cGJtZG1md1FYZTB4YklyeFRqcFR2YVlGSzFTRE53eERZSk9KSndBb3lyaFNqOHgycUpfUk01WmhINkRxMjBuZk9PZEZYT3hURUNXWnZSSGtvMm5CRXc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSG1Sa2J3T2NOa1RhbEh1Nm5NNlBTaUVaTEZ6VzE5cWw4enRidVRMVHJXUlkxZS1EVDhOTWhCLXREYVlYSDYtVGhSYTFiQnZVNng0cDJ5a3F1cGJtZG1md1FYZTB4YklyeFRqcFR2YVlGSzFTRE53eERZSk9KSndBb3lyaFNqOHgycUpfUk01WmhINkRxMjBuZk9PZEZYT3hURUNXWnZSSGtvMm5CRXc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Motley Fool",
+      "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSG1Sa2J3T2NOa1RhbEh1Nm5NNlBTaUVaTEZ6VzE5cWw4enRidVRMVHJXUlkxZS1EVDhOTWhCLXREYVlYSDYtVGhSYTFiQnZVNng0cDJ5a3F1cGJtZG1md1FYZTB4YklyeFRqcFR2YVlGSzFTRE53eERZSk9KSndBb3lyaFNqOHgycUpfUk01WmhINkRxMjBuZk9PZEZYT3hURUNXWnZSSGtvMm5CRXc?oc=5",
+      "published": "Thu, 17 Dec 2026 00:32:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Motley Fool stock-price speculation piece with no new company event; it does not change TSMC's AI advanced-chip leadership, capex, leverage, or other thesis drivers, so it is not actionable.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEVTdGxhdkRaclQzX3pOV1dsUkRhWXR1Ujl0UmZXdHlocnBwbVhVMHRJd2RqdjYtZDBfSzc0SG5ZSHRvRXQwWmdxYmUwZWZVUDVUYVdyRndBN1R5ZlRZczRfVXVaMU5OOXFQWnVJQnNFVHNEZ2FEay0xc0RISnlvVGQzc21YdzZEY05WTXhFbUZ4QzNGVUVJMkJPNDlwaUFHZEsybkhB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEVTdGxhdkRaclQzX3pOV1dsUkRhWXR1Ujl0UmZXdHlocnBwbVhVMHRJd2RqdjYtZDBfSzc0SG5ZSHRvRXQwWmdxYmUwZWZVUDVUYVdyRndBN1R5ZlRZczRfVXVaMU5OOXFQWnVJQnNFVHNEZ2FEay0xc0RISnlvVGQzc21YdzZEY05WTXhFbUZ4QzNGVUVJMkJPNDlwaUFHZEsybkhB?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaEVTdGxhdkRaclQzX3pOV1dsUkRhWXR1Ujl0UmZXdHlocnBwbVhVMHRJd2RqdjYtZDBfSzc0SG5ZSHRvRXQwWmdxYmUwZWZVUDVUYVdyRndBN1R5ZlRZczRfVXVaMU5OOXFQWnVJQnNFVHNEZ2FEay0xc0RISnlvVGQzc21YdzZEY05WTXhFbUZ4QzNGVUVJMkJPNDlwaUFHZEsybkhB?oc=5",
+      "published": "Thu, 17 Dec 2026 00:52:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock price forecast opinion piece with no new company-specific fact such as earnings, capex, advanced-node or packaging demand, or geopolitical developments that would affect TSMC's AI chip manufacturing thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHY0RmlERnNfVDRrVUEtdElNZ2FxVi1QTU12R19rRHR3aDV1SnY4Tlc1ZlZZVml6Yldmb0Nqa21QOVNuQ3NzSXNSRk9idDNJU0tnbXp5R2NNbGxjMVo5aEVoM0l2NmxDTDRYQThxTDZpVHRyVmkyLXV2NUVLeUFWV3hYMDd3dTNWekROeFY1MjJseVZVRDFPeVZ3anJDTU9M?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHY0RmlERnNfVDRrVUEtdElNZ2FxVi1QTU12R19rRHR3aDV1SnY4Tlc1ZlZZVml6Yldmb0Nqa21QOVNuQ3NzSXNSRk9idDNJU0tnbXp5R2NNbGxjMVo5aEVoM0l2NmxDTDRYQThxTDZpVHRyVmkyLXV2NUVLeUFWV3hYMDd3dTNWekROeFY1MjJseVZVRDFPeVZ3anJDTU9M?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Is 35% Below Its High. Cathie Wood Just Bought $11 Million More - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMHY0RmlERnNfVDRrVUEtdElNZ2FxVi1QTU12R19rRHR3aDV1SnY4Tlc1ZlZZVml6Yldmb0Nqa21QOVNuQ3NzSXNSRk9idDNJU0tnbXp5R2NNbGxjMVo5aEVoM0l2NmxDTDRYQThxTDZpVHRyVmkyLXV2NUVLeUFWV3hYMDd3dTNWekROeFY1MjJseVZVRDFPeVZ3anJDTU9M?oc=5",
+      "published": "Wed, 16 Dec 2026 23:51:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a share-price-drawdown story with a fund-manager trade (Cathie Wood/ARK buying) and no new information about TSMC's advanced-node leadership, capex, pricing, or balance sheet, so it does not affect the AI-chip manufacturing thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiugJBVV95cUxONUozcko3aWdsMkVQRlFab3pFQ0I1ZTBTQjZuSzNKVXN0NURXY25KTXpuUTdwRzFWRTktOHZ4R0JpdG5wMlZCOXRYME5kWTFfeTJyQmw3Vi14U2Fwc1lNX3MzTkx4SEltQjVQcDV2cG9ra2lxRERfa2dSYV92SHlqamlHVHgzbWluMXcyZllsbTVwOWcySUJxenRET0k3ajNIZExvaHJBRThxbkdSek1HcVJzOWlQSnZSWGloQzBTZ2VUOXRXOHY5UmNRV0N2ZnpZZ2NBeWYyeFFxV25pRWt0MXVMUHJnZVVtbkpCc3U5dXVCOFVFTDU1bnJ3MHVraGNEMkJNSWlfZmlEa0JEc0dXVlhJT19aVXVyYlVMd3MtblZJYzRvbTNqTFYxeFFNeGV3QmxjSUVYSl9OZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiugJBVV95cUxONUozcko3aWdsMkVQRlFab3pFQ0I1ZTBTQjZuSzNKVXN0NURXY25KTXpuUTdwRzFWRTktOHZ4R0JpdG5wMlZCOXRYME5kWTFfeTJyQmw3Vi14U2Fwc1lNX3MzTkx4SEltQjVQcDV2cG9ra2lxRERfa2dSYV92SHlqamlHVHgzbWluMXcyZllsbTVwOWcySUJxenRET0k3ajNIZExvaHJBRThxbkdSek1HcVJzOWlQSnZSWGloQzBTZ2VUOXRXOHY5UmNRV0N2ZnpZZ2NBeWYyeFFxV25pRWt0MXVMUHJnZVVtbkpCc3U5dXVCOFVFTDU1bnJ3MHVraGNEMkJNSWlfZmlEa0JEc0dXVlhJT19aVXVyYlVMd3MtblZJYzRvbTNqTFYxeFFNeGV3QmxjSUVYSl9OZw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Globe and Mail",
+      "title": "Taiwan Semiconductor Is Down 21% in Six Months Despite a Reported 10% Price Hike Plan. What Will It Take to Get TSM Stock Back to $400? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxONUozcko3aWdsMkVQRlFab3pFQ0I1ZTBTQjZuSzNKVXN0NURXY25KTXpuUTdwRzFWRTktOHZ4R0JpdG5wMlZCOXRYME5kWTFfeTJyQmw3Vi14U2Fwc1lNX3MzTkx4SEltQjVQcDV2cG9ra2lxRERfa2dSYV92SHlqamlHVHgzbWluMXcyZllsbTVwOWcySUJxenRET0k3ajNIZExvaHJBRThxbkdSek1HcVJzOWlQSnZSWGloQzBTZ2VUOXRXOHY5UmNRV0N2ZnpZZ2NBeWYyeFFxV25pRWt0MXVMUHJnZVVtbkpCc3U5dXVCOFVFTDU1bnJ3MHVraGNEMkJNSWlfZmlEa0JEc0dXVlhJT19aVXVyYlVMd3MtblZJYzRvbTNqTFYxeFFNeGV3QmxjSUVYSl9OZw?oc=5",
+      "published": "Mon, 14 Dec 2026 16:13:11 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "A stock-price commentary piece about a share price decline and a target price; it reports no new fundamental, capex, pricing, or geopolitical development that affects TSMC's advanced-chip leadership thesis, so it is a short-term price move story.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0NjcHc1OXJ5cjBWN2hZeFd6V3lVNU5sQUh5ZEJ0a0pWY3BlWXN5ancyNWhZMk9ha0FJcUExSXhIYUhNRDFaWUt1WGVqV0FmUDZ5WXpNT3JhNjFwdVFESFB4YllVb1E5eksxMWFQY2NwM0JOLVY0NFJLY080TTZaejg5Vnh1SEdYYkVfMVZ1d0NXMW9uN3NCSzF6QnpCbXhTNU9FbjNkeUxFTU1VZU1PX2tkRTBEOWU2TkF0cHE3UWE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0NjcHc1OXJ5cjBWN2hZeFd6V3lVNU5sQUh5ZEJ0a0pWY3BlWXN5ancyNWhZMk9ha0FJcUExSXhIYUhNRDFaWUt1WGVqV0FmUDZ5WXpNT3JhNjFwdVFESFB4YllVb1E5eksxMWFQY2NwM0JOLVY0NFJLY080TTZaejg5Vnh1SEdYYkVfMVZ1d0NXMW9uN3NCSzF6QnpCbXhTNU9FbjNkeUxFTU1VZU1PX2tkRTBEOWU2TkF0cHE3UWE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Investing.com",
+      "title": "Why is Taiwan Semiconductor Manufacturing stock sliding today? - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0NjcHc1OXJ5cjBWN2hZeFd6V3lVNU5sQUh5ZEJ0a0pWY3BlWXN5ancyNWhZMk9ha0FJcUExSXhIYUhNRDFaWUt1WGVqV0FmUDZ5WXpNT3JhNjFwdVFESFB4YllVb1E5eksxMWFQY2NwM0JOLVY0NFJLY080TTZaejg5Vnh1SEdYYkVfMVZ1d0NXMW9uN3NCSzF6QnpCbXhTNU9FbjNkeUxFTU1VZU1PX2tkRTBEOWU2TkF0cHE3UWE?oc=5",
+      "published": "Fri, 11 Dec 2026 06:14:11 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move story with no new company fundamentals, capex, guidance, or geopolitical event named in the headline; a short-term share move on its own does not affect TSMC's advanced-chip leadership thesis or its balance sheet.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nNGNSczlHV3ZVTmJxblFKdm4yWUp5R3VYYXFKYVdfeC1QSlg0b01lY2JXZHlFa1o2QmJtR2ZORXdPUGhwc0x1NWZVOXYxQVNkd3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nNGNSczlHV3ZVTmJxblFKdm4yWUp5R3VYYXFKYVdfeC1QSlg0b01lY2JXZHlFa1o2QmJtR2ZORXdPUGhwc0x1NWZVOXYxQVNkd3c?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "StockTitan",
+      "title": "Bank Hapoalim B.M. (BKHYY) Stock Chart & Technical Analysis - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nNGNSczlHV3ZVTmJxblFKdm4yWUp5R3VYYXFKYVdfeC1QSlg0b01lY2JXZHlFa1o2QmJtR2ZORXdPUGhwc0x1NWZVOXYxQVNkd3c?oc=5",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock chart and technical analysis page with no new fundamental information about Bank Hapoalim's profitability, capital return, credit losses, or regulation, so it does not affect the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11NmNxSDhfSkdRUmVjd0lZNnhkbzZic2tkaUQyazYwTXY4VXJIS2U0VTJISDdVRDVKZnBzQnR3VEs5X05vczFFdmFtRTRTb3FqSGs1MS1BdWlBYmlhX3VGdGNIVnA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11NmNxSDhfSkdRUmVjd0lZNnhkbzZic2tkaUQyazYwTXY4VXJIS2U0VTJISDdVRDVKZnBzQnR3VEs5X05vczFFdmFtRTRTb3FqSGs1MS1BdWlBYmlhX3VGdGNIVnA?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "בנק הפועלים ממשיך לחלק כסף: מי יקבל 500 שקל? - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11NmNxSDhfSkdRUmVjd0lZNnhkbzZic2tkaUQyazYwTXY4VXJIS2U0VTJISDdVRDVKZnBzQnR3VEs5X05vczFFdmFtRTRTb3FqSGs1MS1BdWlBYmlhX3VGdGNIVnA?oc=5",
+      "published": "Thu, 17 Dec 2026 02:45:18 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline describes Bank Hapoalim continuing a routine distribution of money to shareholders or customers, which reads as a routine payment notice rather than a change in dividend amount, buyback, or policy that would affect the thesis of strong profitability and capital return.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVZ2Y4QTlkbTExSW1hbl9malB6SmkwaC1rRC00aUxKejdtbTF3Nm5FZ1dHcGRhQXpwcW9rUGx1VllTZ0FWQTJaMk9aSGlKVlpP?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVZ2Y4QTlkbTExSW1hbl9malB6SmkwaC1rRC00aUxKejdtbTF3Nm5FZ1dHcGRhQXpwcW9rUGx1VllTZ0FWQTJaMk9aSGlKVlpP?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "ReNew Energy Global Plc (RNW) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVZ2Y4QTlkbTExSW1hbl9malB6SmkwaC1rRC00aUxKejdtbTF3Nm5FZ1dHcGRhQXpwcW9rUGx1VllTZ0FWQTJaMk9aSGlKVlpP?oc=5",
+      "published": "Tue, 15 Dec 2026 23:32:39 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about ReNew Energy Global (RNW), an India-focused renewables company and not Enlight Renewable Energy, and it is a generic stock quote page with no substantive news, so it does not bear on Enlight's Israel, Europe and US pipeline thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGVPWU9ES19aTGtBcHR2VFVaSWZLaFZ6dDRfQ1NfUVpRQUlEZWEzbGRQZ3htQkpTNEJYNkY4LXpzSmRLdzVCQ2szTGVObFZDaFc5dnplSUtrUXZ0WWRGTFBjcl91M0pLTFJjUzdVdEFkWHNmakhvWmdSNVA1UUhIcjJyUzg4ZWE2LU1tQ2R2SWlvaFBHMnJwVnJvMGl0bzBFR1BaU3kzOFljZTlCX2dUNEZJTU0xdHlUdS00cw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGVPWU9ES19aTGtBcHR2VFVaSWZLaFZ6dDRfQ1NfUVpRQUlEZWEzbGRQZ3htQkpTNEJYNkY4LXpzSmRLdzVCQ2szTGVObFZDaFc5dnplSUtrUXZ0WWRGTFBjcl91M0pLTFJjUzdVdEFkWHNmakhvWmdSNVA1UUhIcjJyUzg4ZWE2LU1tQ2R2SWlvaFBHMnJwVnJvMGl0bzBFR1BaU3kzOFljZTlCX2dUNEZJTU0xdHlUdS00cw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "TA-35 Closes 0.43% Higher at 4,219.41 as Tech Leads - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGVPWU9ES19aTGtBcHR2VFVaSWZLaFZ6dDRfQ1NfUVpRQUlEZWEzbGRQZ3htQkpTNEJYNkY4LXpzSmRLdzVCQ2szTGVObFZDaFc5dnplSUtrUXZ0WWRGTFBjcl91M0pLTFJjUzdVdEFkWHNmakhvWmdSNVA1UUhIcjJyUzg4ZWE2LU1tQ2R2SWlvaFBHMnJwVnJvMGl0bzBFR1BaU3kzOFljZTlCX2dUNEZJTU0xdHlUdS00cw?oc=5",
+      "published": "Wed, 16 Dec 2026 21:42:55 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily market wrap on the TA-35 index move driven by tech stocks, not news about Enlight Renewable Energy's project pipeline, financing, guidance, or renewable policy, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1Y2OGVEWUlNNy1DeEctSmJXSzRqbUtTWjlsQ1JfbG5FUUJyV296UXRpd0xyM0gxZHJsY0lrVXk0WVdVOUhlN0lDWlY0MWJrWkJqRVpXVFpmYTRiYWlNam53YktnTDdwWnZsQjFqYXExemZlWW5SbEdGVnJnZlhKUlBvTDZfR2Q4NUduZlYyNkE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1Y2OGVEWUlNNy1DeEctSmJXSzRqbUtTWjlsQ1JfbG5FUUJyV296UXRpd0xyM0gxZHJsY0lrVXk0WVdVOUhlN0lDWlY0MWJrWkJqRVpXVFpmYTRiYWlNam53YktnTDdwWnZsQjFqYXExemZlWW5SbEdGVnJnZlhKUlBvTDZfR2Q4NUduZlYyNkE?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Enlight Renewable Energy: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1Y2OGVEWUlNNy1DeEctSmJXSzRqbUtTWjlsQ1JfbG5FUUJyV296UXRpd0xyM0gxZHJsY0lrVXk0WVdVOUhlN0lDWlY0MWJrWkJqRVpXVFpmYTRiYWlNam53YktnTDdwWnZsQjFqYXExemZlWW5SbEdGVnJnZlhKUlBvTDZfR2Q4NUduZlYyNkE?oc=5",
+      "published": "Tue, 15 Dec 2026 02:20:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic 'key takeaways for long-term investors' commentary piece with no new company-specific event such as project completion, financing, guidance, or policy change affecting the Israel, Europe, or US pipeline thesis.",
+    "headline_only": true
   }
 }

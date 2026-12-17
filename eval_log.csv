@@ -817,3 +817,8 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-16T19:38:25+00:00,Navitas Petroleum,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות.",noise,worth_a_look,1,True,noise,True
 2026-12-16T19:38:29+00:00,Camtek,Google News,מהפך במדיניות השבבים של טראמפ? הדיווח שמספק רוח גבית לסקטור - ספונסר,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-16T19:38:35+00:00,TSMC,Google News,TSMC Picks Texas’s Brazos County for Its Next $22.6 Billion Chip Campus - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-17T04:45:37+00:00,TSMC,Google News,Inside TSMC’s US$22.6bn Move Into Texas for AI Silicon - AI Magazine,material,material,0,False,material,True
+2026-12-17T04:45:50+00:00,TSMC,Google News,TSMC selects Texas for new chip campus - Taipei Times,material,material,1,True,material,True
+2026-12-17T04:45:56+00:00,TSMC,Google News,TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM — CoWoS roadmap scales to 24,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-17T04:46:02+00:00,TSMC,Google News,Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate ,material,material,0,False,material,True
+2026-12-17T04:46:08+00:00,TSMC,Google News,Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan - CNBC,material,material,0,False,material,True
