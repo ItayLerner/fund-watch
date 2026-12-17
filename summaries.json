@@ -12,27 +12,27 @@
     "text": "Cantor cut its Nova target to $360 from $400 (Overweight kept), the latest in a run of broker cuts after Needham's trim to $400 from $420 (Buy kept); no rationale given for either. Stock is at $296.30, about half its $615.99 52-week high."
   },
   "Camtek": {
-    "key": "b0aae39b015cf996f924595bda63d35bdf989b1c",
-    "text": "Street turned more cautious: Goldman downgraded to Sell with a $105 target (several headlines agree), Needham cut to $120 while keeping Buy, and Cantor set $100, though Morgan Stanley raised to $167. Priortech bought about $16M of stock near $96.50, lifting its stake to 20.94%, while insiders kept selling."
+    "key": "d4116ce7452c2da390d590503139c279c6880b1e",
+    "text": "Street turned more cautious: Goldman downgraded to Sell (target $105, per several headlines), Needham cut to $120 while keeping Buy, and Cantor set $100. Priortech bought about $16M of stock near $96.50, lifting its stake to 20.94%, while a Chinese-sourced chip-export readout lifted shares ~4%."
   },
   "TSMC": {
-    "key": "14b0c705bd8aec128f8742188084ea146dc86e02",
-    "text": "TSMC broke ground on its fifth Phoenix fab, but the CEO's stage \"another $100B\" was walked back: the US pledge stays $265B with no timeline (some reports still say $100B added). It also picked Brazos County, Texas for a $22.6B first-phase campus; November revenue rose 63.5% YoY."
+    "key": "9ec8eacc15eeadf0e15717bd5560a8db36d68963",
+    "text": "TSMC broke ground on its fifth Phoenix fab (White House: $265bn total US investment) and picked Brazos County, Texas for a $22.6bn first-phase campus, though a property tax break reportedly decides whether it is built. November revenue rose 63.5% YoY; shares rose 5% on an unconfirmed Trump–Xi chip cooperation report."
   },
   "Menif Financial Services": {
     "key": "cf0bdcd5c6e1d1a99410ed625e8ccaae67f54642",
     "text": "Menif's loan book growth stalled in Q2 (about ILS 43m, +1% QoQ), with the CEO tightening underwriting amid weak demand and heavy competition. Profit rose 19% QoQ to ILS 51m on flat revenue, but 18% of credit had maturities extended in H1 and ILS 113m of the ILS 524m collected came from new developer financing."
   },
   "Bank Leumi": {
-    "key": "433139019d358931c056f550faf7a5e37c9268e9",
-    "text": "Leumi Partners signed an MOU for ~10% of Tnuva (several headlines say NIS 1.2bn), and Leumi will sell its Masav stake to TASE, price undisclosed. It cancelled CEO Friedman's Leumi Partners-linked options after Supervisor guidance; Moody's affirmed Baa1 stable and Leumi is weighing CoCo, bond and CP expansions rated by Midroog."
+    "key": "916376ed6b92e9958268b0276a026dfaadfd4b73",
+    "text": "Leumi Partners signed an MOU to buy 10% of Tnuva for NIS 1.2bn (per several headlines), and TASE agreed to buy Leumi's and Mizrahi's combined 37.5% of Masav, price undisclosed. Funding: institutional bids exceeded amounts accepted for bonds, CoCos and CP; Moody's affirmed Baa1 stable. Leumi withdrew the CEO's Leumi Partners-linked options; Migdal approached deputy CEO Ziv."
   },
   "Bank Hapoalim": {
     "key": "ea295ce9d3168fcc7c399e954ab82cda1cbf9ebc",
     "text": "Moody's affirmed Hapoalim at Baa1/P-2, stable, with the credit opinion showing 15% loan growth, NIM down to 2.4% and CET1 at 11.6%, 60bp above target. Bit will raise its receiving fee to 1.1% from 0.8% from January 2027, and the bank levy is due to largely expire in 2027, though reimposition risk persists."
   },
   "Enlight Renewable Energy": {
-    "key": "22448fef6c411a510e9ad90ce9ba6bbe311a7592",
-    "text": "Enlight's Q3 revenue rose 40% to $231.4M and adjusted EBITDA 38% to ~$154M, led by the U.S. (+90%), and 2026 revenue guidance was raised to $810-$830M and adjusted EBITDA guidance to $575-$590M. Net financing expenses rose to $46.4M from $26M, holding net income nearly flat at $33.5M."
+    "key": "f200655fc35ce5302324a17e2c516af7ccef31a6",
+    "text": "Enlight agreed to buy 90% of German developer EEF for €370m (€70m equity, €300m assumed shareholder loans), adding 2.1 GW of development and nearly doubling its European wind portfolio. Q3 revenue rose 40% to $231.4M and 2026 revenue guidance was raised to $810-$830M, but financing costs nearly doubled, leaving net income flat at $33.5M."
   }
 }

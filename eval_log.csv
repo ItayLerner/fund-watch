@@ -822,3 +822,15 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-17T04:45:56+00:00,TSMC,Google News,TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM — CoWoS roadmap scales to 24,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-17T04:46:02+00:00,TSMC,Google News,Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate ,material,material,0,False,material,True
 2026-12-17T04:46:08+00:00,TSMC,Google News,Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan - CNBC,material,material,0,False,material,True
+2026-12-17T09:50:41+00:00,TSMC,Google News,"Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense ",worth_a_look,material,1,True,material,True
+2026-12-17T09:50:45+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-17T09:51:00+00:00,Bank Leumi,Maya,Results of the tender for early commitments from Classified Investors to purchase contingent convert,worth_a_look,material,2,True,worth_a_look,True
+2026-12-17T09:51:07+00:00,Bank Leumi,Maya,"מידרוג קובעת דירוג Aaa.il, באופק יציב, להנפקת אג""ח סד' 188 בסך של עד 1,200מ'שח ע.נ. חלף סכום של 1,00",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-17T09:51:25+00:00,Bank Leumi,Maya,"תוצאות מכרז מוסדי להנפקת כתבי התחייבות נדחים 407, אג""ח 188 ונע""מ 16",worth_a_look,material,2,True,worth_a_look,True
+2026-12-17T09:51:38+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-17T09:51:49+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-17T09:52:01+00:00,Enlight Renewable Energy,Google News,אנלייט מתרחבת באירופה: רוכשת יזמית מתחדשות ב-370 מיליון אירו - גלובס,material,material,0,False,material,True
+2026-12-17T09:52:12+00:00,Enlight Renewable Energy,Google News,אנלייט מתרחבת בגרמניה: רוכשת את השליטה בחברת EEF בעסקה של 370 מיליון יורו - כלכליסט,material,material,0,False,material,True
+2026-12-17T09:52:20+00:00,Enlight Renewable Energy,Google News,אנלייט תרכוש חברת אנרגיה מתחדשת גרמנית ב-400 מיליון דולר - אייס,material,material,0,False,material,True
+2026-12-17T09:52:28+00:00,Enlight Renewable Energy,Google News,אנלייט רוכשת חברה גרמנית בתחום הרוח ב-370 מיליון אירו - ספונסר,material,material,0,False,material,True
+2026-12-17T09:52:42+00:00,Enlight Renewable Energy,Maya,6K- הסכם לרכישת פלטפורמה לפיתוח אנרגיה מתחדשת בגרמניה,material,material,0,False,material,True
