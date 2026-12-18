@@ -44181,5 +44181,581 @@
     "tier": "noise",
     "reason": "The headline (Hebrew, roughly 'The next AI revolution: from selling software to selling outcomes') is a general AI business-model piece with no connection to Enlight Renewable Energy, its project pipeline, financing, or renewable energy policy, so it is not about the company.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnM3dV9heDFTM3FHTXAwVEQ5T0U4WUk1ZU5KTkRqQl9ZNHVuZEF0LW5Pc0pIZ19lbFk4U2lKZ3AtU0Y4dXRxcFRMMzRMTC1tVmJ4LWRSdVF0SV83NVpwZEVGNnZac0JsMTh6Wjc4QVFiU1hZcVlLUmkxaHUza05NeTU0ZWxBR3c?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnM3dV9heDFTM3FHTXAwVEQ5T0U4WUk1ZU5KTkRqQl9ZNHVuZEF0LW5Pc0pIZ19lbFk4U2lKZ3AtU0Y4dXRxcFRMMzRMTC1tVmJ4LWRSdVF0SV83NVpwZEVGNnZac0JsMTh6Wjc4QVFiU1hZcVlLUmkxaHUza05NeTU0ZWxBR3c?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Progressive.org",
+      "title": "The Oil Beneath the Falklands - Progressive.org",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbnM3dV9heDFTM3FHTXAwVEQ5T0U4WUk1ZU5KTkRqQl9ZNHVuZEF0LW5Pc0pIZ19lbFk4U2lKZ3AtU0Y4dXRxcFRMMzRMTC1tVmJ4LWRSdVF0SV83NVpwZEVGNnZac0JsMTh6Wjc4QVFiU1hZcVlLUmkxaHUza05NeTU0ZWxBR3c?oc=5",
+      "published": "Fri, 11 Dec 2026 21:59:08 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Opinion/feature piece on Falklands oil development, which touches the Sea Lion thesis, but a headline alone shows no new project milestone, financing, or legal event, so it is context rather than a change to the case.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Feature recaps Argentina's September escalation against Sea Lion: sanctions proceedings, ITLOS request and a court order targeting project financiers",
+      "summary": "A December long-read recaps Milei's September 3 hardline turn on the Falklands. That turn led to expanded hydrocarbon sanctions, Foreign Ministry proceedings against 45 parties including Navitas, and a request to ITLOS to make the UK halt Sea Lion. It also covers the September 16 Río Grande federal court injunction, which ordered Navitas and Rockhopper to stop work pending an Argentine EIA and to identify the banks and insurers financing the project; the order is not final, Argentina has no physical reach over the field, and both partners have vowed to press ahead. The only additions to the September events are context: an April Reuters report that the Pentagon floated reassessing US support for British control of the Falklands, and a broadening activist coalition linking the project to Israel.",
+      "why_it_matters": "The direct operational threat to Sea Lion (65% Navitas, ~$1.8bn phase one, drilling from 2027) is limited, but the court's push to name and notify financiers and insurers targets the project's financing, the key swing factor in the thesis. Any wobble in US backing of the UK position would raise the cost or availability of that capital.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Argentina's Foreign Ministry opened proceedings against 45 individuals and corporations, including Navitas.",
+          "quote": "The Foreign Ministry then opened proceedings against forty-five individuals and corporations, including Navitas Petroleum.",
+          "verified": true
+        },
+        {
+          "claim": "Milei asked ITLOS to order the UK to halt Sea Lion.",
+          "quote": "Milei asked the International Tribunal for the Law of the Sea to order the United Kingdom to halt the project.",
+          "verified": true
+        },
+        {
+          "claim": "An Argentine federal judge ordered work halted pending an Argentine EIA and required disclosure of the project's banks and insurers.",
+          "quote": "Borruto also ordered the companies to identify the banks and insurers that are financing the project and to notify appropriate market regulators.",
+          "verified": true
+        },
+        {
+          "claim": "The order is not final, and Argentina cannot physically act against assets at the field.",
+          "quote": "Argentine authorities have no physical control over the area and cannot directly intervene against drilling rigs or corporate assets operating there.",
+          "verified": true
+        },
+        {
+          "claim": "Navitas holds 65% of Sea Lion; the ~$1.8bn first phase is approved and drilling is expected in 2027.",
+          "quote": "both companies approved a first phase of about $1.8 billion last year, and drilling is expected to begin in 2027",
+          "verified": true
+        },
+        {
+          "claim": "A Pentagon email reportedly raised reassessing US support for British control of the Falklands.",
+          "quote": "This included reassessing U.S. diplomatic support for British control over the Falklands.",
+          "verified": true
+        },
+        {
+          "claim": "Both partners have said they will continue.",
+          "quote": "According to the Associated Press, both Rockhopper and Navitas have vowed to press ahead.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Has the Río Grande injunction or the Hague Convention notification process caused any lender or insurer in the Sea Lion financing to delay, reprice or withdraw, and what is the remaining funding gap for phase one?",
+        "What is the status of the ITLOS request and the Foreign Ministry proceedings, and what is your assessment of UK/US government support for the licences if the US posture on the Falklands shifts?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 45",
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "The brief calls the piece 'a December long-read', but the source gives no publication date. It mentions December only as when Milei's government rejected the Sea Lion investment decision (December 2025). This is a minor unsupported detail.",
+        "The '45' flag is a false positive: the source says 'forty-five individuals and corporations', which is an equivalent wording."
+      ],
+      "explanation": "The source is a long-form feature that mainly recaps events from September. Those are Milei's September 3 speech, the expanded sanctions under Law 26.659, the Foreign Ministry proceedings against 45 parties including Navitas, the ITLOS request, and the September 16 Río Grande injunction. The AP line that both companies 'vowed to press ahead' indicates the court order had already been reported. Those underlying events would have been material when first reported, and Agent B's 'material' tier treats them as new. Under the recap rule, already-reported events are noise unless the item adds something new. This piece adds some incremental context relevant to the thesis. It explains that notification of the project's banks and insurers will go through the Hague Convention, with the stated aim of preventing the project from being financed. It also notes the April Reuters report on the Pentagon floating a reassessment of US support for British control of the Falklands, and a broadening activist coalition. These bear on Sea Lion's financing risk, a key thesis factor, but do not by themselves change the case. That makes worth_a_look the right tier, not material. Agent A's brief is accurate on the stake (65%), phase one (~$1.8bn), drilling start (2027), the non-final status of the order, Argentina's lack of physical reach and the partners' resolve. Its only flaw is the unsupported 'December' dating."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmxkMlpCY0VONkF4aVJIM1VmWGlmSnRUQktCa3hqSWxVejRlRjg4OGxkNlJRM1oySkRURzFmRDZWbEhFYWdEQ0owZ1p1VC0tQ3F6Y2xyOFh1elNKOGdybUhiaGJPOHhMQ1dmYy00U1dYNU9YWU96Y3FTajN4N2tLbFZiM2pHcWpNbmswZ09jM1RvMDZqc2RzWEUzQ1lNal8xbXl2elhvRWt3eGZMV3RYcWlESFprQTjSAbwBQVVfeXFMUFhZOE9XQjdDcTJMak9WVV9fNWNSdUFPa0IyMmp6WVh3VGw3Um1tUmdVUUdpRmVlaUpNa2Q1b2pQbzlBaWV0aWs4SHp3Mnc0dTdzQnBVTTlyTlBkcTM2TTJNNnhRdktkQnEySEdFREw1X3NndUptZURHMkVrU3IydWRlNFNFenlpZ3JJR3RvcXBCVUI1MDlOb2VISERNeVFjZC15cG9uZk5wOEtpZ2ZHaUl3dE04Y0R2S3Z5alQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmxkMlpCY0VONkF4aVJIM1VmWGlmSnRUQktCa3hqSWxVejRlRjg4OGxkNlJRM1oySkRURzFmRDZWbEhFYWdEQ0owZ1p1VC0tQ3F6Y2xyOFh1elNKOGdybUhiaGJPOHhMQ1dmYy00U1dYNU9YWU96Y3FTajN4N2tLbFZiM2pHcWpNbmswZ09jM1RvMDZqc2RzWEUzQ1lNal8xbXl2elhvRWt3eGZMV3RYcWlESFprQTjSAbwBQVVfeXFMUFhZOE9XQjdDcTJMak9WVV9fNWNSdUFPa0IyMmp6WVh3VGw3Um1tUmdVUUdpRmVlaUpNa2Q1b2pQbzlBaWV0aWs4SHp3Mnc0dTdzQnBVTTlyTlBkcTM2TTJNNnhRdktkQnEySEdFREw1X3NndUptZURHMkVrU3IydWRlNFNFenlpZ3JJR3RvcXBCVUI1MDlOb2VISERNeVFjZC15cG9uZk5wOEtpZ2ZHaUl3dE04Y0R2S3Z5alQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Buenos Aires Times",
+      "title": "Milei government wins lower house approval for Malvinas sovereignty bill - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmxkMlpCY0VONkF4aVJIM1VmWGlmSnRUQktCa3hqSWxVejRlRjg4OGxkNlJRM1oySkRURzFmRDZWbEhFYWdEQ0owZ1p1VC0tQ3F6Y2xyOFh1elNKOGdybUhiaGJPOHhMQ1dmYy00U1dYNU9YWU96Y3FTajN4N2tLbFZiM2pHcWpNbmswZ09jM1RvMDZqc2RzWEUzQ1lNal8xbXl2elhvRWt3eGZMV3RYcWlESFprQTjSAbwBQVVfeXFMUFhZOE9XQjdDcTJMak9WVV9fNWNSdUFPa0IyMmp6WVh3VGw3Um1tUmdVUUdpRmVlaUpNa2Q1b2pQbzlBaWV0aWs4SHp3Mnc0dTdzQnBVTTlyTlBkcTM2TTJNNnhRdktkQnEySEdFREw1X3NndUptZURHMkVrU3IydWRlNFNFenlpZ3JJR3RvcXBCVUI1MDlOb2VISERNeVFjZC15cG9uZk5wOEtpZ2ZHaUl3dE04Y0R2S3Z5alQ?oc=5",
+      "published": "Thu, 17 Dec 2026 11:27:19 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "The headline concerns Argentina's Malvinas sovereignty bill, which is political context that could indirectly touch Sea Lion (Falklands) licensing and regulatory or diplomatic risk, but it does not name Navitas Petroleum and is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Argentina's lower house passes 138–110 a bill criminalising Sea Lion participants: up to 20 years' prison and 20-year commercial bans; Senate vote targeted before year-end",
+      "summary": "Argentina's lower house passed the National Sovereignty Defence Bill 138–110. It imposes criminal and financial penalties on companies involved in 'illegal exploitation' of resources in the North Malvinas Basin, including prison terms of up to 20 years, substantial fines and commercial bans of up to two decades. Amendments exempt shareholders holding up to 2% and indirectly involved investment funds, and a separate Strategic Affairs Council would gain powers to sink vessels in 'irregular transit' and impose emergency trade and financial restrictions.",
+      "why_it_matters": "This moves Argentina's challenge to Sea Lion from diplomacy and litigation, where it lost 18–3 at ITLOS last month, to direct personal and commercial sanctions. That could deter contractors, lenders and service providers with Argentine exposure, raising financing and cost risk ahead of 2027 drilling and March 2028 first oil. The 2% shareholder carve-out also leaves larger direct holders, potentially including this fund, within scope.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Lower house passed the bill 138–110 after roughly 20 pages of amendments.",
+          "quote": "the bill passed by 138 votes to 110 after the government accepted a package of amendments, running to around 20 pages.",
+          "verified": true
+        },
+        {
+          "claim": "The bill goes to the Senate, with the government targeting passage before year-end.",
+          "quote": "It will now proceed to the Senate for final approval, with the government hoping to secure its passage before the end of the year.",
+          "verified": true
+        },
+        {
+          "claim": "The bill targets companies operating in the North Malvinas Basin, where Sea Lion sits.",
+          "quote": "The legislation establishes criminal and financial penalties for companies involved in the illegal exploitation of natural resources in Argentina's South Atlantic economic zone, including the North Malvinas Basin.",
+          "verified": true
+        },
+        {
+          "claim": "Penalties include up to 20 years' prison, fines and commercial bans of up to two decades.",
+          "quote": "Sanctions could include prison sentences of up to 20 years, substantial fines and commercial bans lasting up to two decades.",
+          "verified": true
+        },
+        {
+          "claim": "Shareholders holding up to 2% and indirectly involved funds are exempt.",
+          "quote": "The government has also agreed to exempt shareholders holding stakes of up to two percent and investment funds indirectly involved in the operations from the sanctions regime, watering down the bill's original provisions.",
+          "verified": true
+        },
+        {
+          "claim": "The new council could authorise sinking vessels and impose emergency trade and financial restrictions.",
+          "quote": "would be able to order military deployments, authorise the shooting down of aircraft and the sinking of vessels deemed to be engaged in hostile or irregular transit, and impose emergency financial and trade restrictions.",
+          "verified": true
+        },
+        {
+          "claim": "Navitas operates Sea Lion with 65%; drilling is expected in 2027 and first oil is targeted for March 2028.",
+          "quote": "the project is expected to begin drilling in 2027, with first oil targeted for March 2028.",
+          "verified": true
+        },
+        {
+          "claim": "ITLOS rejected Argentina's request to halt the project, 18–3, last month.",
+          "quote": "Last month, the Milei administration suffered a setback when the International Tribunal for the Law of the Sea (ITLOS) rejected, by 18 votes to three, its request for provisional measures to halt the project.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have any Sea Lion lenders, the FPSO or drilling contractors, or key service providers with Argentine operations raised the bill, sought sanctions indemnities or exit clauses, or repriced terms?",
+        "What contingency plan exists if Senate passage triggers contractor withdrawals, and what protection or support has the UK or Falklands government committed to?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFhmLXVZVGt6dnZVM0JENTNEMzdmZW9fQjhrUTJCb2dEOEVnY3RDM3AwZU1ZVUhoTm5tZDVLMGd4MlN1ZDl2eEV5NzJFTVJGU29oQzRhTlBYdjRmZUtDSkpiaHVsNUVVWjNCalhPdWpGLWtnOV9WOUxnRm1iMXlUSDVmSkpUSkc3TzY5Uy1FaWNfNzg3WlpVM2ZlbHh2d25t?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFhmLXVZVGt6dnZVM0JENTNEMzdmZW9fQjhrUTJCb2dEOEVnY3RDM3AwZU1ZVUhoTm5tZDVLMGd4MlN1ZDl2eEV5NzJFTVJGU29oQzRhTlBYdjRmZUtDSkpiaHVsNUVVWjNCalhPdWpGLWtnOV9WOUxnRm1iMXlUSDVmSkpUSkc3TzY5Uy1FaWNfNzg3WlpVM2ZlbHh2d25t?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "streamlinefeed.co.ke",
+      "title": "Britain Condemns Flag Tearing During Argentine Falklands Oil Vote - streamlinefeed.co.ke",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFhmLXVZVGt6dnZVM0JENTNEMzdmZW9fQjhrUTJCb2dEOEVnY3RDM3AwZU1ZVUhoTm5tZDVLMGd4MlN1ZDl2eEV5NzJFTVJGU29oQzRhTlBYdjRmZUtDSkpiaHVsNUVVWjNCalhPdWpGLWtnOV9WOUxnRm1iMXlUSDVmSkpUSkc3TzY5Uy1FaWNfNzg3WlpVM2ZlbHh2d25t?oc=5",
+      "published": "Fri, 18 Dec 2026 16:29:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline concerns a diplomatic dispute over Falklands oil-related politics, which bears on Sea Lion development risk, but it names no company action, financing, or licensing change, so it is unlikely to alter the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Argentina's lower house passes Falklands sanctions bill 138-110, raising penalties on unauthorized South Atlantic oil extraction aimed at Navitas's Sea Lion",
+      "summary": "Argentina's Chamber of Deputies passed Milei's National Sovereignty Defence Bill 138-110 on December 16. The bill raises the maximum prison term for unauthorized South Atlantic resource extraction from 15 to 20 years and adds 5-20 year corporate disqualifications plus fines linked to the oil price. The bill now goes to the Senate, which has no debate scheduled. The UK rejects Argentine jurisdiction and is reportedly preparing rules barring British firms from complying, while ITLOS rejected Argentina's provisional-measures request 18-3 on November 28.",
+      "why_it_matters": "The direct risk to Sea Lion is less about enforcement against Navitas, which already faces Argentine criminal complaints, and more about contractors, lenders and offtakers with Argentine exposure. Those parties could demand a premium or stay away, which would hit Sea Lion financing and the 2028 first-oil target of 50,000 bpd that underpins the second leg of the thesis.",
+      "tier": "material",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "The lower house passed the bill 138-110 on December 16 and it sharpens criminal and financial penalties on unauthorized South Atlantic extraction.",
+          "quote": "Argentina's Chamber of Deputies passed President Javier Milei's National Sovereignty Defence Bill by 138 votes to 110 late Wednesday, December 16. The legislation sharpens criminal and financial penalties against companies extracting South Atlantic resources without Argentine authorization",
+          "verified": true
+        },
+        {
+          "claim": "The maximum prison sentence rises from 15 to 20 years.",
+          "quote": "raises the maximum sentence for unauthorized South Atlantic resource extraction from 15 years to 20 years.",
+          "verified": true
+        },
+        {
+          "claim": "Corporate sanctions include multi-year disqualifications and fines tied to the oil price.",
+          "quote": "introduces five-to-20-year disqualifications and financial fines linked to the price of a barrel of oil, according to Argentine newspaper Ámbito.",
+          "verified": true
+        },
+        {
+          "claim": "The UK is reportedly preparing countermeasures that would bar British firms from complying.",
+          "quote": "London does not recognize Argentine courts' jurisdiction over the Falklands and is preparing retaliatory rules barring British firms from complying with those sanctions, The Telegraph reported.",
+          "verified": true
+        },
+        {
+          "claim": "ITLOS rejected Argentina's provisional-measures request 18-3.",
+          "quote": "on November 28, 2026, the International Tribunal for the Law of the Sea rejected Argentina's request for provisional measures by an 18-to-3 vote, ruling Buenos Aires failed to establish prima facie jurisdiction.",
+          "verified": true
+        },
+        {
+          "claim": "Navitas operates Sea Lion with 65%, alongside Rockhopper with 35%. The field targets first oil of 50,000 bpd in 2028, and Argentina moved to file criminal complaints in September 2026.",
+          "quote": "Sea Lion targets first oil of 50,000 barrels per day in 2028, even after Argentina moved to file criminal complaints against Navitas in September 2026.",
+          "verified": true
+        },
+        {
+          "claim": "The Senate has not yet scheduled a debate, though the government seeks passage before year-end.",
+          "quote": "The bill now heads to Argentina's Senate, which has not yet scheduled a floor debate even as the government seeks final passage before year-end.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Which Sea Lion contractors, lenders or offtakers have Argentine operations, and has any of them sought exit clauses, indemnities or repricing in response to the bill?",
+        "Does Senate passage change the timing or structure of the Sea Lion project financing, or the 2028 first-oil schedule?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYll2ZDRZeEF6UHhoUkcydkF0QnlLZEhsVWc1SUpHRFNBVkNYZXRJbzV1S3ZlUWFQUjBobThKOTU5V1l0RDdEY1ZPQjBHb1VRMjdaRV91STN4VHlvcTgtRWV4dVpPSVN1VDZZdTI5eTE3amVTWjBCRHlqX0steEVGSFcwMlAwU3Q4cjRyU1gwWEVYRjBN?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYll2ZDRZeEF6UHhoUkcydkF0QnlLZEhsVWc1SUpHRFNBVkNYZXRJbzV1S3ZlUWFQUjBobThKOTU5V1l0RDdEY1ZPQjBHb1VRMjdaRV91STN4VHlvcTgtRWV4dVpPSVN1VDZZdTI5eTE3amVTWjBCRHlqX0steEVGSFcwMlAwU3Q4cjRyU1gwWEVYRjBN?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Tech Stocks Rebound: Here Are 5 Top-Ranked Names to Watch - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYll2ZDRZeEF6UHhoUkcydkF0QnlLZEhsVWc1SUpHRFNBVkNYZXRJbzV1S3ZlUWFQUjBobThKOTU5V1l0RDdEY1ZPQjBHb1VRMjdaRV91STN4VHlvcTgtRWV4dVpPSVN1VDZZdTI5eTE3amVTWjBCRHlqX0steEVGSFcwMlAwU3Q4cjRyU1gwWEVYRjBN?oc=5",
+      "published": "Thu, 17 Dec 2026 21:47:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic tech-stock rebound list with no Nova-specific news; a market wrap that does not bear on Nova's AI-driven process-control demand thesis, so it is not really about the company.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeExETGI5OEZTUlRTd2FRNE9QUmt0WlIzUVhJSTg5bFdMdWlNMGRKdjVXazBVR3hnUWNOcGk5R1VzaG1YRkprOHMzdXA0dV84QmZtMlpiQ3M0NjNwQWdrcTlES3Rabml0X1dxRTduMlhscjBCMGRyazJHZUZ0bklNRTFuMm5LNVEzZVRIOHlvc3VsSTBzRU14dmNn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeExETGI5OEZTUlRTd2FRNE9QUmt0WlIzUVhJSTg5bFdMdWlNMGRKdjVXazBVR3hnUWNOcGk5R1VzaG1YRkprOHMzdXA0dV84QmZtMlpiQ3M0NjNwQWdrcTlES3Rabml0X1dxRTduMlhscjBCMGRyazJHZUZ0bklNRTFuMm5LNVEzZVRIOHlvc3VsSTBzRU14dmNn?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Camtek (CAMT) Stock Looks Fully Priced Despite Its 116% Run - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeExETGI5OEZTUlRTd2FRNE9QUmt0WlIzUVhJSTg5bFdMdWlNMGRKdjVXazBVR3hnUWNOcGk5R1VzaG1YRkprOHMzdXA0dV84QmZtMlpiQ3M0NjNwQWdrcTlES3Rabml0X1dxRTduMlhscjBCMGRyazJHZUZ0bklNRTFuMm5LNVEzZVRIOHlvc3VsSTBzRU14dmNn?oc=5",
+      "published": "Fri, 18 Dec 2026 16:10:37 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a valuation and price-momentum commentary on Camtek's stock after a 116% run, with no new operational, guidance, customer, export, or competitive information bearing on the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREJhOFlOTEhSZC14ZUc3QkNucjVPZkRDUGpjeU9DTHJ1NUpXbVVRY2ZqWFVuX3ZkUWFidEtSWkxoekdlMDhQQ0w0c2c4SUxFZTFTbzl1ZEgzRkZHQjNqZkM2X2lHcXhqaWN6NnBEVTRJVjdmc2RDVEQ4dmJIWlo4UEFZbUtpdWZZMWdoMlpBek5ubWVUZkxlOUFxT1BXY1ZxNWRqaG9YdWFOTVRqQVVxV2Q0cENxQ1U?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREJhOFlOTEhSZC14ZUc3QkNucjVPZkRDUGpjeU9DTHJ1NUpXbVVRY2ZqWFVuX3ZkUWFidEtSWkxoekdlMDhQQ0w0c2c4SUxFZTFTbzl1ZEgzRkZHQjNqZkM2X2lHcXhqaWN6NnBEVTRJVjdmc2RDVEQ4dmJIWlo4UEFZbUtpdWZZMWdoMlpBek5ubWVUZkxlOUFxT1BXY1ZxNWRqaG9YdWFOTVRqQVVxV2Q0cENxQ1U?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Camtek stock: Cantor Fitzgerald cuts target to USD 100 - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQREJhOFlOTEhSZC14ZUc3QkNucjVPZkRDUGpjeU9DTHJ1NUpXbVVRY2ZqWFVuX3ZkUWFidEtSWkxoekdlMDhQQ0w0c2c4SUxFZTFTbzl1ZEgzRkZHQjNqZkM2X2lHcXhqaWN6NnBEVTRJVjdmc2RDVEQ4dmJIWlo4UEFZbUtpdWZZMWdoMlpBek5ubWVUZkxlOUFxT1BXY1ZxNWRqaG9YdWFOTVRqQVVxV2Q0cENxQ1U?oc=5",
+      "published": "Fri, 18 Dec 2026 16:07:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An analyst price-target cut from Cantor Fitzgerald is an analyst rating change, which the screen treats as context rather than a case-changing event; it does not show any change in Camtek's advanced-packaging demand, guidance, or customer orders by itself, so it is worth reviewing but not acting on.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Cantor Fitzgerald cuts Camtek price target to USD 100, keeps Neutral",
+      "summary": "Cantor Fitzgerald maintained its Neutral rating on Camtek and lowered its price target to USD 100, per a Benzinga report dated December 16. The source gives neither the prior target nor the reason for the cut. The stock traded at EUR 86.54 on Lang & Schwarz on December 18.",
+      "why_it_matters": "The lower target hints at softer sell-side valuation or estimates, but with no rationale given, there is no read-through yet on advanced-packaging demand, guidance or competition. Track whether other brokers trim numbers ahead of the next guide.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Cantor Fitzgerald kept its Neutral rating and lowered its price target to USD 100.",
+          "quote": "Cantor Fitzgerald kept its Neutral rating on Camtek while lowering its price target to 100 US dollars, according to a Benzinga report published on Wednesday, December 16.",
+          "verified": true
+        },
+        {
+          "claim": "The stock traded at EUR 86.54 on Lang & Schwarz on December 18.",
+          "quote": "Camtek stock traded at 86.54 euros on Lang & Schwarz at 17:03 CET on Friday, December 18.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXB4X3FLZkhKNFJWNUFoSnpMdTRJbDBPbEQyeDVhQ042UlRrUzg4QUhZSy1JTTNXMjdOcENMVFJhcWVsTERHc0ZDdF9xY2RRN1I4OTlHM3Q0M3ZzMFBRQjgyQklHWUh6c0M1TUNtVlFnTldoU3lBaW1aMmYzYVRQTVpwNlBHc3UwVFNZTExEN3NHWl9HUjAxdVhIWQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXB4X3FLZkhKNFJWNUFoSnpMdTRJbDBPbEQyeDVhQ042UlRrUzg4QUhZSy1JTTNXMjdOcENMVFJhcWVsTERHc0ZDdF9xY2RRN1I4OTlHM3Q0M3ZzMFBRQjgyQklHWUh6c0M1TUNtVlFnTldoU3lBaW1aMmYzYVRQTVpwNlBHc3UwVFNZTExEN3NHWl9HUjAxdVhIWQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXB4X3FLZkhKNFJWNUFoSnpMdTRJbDBPbEQyeDVhQ042UlRrUzg4QUhZSy1JTTNXMjdOcENMVFJhcWVsTERHc0ZDdF9xY2RRN1I4OTlHM3Q0M3ZzMFBRQjgyQklHWUh6c0M1TUNtVlFnTldoU3lBaW1aMmYzYVRQTVpwNlBHc3UwVFNZTExEN3NHWl9HUjAxdVhIWQ?oc=5",
+      "published": "Mon, 14 Dec 2026 08:19:42 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A reported 10% TSMC price hike on advanced chips amid tightening demand bears directly on its pricing power and long-term earnings power, though it is an unconfirmed report and the headline also mentions a stock move.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC reportedly plans ~10% mature-node price hike next quarter; November revenue +64% YoY to NT$561.9bn",
+      "summary": "Money UDN, citing Taiwan supply-chain sources, reports TSMC will raise mature-node prices by about 10% next quarter, with further increases possible next year; TSMC has not confirmed. The driver cited is tight capacity as reduced availability at South Korean foundries pushes orders to Taiwanese and Chinese manufacturers. November revenue rose 64% YoY to NT$561.9bn, and Jan–Nov revenue rose 45.3% to NT$5.05tn; construction of the fifth Phoenix fab has started.",
+      "why_it_matters": "A price increase on trailing-edge nodes, on top of 45%+ YTD revenue growth, points to pricing power beyond leading-edge AI and supports margins, though the report is unconfirmed and mature nodes are not the core of the thesis. The same capacity shift is also sending orders to Chinese foundries, so it is worth tracking their share gains in mature nodes alongside the expanding Arizona capex.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "TSMC reportedly plans a ~10% mature-node price increase next quarter.",
+          "quote": "TSMC plans to increase prices for mature manufacturing processes by about 10% next quarter, putting additional pressure on chip designers and their customers.",
+          "verified": true
+        },
+        {
+          "claim": "The price hike is unconfirmed by TSMC.",
+          "quote": "TSMC is yet to confirm the price raise.",
+          "verified": true
+        },
+        {
+          "claim": "Further increases are possible next year.",
+          "quote": "The report said foundries could mark up prices further next year, with some designers planning for multiple increases.",
+          "verified": true
+        },
+        {
+          "claim": "Constrained Korean foundry capacity is redirecting orders to Taiwanese and Chinese manufacturers.",
+          "quote": "Lesser production availability at South Korean foundries has redirected orders toward Taiwanese and Chinese manufacturers, tightening the balance between supply and demand for older chipmaking technologies.",
+          "verified": true
+        },
+        {
+          "claim": "November revenue rose 64% YoY to NT$561.9bn.",
+          "quote": "The world's largest contract chipmaker reported a 64% year-on-year jump in November revenue to NT561.9 billion ($17 billion), showing strong business growth despite recent weakness in its stock.",
+          "verified": true
+        },
+        {
+          "claim": "Jan–Nov 2026 revenue rose 45.3% to NT$5.05tn.",
+          "quote": "For the first 11 months of 2026, revenue increased 45.3% to NT$5.05 trillion.",
+          "verified": true
+        },
+        {
+          "claim": "Construction has started on the fifth advanced fab in Phoenix.",
+          "quote": "The company recently started construction of its fifth advanced chip factory in Phoenix, Arizona, and is planning several more facilities in Taiwan and other countries.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How broad is the mature-node price increase, and how much of the order flow leaving Korean foundries is going to Chinese competitors rather than TSMC?",
+        "What is the capex and margin-dilution profile of the fifth Arizona fab, and how is overseas cost being passed through in pricing?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUhzTGN0U2JMR1YtS1lwQkxNRmRZdGlmWnd2T0puN2JpTEd1MWp6UExiNnB3RFFoRGhIOXNSUWJaR3NHY2FEV0RuTHRoZGxuckdabU5XeGhYRGliM0d0ZWZmUHVnQm9fVmpfWWR6OHdjSGl5WWFrbmVxMk9fLWFvc2ZOZDdvdmpxQ0M1bDVSVl9zVjMxV0wzc1pPRUlEVXRmN2V3SQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUhzTGN0U2JMR1YtS1lwQkxNRmRZdGlmWnd2T0puN2JpTEd1MWp6UExiNnB3RFFoRGhIOXNSUWJaR3NHY2FEV0RuTHRoZGxuckdabU5XeGhYRGliM0d0ZWZmUHVnQm9fVmpfWWR6OHdjSGl5WWFrbmVxMk9fLWFvc2ZOZDdvdmpxQ0M1bDVSVl9zVjMxV0wzc1pPRUlEVXRmN2V3SQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUhzTGN0U2JMR1YtS1lwQkxNRmRZdGlmWnd2T0puN2JpTEd1MWp6UExiNnB3RFFoRGhIOXNSUWJaR3NHY2FEV0RuTHRoZGxuckdabU5XeGhYRGliM0d0ZWZmUHVnQm9fVmpfWWR6OHdjSGl5WWFrbmVxMk9fLWFvc2ZOZDdvdmpxQ0M1bDVSVl9zVjMxV0wzc1pPRUlEVXRmN2V3SQ?oc=5",
+      "published": "Thu, 17 Dec 2026 11:59:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A new advanced-node fab build and operation in Texas is a major capex and capacity decision tied to the thesis of leading AI chip manufacturing and US tariff/geopolitical diversification.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yYkRQQmZtWVdwcWN1bXhua2tseUszVG1SV29zTzQtU3dIX0ZiYmp5YUQxbEllWFIyeXRxWjdlRnVOUk5oYXl5NFVwYXljWFhIV2Mxd2J6LWQxRGhRQjVvaEJEY1NrXzJxTGs5aDNaQkpMZ0JlRUt4cDVRank?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yYkRQQmZtWVdwcWN1bXhua2tseUszVG1SV29zTzQtU3dIX0ZiYmp5YUQxbEllWFIyeXRxWjdlRnVOUk5oYXl5NFVwYXljWFhIV2Mxd2J6LWQxRGhRQjVvaEJEY1NrXzJxTGs5aDNaQkpMZ0JlRUt4cDVRank?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "mako",
+      "title": "לאומי תובע 100 מיליון שקל מיזמי נדל\"ן - mako",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yYkRQQmZtWVdwcWN1bXhua2tseUszVG1SV29zTzQtU3dIX0ZiYmp5YUQxbEllWFIyeXRxWjdlRnVOUk5oYXl5NFVwYXljWFhIV2Mxd2J6LWQxRGhRQjVvaEJEY1NrXzJxTGs5aDNaQkpMZ0JlRUt4cDVRank?oc=5",
+      "published": "Thu, 17 Dec 2026 15:02:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Leumi suing for NIS 100 million over real estate ventures may signal borrower or credit-loss stress, but the amount is small against Leumi's earnings and capital, so it is unlikely to change the return-on-capital thesis by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi sues Halili developer group and guarantors over NIS 477m debt; collateral won't cover",
+      "summary": "Leumi filed a NIS 100m suit (amount set for court-fee purposes) in Tel Aviv District Court against developer Raanan Halili, partners Shlomo Avitan and Dudu Ben-Zaken, and group companies. The bank puts the debt at NIS 477m (NIS 403m funded, NIS 74m homebuyer guarantees), says the borrower stopped paying interest during 2025, and says realising collateral will leave a shortfall. Leumi alleges the guarantors moved assets and paid non-bank lenders while it held off enforcement; the group is already collapsing after Mercantile moved against it in August.",
+      "why_it_matters": "The loss is likely modest against Leumi's earnings and capital, and with interest unpaid since 2025 it should already sit in impaired loans. The bigger signal is a second bank hitting the same developer and non-bank lenders getting paid first, which points to stress in residential construction lending, a core Leumi book.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Leumi is suing Halili, partners Avitan and Ben-Zaken, and group real-estate companies for NIS 100m.",
+          "quote": "בנק לאומי תובע 100 מיליון שקל מרענן חלילי, שותפיו שלמה אביטן (כיום) ודודו בן-זקן (בעבר) וחברות הנדל\"ן א.ש יגל יזמות ובנייה, אופק שלי ואי.בי שד ניהול נכסים שבבעלותו.",
+          "verified": true
+        },
+        {
+          "claim": "Total debt is NIS 477m: NIS 403m funded and NIS 74m in homebuyer guarantees.",
+          "quote": "הבנק טוען שהחוב כיום הוא 477 מיליון שקל, מתוכם 403 מיליון שקל חוב כספי ו-74 מיליון שקל בערבויות לרוכשי דירות",
+          "verified": true
+        },
+        {
+          "claim": "The borrower stopped paying interest during 2025.",
+          "quote": "היא חדלה לשלם ריבית לבנק כבר במהלך שנת 2025",
+          "verified": true
+        },
+        {
+          "claim": "Leumi told the guarantors that realising collateral will not cover the debt.",
+          "quote": "והבהיר להם שמימוש הבטוחות לא יכסה את החובות ויהיה עליהם להשלים את הפער",
+          "verified": true
+        },
+        {
+          "claim": "Halili and Avitan gave unlimited guarantees; Ben-Zaken's guarantee is NIS 1.6bn.",
+          "quote": "חלילי ואביטן ערבים לחובות הקבוצה ללא הגבלה בסכום, בעוד ערבותו של בן-זקן (מהתקופה בה היה שותף בחברת אופק שלי) עומדת על 1.6 מיליארד שקל",
+          "verified": true
+        },
+        {
+          "claim": "Mercantile began proceedings against the group in August.",
+          "quote": "זהו שלב נוסף בקריסת עסקיו של חלילי, מאז פתח בנק מרכנתיל בהליכים נגד הקבוצה בחודש אוגוסט",
+          "verified": true
+        },
+        {
+          "claim": "A separate Avitan-controlled company owes Leumi tens of millions of shekels.",
+          "quote": "חברת גז יגל שבשליטת אביטן, שחייבת ללאומי בנפרד עשרות מיליוני שקלים",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much of the Halili exposure, including the separate Gaz Yagel debt, is already provisioned or written off, and what collateral coverage do you assume?",
+        "Are you seeing similar interest arrears, project delays or non-bank lenders taking priority elsewhere in the residential developer book?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source describes a NIS 100m suit (amount set for court-fee purposes) over a NIS 477m developer exposure, of which NIS 403m is funded debt and NIS 74m is homebuyer guarantees. Collateral is expected to leave a shortfall, but there are unlimited and NIS 1.6bn personal guarantees behind it. For a bank of Leumi's size, a partial loss on a NIS 477m exposure is unlikely to move earnings, capital or the capital-return thesis meaningfully. That makes it relevant credit-quality context, not material. It still deserves a look as a sign of stress in residential construction lending: a second bank is pursuing the same group, non-bank lenders are being paid first, and projects are stalled. Agent A's facts, numbers and quotes all match the source. Its statement that the exposure should already be in impaired loans is clearly framed as inference, not as a claim from the article. Agent B's material rating overstates the scale relative to Leumi."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZYzdiYVBPRGxCeWpyUDZoa2dXRXpxNWp0NTk1VFBhSnBpdHRVdE1wc2U0MUtaelA0djdnVmhxZWZKTzhRMEd5akJBRTh4X3lHdVgxNWFzMG5oZ2RsRmU0ekZwbV9idDE3WGc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZYzdiYVBPRGxCeWpyUDZoa2dXRXpxNWp0NTk1VFBhSnBpdHRVdE1wc2U0MUtaelA0djdnVmhxZWZKTzhRMEd5akJBRTh4X3lHdVgxNWFzMG5oZ2RsRmU0ekZwbV9idDE3WGc?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Jersey Digs",
+      "title": "Jersey City’s Lazul West Development Secures $45 Million in Refinancing - Jersey Digs",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZYzdiYVBPRGxCeWpyUDZoa2dXRXpxNWp0NTk1VFBhSnBpdHRVdE1wc2U0MUtaelA0djdnVmhxZWZKTzhRMEd5akJBRTh4X3lHdVgxNWFzMG5oZ2RsRmU0ekZwbV9idDE3WGc?oc=5",
+      "published": "Fri, 18 Dec 2026 14:54:05 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns a Jersey City real estate developer's $45 million refinancing, which is not about Bank Hapoalim; it does not touch the thesis of Israeli bank profitability, capital return, or Israel-specific risks, so it is noise.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02VGpxV1VaQVpySGoxQUQySTdkbVJTWmJ6bWNFMGNVSHIyUlNRdzZTR2p2X2RGUU9WZkhxN3hSay1nMHBPNk5ERWw3QUZUeHFGMFpjUU5aUTVWUXY5Z0NzSUd3?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02VGpxV1VaQVpySGoxQUQySTdkbVJTWmJ6bWNFMGNVSHIyUlNRdzZTR2p2X2RGUU9WZkhxN3hSay1nMHBPNk5ERWw3QUZUeHFGMFpjUU5aUTVWUXY5Z0NzSUd3?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "재경일보",
+      "title": "Enlight Renewable Energy to Acquire 90% Stake in German Developer EEF for €370 Million - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02VGpxV1VaQVpySGoxQUQySTdkbVJTWmJ6bWNFMGNVSHIyUlNRdzZTR2p2X2RGUU9WZkhxN3hSay1nMHBPNk5ERWw3QUZUeHFGMFpjUU5aUTVWUXY5Z0NzSUd3?oc=5",
+      "published": "Fri, 18 Dec 2026 14:36:52 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight acquiring a 90% stake in German developer EEF for €370 million is an M&A move that expands its European renewable pipeline, a core part of the growth thesis, and involves a sizable capital commitment that could affect the balance sheet and leverage.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight buys German developer EEF: ~€80m implied equity value plus ~€300m shareholder loans for a 2.5 GW, wind-led pipeline",
+      "summary": "Enlight is acquiring German renewables platform EEF at an implied equity valuation of about €80m, with roughly €300m in shareholder loans earmarked for project development and construction. The 2.5 GW portfolio is mainly onshore wind, with solar and storage, but only 85 MW is operating, 314 MW is under construction or ready to build, and 2.1 GW is in development. Co-founders Niklas Hinz and Nigel Nyirenda keep a combined 10% stake and will continue to run the business.",
+      "why_it_matters": "This gives Enlight a scaled German onshore wind pipeline at low entry equity and keeps the founders aligned, which extends European growth beyond the existing portfolio. The real commitment is the ~€300m construction and development funding for a mostly early-stage pipeline, so returns depend on execution and on how the build-out is financed without stretching leverage.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Implied equity valuation of about €80m for the German platform.",
+          "quote": "The transaction structure includes an implied equity valuation of about €80 million for the German platform",
+          "verified": true
+        },
+        {
+          "claim": "Roughly €300m in shareholder loans are designated for project development and construction.",
+          "quote": "roughly €300 million in shareholder loans designated to finance project development and construction",
+          "verified": true
+        },
+        {
+          "claim": "The EEF co-founders retain a combined 10% stake and continue to lead the developer after closing.",
+          "quote": "EEF co-founders Niklas Hinz and Nigel Nyirenda are slated to retain a combined 10% equity stake in the platform and will continue leading the developer following the closing of the deal.",
+          "verified": true
+        },
+        {
+          "claim": "The portfolio totals 2.5 GW, primarily onshore wind with solar and storage.",
+          "quote": "The transaction adds EEF's 2.5-gigawatt renewable energy portfolio to Enlight's operations, focusing primarily on onshore wind assets alongside solar power and energy storage prospects.",
+          "verified": true
+        },
+        {
+          "claim": "Maturity mix: 85 MW operating, 314 MW under construction or ready to build, 2.1 GW in development.",
+          "quote": "EEF's holdings currently encompass 85 megawatts of operational capacity, 314 megawatts either under construction or ready to build, and 2.1 gigawatts in various stages of project development.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How will the ~€300m of shareholder loans be funded (balance sheet cash, corporate debt, equity, or refinancing into project-level debt) and over what period, and what is the pro forma leverage impact?",
+        "What are the expected COD timing and target returns for the 314 MW under construction or ready to build, and what conversion rate do you assume for the 2.1 GW development pipeline under German auction tariffs?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzc4dUd2cEZxbEw5U0hIT0dtYkFscXpZc1R5MVNWNTVLX1VIS2ZVVGZPWUJ4Rzk4OUxySlFXUjBQel9VTF9rb1RxNTFBbEpoXzhXSUx6ZHpwN0kyMF9VSXJxbkl3Z295SklYQUE2SzhKdE5HYV85a3RvUllMS2EyX1g4OUxhYkM4VkVpSzY3clkxUXZQRmlpTkVyYmwtX2NGOHdQWmt2S0RwZFFNbGhaYm1Bc19ITGRC?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzc4dUd2cEZxbEw5U0hIT0dtYkFscXpZc1R5MVNWNTVLX1VIS2ZVVGZPWUJ4Rzk4OUxySlFXUjBQel9VTF9rb1RxNTFBbEpoXzhXSUx6ZHpwN0kyMF9VSXJxbkl3Z295SklYQUE2SzhKdE5HYV85a3RvUllMS2EyX1g4OUxhYkM4VkVpSzY3clkxUXZQRmlpTkVyYmwtX2NGOHdQWmt2S0RwZFFNbGhaYm1Bc19ITGRC?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "eKapija",
+      "title": "Owner of Kovacica and Pupin wind farms expanding into Germany – Israel’s Enlight acquires EEF for EUR 370 million - eKapija",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzc4dUd2cEZxbEw5U0hIT0dtYkFscXpZc1R5MVNWNTVLX1VIS2ZVVGZPWUJ4Rzk4OUxySlFXUjBQel9VTF9rb1RxNTFBbEpoXzhXSUx6ZHpwN0kyMF9VSXJxbkl3Z295SklYQUE2SzhKdE5HYV85a3RvUllMS2EyX1g4OUxhYkM4VkVpSzY3clkxUXZQRmlpTkVyYmwtX2NGOHdQWmt2S0RwZFFNbGhaYm1Bc19ITGRC?oc=5",
+      "published": "Fri, 18 Dec 2026 15:30:49 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight acquiring EEF for EUR 370 million is an acquisition that expands its pipeline into Germany, a core growth driver in the thesis, and a capital allocation decision that could change the investment case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LV0V4dzlTWVVvTEVXYS1SblRCZ1RfR3kzeGJTOUdiY0RsWEdfS2ZTRjdaY0pWTjNZVldkclRfUjJ5bHZvbUdleUp2WWJFbWdfZlYySVhlVVVBbnVhdU9XU1NmZE9Edw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LV0V4dzlTWVVvTEVXYS1SblRCZ1RfR3kzeGJTOUdiY0RsWEdfS2ZTRjdaY0pWTjNZVldkclRfUjJ5bHZvbUdleUp2WWJFbWdfZlYySVhlVVVBbnVhdU9XU1NmZE9Edw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "מגמה מעורבת בבורסה: ת”א 35 מוסיף כ-0.88%, מניות השבבים קופצות - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LV0V4dzlTWVVvTEVXYS1SblRCZ1RfR3kzeGJTOUdiY0RsWEdfS2ZTRjdaY0pWTjNZVldkclRfUjJ5bHZvbUdleUp2WWJFbWdfZlYySVhlVVVBbnVhdU9XU1NmZE9Edw?oc=5",
+      "published": "Thu, 17 Dec 2026 14:16:49 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a Tel Aviv market wrap (TA-35 up about 0.88%, chip stocks rising) with no specific Enlight Renewable Energy news, so it does not bear on the project pipeline, financing, or guidance that the thesis depends on.",
+    "headline_only": true
   }
 }
