@@ -846,3 +846,8 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-17T19:41:43+00:00,Enlight Renewable Energy,Google News,"Enlight Renewable Energy Ltd (ENLT) EEF Erneuerbare Energien Fabrik GmbH, - M&A Call - Slideshow - S",material,worth_a_look,1,True,material,True
 2026-12-18T04:46:03+00:00,TSMC,Google News,"Local leaders, lawmakers and tech executives react to TSMC’s Brazos County plans - KBTX News 3",material,material,0,False,material,True
 2026-12-18T04:46:12+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-18T09:45:53+00:00,TSMC,Google News,TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab - Yahoo Finance,material,material,0,False,material,True
+2026-12-18T09:46:06+00:00,TSMC,Google News,Bryan Business Council backs proposed $22.6 billion TSMC chip factory in Brazos County - KBTX News 3,worth_a_look,material,1,True,worth_a_look,True
+2026-12-18T09:46:18+00:00,Bank Leumi,Google News,"קרפור בדרך למכירה, אבן קיסר בחדלות פירעון וסוף עידן בבנק לאומי - אייס",noise,worth_a_look,1,True,noise,True
+2026-12-18T09:46:33+00:00,Bank Leumi,Google News,הסתבכות ראשונה לעומר אדם וללאומי פרטנרס בתחום חוות השרתים - כלכליסט,noise,worth_a_look,2,True,noise,True
+2026-12-18T09:46:40+00:00,Enlight Renewable Energy,Google News,Hogan Lovells Cadwalader advises Omnes Capital and EEF founders on sale of majority stake in EEF to ,material,material,1,True,material,True

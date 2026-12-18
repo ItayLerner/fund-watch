@@ -43516,5 +43516,394 @@
     "tier": "material",
     "reason": "Enlight acquiring a 90% stake in EEF is an M&A transaction that changes the company's pipeline and capital allocation, directly affecting the thesis of growth from renewable projects in Israel, Europe and the US.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb2E0cXVVbTZ0SUFxbWF3bUJpT0NEdTRvUFhyU2lGbHJQTXJ0UGlZN0hfYi1rVzZ1MWxsSnNWdFVHTVMzQzktall5bzNKc0I3WVh0amp6Vl9Bb0lKV1BBQWdTamZfajl2ckN1UVFpZ2pvWXRUalNIS21DTG1yc1gtT3RqcExjaTJYemNYY3NZbVI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb2E0cXVVbTZ0SUFxbWF3bUJpT0NEdTRvUFhyU2lGbHJQTXJ0UGlZN0hfYi1rVzZ1MWxsSnNWdFVHTVMzQzktall5bzNKc0I3WVh0amp6Vl9Bb0lKV1BBQWdTamZfajl2ckN1UVFpZ2pvWXRUalNIS21DTG1yc1gtT3RqcExjaTJYemNYY3NZbVI?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "TSMC Takes Its 2nm Chips to Texas in $22.6 Billion Fab - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOb2E0cXVVbTZ0SUFxbWF3bUJpT0NEdTRvUFhyU2lGbHJQTXJ0UGlZN0hfYi1rVzZ1MWxsSnNWdFVHTVMzQzktall5bzNKc0I3WVh0amp6Vl9Bb0lKV1BBQWdTamZfajl2ckN1UVFpZ2pvWXRUalNIS21DTG1yc1gtT3RqcExjaTJYemNYY3NZbVI?oc=5",
+      "published": "Thu, 17 Dec 2026 14:46:43 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "A $22.6B 2nm fab in Texas is a major capex and project milestone that directly bears on TSMC's advanced-node capacity, capital allocation, and US tariff exposure for the AI chip thesis.",
+    "headline_only": false,
+    "brief": {
+      "headline": "TSMC confirms $22.6bn 2nm fab in Texas, on top of $265bn Arizona commitment",
+      "summary": "TSMC confirmed a $22.6bn factory in Brazos County, Texas, to make 2nm chips, adding to its $265bn Arizona investment. It has started buying land and has ordered equipment and parts from multiple suppliers. The move follows requests from major US customers for more local capacity; CEO C.C. Wei called it a response to \"robust, structural market demand.\"",
+      "why_it_matters": "Putting leading-edge 2nm capacity on US soil at customers' request strengthens lock-in with Nvidia and Apple and hedges tariff and Taiwan-concentration risk. It also raises the US share of a growing capex base, where costs run higher, so the key issue is whether pricing or customer commitments protect returns and gross margin.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "TSMC will spend $22.6bn on a new Texas fab for 2nm chips, in addition to its Arizona investment.",
+          "quote": "confirmed that it will spend $22.6 billion on a new factory in Texas to make advanced 2-nanometer chips, adding to its $265 billion investment in Arizona",
+          "verified": true
+        },
+        {
+          "claim": "Land purchase and equipment ordering have begun.",
+          "quote": "TSMC said it has started buying land there and has begun off-site work by ordering semiconductor equipment and parts from multiple suppliers.",
+          "verified": true
+        },
+        {
+          "claim": "Management frames the expansion as demand-driven.",
+          "quote": "\"Our expansion in Texas is a direct response to robust, structural market demand,\" CEO C.C. Wei said in a statement.",
+          "verified": true
+        },
+        {
+          "claim": "The site decision followed requests from major US customers for local capacity.",
+          "quote": "It had been weighing sites outside Arizona after major US customers asked it to add local capacity.",
+          "verified": true
+        },
+        {
+          "claim": "The plant will be in Brazos County.",
+          "quote": "Texas Governor Greg Abbott had announced on Tuesday that the plant would be built in Brazos County.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $22.6bn Texas spend inside existing capex guidance, and over what timeline does 2nm production there ramp?",
+        "Have the US customers asking for local capacity made volume or prepayment commitments, or agreed to price premiums, to offset higher US costs and margin dilution?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnhvTHY4Q09SY2tSdWg2LTNaNnFxR3VtUmswTkF4THJGSU9SVFctYmtnaVdseGdkaTFabkxMUlFUcU5fZGYzd051MVBIeFF0U0NDbVJUcVhIVkdoc1VkLUp0MzAzbURLTm1Mb0FoWHNVTThwSVd6S0JpSFh4QTNFZnVVRklMa1lEbEI1TXM3bGdZSERLTk16cHpfRi15RWppZ2Q2eVduRE1scE9hdjNjZ0poaFQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnhvTHY4Q09SY2tSdWg2LTNaNnFxR3VtUmswTkF4THJGSU9SVFctYmtnaVdseGdkaTFabkxMUlFUcU5fZGYzd051MVBIeFF0U0NDbVJUcVhIVkdoc1VkLUp0MzAzbURLTm1Mb0FoWHNVTThwSVd6S0JpSFh4QTNFZnVVRklMa1lEbEI1TXM3bGdZSERLTk16cHpfRi15RWppZ2Q2eVduRE1scE9hdjNjZ0poaFQ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "KBTX News 3",
+      "title": "Bryan Business Council backs proposed $22.6 billion TSMC chip factory in Brazos County - KBTX News 3",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnhvTHY4Q09SY2tSdWg2LTNaNnFxR3VtUmswTkF4THJGSU9SVFctYmtnaVdseGdkaTFabkxMUlFUcU5fZGYzd051MVBIeFF0U0NDbVJUcVhIVkdoc1VkLUp0MzAzbURLTm1Mb0FoWHNVTThwSVd6S0JpSFh4QTNFZnVVRklMa1lEbEI1TXM3bGdZSERLTk16cHpfRi15RWppZ2Q2eVduRE1scE9hdjNjZ0poaFQ?oc=5",
+      "published": "Fri, 18 Dec 2026 03:21:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A proposed $22.6B TSMC factory in Brazos County, Texas, is a relevant US capacity expansion for the advanced-chip thesis, but it is only a local council endorsement of a proposal, not a board-approved capex commitment, so it is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Local business council endorses TSMC's proposed $22.6bn Brazos County, Texas fab; land purchases under way",
+      "summary": "The Bryan Business Council voted to support TSMC's proposed $22.6 billion semiconductor factory in Brazos County, Texas, which TSMC announced on Wednesday. TSMC says the site would directly create more than 2,000 jobs, and it has started buying land. Bryan Texas Utilities will be the retail power provider under multiple agreements, and the incoming local congressman is supportive but says he will watch execution and community impact.",
+      "why_it_matters": "The substance is TSMC's new $22.6bn US fab, a second major US site beyond Arizona that extends its US footprint as a tariff and geopolitical hedge but adds capex and higher-cost capacity that could weigh on margins. The local endorsement and the power-supply agreements lower siting risk without changing the case.",
+      "tier": "worth_a_look",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "A local business council endorsed TSMC's proposed $22.6bn fab in Brazos County.",
+          "quote": "The Bryan Business Council (BBC) has endorsed TSMC’s proposed $22.6 billion semiconductor factory in Brazos County.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC announced the plan this week, expects more than 2,000 direct jobs, and has begun buying land.",
+          "quote": "TSMC announced its plans Wednesday. The company says the factory would directly create more than 2,000 jobs and has started buying land in Brazos County.",
+          "verified": true
+        },
+        {
+          "claim": "Bryan Texas Utilities will supply power under multiple agreements with TSMC.",
+          "quote": "McDaniel said Bryan Texas Utilities (BTU) will be TSMC’s retail service provider, with multiple agreements between the two.",
+          "verified": true
+        },
+        {
+          "claim": "The incoming congressman supports the project but stresses execution and community protection.",
+          "quote": "“The key is making sure that it’s actually executed here and make sure we’re protecting the community,” he said.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the $22.6bn Brazos County fab incremental to existing US investment commitments and current capex guidance, and which nodes or advanced packaging will it run?",
+        "What subsidies or incentives underpin the Texas site, and what cost premium versus Taiwan fabs do you expect, given the margin dilution from overseas capacity?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [
+        "Minor: the claim that Brazos County would be a 'second major US site beyond Arizona' comes from outside knowledge; the source never mentions Arizona or other TSMC US sites.",
+        "Minor: the margin-dilution, tariff and geopolitical-hedge framing is the analyst's own interpretation, not something the source states."
+      ],
+      "explanation": "TSMC announced the $22.6bn fab on Wednesday, before this article. This item is a follow-up on local reaction: the Bryan Business Council endorsement, Bryan Texas Utilities as retail power provider, no direct city tax revenue, and supportive comments from the congressman-elect. The underlying fab announcement would be material, but the new information here does not change the investment case on its own. It is useful context on siting and execution risk, so worth_a_look is right, as Agent A said. Agent A's facts and quotes match the source, with the right numbers ($22.6bn, 2,000+ jobs). The only issues are small: added outside context about Arizona and interpretive commentary on margins."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNEtzUk1YVFhnMzVlWjdNUTZxVVpWQzdpSkFRU1RUamlpTFFBWC1xRlluUDM2S2ZHUmVzX0ZaczNvSnY2b1Rkei11WkFLV0p2MXpmdVJlYk5xTEdFWGtyemc0Y3MyTXAwaW5QOGMzVGZLbmkzWW9BRnZtMEpIajYxZWJrc1RtWEhXVmlIdG00SFJLRlJSbFlXQzBEU1UyMHhqbnZ5QWNmUU1VZGJEVktZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNEtzUk1YVFhnMzVlWjdNUTZxVVpWQzdpSkFRU1RUamlpTFFBWC1xRlluUDM2S2ZHUmVzX0ZaczNvSnY2b1Rkei11WkFLV0p2MXpmdVJlYk5xTEdFWGtyemc0Y3MyTXAwaW5QOGMzVGZLbmkzWW9BRnZtMEpIajYxZWJrc1RtWEhXVmlIdG00SFJLRlJSbFlXQzBEU1UyMHhqbnZ5QWNmUU1VZGJEVktZ?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Investors Heavily Search Taiwan Semiconductor Manufacturing Company Ltd. (TSM): Here is What You Need to Know - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNEtzUk1YVFhnMzVlWjdNUTZxVVpWQzdpSkFRU1RUamlpTFFBWC1xRlluUDM2S2ZHUmVzX0ZaczNvSnY2b1Rkei11WkFLV0p2MXpmdVJlYk5xTEdFWGtyemc0Y3MyTXAwaW5QOGMzVGZLbmkzWW9BRnZtMEpIajYxZWJrc1RtWEhXVmlIdG00SFJLRlJSbFlXQzBEU1UyMHhqbnZ5QWNmUU1VZGJEVktZ?oc=5",
+      "published": "Wed, 16 Dec 2026 13:00:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Generic Yahoo Finance search-interest piece with no new fundamental, capex, geopolitical, or customer development; it offers no change to TSMC's AI-chip leadership thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNN1ZsOVZMTXhLeXhaeXZvUTVPWnlvams3a1ZNYVFpdkp6ZHAwZkthVU9feC12ZjNqN1VNa2VtMmVqU0FGMWNRRHd2X0hVa0gwLS1oQldfdGpPODl0UnpF?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNN1ZsOVZMTXhLeXhaeXZvUTVPWnlvams3a1ZNYVFpdkp6ZHAwZkthVU9feC12ZjNqN1VNa2VtMmVqU0FGMWNRRHd2X0hVa0gwLS1oQldfdGpPODl0UnpF?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "קרפור בדרך למכירה, אבן קיסר בחדלות פירעון וסוף עידן בבנק לאומי - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNN1ZsOVZMTXhLeXhaeXZvUTVPWnlvams3a1ZNYVFpdkp6ZHAwZkthVU9feC12ZjNqN1VNa2VtMmVqU0FGMWNRRHd2X0hVa0gwLS1oQldfdGpPODl0UnpF?oc=5",
+      "published": "Fri, 18 Dec 2026 06:48:06 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline's Bank Leumi item signals an \"end of an era\" at the bank, which likely means a senior leadership change; management quality is central to the thesis, but the headline alone doesn't confirm whether it is the CEO or CFO.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi sells its employees' provident and severance fund to Menora for an estimated NIS 50–70m (weekly recap)",
+      "summary": "Leumi is selling the provident and severance fund of its employees and retirees to Menora Mivtachim Pension and Gemel, ending a 92-year arrangement. The deal is valued at about NIS 50–70m, is expected to close during 2027, and moves nearly NIS 5bn of managed assets to Menora. The same weekly roundup says the Bank of Israel is expected to hold its rate at 3.25%, with the shekel among the weakest currencies since October.",
+      "why_it_matters": "The deal is immaterial to Leumi's earnings power and capital return, and the fund serves Leumi's staff rather than its customer franchise, so the moat is unaffected. An expected rate hold at 3.25% leaves the NIM backdrop unchanged.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi is selling its employees' and retirees' provident and severance fund to Menora after 92 years.",
+          "quote": "לאחר 92 שנה: בנק לאומי מוכר את קופת התגמולים והפיצויים של עובדיו וגמלאיו למנורה מבטחים פנסיה וגמל.",
+          "verified": true
+        },
+        {
+          "claim": "The deal is expected to close in 2027 and is valued at about NIS 50–70m.",
+          "quote": "העסקה, שצפויה לצאת לפועל במהלך 2027, מוערכת בכ-50 עד 70 מיליון שקל.",
+          "verified": true
+        },
+        {
+          "claim": "The fund manages nearly NIS 5bn.",
+          "quote": "המהלך מביא למנורה פעילות המנהלת כמעט 5 מיליארד שקל.",
+          "verified": true
+        },
+        {
+          "claim": "The Bank of Israel is expected to leave its rate at 3.25%.",
+          "quote": "ומדוע בנק ישראל צפוי להותיר את הריבית על 3.25%",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The only Leumi item in this weekly roundup is the sale of its employees' and retirees' provident and severance fund to Menora. The deal is valued at about NIS 50–70m, is expected to close in 2027, and covers roughly NIS 5bn of assets. It is trivial next to Leumi's earnings and capital. The fund serves Leumi's staff, not its customer franchise, so it does not affect profitability, capital return, competitive position or leverage. The expected Bank of Israel hold at 3.25% is a passing expectation in a macro blurb and signals no change for bank margins. Nothing here is actionable for a long-term holder, so noise is the right tier. Agent A's brief matches the source on the counterparty, the 92-year history, the 2027 closing, the NIS 50–70m valuation, the roughly NIS 5bn of assets, the 3.25% rate expectation and the shekel weakness since October. The headline's NIS 70m figure falls within the stated range, and the brief contains no material errors."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyQ2R0TXRXeWZ3Qk5qa0VYa1JvYTNxbU5qRWtPQ2stNlBmWHY3S1VwbnpGb3RyQkVzTmtQcER4aDBYajY1V0lmUmFnT3F1SVFuVmYwQTcya3NaYllsaktLbld5Zlg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyQ2R0TXRXeWZ3Qk5qa0VYa1JvYTNxbU5qRWtPQ2stNlBmWHY3S1VwbnpGb3RyQkVzTmtQcER4aDBYajY1V0lmUmFnT3F1SVFuVmYwQTcya3NaYllsaktLbld5Zlg?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "הסתבכות ראשונה לעומר אדם וללאומי פרטנרס בתחום חוות השרתים - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyQ2R0TXRXeWZ3Qk5qa0VYa1JvYTNxbU5qRWtPQ2stNlBmWHY3S1VwbnpGb3RyQkVzTmtQcER4aDBYajY1V0lmUmFnT3F1SVFuVmYwQTcya3NaYllsaktLbld5Zlg?oc=5",
+      "published": "Fri, 18 Dec 2026 07:07:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline suggests Leumi Partners (Bank Leumi's investment arm) has a first entanglement in a data-center project with Omer Adam, which is a new non-core venture with possible capital exposure, but the headline gives too little detail to judge whether it moves the bank's capital, leverage or long-term earnings power.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Anan data-center unit, 20%-owned by Leumi Partners, ordered in arbitration to pay NIS 15m to contractor Danishra",
+      "summary": "Data Center Tzora, wholly owned by Anan Data Solutions, was ordered in arbitration to pay NIS 15m plus VAT to Danishra International after cancelling a server-farm construction contract. Leumi Partners, Bank Leumi's real-investments arm, holds 20% of Anan and signed an MOU in February for a $75m investment at a $375m post-money valuation. Anan withdrew from a Defense Ministry tender, pivoted the Tzora site to an AI data center, and has now applied to the Tel Aviv District Court to annul the award, alleging undisclosed arbitrator ties to Danishra.",
+      "why_it_matters": "The dispute sits in a minority venture-style holding, and the sums involved are immaterial to Leumi's earnings, capital or dividend capacity. The only thesis-relevant detail is that Leumi Partners' exposure to a speculative AI data-center project, whose plans have already changed, is growing.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Anan's subsidiary was ordered in arbitration to pay NIS 15m plus VAT to Danishra over a cancelled server-farm contract.",
+          "quote": "חברת דאטה סנטר צרעה, שבבעלותה המלאה של חברת ענן פתרונות דאטה, חויבה במסגרת בוררות לשלם 15 מיליון שקל בתוספת מע\"מ לחברת הבנייה דנישרא אינטרנשיונל שבשליטת דודיק הלפרין",
+          "verified": true
+        },
+        {
+          "claim": "Leumi Partners is Anan's second-largest shareholder with 20%.",
+          "quote": "בעלת המניות השנייה בגודלה בחברה היא לאומי פרטנרס, זרוע ההשקעות הריאליות של בנק לאומי, שמחזיקה ב־20% ממניותיה.",
+          "verified": true
+        },
+        {
+          "claim": "Leumi Partners signed an MOU in February to invest $75m in Anan at a $375m post-money valuation.",
+          "quote": "לאומי פרטנרס חתמה על מזכר הבנות להשקעה של 75 מיליון דולר בחברת ענן לפי שווי של 375 מיליון דולר אחרי הכסף בפברואר האחרון.",
+          "verified": true
+        },
+        {
+          "claim": "The Tzora project was estimated to cost over NIS 1bn and is financed by a NIS 420m loan from Mizrahi Tefahot, not Leumi.",
+          "quote": "עלות הקמת חוות השרתים בצרעה לבדה הוערכה ביותר ממיליארד שקל, ולצורך הקמתה חתמה ענן על הסכם הלוואה בהיקף של 420 מיליון שקל מבנק מזרחי טפחות.",
+          "verified": true
+        },
+        {
+          "claim": "Anan withdrew from the Defense Ministry tender and switched the project to an AI-focused data center.",
+          "quote": "אלא שבסופו של דבר משכה החברה את הצעתה למכרז של משרד הביטחון והחליטה לזנוח גם את התוכנית המקורית להקמת חוות שרתים לשירותי ענן, לטובת הקמת חוות שרתים המיועדת לצורכי בינה מלאכותית (AI)",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Agent B quote not found in source: עלות הקמת חוות השרתים בצרעה לבדה הוערכה ביותר ממיליארד שקל, ולצורך הקמתה חתמה ענ",
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Minor: the brief says Leumi Partners' exposure 'is growing', but the source only reports a February MOU to invest $75m. It does not say the investment has closed, so this is a slight overstatement.",
+        "Minor: the annulment motion was filed by the subsidiary Data Center Tzora, not Anan itself, though the brief's wording loosely attributes it to Anan."
+      ],
+      "explanation": "The item is a NIS 15m arbitration award against a subsidiary of Anan. Anan is a 20% minority holding of Leumi Partners, and the project loan comes from Mizrahi Tefahot, not Leumi. The sums are trivial relative to Bank Leumi's earnings and capital. The item does not affect Leumi's profitability, capital return, franchise or leverage. The $75m MOU dates from February and is not new. Agent B's worth_a_look overweights a tangential venture-style holding. Agent A's brief matches the source on all numbers and facts, apart from minor wording points. The failed quote check concerns Agent B's text (a dropped 'מ' prefix), not Agent A's. Agent B's 'non-binding' characterization of the MOU is also not in the source."
+    }
+  },
+  "maya-1789690": {
+    "item": {
+      "id": "maya-1789690",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "פרטים מזהים לנייר ערך חדש-לאומי מסחרי 16",
+      "url": "https://maya.tase.co.il/he/reports/1789690",
+      "published": "2026-12-18",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a routine TASE notice of identifying details for a new Leumi commercial bond series (Leumi Commercial 16), a standard issuance listing that does not change the capital, leverage, or earnings thesis, so it is noise unless the size or terms were disclosed.",
+    "headline_only": true
+  },
+  "maya-1789654": {
+    "item": {
+      "id": "maya-1789654",
+      "company": "Bank Hapoalim",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1789654",
+      "published": "2026-12-18",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE notice about dormant shares and does not name Bank Hapoalim, so it cannot be tied to the capital return thesis; if it does concern Hapoalim, a share-count change could matter, so confirm the issuer.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxORTd1WDBNX2MzREVSU0U3LU8wcV9rOUh2Xy1OaFE0QW5mNmEwNGZzU0w3TzJVTWEybk1UUi1QdmJpOU9vT3RUWWtfWUFGa0ZmZkkzSXkwbkc1cEMwVmE4TWsxN0hrWU9vZ1BmUGtkVEpKRHBNTHBOZWFuaWVfcFJlMVYtVVMyQU1yOWNYQzZyNTdQM1F2cGxEbkRpRERmZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTd1WDBNX2MzREVSU0U3LU8wcV9rOUh2Xy1OaFE0QW5mNmEwNGZzU0w3TzJVTWEybk1UUi1QdmJpOU9vT3RUWWtfWUFGa0ZmZkkzSXkwbkc1cEMwVmE4TWsxN0hrWU9vZ1BmUGtkVEpKRHBNTHBOZWFuaWVfcFJlMVYtVVMyQU1yOWNYQzZyNTdQM1F2cGxEbkRpRERmZw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Renewables Now",
+      "title": "Enlight to buy 90% stake in German renewables platform EEF - Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORTd1WDBNX2MzREVSU0U3LU8wcV9rOUh2Xy1OaFE0QW5mNmEwNGZzU0w3TzJVTWEybk1UUi1QdmJpOU9vT3RUWWtfWUFGa0ZmZkkzSXkwbkc1cEMwVmE4TWsxN0hrWU9vZ1BmUGtkVEpKRHBNTHBOZWFuaWVfcFJlMVYtVVMyQU1yOWNYQzZyNTdQM1F2cGxEbkRpRERmZw?oc=5",
+      "published": "Fri, 18 Dec 2026 09:38:16 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight buying a 90% stake in German renewables platform EEF is an acquisition that expands its European pipeline, a core part of the thesis, and involves capital deployment that could affect leverage and long-term earnings power.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTXJpR1hzZTdwc2gzM3puN2t0Ny1DaVE0VUFfWDdHaEo3VDZ2OEdCYnZDVWoxNFpaaUlSd0NUTDMxMTB3RU43cjFhSkh0LVJ3d1NYcWM1X0J1TVdxVnZZWFIwTS1PUU80X1VEVzNieFBoV0ZMODFlWGJaMkYzVUEzVGpsMWFjNTRlemZ0T21WT3VlQXEtcE5PbkdCQzVkZ3hqV1ZBMUFES3RFZW9xQ3Z3QzJiUEpOUUJ3dE1NbEoyMHNuT1RGWmV5M05JaXBvZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTXJpR1hzZTdwc2gzM3puN2t0Ny1DaVE0VUFfWDdHaEo3VDZ2OEdCYnZDVWoxNFpaaUlSd0NUTDMxMTB3RU43cjFhSkh0LVJ3d1NYcWM1X0J1TVdxVnZZWFIwTS1PUU80X1VEVzNieFBoV0ZMODFlWGJaMkYzVUEzVGpsMWFjNTRlemZ0T21WT3VlQXEtcE5PbkdCQzVkZ3hqV1ZBMUFES3RFZW9xQ3Z3QzJiUEpOUUJ3dE1NbEoyMHNuT1RGWmV5M05JaXBvZw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Kalkine",
+      "title": "How Does Enlight Renewable Energy (NASDAQ:ENLT) Plan to Expand in Germany Through the EEF Acquisition? - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTXJpR1hzZTdwc2gzM3puN2t0Ny1DaVE0VUFfWDdHaEo3VDZ2OEdCYnZDVWoxNFpaaUlSd0NUTDMxMTB3RU43cjFhSkh0LVJ3d1NYcWM1X0J1TVdxVnZZWFIwTS1PUU80X1VEVzNieFBoV0ZMODFlWGJaMkYzVUEzVGpsMWFjNTRlemZ0T21WT3VlQXEtcE5PbkdCQzVkZ3hqV1ZBMUFES3RFZW9xQ3Z3QzJiUEpOUUJ3dE1NbEoyMHNuT1RGWmV5M05JaXBvZw?oc=5",
+      "published": "Fri, 18 Dec 2026 06:56:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline points to an EEF acquisition expanding Enlight's German pipeline, which bears on the thesis of growth from European projects, but as a headline-only explainer it may recap a deal already announced, so it is context rather than a new material event.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2tDcGc5N1lZWEFBazAxN3ZLOVVHb2pfbmJXQldQZGFkQjhBM2lRTk9zaUpiMVNJQ3pGOXZOcE90djc5Z1A2cmtKcHFEQXFra3h2QTFxVTJpV0wxT0ZkdWFKNmlSZzdmWllVMTRuNFl2SnFlbm1ZN1VVMkdaLWV6cVNnTG4tb3FDcXVyZUxDLWUzVzZ2Vm5LX1RYNUlHYURLczJ5U29Wa3hjcDVoX24wRWJQeUROVE5kSVNjWkl2bTRsWnc0Y2xNVEhoMG1PempkQ05BNE5uWVJGbXpzUV9QMWZQOA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2tDcGc5N1lZWEFBazAxN3ZLOVVHb2pfbmJXQldQZGFkQjhBM2lRTk9zaUpiMVNJQ3pGOXZOcE90djc5Z1A2cmtKcHFEQXFra3h2QTFxVTJpV0wxT0ZkdWFKNmlSZzdmWllVMTRuNFl2SnFlbm1ZN1VVMkdaLWV6cVNnTG4tb3FDcXVyZUxDLWUzVzZ2Vm5LX1RYNUlHYURLczJ5U29Wa3hjcDVoX24wRWJQeUROVE5kSVNjWkl2bTRsWnc0Y2xNVEhoMG1PempkQ05BNE5uWVJGbXpzUV9QMWZQOA?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Legal Desire",
+      "title": "Hogan Lovells Cadwalader advises Omnes Capital and EEF founders on sale of majority stake in EEF to Enlight Renewable Energy - Legal Desire",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNU2tDcGc5N1lZWEFBazAxN3ZLOVVHb2pfbmJXQldQZGFkQjhBM2lRTk9zaUpiMVNJQ3pGOXZOcE90djc5Z1A2cmtKcHFEQXFra3h2QTFxVTJpV0wxT0ZkdWFKNmlSZzdmWllVMTRuNFl2SnFlbm1ZN1VVMkdaLWV6cVNnTG4tb3FDcXVyZUxDLWUzVzZ2Vm5LX1RYNUlHYURLczJ5U29Wa3hjcDVoX24wRWJQeUROVE5kSVNjWkl2bTRsWnc0Y2xNVEhoMG1PempkQ05BNE5uWVJGbXpzUV9QMWZQOA?oc=5",
+      "published": "Fri, 18 Dec 2026 05:27:05 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline reports Enlight Renewable Energy acquiring a majority stake in EEF, an M&A transaction that changes the company's portfolio and capital deployment, bearing on its pipeline-driven growth thesis (though the headline alone doesn't reveal deal size or EEF's project pipeline).",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight to buy 90% of German developer EEF, adding ~2.6 GW German pipeline (1.7 GW onshore wind); closing expected Q1 2027",
+      "summary": "Enlight will acquire 90% of Berlin-based developer Erneuerbare Energien Fabrik (EEF) from Omnes Capital funds and the founders. EEF's portfolio is around 2.6 GW in Germany, including approximately 1.7 GW of onshore wind, plus PV and battery storage. The founders keep 10% and continue to run the business, with completion expected in Q1 2027 subject to approvals; the source, a seller-side law-firm release, gives no price.",
+      "why_it_matters": "This is a platform entry into Germany that adds development pipeline in Europe, with founder retention and a 10% retained stake aligning the team, which supports the pipeline-growth thesis. Value creation depends on the undisclosed price, the funding mix and how much of the 2.6 GW is late-stage, so the capital-allocation call cannot yet be assessed.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Enlight is acquiring 90% of EEF from Omnes Capital funds and the founders' holding companies.",
+          "quote": "Enlight Renewable Energy will acquire 90 percent of the shares in EEF from funds managed by Omnes Capital and the holding companies of the company’s founders.",
+          "verified": true
+        },
+        {
+          "claim": "EEF has a German portfolio of about 2.6 GW, of which about 1.7 GW is onshore wind.",
+          "quote": "The company has a project portfolio of around 2.6 gigawatts in Germany, including approximately 1.7 gigawatts of onshore wind power.",
+          "verified": true
+        },
+        {
+          "claim": "EEF focuses on onshore wind, PV and battery storage.",
+          "quote": "specializes in renewable energy with a focus on onshore wind power, photovoltaics, and battery storage",
+          "verified": true
+        },
+        {
+          "claim": "The founders retain 10% and stay on to run the company.",
+          "quote": "EEF’s founders will together retain a ten percent stake and will continue to run the company after the transaction is completed.",
+          "verified": true
+        },
+        {
+          "claim": "Closing is expected in Q1 2027, subject to approvals and closing conditions.",
+          "quote": "Completion is expected in the first quarter of 2027, subject to the required approvals and other closing conditions.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the purchase price and how is it funded, and how does the implied cost per MW compare with your own development cost?",
+        "How much of the 2.6 GW is permitted or auction-ready, and what are the expected COD timeline and return targets under current German onshore wind auction pricing?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 10"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source reports that Enlight will acquire 90% of German developer EEF, which has about 2.6 GW of German projects, roughly 1.7 GW of it onshore wind. That is M&A involving the company and adds directly to its European pipeline, so it is material. The flagged number '10' in the brief is the founders' retained 10% stake. The source writes this as 'a ten percent stake', so it is an equivalent wording of a number the source states, not an error. Every other figure in the brief matches the source: 90%, 2.6 GW, 1.7 GW, Q1 2027, the sellers being Omnes Capital and the founders, and the founders staying on to run the company. The brief's notes that no price is given and that the source is a seller-side law-firm release are both accurate. The why-it-matters section is reasonable analysis, appropriately caveated, and does not invent facts. Both agents agree on the tier."
+    }
   }
 }
