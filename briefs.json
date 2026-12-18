@@ -43905,5 +43905,281 @@
       "problems": [],
       "explanation": "The source reports that Enlight will acquire 90% of German developer EEF, which has about 2.6 GW of German projects, roughly 1.7 GW of it onshore wind. That is M&A involving the company and adds directly to its European pipeline, so it is material. The flagged number '10' in the brief is the founders' retained 10% stake. The source writes this as 'a ten percent stake', so it is an equivalent wording of a number the source states, not an error. Every other figure in the brief matches the source: 90%, 2.6 GW, 1.7 GW, Q1 2027, the sellers being Omnes Capital and the founders, and the founders staying on to run the company. The brief's notes that no price is given and that the source is a seller-side law-firm release are both accurate. The why-it-matters section is reasonable analysis, appropriately caveated, and does not invent facts. Both agents agree on the tier."
     }
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3dMa0g2c3FjVFdiVUJiM0lIT1ZuQXdYRkx0OHVZQzBpQ3ZySHhIN09uS204QUhHRjlrUTJUX0lHcnM0bFdKTGN5WUQzQXU4WnBiOVZZSW1PT216U25KQUZ5ZGlNVTJaQ3lPREVDdFAzc0VPdGMwczBiam9sQTNLaQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3dMa0g2c3FjVFdiVUJiM0lIT1ZuQXdYRkx0OHVZQzBpQ3ZySHhIN09uS204QUhHRjlrUTJUX0lHcnM0bFdKTGN5WUQzQXU4WnBiOVZZSW1PT216U25KQUZ5ZGlNVTJaQ3lPREVDdFAzc0VPdGMwczBiam9sQTNLaQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "ספונסר",
+      "title": "נאוויטס אחרי שסגרה גאפ זה נראה כמו תחילת מהלך עולה - ספונסר",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc3dMa0g2c3FjVFdiVUJiM0lIT1ZuQXdYRkx0OHVZQzBpQ3ZySHhIN09uS204QUhHRjlrUTJUX0lHcnM0bFdKTGN5WUQzQXU4WnBiOVZZSW1PT216U25KQUZ5ZGlNVTJaQ3lPREVDdFAzc0VPdGMwczBiam9sQTNLaQ?oc=5",
+      "published": "Fri, 18 Dec 2026 09:15:50 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a Hebrew-language sponsored piece about a stock 'closing a gap' and a possible upward move, which is price-action commentary with no production, Sea Lion financing, costs, leverage, or other thesis-relevant news for Navitas Petroleum.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DSTJRZkNaVnFSSWFLLUtKM2pIVzRzVFZ2YmJpYkV5dVNtcGNlVmhqa0VkOWwyeFZYTk1Sb2hFTXhYWlREV3Y1NEJHam9HOF9feHpPVzhWYzFLQ2JRSGVueGhmYmlmaGdsSTBYY3RB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DSTJRZkNaVnFSSWFLLUtKM2pIVzRzVFZ2YmJpYkV5dVNtcGNlVmhqa0VkOWwyeFZYTk1Sb2hFTXhYWlREV3Y1NEJHam9HOF9feHpPVzhWYzFLQ2JRSGVueGhmYmlmaGdsSTBYY3RB?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI Feb 2027 240.000 call (NVMI270219C00240000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DSTJRZkNaVnFSSWFLLUtKM2pIVzRzVFZ2YmJpYkV5dVNtcGNlVmhqa0VkOWwyeFZYTk1Sb2hFTXhYWlREV3Y1NEJHam9HOF9feHpPVzhWYzFLQ2JRSGVueGhmYmlmaGdsSTBYY3RB?oc=5",
+      "published": "Fri, 18 Dec 2026 02:13:24 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance option-contract quote page for an NVMI call option, a price-data listing with no news about Nova's AI process-control demand, guidance, customers, export rules, or competition, so it does not bear on the investment thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vN1ZqVEpKVzB0Nlc5QmxCZGd3dXljMnZuNEJZWjlMWDE2U1dBTkdDU2NTQnNyMkcwTEZySnNDc2xySmNxOVEzV1JpN05oN2tuSGx1X2w1cGx6WDYyREtabDc0SVo0NmJWNC1yTnE1TE4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vN1ZqVEpKVzB0Nlc5QmxCZGd3dXljMnZuNEJZWjlMWDE2U1dBTkdDU2NTQnNyMkcwTEZySnNDc2xySmNxOVEzV1JpN05oN2tuSGx1X2w1cGx6WDYyREtabDc0SVo0NmJWNC1yTnE1TE4?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT Dec 2026 50.000 call (CAMT261218C00050000) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vN1ZqVEpKVzB0Nlc5QmxCZGd3dXljMnZuNEJZWjlMWDE2U1dBTkdDU2NTQnNyMkcwTEZySnNDc2xySmNxOVEzV1JpN05oN2tuSGx1X2w1cGx6WDYyREtabDc0SVo0NmJWNC1yTnE1TE4?oc=5",
+      "published": "Fri, 18 Dec 2026 01:09:40 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance historical price page for a Camtek options contract, a routine price-data listing with no new information about Camtek's advanced packaging demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ajVWTVN3Wmk4azEycFlrbTZuc05BY28weDBhMG5EMWI3bXpYdzEzOHRoMEZqeFdqWG16MmRmZDdYLXFpWkJXNEF4QmZTSHV2WWxZ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ajVWTVN3Wmk4azEycFlrbTZuc05BY28weDBhMG5EMWI3bXpYdzEzOHRoMEZqeFdqWG16MmRmZDdYLXFpWkJXNEF4QmZTSHV2WWxZ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "Bank Leumi le-Israel B.M. (BLMIF) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82ajVWTVN3Wmk4azEycFlrbTZuc05BY28weDBhMG5EMWI3bXpYdzEzOHRoMEZqeFdqWG16MmRmZDdYLXFpWkJXNEF4QmZTSHV2WWxZ?oc=5",
+      "published": "Wed, 16 Dec 2026 19:38:24 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance quote and stock price page for Bank Leumi with no new news, so it carries no information about the thesis of strong profitability and capital return.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGF2aGVjZDlzeUstekhjMHJYdFNSa242ZHFjSlhSVzc5blN4b2NHTU55d2lCb1pxSWFpa2YyNnY0ZnVGOGc0aFk2QUZGWFNqMUxYaGhLS1BVZHRkUkdYRWg2c0t5akh2bXhWTk9KbnVGcExJSlEyTUJOa194M3QxMktCRDlpUjRtQlZmQ1hUeERsd1ZScV9ZN3ZseC10a0xQTVpTVmZWTHl2NkluLThneGVNMlVMXzY0QjJaVnR0UjItaXFf?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGF2aGVjZDlzeUstekhjMHJYdFNSa242ZHFjSlhSVzc5blN4b2NHTU55d2lCb1pxSWFpa2YyNnY0ZnVGOGc0aFk2QUZGWFNqMUxYaGhLS1BVZHRkUkdYRWg2c0t5akh2bXhWTk9KbnVGcExJSlEyTUJOa194M3QxMktCRDlpUjRtQlZmQ1hUeERsd1ZScV9ZN3ZseC10a0xQTVpTVmZWTHl2NkluLThneGVNMlVMXzY0QjJaVnR0UjItaXFf?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Bank Leumi stock reports NIS 2.09 billion intended debt take-up - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdGF2aGVjZDlzeUstekhjMHJYdFNSa242ZHFjSlhSVzc5blN4b2NHTU55d2lCb1pxSWFpa2YyNnY0ZnVGOGc0aFk2QUZGWFNqMUxYaGhLS1BVZHRkUkdYRWg2c0t5akh2bXhWTk9KbnVGcExJSlEyTUJOa194M3QxMktCRDlpUjRtQlZmQ1hUeERsd1ZScV9ZN3ZseC10a0xQTVpTVmZWTHl2NkluLThneGVNMlVMXzY0QjJaVnR0UjItaXFf?oc=5",
+      "published": "Fri, 18 Dec 2026 09:49:02 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline suggests Bank Leumi intends to take up NIS 2.09 billion of debt, a funding/leverage-related move that could matter for the balance sheet thesis, but the headline alone lacks detail on whether it is a buyback of its own debt or a routine liability operation, so it is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi to take ~NIS 2.09bn from oversubscribed institutional debt tender, including ~NIS 420.5m of CoCos",
+      "summary": "Leumi intends to accept ~NIS 2.09bn of early commitments from a 16 Dec institutional tender: ~NIS 1.069bn of Series 188 bonds against ~NIS 2.05bn bid, ~NIS 420.5m of Series 407 contingent convertibles against ~NIS 704.5m bid, and ~NIS 602.3m of Series 16 commercial paper against ~NIS 855.4m bid. The CP margin over the Bank of Israel rate is capped at 0.02%. Final pricing and completion still depend on a public tender, an updated rating report and TASE listing approval.",
+      "why_it_matters": "This reads as routine funding and capital management, and every tranche was oversubscribed at a tight CP spread, so wholesale market access is intact. The CoCo tranche adds regulatory capital buffer without equity dilution, which supports capacity for dividends and buybacks unless it simply replaces called instruments.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Leumi plans to accept about NIS 2.09bn across three securities.",
+          "quote": "Bank Leumi intends to accept early commitments totaling about NIS 2.09 billion across three securities.",
+          "verified": true
+        },
+        {
+          "claim": "Series 188 bonds drew ~NIS 2.05bn of commitments; Leumi will take ~NIS 1.069bn.",
+          "quote": "Investors submitted early commitments for about NIS 2.05 billion of Series 188 bonds. Bank Leumi intends to accept 1,044,587 units with a minimum price of NIS 1,023 per unit, corresponding to approximately NIS 1.069 billion.",
+          "verified": true
+        },
+        {
+          "claim": "Series 407 CoCos drew ~NIS 704.5m; Leumi will take ~NIS 420.5m.",
+          "quote": "For Series 407 contingent convertible bonds, investors submitted commitments totaling about NIS 704.5 million. The bank intends to accept 406,896 units at a minimum price of NIS 1,033.5 per unit, representing approximately NIS 420.5 million.",
+          "verified": true
+        },
+        {
+          "claim": "Series 16 commercial paper drew ~NIS 855.4m; Leumi will take ~NIS 602.3m at a margin capped at 0.02% over the BoI rate.",
+          "quote": "Commercial paper Series 16 attracted commitments of about NIS 855.4 million. Bank Leumi intends to accept 602,294 units, or approximately NIS 602.3 million, with an annual margin above the Bank of Israel interest rate capped at 0.02 percent.",
+          "verified": true
+        },
+        {
+          "claim": "Completion still requires an updated rating report and TASE listing approval.",
+          "quote": "The execution, size, terms and timing of the offering remain subject to required approvals, including an updated rating report and approval from the Tel Aviv Stock Exchange for listing the securities.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Is the Series 407 CoCo issuance net new capital or a refinancing of called instruments, and how does it change the total capital ratio headroom available for distributions?",
+        "What is the senior bond issuance funding: maturing debt or balance sheet growth?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1M3V6TVpsQjJHLTh5aHdDaWlzMzlLX0RkS1VIY0JTUzE4UDg1dlViUXRCay1UU0RnX2hHM045b181aEx0UkNubFNXWThWNVg1?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1M3V6TVpsQjJHLTh5aHdDaWlzMzlLX0RkS1VIY0JTUzE4UDg1dlViUXRCay1UU0RnX2hHM045b181aEx0UkNubFNXWThWNVg1?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "כ 5 מיליארד שקלים של עובדי \"בנק לאומי\" עוברים לניהול ב\"מנורה מבטחים\" בעסקה חסרת תקדים: ללא תמורה - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA1M3V6TVpsQjJHLTh5aHdDaWlzMzlLX0RkS1VIY0JTUzE4UDg1dlViUXRCay1UU0RnX2hHM045b181aEx0UkNubFNXWThWNVg1?oc=5",
+      "published": "Fri, 18 Dec 2026 07:38:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "About 5 billion shekels of Leumi employee pension assets moving to Menora is a small fee-business change that is unlikely to shift Leumi's profitability, capital return, or balance sheet, so it is context rather than a thesis change.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzLUY5YWVpczF6X3pJTU14WnUybXNOM25lZTBBRG54cXdHb0Nkc3VLUm05VncwZlk3RkkwZy1wZ3FsSzA3YUZXcnNYNGNJWHFh?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzLUY5YWVpczF6X3pJTU14WnUybXNOM25lZTBBRG54cXdHb0Nkc3VLUm05VncwZlk3RkkwZy1wZ3FsSzA3YUZXcnNYNGNJWHFh?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "CNN",
+      "title": "symbol__ Stock Quote Price and Forecast - CNN",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzLUY5YWVpczF6X3pJTU14WnUybXNOM25lZTBBRG54cXdHb0Nkc3VLUm05VncwZlk3RkkwZy1wZ3FsSzA3YUZXcnNYNGNJWHFh?oc=5",
+      "published": "Thu, 17 Dec 2026 04:26:37 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock quote page with a placeholder ticker title ('symbol__') and no company-specific news, so it carries no information about Enlight's project pipeline, financing, or policy exposure.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGlmLU5XbEo4MHZ1WWFtLTJtMnZHSkpPWm5Fb1NfVGNYZ1hMdnYtYXhkZnBrdmZrTE1aMl9rYzA0TGlVQV95SGRMX3VScno2T0ZtZWNYNFN1YS1WX3hueHJlRW9tQzBKcFJ3T2p0b1RvUWFUZnJ4cm9FQVk0bllIRXVsX2xGVkxJZGFUWTRSUmJDdjI2MnZzR1VjM1gwOThsdXAwWER6U2U?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGlmLU5XbEo4MHZ1WWFtLTJtMnZHSkpPWm5Fb1NfVGNYZ1hMdnYtYXhkZnBrdmZrTE1aMl9rYzA0TGlVQV95SGRMX3VScno2T0ZtZWNYNFN1YS1WX3hueHJlRW9tQzBKcFJ3T2p0b1RvUWFUZnJ4cm9FQVk0bllIRXVsX2xGVkxJZGFUWTRSUmJDdjI2MnZzR1VjM1gwOThsdXAwWER6U2U?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Renewables Now",
+      "title": "Enlight to buy 90% stake in German renewables platform EEF - Renewables Now",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGlmLU5XbEo4MHZ1WWFtLTJtMnZHSkpPWm5Fb1NfVGNYZ1hMdnYtYXhkZnBrdmZrTE1aMl9rYzA0TGlVQV95SGRMX3VScno2T0ZtZWNYNFN1YS1WX3hueHJlRW9tQzBKcFJ3T2p0b1RvUWFUZnJ4cm9FQVk0bllIRXVsX2xGVkxJZGFUWTRSUmJDdjI2MnZzR1VjM1gwOThsdXAwWER6U2U?oc=5",
+      "published": "Fri, 18 Dec 2026 09:38:16 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight buying a 90% stake in German renewables platform EEF is an acquisition that expands its European pipeline, a core part of the growth thesis, and it likely involves significant capital deployment and financing to watch.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnZPZ3RTWFVIRXpITU10WmNpazRvbEhBZGFZbVAtV3JKVFBTLVZOT3BvTXE0d1hubFZSc2trVjBoeHJXczV4NmxCLXpzQmo1OGxqaGhXaERiTElnUGdoZ29yXzVvX1FVbUlWbXhNRnJ0eDdCRXpkcUlUV2lHSnlFV25NREJpYlktVmpTdXozM3EwZFVTZ28wckZDOEdBSmNubHIxMl9IbEVkYmZ2M2FnaE5uWjU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnZPZ3RTWFVIRXpITU10WmNpazRvbEhBZGFZbVAtV3JKVFBTLVZOT3BvTXE0d1hubFZSc2trVjBoeHJXczV4NmxCLXpzQmo1OGxqaGhXaERiTElnUGdoZ29yXzVvX1FVbUlWbXhNRnJ0eDdCRXpkcUlUV2lHSnlFV25NREJpYlktVmpTdXozM3EwZFVTZ28wckZDOEdBSmNubHIxMl9IbEVkYmZ2M2FnaE5uWjU?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Enlight to buy 90% stake in German renewables platform EEF - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONnZPZ3RTWFVIRXpITU10WmNpazRvbEhBZGFZbVAtV3JKVFBTLVZOT3BvTXE0d1hubFZSc2trVjBoeHJXczV4NmxCLXpzQmo1OGxqaGhXaERiTElnUGdoZ29yXzVvX1FVbUlWbXhNRnJ0eDdCRXpkcUlUV2lHSnlFV25NREJpYlktVmpTdXozM3EwZFVTZ28wckZDOEdBSmNubHIxMl9IbEVkYmZ2M2FnaE5uWjU?oc=5",
+      "published": "Fri, 18 Dec 2026 09:42:51 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight buying a 90% stake in German renewables platform EEF is an acquisition that expands its European project pipeline, a core part of the thesis, and it involves capital deployment that could meaningfully change the investment case and balance sheet leverage.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR25McGJKWllhZTJybVBSZXdxdnhMSm1xRFA1RXhibTFtd2tTUC16OU80X1V6dHctMm9RT2V6RVdOeFRUV2ZiOFlsREVwR1BNU1ZRbllDeno5aDhtajB2aGRfU25MQ3dpa2Rqb0NhWkIzdThlOTRzd0lDWmphc2o0anoyR3k?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR25McGJKWllhZTJybVBSZXdxdnhMSm1xRFA1RXhibTFtd2tTUC16OU80X1V6dHctMm9RT2V6RVdOeFRUV2ZiOFlsREVwR1BNU1ZRbllDeno5aDhtajB2aGRfU25MQ3dpa2Rqb0NhWkIzdThlOTRzd0lDWmphc2o0anoyR3k?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "reNEWS",
+      "title": "Enlight to acquire EEF in €370m transaction - reNEWS",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR25McGJKWllhZTJybVBSZXdxdnhMSm1xRFA1RXhibTFtd2tTUC16OU80X1V6dHctMm9RT2V6RVdOeFRUV2ZiOFlsREVwR1BNU1ZRbllDeno5aDhtajB2aGRfU25MQ3dpa2Rqb0NhWkIzdThlOTRzd0lDWmphc2o0anoyR3k?oc=5",
+      "published": "Fri, 18 Dec 2026 09:51:08 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight acquiring EEF in a €370m transaction is an M&A move that changes the company's size, pipeline and capital needs, directly affecting the growth-from-pipeline thesis and balance sheet.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight to buy 90% of German developer EEF for ~€370m total consideration, mostly assumed shareholder loans",
+      "summary": "Enlight signed a definitive agreement to buy 90% of Berlin-based EEF, valuing 100% of the equity at ~€80m, and will also take over ~€300m of shareholder loans, for total consideration of ~€370m. EEF has ~85 MW operational, 314 MW under construction or ready-to-build and 2.1 GW in development (~791 MW advanced), focused on onshore wind plus solar and storage. Enlight guides to €150–160m of EEF revenue in 2030, about sevenfold the 2027 level; the founders keep 10% and continue to run the business, and closing is expected in Q1 2027.",
+      "why_it_matters": "This adds a German onshore wind and storage platform to the European pipeline, but almost all of the value sits in development-stage assets, so the 2030 revenue target depends on further build-out capex and execution. The deal adds ~€370m of outlay with no funding source disclosed, so watch for rising group leverage.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Enlight signed a definitive agreement to acquire 90% of German developer EEF.",
+          "quote": "Enlight Renewable Energy has entered into a definitive agreement to acquire a 90% stake in German renewable developer Erneuerbare Energien Fabrik (EEF).",
+          "verified": true
+        },
+        {
+          "claim": "EEF's portfolio is weighted toward development-stage projects.",
+          "quote": "The portfolio includes approximately 85 MW of operational projects, 314 MW of projects under construction or ready to build, and 2.1 GW of projects in development, including approximately 791 MW in advanced development.",
+          "verified": true
+        },
+        {
+          "claim": "The equity is valued at ~€80m.",
+          "quote": "The transaction values 100% of EEF’s equity at approximately €80 million.",
+          "verified": true
+        },
+        {
+          "claim": "Enlight also acquires ~€300m of shareholder loans.",
+          "quote": "Enlight will acquire approximately €300 million in shareholder loans provided to finance the development and construction of EEF’s projects.",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration is ~€370m.",
+          "quote": "The total consideration for the transaction is expected to be approximately €370 million.",
+          "verified": true
+        },
+        {
+          "claim": "Enlight targets €150–160m of EEF revenue in 2030, about 7x the 2027 level.",
+          "quote": "Based on EEF’s current business plan, Enlight expects EEF to generate annual revenues of €150–160 million in 2030",
+          "verified": true
+        },
+        {
+          "claim": "The founders retain 10% and continue to lead EEF.",
+          "quote": "EEF’s founders are expected to retain a combined 10% equity interest and continue to lead the company following closing.",
+          "verified": true
+        },
+        {
+          "claim": "Closing is expected in Q1 2027, subject to approvals.",
+          "quote": "The transaction is expected to close in Q1 2027, subject to required regulatory approvals and other closing conditions.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How will the ~€370m consideration and the follow-on construction capex for the 314 MW ready-to-build and ~791 MW advanced pipeline be funded, and what does that do to group leverage?",
+        "What tariff or auction regime and target returns underpin the €150–160m 2030 revenue plan for EEF's German onshore wind projects?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPZGZJWGplcG5WQUlZODNCTnduMEp3RFoteHptS3IwRHp3VzRyMkJpTDZoMjBYMHVsN1VWaVRaMGl2MDBRZkZSVjcwdnpKYnpsaEpaZmI4c1pQOUZkU0dyNkIyTWRHMU5S?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPZGZJWGplcG5WQUlZODNCTnduMEp3RFoteHptS3IwRHp3VzRyMkJpTDZoMjBYMHVsN1VWaVRaMGl2MDBRZkZSVjcwdnpKYnpsaEpaZmI4c1pQOUZkU0dyNkIyTWRHMU5S?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "המהפכה הבאה של ה-AI: ממכירת תוכנה למכירת תוצאות - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPZGZJWGplcG5WQUlZODNCTnduMEp3RFoteHptS3IwRHp3VzRyMkJpTDZoMjBYMHVsN1VWaVRaMGl2MDBRZkZSVjcwdnpKYnpsaEpaZmI4c1pQOUZkU0dyNkIyTWRHMU5S?oc=5",
+      "published": "Sun, 13 Dec 2026 12:47:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline (Hebrew, roughly 'The next AI revolution: from selling software to selling outcomes') is a general AI business-model piece with no connection to Enlight Renewable Energy, its project pipeline, financing, or renewable energy policy, so it is not about the company.",
+    "headline_only": true
   }
 }
