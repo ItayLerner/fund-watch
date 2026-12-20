@@ -865,3 +865,7 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-19T09:30:04+00:00,Enlight Renewable Energy,Google News,Enlight Accelerates Its European Growth with Agreement to Acquire 90% of German Renewable Energy Dev,material,material,0,False,material,True
 2026-12-19T09:30:08+00:00,Enlight Renewable Energy,Google News,"Enlight to acquire 90% of German renewable-energy developer EEF - Institutional Real Estate, Inc.",material,material,0,False,material,True
 2026-12-19T09:30:21+00:00,Enlight Renewable Energy,Google News,אנלייט תרכוש 90% מפלטפורמת אנרגיה בגרמניה ב-374 מיליון אירו - News1,material,material,0,False,material,True
+2026-12-20T09:29:16+00:00,TSMC,Google News,Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? - The Motley Fool,worth_a_look,material,1,True,material,True
+2026-12-20T09:29:31+00:00,TSMC,Google News,Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? - Yahoo Finance,worth_a_look,material,1,True,material,True
+2026-12-20T09:29:34+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants - Yah,material,material,0,False,material,True
+2026-12-20T09:29:38+00:00,TSMC,Google News,"3G Capital, Co-Founded by Billionaire Jorge Paulo Lemann, Tripled Its Taiwan Semiconductor Stake and",noise,noise,0,False,noise,True
