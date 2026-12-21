@@ -886,3 +886,8 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-21T14:00:31+00:00,Bank Hapoalim,Maya,הנהלה ונושאי משרה-מצבת ליום 21.12.26,noise,worth_a_look,1,True,noise,True
 2026-12-21T14:00:43+00:00,Bank Hapoalim,Maya,"מינוי דח""צ - שכטר תמר, החל מ 21.12.26",noise,worth_a_look,1,True,noise,True
 2026-12-21T14:00:58+00:00,Bank Hapoalim,Maya,"שינוי החזקות בעלי עניין/נושאי משרה-נעם הנגבי, רונית שוורץ, ידין ענתבי, מירב בן שושן כהן, רם גב, פזית",noise,noise,1,True,noise,True
+2026-12-21T19:45:37+00:00,Navitas Petroleum,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-המרת אגרות חוב (סדרה ד') ליחידות השתתפות והקצאת יחידות השתתפות חס",noise,worth_a_look,1,True,noise,True
+2026-12-21T19:45:54+00:00,Nova,Google News,"אבי כהן יחליף את איתן אופנהיים בתפקיד יו""ר נובה - Techtime",worth_a_look,material,2,True,worth_a_look,True
+2026-12-21T19:45:58+00:00,Nova,SEC EDGAR,6-K,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-21T19:46:03+00:00,Nova,Maya,"סיום כהונת יו""ר הדירקטוריון, מר איתן אופנהיים, ב-31.12.26 ומינוי של אבי כהן כיו""ר דירקטוריון החל מה1",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-21T19:46:06+00:00,TSMC,Google News,What Stands Out in TSMC’s (TSM) 63.5% Sales Jump - Yahoo Finance,noise,noise,0,False,noise,True
