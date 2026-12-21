@@ -869,3 +869,12 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-20T09:29:31+00:00,TSMC,Google News,Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? - Yahoo Finance,worth_a_look,material,1,True,material,True
 2026-12-20T09:29:34+00:00,TSMC,Google News,Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants - Yah,material,material,0,False,material,True
 2026-12-20T09:29:38+00:00,TSMC,Google News,"3G Capital, Co-Founded by Billionaire Jorge Paulo Lemann, Tripled Its Taiwan Semiconductor Stake and",noise,noise,0,False,noise,True
+2026-12-21T05:01:36+00:00,Shufersal,Google News,Shufersal stock: Court rejects class-action requests over website - AD HOC NEWS,worth_a_look,material,2,True,noise,True
+2026-12-21T05:01:43+00:00,TSMC,Google News,Trump Calls TSMC’s Taiwan Chips “Made in China” - 24/7 Wall St.,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-21T05:01:48+00:00,TSMC,Google News,TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles ,material,material,0,False,material,True
+2026-12-21T05:01:52+00:00,TSMC,Google News,Trump Calls TSMC’s Taiwan Chips “Made in China” - Yahoo Finance,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-21T05:02:12+00:00,Bank Leumi,Google News,"בנק לאומי נגד רשות ני""ע: מנעה שיווק של פיקדון מובנה עוקב S&P 500 - גלובס",worth_a_look,material,1,True,worth_a_look,True
+2026-12-21T05:02:19+00:00,Bank Leumi,Google News,ההונאות הפיננסיות: המחוזי דחה את בקשת בנק לאומי לצו זמני נגד מטא - גלובס,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-21T05:02:32+00:00,Bank Leumi,Google News,"רשות ני""ע חושפת: זו הסיבה שפסלנו את פיקדון ה-S&P 500 של לאומי - כלכליסט",material,material,0,False,material,True
+2026-12-21T05:02:42+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-21T05:02:48+00:00,Enlight Renewable Energy,Google News,Enlight Renewable Energy stock expands Germany with EEF deal - AD HOC NEWS,material,material,0,False,material,True
