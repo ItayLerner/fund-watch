@@ -878,3 +878,6 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-21T05:02:32+00:00,Bank Leumi,Google News,"רשות ני""ע חושפת: זו הסיבה שפסלנו את פיקדון ה-S&P 500 של לאומי - כלכליסט",material,material,0,False,material,True
 2026-12-21T05:02:42+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
 2026-12-21T05:02:48+00:00,Enlight Renewable Energy,Google News,Enlight Renewable Energy stock expands Germany with EEF deal - AD HOC NEWS,material,material,0,False,material,True
+2026-12-21T09:57:07+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-21T09:57:11+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
+2026-12-21T09:57:24+00:00,Bank Hapoalim,Maya,"תוצאות הנפקה במסגרת תכנית ""מניה במתנה 3.0"", עפ""י דוח הצעת מדף מיום 16.11.26",worth_a_look,worth_a_look,3,True,worth_a_look,True
