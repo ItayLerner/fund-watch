@@ -881,3 +881,8 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-21T09:57:07+00:00,Menif Financial Services,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
 2026-12-21T09:57:11+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,noise,0,False,noise,True
 2026-12-21T09:57:24+00:00,Bank Hapoalim,Maya,"תוצאות הנפקה במסגרת תכנית ""מניה במתנה 3.0"", עפ""י דוח הצעת מדף מיום 16.11.26",worth_a_look,worth_a_look,3,True,worth_a_look,True
+2026-12-21T14:00:16+00:00,Nova,Google News,Nova Announces Board Leadership Transition - PR Newswire,worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-21T14:00:18+00:00,Bank Leumi,Google News,"Israel's Leumi signs deals with First Abu Dhabi Bank, Emirates NBD - Yeni Safak English",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-21T14:00:31+00:00,Bank Hapoalim,Maya,הנהלה ונושאי משרה-מצבת ליום 21.12.26,noise,worth_a_look,1,True,noise,True
+2026-12-21T14:00:43+00:00,Bank Hapoalim,Maya,"מינוי דח""צ - שכטר תמר, החל מ 21.12.26",noise,worth_a_look,1,True,noise,True
+2026-12-21T14:00:58+00:00,Bank Hapoalim,Maya,"שינוי החזקות בעלי עניין/נושאי משרה-נעם הנגבי, רונית שוורץ, ידין ענתבי, מירב בן שושן כהן, רם גב, פזית",noise,noise,1,True,noise,True
