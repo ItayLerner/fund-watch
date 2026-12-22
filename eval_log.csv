@@ -892,3 +892,17 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-21T19:46:03+00:00,Nova,Maya,"סיום כהונת יו""ר הדירקטוריון, מר איתן אופנהיים, ב-31.12.26 ומינוי של אבי כהן כיו""ר דירקטוריון החל מה1",worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-21T19:46:06+00:00,TSMC,Google News,What Stands Out in TSMC’s (TSM) 63.5% Sales Jump - Yahoo Finance,noise,noise,0,False,noise,True
 2026-12-22T04:49:32+00:00,Nova,Google News,"Nova Ltd. (NVMI) Names Avi Cohen Chairman Effective January 1, 2027 - TradingView",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-22T09:52:31+00:00,Navitas Petroleum,Google News,Navitas Petroleum stock completes Series 4 bond conversion - AD HOC NEWS,worth_a_look,material,3,True,worth_a_look,True
+2026-12-22T09:52:37+00:00,Nova,Google News,"אבי כהן יחליף את איתן אופנהיים כיו""ר הדירקטוריון של נובה - Chiportal",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-22T09:52:56+00:00,Bank Leumi,Maya,"מרשם בעלי מניות, שינויים ומצבת הון-הנפקת אגרות חוב (סדרה 188) וכתבי התחייבות נדחים (סדרה 407) בדרך ש",noise,material,2,True,noise,True
+2026-12-22T09:53:15+00:00,Bank Leumi,Maya,"Notice of the results of the offering pursuant to a shelf offering
+report",worth_a_look,material,1,True,worth_a_look,True
+2026-12-22T09:53:20+00:00,Bank Leumi,Maya,"תוצ' הנפקת כתבי התח' נדחים 407, אג""ח 188,ני""ע מסחרי 16 לציבור",worth_a_look,worth_a_look,0,False,worth_a_look,True
+2026-12-22T09:53:33+00:00,Bank Leumi,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-22T09:53:37+00:00,Bank Leumi,Maya,שינוי החזקות בעלי עניין/נושאי משרה-אפרת איל,noise,noise,0,False,noise,True
+2026-12-22T09:53:48+00:00,Bank Hapoalim,Maya,מניות רדומות-שינוי במספר המניות,noise,worth_a_look,1,True,noise,True
+2026-12-22T09:54:02+00:00,Enlight Renewable Energy,Maya,דירוג מעלות A להנפקת אגח ז בעד 800מ'שח ע.נ,worth_a_look,material,1,True,worth_a_look,True
+2026-12-22T09:54:21+00:00,Enlight Renewable Energy,Maya,"מידרוג קובעת דירוג A2.il באופק חיובי לאג""ח, באמצעות הרחבת סד' ז' בסך של עד 800מ'שח ע.נ.",worth_a_look,material,1,True,material,True
+2026-12-22T09:54:35+00:00,Enlight Renewable Energy,Maya,"דירוג מעלות 'ilA' להנפקת אג""ח ז' בהיקף של עד 800 מ'שח ע.נ.",worth_a_look,material,1,True,worth_a_look,True
+2026-12-22T09:54:54+00:00,Enlight Renewable Energy,Maya,"מידרוג קובעת דירוג A2.il באופק חיובי לאג""ח, באמצעות הרחבת סד' ז' בסך של עד 800מ'שח ע.נ.",worth_a_look,material,2,True,worth_a_look,True
+2026-12-22T09:55:01+00:00,Enlight Renewable Energy,Maya,"בוחנת אפשרות להנפקת אג""ח ז' באמצעות הרחבת סד' למשקיעים ישראלים",material,material,0,False,material,True
