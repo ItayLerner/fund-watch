@@ -51276,5 +51276,434 @@
       "problems": [],
       "explanation": "A and B agree"
     }
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW9GRkJuaW5NZ3ZqaDVvYU40UTF5b2dZOE9FUFpCZnFkaGI1b1JyZUZOT2xNVjl5SlJXSmQ4aGxybDN6TWVUbi1WOENfQmZEQXEzdm40azBuN005T0s1UE1qSzJyVlB5cFcwSGZQZDJjeEh0OHkwSlNHT0lTbHp4bDZKYmhCbTljRVI0dkw0YlBtXzRtZ2UwVGxVaHNTZTY3bzFSbVpQdWk1aUNIdjRMZDVSenI?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW9GRkJuaW5NZ3ZqaDVvYU40UTF5b2dZOE9FUFpCZnFkaGI1b1JyZUZOT2xNVjl5SlJXSmQ4aGxybDN6TWVUbi1WOENfQmZEQXEzdm40azBuN005T0s1UE1qSzJyVlB5cFcwSGZQZDJjeEh0OHkwSlNHT0lTbHp4bDZKYmhCbTljRVI0dkw0YlBtXzRtZ2UwVGxVaHNTZTY3bzFSbVpQdWk1aUNIdjRMZDVSenI?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "MercoPress",
+      "title": "Falklands names Steve Robbie Director of Mineral Resources ahead of first oil - MercoPress",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeW9GRkJuaW5NZ3ZqaDVvYU40UTF5b2dZOE9FUFpCZnFkaGI1b1JyZUZOT2xNVjl5SlJXSmQ4aGxybDN6TWVUbi1WOENfQmZEQXEzdm40azBuN005T0s1UE1qSzJyVlB5cFcwSGZQZDJjeEh0OHkwSlNHT0lTbHp4bDZKYmhCbTljRVI0dkw0YlBtXzRtZ2UwVGxVaHNTZTY3bzFSbVpQdWk1aUNIdjRMZDVSenI?oc=5",
+      "published": "Tue, 22 Dec 2026 15:34:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "The item concerns a Falklands government appointment (Director of Mineral Resources) ahead of first oil, which is tangential to Navitas's Sea Lion development; it is regulatory-side context that could matter for permitting and timing but does not itself change the investment case.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Falklands re-creates stand-alone minerals regulator for Sea Lion; UK told ITLOS no drilling before 21 March 2027",
+      "summary": "FIG appointed Steve Robbie (30+ years oil and gas, including regulation) as Director of Mineral Resources from 14 December. The directorate is again a stand-alone body regulating all offshore petroleum, with an expanding team and a new regulatory framework, and Robbie will be the single point of contact for operators; first oil is still expected in 2028. The item also recaps ITLOS's 28 November 18–3 rejection of Argentina's provisional-measures request, which recorded UK assurances that drilling will not start before 21 March 2027 and extraction not before March 2028.",
+      "why_it_matters": "A dedicated, experienced regulator is incremental support for Sea Lion execution after FID, though a new regulatory framework and a growing team also carry approval-timing risk. The UK assurances to ITLOS set a hard floor on the drilling and production schedule, and Argentina's legal challenge continues beyond the provisional-measures stage.",
+      "tier": "worth_a_look",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Steve Robbie appointed Director of Mineral Resources, re-establishing the directorate as a stand-alone body; first oil expected 2028.",
+          "quote": "The Falkland Islands Government (FIG) has appointed Steve Robbie as Director of Mineral Resources, re-establishing the directorate as a stand-alone body as the Islands prepare to begin oil production at the Sea Lion field, with first oil expected in 2028.",
+          "verified": true
+        },
+        {
+          "claim": "The move follows Sea Lion FDP approval and FID by Navitas and Rockhopper.",
+          "quote": "FIG said the directorate is being re-established following approval of the Sea Lion Field Development Plan and the Final Investment Decision by Navitas Petroleum and Rockhopper Exploration.",
+          "verified": true
+        },
+        {
+          "claim": "Robbie will regulate all offshore petroleum activity, act as single point of contact, and oversee the new regulatory framework.",
+          "quote": "He will also oversee the expansion of the directorate’s regulatory team and the implementation of the Islands’ new regulatory framework.",
+          "verified": true
+        },
+        {
+          "claim": "Robbie has 30+ years of industry and regulatory experience.",
+          "quote": "Robbie has more than 30 years’ experience in the oil and gas industry, in both onshore and offshore exploration and production and in the regulatory processes covering them.",
+          "verified": true
+        },
+        {
+          "claim": "ITLOS rejected Argentina's provisional-measures request 18–3.",
+          "quote": "On 28 November, the International Tribunal for the Law of the Sea rejected by 18 votes to 3 a request for provisional measures that Buenos Aires had filed against Sea Lion.",
+          "verified": true
+        },
+        {
+          "claim": "UK assured the tribunal there will be no drilling before 21 March 2027 and no extraction before March 2028.",
+          "quote": "In its order, the tribunal recorded the United Kingdom’s assurances that drilling will not begin before 21 March 2027 and extraction not before March 2028.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the UK's assurance to ITLOS of no drilling before 21 March 2027 compress the drilling programme, and how much float is left to hold 2028 first oil?",
+        "What is the timeline for Argentina's merits case at ITLOS, and do Sea Lion lenders or financing terms carry any conditions tied to its outcome?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyM3JaazBXbjhYTzdZQUdWSi0zbjZVb2ZzdlByZTNZaEdjMGFJOW50dks3Q2pYeHNrOE04RGJlUzVWdHMydUIyc0RGUHFCdGFyazRoZ3k4S3RxRTh4YUtWbTQ5WG9NbVFwbVFGTFgzVTZWbjI1NUQwWEZB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyM3JaazBXbjhYTzdZQUdWSi0zbjZVb2ZzdlByZTNZaEdjMGFJOW50dks3Q2pYeHNrOE04RGJlUzVWdHMydUIyc0RGUHFCdGFyazRoZ3k4S3RxRTh4YUtWbTQ5WG9NbVFwbVFGTFgzVTZWbjI1NUQwWEZB?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Nova Ltd. Market Cap – NASDAQ:NVMI - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyM3JaazBXbjhYTzdZQUdWSi0zbjZVb2ZzdlByZTNZaEdjMGFJOW50dks3Q2pYeHNrOE04RGJlUzVWdHMydUIyc0RGUHFCdGFyazRoZ3k4S3RxRTh4YUtWbTQ5WG9NbVFwbVFGTFgzVTZWbjI1NUQwWEZB?oc=5",
+      "published": "Tue, 22 Dec 2026 15:15:41 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic market-cap data page with no new information on Nova's guidance, orders, export exposure, competition, or capital decisions relevant to its AI process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEdROFd2QlZoWjVwbE42X0RTSHdCam5EaUpTQnhDeGRZUDFPX3RTc0psWUE5YU5ZckxDMG90X2VPTE5Wa1cxcWhBaW05WFNlQmZlSmpVdllEVE03aDFzdlIyZU56elhnUldMdUs2S2xjZklvTVVocHQ4V29SdzZRWGl6T0xpU0loZU9yNFlJYTdPaHB0OENjV3RrRUhzZmJzUzlWVEdLUUJBVDV5?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEdROFd2QlZoWjVwbE42X0RTSHdCam5EaUpTQnhDeGRZUDFPX3RTc0psWUE5YU5ZckxDMG90X2VPTE5Wa1cxcWhBaW05WFNlQmZlSmpVdllEVE03aDFzdlIyZU56elhnUldMdUs2S2xjZklvTVVocHQ4V29SdzZRWGl6T0xpU0loZU9yNFlJYTdPaHB0OENjV3RrRUhzZmJzUzlWVEdLUUJBVDV5?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "MarketBeat",
+      "title": "Nova (NASDAQ:NVMI) Shares Gap Down - Should You Sell? - MarketBeat",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTEdROFd2QlZoWjVwbE42X0RTSHdCam5EaUpTQnhDeGRZUDFPX3RTc0psWUE5YU5ZckxDMG90X2VPTE5Wa1cxcWhBaW05WFNlQmZlSmpVdllEVE03aDFzdlIyZU56elhnUldMdUs2S2xjZklvTVVocHQ4V29SdzZRWGl6T0xpU0loZU9yNFlJYTdPaHB0OENjV3RrRUhzZmJzUzlWVEdLUUJBVDV5?oc=5",
+      "published": "Tue, 22 Dec 2026 17:05:37 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move story (shares gapping down) from MarketBeat with no new information about Nova's guidance, orders, export exposure, or competition relevant to the AI process-control thesis, so it is noise.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jYURLWWlMei1wN002bUxERjdURVJiLUw2OWZLeVlXSTRKWjlHcWQ1WUVNSGFRWFB4akhHM3p6NHhnZG9YUTU2ZGpWdVVLVjJHanJsc0hmbkhqRkxpUEdWbGNVMHY4YXZCMjV2cC01SldIRW9ReFE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jYURLWWlMei1wN002bUxERjdURVJiLUw2OWZLeVlXSTRKWjlHcWQ1WUVNSGFRWFB4akhHM3p6NHhnZG9YUTU2ZGpWdVVLVjJHanJsc0hmbkhqRkxpUEdWbGNVMHY4YXZCMjV2cC01SldIRW9ReFE?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "NVMI Dec 2026 180.000 call (NVMI261218C00180000) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jYURLWWlMei1wN002bUxERjdURVJiLUw2OWZLeVlXSTRKWjlHcWQ1WUVNSGFRWFB4akhHM3p6NHhnZG9YUTU2ZGpWdVVLVjJHanJsc0hmbkhqRkxpUEdWbGNVMHY4YXZCMjV2cC01SldIRW9ReFE?oc=5",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance seasonal returns chart page for an NVMI options contract, which is a price-based stock page with no new information about Nova's process-control equipment demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBMzh3UGE0elU2cHU3aG5SbllVZGEzTmlLLWVEYVJKSGVEbWdlQnF6dU9zT3hrbWQ5Vi1iU0pJWnJ6QnBlOUtZT0NpUzREYnpHWlplYWV4NDE0a0Z5dlRvdUJLRWdRT1ZjUGJGb2k2aDMtajZqMnpOZnhR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBMzh3UGE0elU2cHU3aG5SbllVZGEzTmlLLWVEYVJKSGVEbWdlQnF6dU9zT3hrbWQ5Vi1iU0pJWnJ6QnBlOUtZT0NpUzREYnpHWlplYWV4NDE0a0Z5dlRvdUJLRWdRT1ZjUGJGb2k2aDMtajZqMnpOZnhR?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "NVMI 6-K & SEC Filings - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBMzh3UGE0elU2cHU3aG5SbllVZGEzTmlLLWVEYVJKSGVEbWdlQnF6dU9zT3hrbWQ5Vi1iU0pJWnJ6QnBlOUtZT0NpUzREYnpHWlplYWV4NDE0a0Z5dlRvdUJLRWdRT1ZjUGJGb2k2aDMtajZqMnpOZnhR?oc=5",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is only a generic Yahoo Finance aggregator label for NVMI SEC filings (a 6-K) with no specific content, so it gives no indication of a guidance change, big-customer order, export-restriction or China-exposure development, or competitive move affecting Nova's process-control thesis; it cannot be judged material from the headline alone.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3JfaHdpWWMzcl9EczRyWnQ0ejZST1l6RUVyMUs1b1JveWN6ZC1obmFSZUREcDFYTUlNbFVVRC02aWJLQmNWRmw5OW1OVDY4TkNEZUY2Q3MzcEdNb2N0cm9vbkpqOHlvUFRVMjg0cG5wSFgwMTZ4OTIycUZwdXF0akdFQ2hZMDVyX2t5dm9SNEs2VlI1YlpSc1IyYlg3b1VOSzhWQmhsd2ItOENHcUM0SjZUTm95SkNTZ0I3Y2FjMA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3JfaHdpWWMzcl9EczRyWnQ0ejZST1l6RUVyMUs1b1JveWN6ZC1obmFSZUREcDFYTUlNbFVVRC02aWJLQmNWRmw5OW1OVDY4TkNEZUY2Q3MzcEdNb2N0cm9vbkpqOHlvUFRVMjg0cG5wSFgwMTZ4OTIycUZwdXF0akdFQ2hZMDVyX2t5dm9SNEs2VlI1YlpSc1IyYlg3b1VOSzhWQmhsd2ItOENHcUM0SjZUTm95SkNTZ0I3Y2FjMA?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "טיים אאוט",
+      "title": "מהבמה אל הקליניקה ובחזרה: הניגון המרפא של שורדי הנובה - טיים אאוט",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR3JfaHdpWWMzcl9EczRyWnQ0ejZST1l6RUVyMUs1b1JveWN6ZC1obmFSZUREcDFYTUlNbFVVRC02aWJLQmNWRmw5OW1OVDY4TkNEZUY2Q3MzcEdNb2N0cm9vbkpqOHlvUFRVMjg0cG5wSFgwMTZ4OTIycUZwdXF0akdFQ2hZMDVyX2t5dm9SNEs2VlI1YlpSc1IyYlg3b1VOSzhWQmhsd2ItOENHcUM0SjZUTm95SkNTZ0I3Y2FjMA?oc=5",
+      "published": "Tue, 22 Dec 2026 11:54:45 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Nova music festival survivors and music therapy (Hebrew, Time Out), not Nova Ltd. the semiconductor process-control company, so it has no bearing on the AI-driven process-control thesis, guidance, customers, export rules, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SaTB5NVpQa3cteGtuM2xVUFNNQkdrelhmMHh0R3Jva0UtRnpYSDl4elNRUTJ1bmFOYWlDVmdxYUgtMThPSVVmTm9RU1BpNk9neUlPdkMwYk9OZmxCTW5JQjA4TWdqSXJtN1k4VA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SaTB5NVpQa3cteGtuM2xVUFNNQkdrelhmMHh0R3Jva0UtRnpYSDl4elNRUTJ1bmFOYWlDVmdxYUgtMThPSVVmTm9RU1BpNk9neUlPdkMwYk9OZmxCTW5JQjA4TWdqSXJtN1k4VA?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "ירידות בוול-סטריט; קמטק נופלת ב-9%, נובה עם 8% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SaTB5NVpQa3cteGtuM2xVUFNNQkdrelhmMHh0R3Jva0UtRnpYSDl4elNRUTJ1bmFOYWlDVmdxYUgtMThPSVVmTm9RU1BpNk9neUlPdkMwYk9OZmxCTW5JQjA4TWdqSXJtN1k4VA?oc=5",
+      "published": "Tue, 22 Dec 2026 13:33:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a daily Wall Street market-move story: Nova falls 8% alongside a broader sell-off and Camtek drops 9%. It is a short-term price move with no company-specific news on guidance, orders, export rules, or competition, so it does not affect the AI-driven process-control thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZnAteVRocmNHV2xhVmpBYnNIVGVjTUJkZERUcXV3U050N3hWVjRRVkVtUGtOOVFBcDJ1TEFwOFVIemhHaXhMX2NkcnpYX2dOVnEtMWp0R05WWTl1VS1N?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZnAteVRocmNHV2xhVmpBYnNIVGVjTUJkZERUcXV3U050N3hWVjRRVkVtUGtOOVFBcDJ1TEFwOFVIemhHaXhMX2NkcnpYX2dOVnEtMWp0R05WWTl1VS1N?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "אייס",
+      "title": "בזן ופאלו אלטו מתחזקות, פריורטק בירידה חדה | סיכום המסחר בבורסה - אייס",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ZnAteVRocmNHV2xhVmpBYnNIVGVjTUJkZERUcXV3U050N3hWVjRRVkVtUGtOOVFBcDJ1TEFwOFVIemhHaXhMX2NkcnpYX2dOVnEtMWp0R05WWTl1VS1N?oc=5",
+      "published": "Tue, 22 Dec 2026 15:50:09 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a Tel Aviv market wrap about Bazan, Palo Alto and Priortech share moves; it is not about Nova's process-control business, AI demand, guidance, or competition, so it has no bearing on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yM2JGSTR2ZXp0QnNRQmhBcXJjd09naTRQOEN4NFh1X1dYT3J1QzVvNWhvNmhONE51LTlFZnM2RTUtZ19veGl1ZHFkNnM0UW50RkFLb0lKS1o2QXg4MnVSdXpFM2hRbXhFaFBCNGNhcHE3Ym5DalJz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yM2JGSTR2ZXp0QnNRQmhBcXJjd09naTRQOEN4NFh1X1dYT3J1QzVvNWhvNmhONE51LTlFZnM2RTUtZ19veGl1ZHFkNnM0UW50RkFLb0lKS1o2QXg4MnVSdXpFM2hRbXhFaFBCNGNhcHE3Ym5DalJz?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Camtek Ltd Market Cap – TASE:CAMT - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yM2JGSTR2ZXp0QnNRQmhBcXJjd09naTRQOEN4NFh1X1dYT3J1QzVvNWhvNmhONE51LTlFZnM2RTUtZ19veGl1ZHFkNnM0UW50RkFLb0lKS1o2QXg4MnVSdXpFM2hRbXhFaFBCNGNhcHE3Ym5DalJz?oc=5",
+      "published": "Tue, 22 Dec 2026 13:57:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic market-cap data page for Camtek with no new information on guidance, orders, export rules, or competition, so it does not bear on the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMisAJBVV95cUxQak5sX3VzYkJKTjVrMzBRX0JxRHM4djJHLTZFdUJJWV9CT1ZJUGU5SmxXSXFVRzhqdXpzS2ptNWlDN0Z1NjE5cm9ralY5TVBOTU5ybzB3SE9UOXNTb3Z6bmVScUR0cGZWTHo1YU54NnRIRTN3Z2pfb21SbWxEUzMyUjFzdmFEOG53SzNPX0h6S1NYV3FGVDJlWDNJcWlDTkdsYTZhUEdqMTYtcWJkeTlIUXYzWEJJOFdIbC1GVHhLYm94R3h4dTFUWHI1bnVNNnU3N01xT2NFY0pyNUo0RHY2c3pnTHRwYlN0VEZUQ3R0VVVhT3lkTHRNM3RSd0pMenozclEzYXZVZFZvN0tCeHRWOHBWcmNlQTlwbWZwb215Rkk1UDQ5RnFZRjNjS0NoTEZO?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQak5sX3VzYkJKTjVrMzBRX0JxRHM4djJHLTZFdUJJWV9CT1ZJUGU5SmxXSXFVRzhqdXpzS2ptNWlDN0Z1NjE5cm9ralY5TVBOTU5ybzB3SE9UOXNTb3Z6bmVScUR0cGZWTHo1YU54NnRIRTN3Z2pfb21SbWxEUzMyUjFzdmFEOG53SzNPX0h6S1NYV3FGVDJlWDNJcWlDTkdsYTZhUEdqMTYtcWJkeTlIUXYzWEJJOFdIbC1GVHhLYm94R3h4dTFUWHI1bnVNNnU3N01xT2NFY0pyNUo0RHY2c3pnTHRwYlN0VEZUQ3R0VVVhT3lkTHRNM3RSd0pMenozclEzYXZVZFZvN0tCeHRWOHBWcmNlQTlwbWZwb215Rkk1UDQ5RnFZRjNjS0NoTEZO?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Kalkine",
+      "title": "Which Fallen Chip Equipment Name Carries the Heaviest MATCH Act Risk: ACM Research (NASDAQ:ACMR), Teradyne (NASDAQ:TER), Camtek (NASDAQ:CAMT), Nova (NASDAQ:NVMI) or Entegris (NASDAQ:ENTG)? - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQak5sX3VzYkJKTjVrMzBRX0JxRHM4djJHLTZFdUJJWV9CT1ZJUGU5SmxXSXFVRzhqdXpzS2ptNWlDN0Z1NjE5cm9ralY5TVBOTU5ybzB3SE9UOXNTb3Z6bmVScUR0cGZWTHo1YU54NnRIRTN3Z2pfb21SbWxEUzMyUjFzdmFEOG53SzNPX0h6S1NYV3FGVDJlWDNJcWlDTkdsYTZhUEdqMTYtcWJkeTlIUXYzWEJJOFdIbC1GVHhLYm94R3h4dTFUWHI1bnVNNnU3N01xT2NFY0pyNUo0RHY2c3pnTHRwYlN0VEZUQ3R0VVVhT3lkTHRNM3RSd0pMenozclEzYXZVZFZvN0tCeHRWOHBWcmNlQTlwbWZwb215Rkk1UDQ5RnFZRjNjS0NoTEZO?oc=5",
+      "published": "Tue, 22 Dec 2026 17:43:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline is a sector-wide commentary piece on the MATCH Act, a proposed chip equipment export/China-related regulation that could affect Camtek's China exposure, but it names five peers and offers no company-specific ruling or action, so it is relevant context rather than a material change to the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUW5wVzlyU05OTUhyTkJIOF83QnBzdDFWUkxFSll5Y0tKLWFfa1RNLTU1THNnQm5kbURJVnRNLWFDZWFnQVpzVFdyU0JPSDN4bTF5LUZFMGlhZWNicVhKRzIzSV9iSkR0OFAyOGpTTWZDbGdMRGduSmFuSldwenc4TFNEU2ZJOTczbVVvamZuT1VnbVFtSEw4bklHaXJhb01FNEhnWUtmNXhTSXpiT29lZkg3a2Y3enN4Q3FFMVJDZ2Y5Yi16M1dRSWszbjRjd0VialZmZlZud24yZFphYUcycDVwVTZkbU9xQ3lBeVFsOGxxaFF3LWVpdHBtcUxHSVExWTFkdzB2MDlyY3lfUm1lYUdkRGZ3QjNCaEVGNUhCcmNMSFZlSkM3VWY4WFV5ZDVDdlV4ZmZPdGhwYm1OTDJXSUNR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUW5wVzlyU05OTUhyTkJIOF83QnBzdDFWUkxFSll5Y0tKLWFfa1RNLTU1THNnQm5kbURJVnRNLWFDZWFnQVpzVFdyU0JPSDN4bTF5LUZFMGlhZWNicVhKRzIzSV9iSkR0OFAyOGpTTWZDbGdMRGduSmFuSldwenc4TFNEU2ZJOTczbVVvamZuT1VnbVFtSEw4bklHaXJhb01FNEhnWUtmNXhTSXpiT29lZkg3a2Y3enN4Q3FFMVJDZ2Y5Yi16M1dRSWszbjRjd0VialZmZlZud24yZFphYUcycDVwVTZkbU9xQ3lBeVFsOGxxaFF3LWVpdHBtcUxHSVExWTFkdzB2MDlyY3lfUm1lYUdkRGZ3QjNCaEVGNUhCcmNMSFZlSkM3VWY4WFV5ZDVDdlV4ZmZPdGhwYm1OTDJXSUNR?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "kalkine.ca",
+      "title": "Which of These Five Battered Chip Equipment Names Carries the Most MATCH Act Exposure: ACM Research (NASDAQ:ACMR), Teradyne (NASDAQ:TER), Camtek (NASDAQ:CAMT), Nova (NASDAQ:NVMI) or Entegris (NASDAQ:ENTG)? - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUW5wVzlyU05OTUhyTkJIOF83QnBzdDFWUkxFSll5Y0tKLWFfa1RNLTU1THNnQm5kbURJVnRNLWFDZWFnQVpzVFdyU0JPSDN4bTF5LUZFMGlhZWNicVhKRzIzSV9iSkR0OFAyOGpTTWZDbGdMRGduSmFuSldwenc4TFNEU2ZJOTczbVVvamZuT1VnbVFtSEw4bklHaXJhb01FNEhnWUtmNXhTSXpiT29lZkg3a2Y3enN4Q3FFMVJDZ2Y5Yi16M1dRSWszbjRjd0VialZmZlZud24yZFphYUcycDVwVTZkbU9xQ3lBeVFsOGxxaFF3LWVpdHBtcUxHSVExWTFkdzB2MDlyY3lfUm1lYUdkRGZ3QjNCaEVGNUhCcmNMSFZlSkM3VWY4WFV5ZDVDdlV4ZmZPdGhwYm1OTDJXSUNR?oc=5",
+      "published": "Tue, 22 Dec 2026 17:45:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline compares Camtek with several chip equipment peers on exposure to the MATCH Act, a potential export-control regulation relevant to China exposure in the thesis; it is a sector-wide comparison rather than a company-specific ruling or order, so it is context that could matter if the Act is enacted.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JbFhzUk9rekxNYXB1Y1lpNU9Xc2xtbFUzTDdlanM1WGtodkdFRmt6Y0Z5V3NuMU5yUmFqME5ta3Z5d3R1YThQLXY2dV90b1VzdGstUEpKLWNHUzkyY2NvWk5uQ2s0UQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JbFhzUk9rekxNYXB1Y1lpNU9Xc2xtbFUzTDdlanM1WGtodkdFRmt6Y0Z5V3NuMU5yUmFqME5ta3Z5d3R1YThQLXY2dV90b1VzdGstUEpKLWNHUzkyY2NvWk5uQ2s0UQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "מירב ארד - כל הכתבות והמידע הקשורים למירב ארד - עמוד 352 - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JbFhzUk9rekxNYXB1Y1lpNU9Xc2xtbFUzTDdlanM1WGtodkdFRmt6Y0Z5V3NuMU5yUmFqME5ta3Z5d3R1YThQLXY2dV90b1VzdGstUEpKLWNHUzkyY2NvWk5uQ2s0UQ?oc=5",
+      "published": "Sat, 19 Dec 2026 10:21:46 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Hebrew author archive page for a journalist (Merav Ard) listing unrelated articles, not a Camtek-specific development, so it has no bearing on the AI advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVBGdFIzbGdYME1KeDUtd3hQbFYxanBBeUVQUjQ1YmY3dDZrRUg5cDNUZFJWVG4yWnZmTEx3SUFqRHZkU2d0TXRZN3dVcmFna0t2T003b205NjlSRE1TS3ZDQ3NOYmVDNjQ4Z1N3OUNMUzNOcmtrVi1mNFMtVUw0eW5uWkJOTVQzb19LR2pXRlpjZjR3cmc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVBGdFIzbGdYME1KeDUtd3hQbFYxanBBeUVQUjQ1YmY3dDZrRUg5cDNUZFJWVG4yWnZmTEx3SUFqRHZkU2d0TXRZN3dVcmFna0t2T003b205NjlSRE1TS3ZDQ3NOYmVDNjQ4Z1N3OUNMUzNOcmtrVi1mNFMtVUw0eW5uWkJOTVQzb19LR2pXRlpjZjR3cmc?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "CryptoRank",
+      "title": "Taiwan Semiconductor Manufacturing Co Ltd (Derivatives) Exchanges 2330 Markets | Buy & Sell & Trade - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVBGdFIzbGdYME1KeDUtd3hQbFYxanBBeUVQUjQ1YmY3dDZrRUg5cDNUZFJWVG4yWnZmTEx3SUFqRHZkU2d0TXRZN3dVcmFna0t2T003b205NjlSRE1TS3ZDQ3NOYmVDNjQ4Z1N3OUNMUzNOcmtrVi1mNFMtVUw0eW5uWkJOTVQzb19LR2pXRlpjZjR3cmc?oc=5",
+      "published": "Fri, 18 Dec 2026 13:39:27 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a crypto-platform listing page about trading TSMC derivatives on exchanges, not a company development, so it has no bearing on TSMC's AI-chip leadership, capex, or leverage.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEZkbDd3UDdQMG9Eel9WWEZwcHZweFVPd0JxRTNNNkhseXpjVTE2TG9Ibl9yVUFoTlJtemZzTkIwVXFkbFVNVl84cTVUc2NfLWF1TUFVTXRMMlVGdzFwZWplNldDYnIzTTZ3bnZHamNCd1NKMlBv?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEZkbDd3UDdQMG9Eel9WWEZwcHZweFVPd0JxRTNNNkhseXpjVTE2TG9Ibl9yVUFoTlJtemZzTkIwVXFkbFVNVl84cTVUc2NfLWF1TUFVTXRMMlVGdzFwZWplNldDYnIzTTZ3bnZHamNCd1NKMlBv?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Bank Leumi Le-Israel B.M. Market Cap – TASE:LUMI - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zbEZkbDd3UDdQMG9Eel9WWEZwcHZweFVPd0JxRTNNNkhseXpjVTE2TG9Ibl9yVUFoTlJtemZzTkIwVXFkbFVNVl84cTVUc2NfLWF1TUFVTXRMMlVGdzFwZWplNldDYnIzTTZ3bnZHamNCd1NKMlBv?oc=5",
+      "published": "Tue, 22 Dec 2026 14:32:08 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic market-cap data page for Bank Leumi with no new information, so it signals nothing about the bank's profitability, capital return, credit losses, or other thesis points.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWxGdmNkSmt3TmViNGpUUkJLNThfRWpTYmprVU9YcDR4eXNpbWs0bVZldVhKOGJ2eVV2d2ZQYU9kT0dpdkVSTmpLbC1JcWJtOXY5ZkFDODllUVRPTDhPY0lDbjRYUWZZbng3VnZDZklSbnRwdjNUSjIzMlNJRXRvVm1hNXk4SVF4RjhTSGVEdmdvMTZ5QjRr?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWxGdmNkSmt3TmViNGpUUkJLNThfRWpTYmprVU9YcDR4eXNpbWs0bVZldVhKOGJ2eVV2d2ZQYU9kT0dpdkVSTmpLbC1JcWJtOXY5ZkFDODllUVRPTDhPY0lDbjRYUWZZbng3VnZDZklSbnRwdjNUSjIzMlNJRXRvVm1hNXk4SVF4RjhTSGVEdmdvMTZ5QjRr?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "Traders Union",
+      "title": "בנק הפועלים רשם עלייה של 50% במספר הבוחרים במניה - Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWxGdmNkSmt3TmViNGpUUkJLNThfRWpTYmprVU9YcDR4eXNpbWs0bVZldVhKOGJ2eVV2d2ZQYU9kT0dpdkVSTmpLbC1JcWJtOXY5ZkFDODllUVRPTDhPY0lDbjRYUWZZbng3VnZDZklSbnRwdjNUSjIzMlNJRXRvVm1hNXk4SVF4RjhTSGVEdmdvMTZ5QjRr?oc=5",
+      "published": "Mon, 21 Dec 2026 16:49:41 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline says Bank Hapoalim (בנק הפועלים) recorded a 50% rise in the number of shareholders voting, which is a shareholder-meeting participation metric from a trading site with no change to dividends, buybacks, capital, leverage or management, so it does not affect the profitability and capital-return thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc3BzSG9BSExRMHFqaG9BTnFMUGJrSTFMZzNxb3llRlZhZkl2NVphM1B1dU80dHdFMmF1MXpKTDQ3M3o5dTRDVm93QVFyRXMweEJ3bWxGLXZCejNxcjFZNzBwNDdFYTdjaDlvNnlEcm9pOGllVWJzeFFsUDZLRXJpdGJRclhzcjJOYm1feEN1ZkhzV3p4V2N1THVfRHRxYUVqV3NBSE9WeExjWl82WThMTkU0UWJueEp4RTh1aHNDWUY?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc3BzSG9BSExRMHFqaG9BTnFMUGJrSTFMZzNxb3llRlZhZkl2NVphM1B1dU80dHdFMmF1MXpKTDQ3M3o5dTRDVm93QVFyRXMweEJ3bWxGLXZCejNxcjFZNzBwNDdFYTdjaDlvNnlEcm9pOGllVWJzeFFsUDZLRXJpdGJRclhzcjJOYm1feEN1ZkhzV3p4V2N1THVfRHRxYUVqV3NBSE9WeExjWl82WThMTkU0UWJueEp4RTh1aHNDWUY?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "ENLT Plans to Expand Its European Portfolio Through EEF Acquisition - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc3BzSG9BSExRMHFqaG9BTnFMUGJrSTFMZzNxb3llRlZhZkl2NVphM1B1dU80dHdFMmF1MXpKTDQ3M3o5dTRDVm93QVFyRXMweEJ3bWxGLXZCejNxcjFZNzBwNDdFYTdjaDlvNnlEcm9pOGllVWJzeFFsUDZLRXJpdGJRclhzcjJOYm1feEN1ZkhzV3p4V2N1THVfRHRxYUVqV3NBSE9WeExjWl82WThMTkU0UWJueEp4RTh1aHNDWUY?oc=5",
+      "published": "Tue, 22 Dec 2026 13:01:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline says Enlight (ENLT) plans to expand its European portfolio via an acquisition of EEF, which directly affects the thesis of growing a renewable project pipeline in Europe and could meaningfully change capital allocation, leverage and long-term earnings power.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight to buy 90% of German developer EEF; ~€370m total consideration for a 2.5 GW, wind-heavy portfolio",
+      "summary": "Enlight signed a definitive agreement to acquire 90% of Erneuerbare Energien Fabrik (EEF) at an ~€80m equity valuation plus nearly €300m of shareholder loans for project development and construction, about €370m in total consideration; closing is targeted for Q1 2027. EEF has ~2.5 GW (about 1.7 GW onshore wind): 85 MW operating, 314 MW under construction and ~2.1 GW in development, of which ~791 MW is advanced. Enlight guides EEF to €150-160m annual revenue by 2030, roughly 7x projected 2027 revenue and excluding additional storage, with the founders keeping 10% and continuing to run the business.",
+      "why_it_matters": "This gives the European leg of the pipeline thesis a platform in the EU's largest power market, but only ~400 MW is operating or under construction, so most of the 2030 revenue target depends on Enlight funding and executing the development book. The ~€300m loan commitment adds to capital needs, and the stated merchant-market upside adds price exposure, so watch how it is financed and its effect on leverage.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Enlight signed a definitive agreement to buy 90% of Germany-based developer EEF, targeted to close in Q1 2027.",
+          "quote": "Enlight Renewable Energy Ltd. ENLT announced that it has signed a definitive agreement to acquire a 90% stake in Erneuerbare Energien Fabrik GmbH (EEF), a Germany-based renewable energy development company. The deal is targeted to close in the first quarter of 2027, subject to regulatory approvals and other customary closing conditions.",
+          "verified": true
+        },
+        {
+          "claim": "The deal values EEF equity at ~€80m, plus ~€300m of shareholder loans, for ~€370m total consideration.",
+          "quote": "The deal values EEF's entire equity at about €80 million, with nearly €300 million in shareholder loans allocated to project development and construction, taking the total expected consideration to approximately €370 million.",
+          "verified": true
+        },
+        {
+          "claim": "EEF's portfolio is ~2.5 GW, mostly onshore wind (~1.7 GW).",
+          "quote": "EEF brings an established development platform and a renewable energy portfolio of approximately 2.5 gigawatts (GW), primarily comprising onshore wind projects, including around 1.7 GW, alongside solar and energy storage projects.",
+          "verified": true
+        },
+        {
+          "claim": "85 MW is operating, 314 MW is under construction and ~2.1 GW is in development, of which ~791 MW is advanced.",
+          "quote": "Its portfolio encompasses 85 megawatts (MW) of operational projects, 314 MW of projects under construction and nearly 2.1 GW of projects in development, including around 791 MW in advanced development.",
+          "verified": true
+        },
+        {
+          "claim": "EEF revenue is guided to €150-160m by 2030, about 7x projected 2027 revenue, excluding additional storage.",
+          "quote": "Enlight expects EEF to generate annual revenues of €150-$160 million by 2030, approximately seven times its projected 2027 revenues. This estimate excludes potential contributions from additional energy storage projects.",
+          "verified": true
+        },
+        {
+          "claim": "The founders retain 10% and continue to lead the business.",
+          "quote": "EEF's founders will retain a combined 10% interest and continue leading the business after the transaction closes.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How will the ~€300m of shareholder loans be funded (corporate debt, project finance or equity), and what is the expected effect on group leverage through 2030?",
+        "What share of the 2030 EEF revenue target relies on German tender/CfD support versus merchant sales, and what return on the €370m are you underwriting?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVUycUtpU3Fibkc4Wjd1Q1RjTGxzcG1KNVQxemhOVEVSYVU5ekVheTl1SUhDMzhuNFVNaWFJVUlVSXlqWEtTTTJHZjFlRHJPRDcxc3ljeFVMTDd4amd1YUpwcXJYN29XT0Q4eTU1aUZJRUhjaHk0R0RVM1cweXBlU0R5cDFQYi0ya19ITzNB?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVUycUtpU3Fibkc4Wjd1Q1RjTGxzcG1KNVQxemhOVEVSYVU5ekVheTl1SUhDMzhuNFVNaWFJVUlVSXlqWEtTTTJHZjFlRHJPRDcxc3ljeFVMTDd4amd1YUpwcXJYN29XT0Q4eTU1aUZJRUhjaHk0R0RVM1cweXBlU0R5cDFQYi0ya19ITzNB?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo Finance Singapore",
+      "title": "ENLT Plans to Expand Its European Portfolio Through EEF Acquisition - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVUycUtpU3Fibkc4Wjd1Q1RjTGxzcG1KNVQxemhOVEVSYVU5ekVheTl1SUhDMzhuNFVNaWFJVUlVSXlqWEtTTTJHZjFlRHJPRDcxc3ljeFVMTDd4amd1YUpwcXJYN29XT0Q4eTU1aUZJRUhjaHk0R0RVM1cweXBlU0R5cDFQYi0ya19ITzNB?oc=5",
+      "published": "Tue, 22 Dec 2026 13:01:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline says Enlight (ENLT) plans to expand its European portfolio via an acquisition of EEF, which directly bears on the thesis of growing a renewable project pipeline in Europe and could affect capital allocation and leverage; the deal's size and financing are unknown from the headline alone.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight to buy 90% of German developer EEF for ~€370m total consideration, adding ~2.5 GW pipeline",
+      "summary": "Enlight signed a definitive agreement to acquire 90% of Erneuerbare Energien Fabrik (EEF), valuing its equity at about €80m plus nearly €300m of shareholder loans for development and construction, for ~€370m total; closing targeted for Q1 2027 and the founders keep 10% and continue running the business. EEF's ~2.5 GW portfolio is mainly onshore wind (~1.7 GW) and includes 85 MW operational, 314 MW under construction and ~2.1 GW in development, of which ~791 MW is advanced. Enlight guides EEF to annual revenues of €150-$160m by 2030, about 7x projected 2027 revenue and excluding additional storage.",
+      "why_it_matters": "The deal gives Enlight a development platform in Germany, the EU's largest power market, and supports the European leg of the pipeline-growth thesis with retained, aligned founder management. However, most of the ~€370m is shareholder-loan funding for a portfolio that is ~85% pre-construction, so the 2030 revenue target depends on execution and the funding source, which has not been disclosed, has implications for leverage.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Definitive agreement to acquire 90% of EEF, closing targeted Q1 2027 subject to approvals.",
+          "quote": "Enlight Renewable Energy Ltd. ENLT announced that it has signed a definitive agreement to acquire a 90% stake in Erneuerbare Energien Fabrik GmbH (EEF), a Germany-based renewable energy development company. The deal is targeted to close in the first quarter of 2027, subject to regulatory approvals and other customary closing conditions.",
+          "verified": true
+        },
+        {
+          "claim": "Founders retain 10% and continue leading the business.",
+          "quote": "EEF's founders will retain a combined 10% interest and continue leading the business after the transaction closes.",
+          "verified": true
+        },
+        {
+          "claim": "Equity valued at ~€80m plus ~€300m shareholder loans; ~€370m total consideration.",
+          "quote": "The deal values EEF's entire equity at about €80 million, with nearly €300 million in shareholder loans allocated to project development and construction, taking the total expected consideration to approximately €370 million.",
+          "verified": true
+        },
+        {
+          "claim": "Portfolio of ~2.5 GW, mainly onshore wind (~1.7 GW).",
+          "quote": "a renewable energy portfolio of approximately 2.5 gigawatts (GW), primarily comprising onshore wind projects, including around 1.7 GW, alongside solar and energy storage projects",
+          "verified": true
+        },
+        {
+          "claim": "Portfolio stage mix: 85 MW operational, 314 MW under construction, ~2.1 GW in development (~791 MW advanced).",
+          "quote": "Its portfolio encompasses 85 megawatts (MW) of operational projects, 314 MW of projects under construction and nearly 2.1 GW of projects in development, including around 791 MW in advanced development.",
+          "verified": true
+        },
+        {
+          "claim": "2030 revenue target for EEF is ~7x projected 2027 revenues, excluding extra storage.",
+          "quote": "Enlight expects EEF to generate annual revenues of €150-$160 million by 2030, approximately seven times its projected 2027 revenues. This estimate excludes potential contributions from additional energy storage projects.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How will the ~€300m of shareholder loans be funded (corporate debt, equity or project-level financing), and what is the expected effect on leverage?",
+        "What returns and capex are assumed to bring the ~2.1 GW development portfolio to operation, and how much of the 2030 revenue target depends on merchant power prices?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14VVZDelJXRnBKQkRCbWItZVRnRndfVFZ2NExRVDRrVHVIQ0JJWmxEX2NNbndueFBHLUd5RGx2OUtmcG5wTW42ckdPN0FHSlNydTA0OUVfWXVyNkpEWElhUkdfc3JlQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14VVZDelJXRnBKQkRCbWItZVRnRndfVFZ2NExRVDRrVHVIQ0JJWmxEX2NNbndueFBHLUd5RGx2OUtmcG5wTW42ckdPN0FHSlNydTA0OUVfWXVyNkpEWElhUkdfc3JlQQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "ENLT Jan 2027 45.000 call (ENLT270115C00045000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14VVZDelJXRnBKQkRCbWItZVRnRndfVFZ2NExRVDRrVHVIQ0JJWmxEX2NNbndueFBHLUd5RGx2OUtmcG5wTW42ckdPN0FHSlNydTA0OUVfWXVyNkpEWElhUkdfc3JlQQ?oc=5",
+      "published": "Tue, 22 Dec 2026 06:05:10 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an ENLT options contract, a price and quote listing with no new company information that bears on the renewable project pipeline, financing, or policy thesis.",
+    "headline_only": true
   }
 }
