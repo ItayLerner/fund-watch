@@ -50715,5 +50715,566 @@
       "problems": [],
       "explanation": "A and B agree"
     }
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IRDF5NFh6R3pNUmdJY1hRQl9EUXAtZ2lsSEpNV0swb1dta2pTR1pUVXpQX3RyTVVoWjJ5VVFmVHYybXhZSHhqMUs1em5HNlpDNVNmT0w1LUdrMl9sSWlJRVRxMA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IRDF5NFh6R3pNUmdJY1hRQl9EUXAtZ2lsSEpNV0swb1dta2pTR1pUVXpQX3RyTVVoWjJ5VVFmVHYybXhZSHhqMUs1em5HNlpDNVNmT0w1LUdrMl9sSWlJRVRxMA?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "Energean plc (EERGF) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IRDF5NFh6R3pNUmdJY1hRQl9EUXAtZ2lsSEpNV0swb1dta2pTR1pUVXpQX3RyTVVoWjJ5VVFmVHYybXhZSHhqMUs1em5HNlpDNVNmT0w1LUdrMl9sSWlJRVRxMA?oc=5",
+      "published": "Fri, 18 Dec 2026 21:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about Energean plc, a different company, and is a generic seasonal stock-returns chart with no bearing on Navitas Petroleum's Shenandoah production, Sea Lion financing, or other thesis items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNenpDamU3Ul9LbU5mZFJYbS02aHoxOUNWZkwyVG5aNEEzWG5xbW13cmxIaFZ6QVlMSWJVSG9JSXV4Z1AxYXkzXzl6NEFyT2NJd3gxU3VIVjNjVGY0NUw4ODdGMmNmSHFrWExiVWJERWE3THc2dGR6VnB0X0xLaGNsakgtTEdSNTBIOWJyejRDR2hOc3AwUkNPOHZsZmpfbHppSGZNVTlCRmZnVno0ZUJ4eGpmelpPV3g4UURNNVVSazA5dmRpekE5QmZtNjNNMVRWTk01czEzSEkzMDdMN1NMYnBNOGdtYUtmU2VQcGxqZmZkMnYzMjZXSjRETQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNenpDamU3Ul9LbU5mZFJYbS02aHoxOUNWZkwyVG5aNEEzWG5xbW13cmxIaFZ6QVlMSWJVSG9JSXV4Z1AxYXkzXzl6NEFyT2NJd3gxU3VIVjNjVGY0NUw4ODdGMmNmSHFrWExiVWJERWE3THc2dGR6VnB0X0xLaGNsakgtTEdSNTBIOWJyejRDR2hOc3AwUkNPOHZsZmpfbHppSGZNVTlCRmZnVno0ZUJ4eGpmelpPV3g4UURNNVVSazA5dmRpekE5QmZtNjNNMVRWTk01czEzSEkzMDdMN1NMYnBNOGdtYUtmU2VQcGxqZmZkMnYzMjZXSjRETQ?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "The Globe and Mail",
+      "title": "Eco Atlantic Details 2026 Offshore Portfolio Expansion and US$17.7 Million Equity Raise - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNenpDamU3Ul9LbU5mZFJYbS02aHoxOUNWZkwyVG5aNEEzWG5xbW13cmxIaFZ6QVlMSWJVSG9JSXV4Z1AxYXkzXzl6NEFyT2NJd3gxU3VIVjNjVGY0NUw4ODdGMmNmSHFrWExiVWJERWE3THc2dGR6VnB0X0xLaGNsakgtTEdSNTBIOWJyejRDR2hOc3AwUkNPOHZsZmpfbHppSGZNVTlCRmZnVno0ZUJ4eGpmelpPV3g4UURNNVVSazA5dmRpekE5QmZtNjNNMVRWTk01czEzSEkzMDdMN1NMYnBNOGdtYUtmU2VQcGxqZmZkMnYzMjZXSjRETQ?oc=5",
+      "published": "Tue, 22 Dec 2026 10:49:04 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Eco Atlantic, a different company, not Navitas Petroleum; its equity raise and offshore expansion do not bear on Shenandoah production or Sea Lion financing, so it is not about the fund's holding.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVV9oMG9LV1NRZ2JJbzctNk9SakhtM2JXOVFsNng0RUxERE96cXpUQVBvc3R6MzBSa2NTLWVzVzNiUHl4bUpKUEgzdHZpaGVZMHY1Wll0YzBZN1lIb0xGQ0szUXNKV2VFQkNSU2RHd0d2clAyWEJaXzlFVUJaUk9qSWFyajJqR0w2VVVxekQwODhpMk1remdQNnN1cGhrd2ZLNDYydjZnX1VnbUtOSFNXRVJmbnRGeExyLUExQmd3bF95aHloV2pYMml0SmJDMDNzTTY3QWViS0Q5RVZZemc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVV9oMG9LV1NRZ2JJbzctNk9SakhtM2JXOVFsNng0RUxERE96cXpUQVBvc3R6MzBSa2NTLWVzVzNiUHl4bUpKUEgzdHZpaGVZMHY1Wll0YzBZN1lIb0xGQ0szUXNKV2VFQkNSU2RHd0d2clAyWEJaXzlFVUJaUk9qSWFyajJqR0w2VVVxekQwODhpMk1remdQNnN1cGhrd2ZLNDYydjZnX1VnbUtOSFNXRVJmbnRGeExyLUExQmd3bF95aHloV2pYMml0SmJDMDNzTTY3QWViS0Q5RVZZemc?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ChartMill",
+      "title": "NOVA Ltd (NASDAQ:NVMI): A Quality Semiconductor Stock With Durable Growth and Cash-Backed Returns - ChartMill",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVV9oMG9LV1NRZ2JJbzctNk9SakhtM2JXOVFsNng0RUxERE96cXpUQVBvc3R6MzBSa2NTLWVzVzNiUHl4bUpKUEgzdHZpaGVZMHY1Wll0YzBZN1lIb0xGQ0szUXNKV2VFQkNSU2RHd0d2clAyWEJaXzlFVUJaUk9qSWFyajJqR0w2VVVxekQwODhpMk1remdQNnN1cGhrd2ZLNDYydjZnX1VnbUtOSFNXRVJmbnRGeExyLUExQmd3bF95aHloV2pYMml0SmJDMDNzTTY3QWViS0Q5RVZZemc?oc=5",
+      "published": "Tue, 22 Dec 2026 11:30:35 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock commentary piece praising Nova's quality and returns, with no new guidance, orders, export news, or competitive development; it restates the thesis rather than adding material information on AI-driven process-control demand.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTnN5eE9IaWl2cHVhY0NHTU5GamQ4QmNpZnVwZ21EMHNkdzFsUWhLckVYR1ZSb3ludk4wdkhHcDhQWEJuN1JQUjFhUkNKbnF6V3g2blVOcFZkX2hZRUl0UVFlTS0ybGtQeXZ1LQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTnN5eE9IaWl2cHVhY0NHTU5GamQ4QmNpZnVwZ21EMHNkdzFsUWhLckVYR1ZSb3ludk4wdkhHcDhQWEJuN1JQUjFhUkNKbnF6V3g2blVOcFZkX2hZRUl0UVFlTS0ybGtQeXZ1LQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "נובה וקמטק צונחות יותר מ-5% אחרי שהקונגרס העביר את חוק MATCH - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WTnN5eE9IaWl2cHVhY0NHTU5GamQ4QmNpZnVwZ21EMHNkdzFsUWhLckVYR1ZSb3ludk4wdkhHcDhQWEJuN1JQUjFhUkNKbnF6V3g2blVOcFZkX2hZRUl0UVFlTS0ybGtQeXZ1LQ?oc=5",
+      "published": "Tue, 22 Dec 2026 11:28:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Congress passing the MATCH Act is a new export-control regulation aimed at semiconductor equipment sales to China, which directly hits Nova's China exposure and the export-restriction risk in the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QMldQVzNRVUhPRUkzWXRjZFNMZmU2S2x5dUU1ZXVDa1lGLTlGRnJkYVNXSFVSdUpHaWhzMFF5NENpbm54bUQ3UEtyS3ViUnFFMXBnb0tSSW5MamZwVVJtWE53?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QMldQVzNRVUhPRUkzWXRjZFNMZmU2S2x5dUU1ZXVDa1lGLTlGRnJkYVNXSFVSdUpHaWhzMFF5NENpbm54bUQ3UEtyS3ViUnFFMXBnb0tSSW5MamZwVVJtWE53?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "נאסד״ק - חדשות, מגמות וניתוחים על מדד נאסד״ק - עמוד 300 - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1QMldQVzNRVUhPRUkzWXRjZFNMZmU2S2x5dUU1ZXVDa1lGLTlGRnJkYVNXSFVSdUpHaWhzMFF5NENpbm54bUQ3UEtyS3ViUnFFMXBnb0tSSW5MamZwVVJtWE53?oc=5",
+      "published": "Mon, 21 Dec 2026 13:23:02 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic Nasdaq index news-listing page (Bizportal tag page) with no specific Camtek event, so it does not bear on the advanced-packaging inspection thesis or any guidance, customer, export, or competition signal.",
+    "headline_only": true
+  },
+  "maya-1790357": {
+    "item": {
+      "id": "maya-1790357",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1790357",
+      "published": "2026-12-22",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a TASE notice on a change in share count, which could signal a capital action or dilution relevant to the thesis of Menif's capital raises, but the headline alone doesn't confirm it concerns Menif or a material change, so it needs a check of the filing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Menif buys back 8,500 shares at NIS 21.289 under existing plan; program 34.71% executed",
+      "summary": "On 21/12/2026 Menif repurchased 8,500 shares on the TASE at NIS 21.289, about NIS 181k in total, under the buyback plan reported on 17/11/2026. Treasury (dormant) shares rose to 706,617, or 1.14% of issued capital. Cumulative execution of the plan now stands at 34.71%.",
+      "why_it_matters": "This is small, routine execution of an already-announced buyback and does not change capital allocation, leverage or loan-book growth capacity. The only point to track is whether cash returned to shareholders competes with equity needed to fund loan growth.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "8,500 shares were repurchased on the exchange on 21/12/2026.",
+          "quote": "כמות המניות נשוא השינוי: + 8,500",
+          "verified": true
+        },
+        {
+          "claim": "The purchase price was NIS 21.289 per share.",
+          "quote": "שער העסקה ב שקל חדש : 21.289",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration was NIS 180,956.50.",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 180,956.50",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares now total 706,617, or 1.14% of issued capital.",
+          "quote": "מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 706,617 שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 1.14",
+          "verified": true
+        },
+        {
+          "claim": "The buyback plan is 34.71% executed and was reported on 17/11/2026.",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 34.71 תאריך הדיווח על תכנית הרכישה: 17/11/2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How do you weigh buybacks against retaining equity to support loan-book growth and leverage targets?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a routine immediate report of one day's execution under a buyback plan already announced on 17/11/2026. Menif bought 8,500 shares at NIS 21.289, about NIS 181k in total. Treasury shares rose from 698,117 to 706,617, which is 1.14% of issued capital, and the plan is now 34.71% executed. Nothing in the filing changes the buyback size, the capital allocation policy, leverage or the loan book. The amount is trivial against roughly 61.75m issued shares. Execution of an existing plan is not a buyback change, so the item is noise rather than worth_a_look. Agent A's numbers all match the source, including the arithmetic 8,500 × 21.289 = 180,956.50, the 706,617 treasury shares, the 1.14% stake, 34.71% execution and the 17/11/2026 plan date. Agent A's brief is faithful."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd0pTWFZ4cXVJbWk5cWJ0NVNTZ2xRdU1wZVlQNmU2WFJNNnpObXFPSzhvRTEwQWNONzlUQnBSUlI3dWZpS3VkbmxUeW9xNmlxZEVfSWxCbU5nNW1Rbk9iSjJvVFItZFBvZi1KaDlNZmtHd0lLRlo2NUlVRW81ODVka25QS2JqM0lKc2ZTT3VFSTFYalNMelA3NVN2aEZCbkZuTVdRSGNINWJidGk4YnZUS0ZYdDZENnBRTzF1T2thakdVekJEVTA0YUZXSQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd0pTWFZ4cXVJbWk5cWJ0NVNTZ2xRdU1wZVlQNmU2WFJNNnpObXFPSzhvRTEwQWNONzlUQnBSUlI3dWZpS3VkbmxUeW9xNmlxZEVfSWxCbU5nNW1Rbk9iSjJvVFItZFBvZi1KaDlNZmtHd0lLRlo2NUlVRW81ODVka25QS2JqM0lKc2ZTT3VFSTFYalNMelA3NVN2aEZCbkZuTVdRSGNINWJidGk4YnZUS0ZYdDZENnBRTzF1T2thakdVekJEVTA0YUZXSQ?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Recharge News",
+      "title": "EU bank backs major wind and solar project led by UN-blacklisted Israeli developer - Recharge News",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd0pTWFZ4cXVJbWk5cWJ0NVNTZ2xRdU1wZVlQNmU2WFJNNnpObXFPSzhvRTEwQWNONzlUQnBSUlI3dWZpS3VkbmxUeW9xNmlxZEVfSWxCbU5nNW1Rbk9iSjJvVFItZFBvZi1KaDlNZmtHd0lLRlo2NUlVRW81ODVka25QS2JqM0lKc2ZTT3VFSTFYalNMelA3NVN2aEZCbkZuTVdRSGNINWJidGk4YnZUS0ZYdDZENnBRTzF1T2thakdVekJEVTA0YUZXSQ?oc=5",
+      "published": "Tue, 22 Dec 2026 12:34:50 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns an EU bank financing a wind and solar project led by a UN-blacklisted Israeli developer, not Bank Leumi, so it isn't really about the company and doesn't bear on its profitability, capital return, or the thesis watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjhLUlFvREdpMEV6R1NaRW0wTnB3a2dlazhsLVJtRHBJNFpZTjd1TEJnTkVLTWZueFNrUHBNWnRNdklVX1dsbzdIUUItN2pJalFFUVhnMGFJbFd6VHdyU2pORnB1NEZ5WmppYXdYUE5wM3FJZTVfNmIzYjJfYzVQeW1xTG5GUXhHWjcyZFBtLWQ4dk1wd0pQc3ZMZTJ0S3pzR2xaSmFzR3RCeUpTM2pkT1F1LUs5SVdwc21Qaw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjhLUlFvREdpMEV6R1NaRW0wTnB3a2dlazhsLVJtRHBJNFpZTjd1TEJnTkVLTWZueFNrUHBNWnRNdklVX1dsbzdIUUItN2pJalFFUVhnMGFJbFd6VHdyU2pORnB1NEZ5WmppYXdYUE5wM3FJZTVfNmIzYjJfYzVQeW1xTG5GUXhHWjcyZFBtLWQ4dk1wd0pQc3ZMZTJ0S3pzR2xaSmFzR3RCeUpTM2pkT1F1LUs5SVdwc21Qaw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Bank Leumi stock raises NIS 2.10 billion in three tenders - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcjhLUlFvREdpMEV6R1NaRW0wTnB3a2dlazhsLVJtRHBJNFpZTjd1TEJnTkVLTWZueFNrUHBNWnRNdklVX1dsbzdIUUItN2pJalFFUVhnMGFJbFd6VHdyU2pORnB1NEZ5WmppYXdYUE5wM3FJZTVfNmIzYjJfYzVQeW1xTG5GUXhHWjcyZFBtLWQ4dk1wd0pQc3ZMZTJ0S3pzR2xaSmFzR3RCeUpTM2pkT1F1LUs5SVdwc21Qaw?oc=5",
+      "published": "Tue, 22 Dec 2026 09:50:48 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline indicates Bank Leumi raised NIS 2.10 billion through tenders, a capital-raise or capital-decision event that bears directly on the thesis of capital return and balance sheet; it needs checking whether this is a buyback (capital return) or a share issuance (dilution), which the headline alone does not make clear.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi raises ~NIS 2.1bn across senior bonds, deferred subordinated notes and commercial paper",
+      "summary": "Leumi completed three public tenders on December 21 for gross proceeds of about NIS 2.0966bn, comprising a tap of Series 188 bonds, a new Series 407 deferred subordinated issue and a new Series 16 commercial-paper programme. Series 188 placed 1,044,587 units at NIS 1,023 and Series 407 placed 411,896 units at NIS 1,033.5, both at uniform prices above par. Series 16 accounted for 602,294 units, and the deal followed an earlier institutional commitment process.",
+      "why_it_matters": "This is routine wholesale funding for a bank of Leumi's size, with no dilution and no visible change to leverage or the capital-return story. The subordinated tranche, if Tier 2-eligible, adds modest capital headroom that supports distributions, and above-par uniform pricing points to solid market access.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Gross immediate proceeds of the three tenders were about NIS 2.0966bn.",
+          "quote": "The offering generated gross immediate proceeds of approximately NIS 2.096601 billion.",
+          "verified": true
+        },
+        {
+          "claim": "The deal combined a Series 188 bond tap, a new Series 407 deferred subordinated issue and a new Series 16 commercial-paper programme.",
+          "quote": "The transaction combined an expansion of the tradable Series 188 bonds, an issue of Series 407 deferred subordinated notes and a new Series 16 commercial-paper programme.",
+          "verified": true
+        },
+        {
+          "claim": "Series 188 placed 1,044,587 units at a uniform price of NIS 1,023.",
+          "quote": "Series 188 attracted 1,044,587 allocated units at a uniform price of NIS 1,023 per unit.",
+          "verified": true
+        },
+        {
+          "claim": "Series 407 subordinated notes placed 411,896 units at a uniform price of NIS 1,033.5.",
+          "quote": "Series 407 reached 411,896 allocated units at a uniform price of NIS 1,033.5 per unit.",
+          "verified": true
+        },
+        {
+          "claim": "The tenders followed an earlier institutional commitment process.",
+          "quote": "The announcement follows an earlier institutional commitment process.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the Series 407 issue qualify as Tier 2, and is it refinancing maturing instruments or adding net capital headroom for buybacks and dividends?",
+        "How did spreads on Series 188 and Series 407 compare with Leumi's previous issues, given the sovereign rating and security backdrop?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "maya-1790383": {
+    "item": {
+      "id": "maya-1790383",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "פתיחת מסחר ביום 23.12.26-לאומי מסחרי 16",
+      "url": "https://maya.tase.co.il/he/reports/1790383",
+      "published": "2026-12-22",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a routine TASE trading-opening notice for 'Leumi Mischari 16' (a bond/security series, not the bank's equity or capital decisions), so it contains no change to Bank Leumi's profitability, capital return, leverage or the other items on the watch list.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPR0dIcTlKbG1oSmtVcFA1Y0pYc2ZIdnBnZkZmQXNMNXdEVEFSbGN6Q2hIRzF2d2ZyMUU2VUp3TU5hUEc1VGNKcWQ5SDExZ2ZIcmtTQzRsMG1vOXdxZUZicDJ5MUxvelFieHg2V1hGeVJaYTNNODJXb2NjYmxuUmRVUGRVNkdaLUZnd1NXSE9zWUNuV3hFSE0xeFhUaU9xSElmNFpiY2lXUnEtaHIxY3hJcTh6MUdMUE0zSGRfU0o4T3pMYTNCcUtodjZ3OGZsR21CZE4zdzhSczN1eElqdWp2dXVjZ0JDYnFDQ2JfN2lXVDNXMEZS?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPR0dIcTlKbG1oSmtVcFA1Y0pYc2ZIdnBnZkZmQXNMNXdEVEFSbGN6Q2hIRzF2d2ZyMUU2VUp3TU5hUEc1VGNKcWQ5SDExZ2ZIcmtTQzRsMG1vOXdxZUZicDJ5MUxvelFieHg2V1hGeVJaYTNNODJXb2NjYmxuUmRVUGRVNkdaLUZnd1NXSE9zWUNuV3hFSE0xeFhUaU9xSElmNFpiY2lXUnEtaHIxY3hJcTh6MUdMUE0zSGRfU0o4T3pMYTNCcUtodjZ3OGZsR21CZE4zdzhSczN1eElqdWp2dXVjZ0JDYnFDQ2JfN2lXVDNXMEZS?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Hogan Lovells Cadwalader",
+      "title": "Hogan Lovells Cadwalader advises Omnes Capital and EEF founders on sale of majority stake in EEF to Enlight Renewable Energy - Hogan Lovells Cadwalader",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPR0dIcTlKbG1oSmtVcFA1Y0pYc2ZIdnBnZkZmQXNMNXdEVEFSbGN6Q2hIRzF2d2ZyMUU2VUp3TU5hUEc1VGNKcWQ5SDExZ2ZIcmtTQzRsMG1vOXdxZUZicDJ5MUxvelFieHg2V1hGeVJaYTNNODJXb2NjYmxuUmRVUGRVNkdaLUZnd1NXSE9zWUNuV3hFSE0xeFhUaU9xSElmNFpiY2lXUnEtaHIxY3hJcTh6MUdMUE0zSGRfU0o4T3pMYTNCcUtodjZ3OGZsR21CZE4zdzhSczN1eElqdWp2dXVjZ0JDYnFDQ2JfN2lXVDNXMEZS?oc=5",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Headline reports Enlight Renewable Energy agreeing to buy a majority stake in EEF, an M&A transaction that changes its pipeline and capital deployment, which bears directly on the thesis of growth from renewable projects and on the balance sheet from acquisition financing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight to buy 90% of German developer EEF, adding ~2.6 GW pipeline (1.7 GW onshore wind)",
+      "summary": "Enlight Renewable Energy will acquire 90% of Berlin-based Erneuerbare Energien Fabrik (EEF) from Omnes Capital funds and the founders. EEF has a German project portfolio of about 2.6 GW across onshore wind, PV and storage, including about 1.7 GW of onshore wind, and the founders keep 10% and continue to run the business. Closing is expected in Q1 2027, subject to approvals; the source, a seller's-counsel release, gives no price or funding details.",
+      "why_it_matters": "This buys Enlight a development platform and local management team in Germany, extending the European leg of the pipeline-growth thesis. Value depends on the undisclosed price, how mature the 2.6 GW is, and how the build-out is funded, since development-stage capacity adds future capex and project-financing needs rather than near-term earnings.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Enlight will acquire 90% of EEF from Omnes Capital funds and the founders' holding companies.",
+          "quote": "Enlight Renewable Energy will acquire 90 percent of the shares in EEF from funds managed by Omnes Capital and the holding companies of the company’s founders.",
+          "verified": true
+        },
+        {
+          "claim": "EEF has a ~2.6 GW German portfolio, about 1.7 GW of it onshore wind.",
+          "quote": "The company has a project portfolio of around 2.6 gigawatts in Germany, including approximately 1.7 gigawatts of onshore wind power.",
+          "verified": true
+        },
+        {
+          "claim": "EEF develops onshore wind, PV and battery storage.",
+          "quote": "The Berlin-based project development platform EEF specializes in renewable energy with a focus on onshore wind power, photovoltaics, and battery storage.",
+          "verified": true
+        },
+        {
+          "claim": "The founders keep 10% and continue to run the company.",
+          "quote": "EEF’s founders will together retain a ten percent stake and will continue to run the company after the transaction is completed.",
+          "verified": true
+        },
+        {
+          "claim": "Closing is expected in Q1 2027, subject to approvals.",
+          "quote": "Completion is expected in the first quarter of 2027, subject to the required approvals and other closing conditions.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the purchase price, how is it being funded, and what is the expected per-MW cost versus building the German pipeline organically?",
+        "How much of the 2.6 GW is permitted or at advanced stage, and when do you expect first capacity to reach COD and contribute to guidance?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Number in brief not found in source: 10"
+      ],
+      "judge_called": true,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "Enlight is acquiring 90% of a German developer with a ~2.6 GW pipeline. That is M&A by the company and directly extends the European leg of the pipeline-growth thesis, so it is material. Both agents agree on the tier. The flagged issue ('10' not found) is a false positive: the source says the founders retain 'a ten percent stake', and '10%' is an equivalent rendering of that. Every other fact in Agent A's brief matches the source: 90% stake, the sellers (Omnes Capital and the founders), 2.6 GW / 1.7 GW onshore wind, Q1 2027 closing subject to approvals, and the founders continuing to run the business. The brief correctly notes that no price or funding details are given. Its comments on capex and financing needs are framed as conditions and questions, not as claims of fact."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcG5XeVFQUUR2Wnl3eDJ4MG9IekM2OF81alhscnl4SEtYeEJVaF91UTlvZEpRMHR0Ukx3VmZxRmdjWTlNZzhieDdJQm92RTgyVlpDaXpNVWFrazZmeFo3WnBrdjhSbERyTVJaaURpcFhINGhJaU0wVTJwQ0JwMHpwaFowQWNIUWxZSVpySG5oUmw4WU5PTFZtTXNsOFV6MVpoOU50YzlVOXdDNEpSUzIyS280ejZ4UmhlN2JFMHYyYW9OQVdDenhzRjFWQXZQaGtpemtJVFdtYl9idXhUR0lEODJIWGc4eTQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcG5XeVFQUUR2Wnl3eDJ4MG9IekM2OF81alhscnl4SEtYeEJVaF91UTlvZEpRMHR0Ukx3VmZxRmdjWTlNZzhieDdJQm92RTgyVlpDaXpNVWFrazZmeFo3WnBrdjhSbERyTVJaaURpcFhINGhJaU0wVTJwQ0JwMHpwaFowQWNIUWxZSVpySG5oUmw4WU5PTFZtTXNsOFV6MVpoOU50YzlVOXdDNEpSUzIyS280ejZ4UmhlN2JFMHYyYW9OQVdDenhzRjFWQXZQaGtpemtJVFdtYl9idXhUR0lEODJIWGc4eTQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "marketscreener.com",
+      "title": "Enlight Renewable Energy considers an 800 million shekel unsecured notes offering in Israel through an expansion of its series G notes - marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcG5XeVFQUUR2Wnl3eDJ4MG9IekM2OF81alhscnl4SEtYeEJVaF91UTlvZEpRMHR0Ukx3VmZxRmdjWTlNZzhieDdJQm92RTgyVlpDaXpNVWFrazZmeFo3WnBrdjhSbERyTVJaaURpcFhINGhJaU0wVTJwQ0JwMHpwaFowQWNIUWxZSVpySG5oUmw4WU5PTFZtTXNsOFV6MVpoOU50YzlVOXdDNEpSUzIyS280ejZ4UmhlN2JFMHYyYW9OQVdDenhzRjFWQXZQaGtpemtJVFdtYl9idXhUR0lEODJIWGc4eTQ?oc=5",
+      "published": "Tue, 22 Dec 2026 11:27:04 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Considering an 800 million shekel unsecured notes offering (expansion of series G) is a debt raise that bears directly on the balance sheet and leverage the fund is asked to watch, and it also funds the renewable project pipeline in Israel, so it could change the capital-structure picture.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFBsYTd6dy1wZlhibFMxWWlGV0U4aWxDVUg5Z0QwWlViM3JqMXhaX3h0MUZYUzgyaERVd1NRZXZaWUlVLVR5bVFSZHZRMnNMMGFOQlFTMnp1QnQycnFyU2U3MXZRdVUzZXo5d05vRXF4aHJUMHBHakJBaUFKM3RPMF9JQnBpU05RVUViZWFLeG9uOE1ndkE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFBsYTd6dy1wZlhibFMxWWlGV0U4aWxDVUg5Z0QwWlViM3JqMXhaX3h0MUZYUzgyaERVd1NRZXZaWUlVLVR5bVFSZHZRMnNMMGFOQlFTMnp1QnQycnFyU2U3MXZRdVUzZXo5d05vRXF4aHJUMHBHakJBaUFKM3RPMF9JQnBpU05RVUViZWFLeG9uOE1ndkE?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "Enlight Renewable Energy Ltd. Announces Bond Issuance Rating - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSFBsYTd6dy1wZlhibFMxWWlGV0U4aWxDVUg5Z0QwWlViM3JqMXhaX3h0MUZYUzgyaERVd1NRZXZaWUlVLVR5bVFSZHZRMnNMMGFOQlFTMnp1QnQycnFyU2U3MXZRdVUzZXo5d05vRXF4aHJUMHBHakJBaUFKM3RPMF9JQnBpU05RVUViZWFLeG9uOE1ndkE?oc=5",
+      "published": "Tue, 22 Dec 2026 11:19:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A bond issuance rating for Enlight touches its project financing and leverage thread, but a headline alone doesn't show whether the rating is new, changed, or merely affirmed, so it may not change the case by itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQk5VNlA0dW5ERmx5YVB0YUtNa0hHa3hMZEhsN3JjNm83VHRQc3FySWRsc1hIUEhLT09UNmxRYTFYTXBEZmx4bWFKY1A1WjBoV1UtUVpQTXQ1WmtPc25VaFNZRTlPVnVTYW9JOFFtOFM4YXJINnNMak5nazFoRjlqb3I3Nmw2cThxQXJTQ2VBaXRtQ2ZydnRBMEtOYkczcy0ySW9ncnNESXVIempydkp4Qg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQk5VNlA0dW5ERmx5YVB0YUtNa0hHa3hMZEhsN3JjNm83VHRQc3FySWRsc1hIUEhLT09UNmxRYTFYTXBEZmx4bWFKY1A1WjBoV1UtUVpQTXQ1WmtPc25VaFNZRTlPVnVTYW9JOFFtOFM4YXJINnNMak5nazFoRjlqb3I3Nmw2cThxQXJTQ2VBaXRtQ2ZydnRBMEtOYkczcy0ySW9ncnNESXVIempydkp4Qg?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "Enlight Renewable Energy Ltd Considers NIS 800m Unsecured Notes Offering in Israel - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQk5VNlA0dW5ERmx5YVB0YUtNa0hHa3hMZEhsN3JjNm83VHRQc3FySWRsc1hIUEhLT09UNmxRYTFYTXBEZmx4bWFKY1A1WjBoV1UtUVpQTXQ1WmtPc25VaFNZRTlPVnVTYW9JOFFtOFM4YXJINnNMak5nazFoRjlqb3I3Nmw2cThxQXJTQ2VBaXRtQ2ZydnRBMEtOYkczcy0ySW9ncnNESXVIempydkp4Qg?oc=5",
+      "published": "Tue, 22 Dec 2026 11:39:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight considering an NIS 800m unsecured notes offering is a new debt/capital raise that bears directly on the balance sheet and leverage the fund is watching, and on how the pipeline build-out will be financed.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVpqWmpreTR0dUZCTlpoRGRSR0o5RndfdU9pRVdqZDJmZlRldmZPWjBMdEw5WDJreU95NGptTWJMSWJnUTV1Ny1nRXJ4MFVPdVU0Zl8xT0hrNDR3TFZuX1gwSmdiRm96VTE3WWlZU3VrOGVCQ0hOMExYZmo5LWJJMEc3a0p6UnZGMENRakZZRm1UaFJpNkJZT3czQWJrdk9jdm1ndWY0d2JnMTZ6MDkyX0FNNG16ZEE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVpqWmpreTR0dUZCTlpoRGRSR0o5RndfdU9pRVdqZDJmZlRldmZPWjBMdEw5WDJreU95NGptTWJMSWJnUTV1Ny1nRXJ4MFVPdVU0Zl8xT0hrNDR3TFZuX1gwSmdiRm96VTE3WWlZU3VrOGVCQ0hOMExYZmo5LWJJMEc3a0p6UnZGMENRakZZRm1UaFJpNkJZT3czQWJrdk9jdm1ndWY0d2JnMTZ6MDkyX0FNNG16ZEE?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "Midroog Assigns A2.il Rating with Positive Outlook to Debentures of Enlight Renewable Energy Ltd. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVpqWmpreTR0dUZCTlpoRGRSR0o5RndfdU9pRVdqZDJmZlRldmZPWjBMdEw5WDJreU95NGptTWJMSWJnUTV1Ny1nRXJ4MFVPdVU0Zl8xT0hrNDR3TFZuX1gwSmdiRm96VTE3WWlZU3VrOGVCQ0hOMExYZmo5LWJJMEc3a0p6UnZGMENRakZZRm1UaFJpNkJZT3czQWJrdk9jdm1ndWY0d2JnMTZ6MDkyX0FNNG16ZEE?oc=5",
+      "published": "Tue, 22 Dec 2026 12:49:00 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Midroog assigning a new A2.il rating with positive outlook to Enlight's debentures signals improving credit standing and bond-market access, which bears on the balance sheet and leverage watch item and on financing capacity for the Israeli and global project pipeline.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGlGYWJGcVJQdHhULWsydVVyM3JHZmdwUG9XRXVrSXNnWEI1ZzJJUHZPLUhJYVQ0bnZoS1ZaRUVnb25TSW5wV2dYeGVjTUlMajNIeHY2WDZlZGZZVkhIYnJ0YjFoZGg1NUtTa2Q4dTd2TWxzTzNxdlJESmJlS1lqdTZhdjR6eFItNTVtenBiUWNVeDZUZ19ENjQ5ZWp0ZzBULTZhQWxSUXVSTmhvNW5EaEpUM3g4cUg3QWhrUDE4T2NRZw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGlGYWJGcVJQdHhULWsydVVyM3JHZmdwUG9XRXVrSXNnWEI1ZzJJUHZPLUhJYVQ0bnZoS1ZaRUVnb25TSW5wV2dYeGVjTUlMajNIeHY2WDZlZGZZVkhIYnJ0YjFoZGg1NUtTa2Q4dTd2TWxzTzNxdlJESmJlS1lqdTZhdjR6eFItNTVtenBiUWNVeDZUZ19ENjQ5ZWp0ZzBULTZhQWxSUXVSTmhvNW5EaEpUM3g4cUg3QWhrUDE4T2NRZw?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "StockTitan",
+      "title": "Enlight Renewable Energy Gets ilA Rating for Series G Bonds | ENLT SEC Filing - Form 6-K - StockTitan",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWGlGYWJGcVJQdHhULWsydVVyM3JHZmdwUG9XRXVrSXNnWEI1ZzJJUHZPLUhJYVQ0bnZoS1ZaRUVnb25TSW5wV2dYeGVjTUlMajNIeHY2WDZlZGZZVkhIYnJ0YjFoZGg1NUtTa2Q4dTd2TWxzTzNxdlJESmJlS1lqdTZhdjR6eFItNTVtenBiUWNVeDZUZ19ENjQ5ZWp0ZzBULTZhQWxSUXVSTmhvNW5EaEpUM3g4cUg3QWhrUDE4T2NRZw?oc=5",
+      "published": "Tue, 22 Dec 2026 11:05:29 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "An Israeli rating agency (ilA) rating for Enlight's Series G bonds is a routine debt-rating event tied to project financing, but it is an assigned rating on new bonds rather than a change, so it is unlikely to alter the thesis by itself while still touching the leverage and financing watch items.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qVHpVb3o0SHM5UkNvNFNFY0JFb0pMWDIwc0dDMnJNTlBONGZPMFpqN2Y4NFgtT25fSXI0eS1JSTFESnFVRFdFZjI5eWNkbUpWMXBjc2RxdnBweXkzZTRIVXVRVXVzUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qVHpVb3o0SHM5UkNvNFNFY0JFb0pMWDIwc0dDMnJNTlBONGZPMFpqN2Y4NFgtT25fSXI0eS1JSTFESnFVRFdFZjI5eWNkbUpWMXBjc2RxdnBweXkzZTRIVXVRVXVzUQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "ENLT Jan 2027 40.000 call (ENLT270115C00040000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qVHpVb3o0SHM5UkNvNFNFY0JFb0pMWDIwc0dDMnJNTlBONGZPMFpqN2Y4NFgtT25fSXI0eS1JSTFESnFVRFdFZjI5eWNkbUpWMXBjc2RxdnBweXkzZTRIVXVRVXVzUQ?oc=5",
+      "published": "Tue, 22 Dec 2026 03:35:24 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for an ENLT options contract, a generic price and quote listing with no news about Enlight's pipeline, project financing, tax-credit policy, guidance, or balance sheet relevant to the thesis.",
+    "headline_only": true
+  },
+  "0001178913-26-005812": {
+    "item": {
+      "id": "0001178913-26-005812",
+      "company": "Enlight Renewable Energy",
+      "source": "SEC EDGAR",
+      "publisher": "SEC",
+      "title": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005812/zk2636698.htm",
+      "published": "2026-12-22",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "The 6-K furnishes an S&P Maalot ratings report on Enlight's unsecured series G notes, which bears on its balance sheet and leverage and is worth reading for the rating and issuance terms, though the exhibit text is not included here so an impact cannot be judged; the item is a rating report on a new note issue and not a rating change, so it is not clearly material.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight prepares unsecured Series G bond issue in Tel Aviv; S&P Maalot files rating report",
+      "summary": "On December 22, 2026, S&P Global Ratings Maalot submitted a rating report to the ISA and TASE on unsecured Series G notes that Enlight plans to issue. The rating report itself is in Exhibit 99.1. The 6-K cover does not give the rating level, issue size, tenor or coupon.",
+      "why_it_matters": "A new unsecured series adds parent-level debt to fund the pipeline, so leverage and refinancing cost need tracking as projects scale. The rating level and issue size, both in the exhibit, will show whether credit quality is holding as debt rises.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "S&P Maalot submitted a rating report on Enlight's planned unsecured Series G notes to the ISA and TASE on December 22, 2026.",
+          "quote": "On December 22, 2026, S&P Global Ratings Maalot Ltd., submitted a ratings report to the Israel Securities Authority and the Tel Aviv Stock Exchange regarding the unsecured series G notes to be issued by Enlight Renewable Energy Ltd.",
+          "verified": true
+        },
+        {
+          "claim": "The rating report is furnished as an unofficial English translation in Exhibit 99.1.",
+          "quote": "An unofficial English translation of such ratings report from the original binding Hebrew version is furnished as Exhibit 99.1 to this Report on Form 6-K.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the size and expected pricing of the Series G issue, and does it fund new project equity or refinance existing debt?",
+        "Where does parent-level net debt to EBITDA land after Series G, and what leverage ceiling are you managing to?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "0001178913-26-005810": {
+    "item": {
+      "id": "0001178913-26-005810",
+      "company": "Enlight Renewable Energy",
+      "source": "SEC EDGAR",
+      "publisher": "SEC",
+      "title": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005810/zk2636697.htm",
+      "published": "2026-12-22",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Midroog (Moody's affiliate) ratings report on Enlight's upcoming unsecured series G notes is a credit-related filing that matters for the leverage and capital-raising watch items, but the body of the item is only a cover note and exhibit, so the rating outcome and any leverage change are not visible here and it is not yet clearly material.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight readies unsecured Series G notes on TASE; Midroog files rating report",
+      "summary": "On December 22, 2026, Midroog (Moody's Israeli affiliate) filed a ratings report with the ISA and TASE covering unsecured Series G notes Enlight plans to issue. The 6-K furnishes the translated report as Exhibit 99.1 but the cover filing gives no rating, issue size, coupon, tenor or use of proceeds.",
+      "why_it_matters": "A new unsecured corporate series adds parent-level debt on top of project-level financing, so the issue size, rating and use of proceeds will show whether leverage is rising faster than assets come into operation. Until terms are set, this reads as routine pipeline funding rather than a change to the balance-sheet picture.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Midroog, a Moody's affiliate, filed a ratings report with the Israel Securities Authority and TASE on Enlight's planned unsecured Series G notes.",
+          "quote": "Midroog Ltd., an affiliate of Moody’s, submitted a ratings report to the Israel Securities Authority and the Tel Aviv Stock Exchange regarding the unsecured series G notes to be issued by Enlight Renewable Energy Ltd.",
+          "verified": true
+        },
+        {
+          "claim": "The report was submitted on December 22, 2026.",
+          "quote": "On December 22, 2026, Midroog Ltd., an affiliate of Moody’s, submitted a ratings report",
+          "verified": true
+        },
+        {
+          "claim": "The rating report itself is furnished as an unofficial English translation in Exhibit 99.1; the 6-K cover does not state the rating or deal terms.",
+          "quote": "An unofficial English translation of such ratings report from the original binding Hebrew version is furnished as Exhibit 99.1 to this Report on Form 6-K.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What is the size and use of proceeds for Series G: refinancing of existing corporate debt, or new equity into US and European projects?",
+        "How does Series G change corporate-level net debt to EBITDA, and what is the target ceiling as the pipeline converts to operation?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "0001178913-26-005808": {
+    "item": {
+      "id": "0001178913-26-005808",
+      "company": "Enlight Renewable Energy",
+      "source": "SEC EDGAR",
+      "publisher": "SEC",
+      "title": "6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1922641/000117891326005808/zk2636696.htm",
+      "published": "2026-12-22",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Enlight is considering a roughly NIS 800m unsecured notes expansion (new debt, adds to leverage) and is in advanced talks to acquire a ~300 MW European wind project costing €540-580m, a pipeline/project milestone that drives the growth thesis, with project-level financing expected but not assured.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Enlight weighs ~NIS 800m Series G tap; in advanced talks to buy ~300 MW European onshore wind project (€540-580m total investment)",
+      "summary": "Board authorized management to prepare a ~NIS 800m face-value expansion of the existing 5% unsecured Series G notes (maturing Sept 1, 2033), offered only to Israeli investors under the August 2024 shelf, with proceeds earmarked for new projects, debt refinancing and portfolio expansion. Separately, Enlight is in advanced negotiations to acquire a ~300 MW onshore wind project in Europe under development, with estimated total investment (including purchase price) of ~€540-580m, mostly capex deployed in 2028-2029. Management expects to secure project-level financing for the wind project; neither the offering nor the acquisition is assured.",
+      "why_it_matters": "Adds corporate-level unsecured debt to fund pipeline growth and a sizeable European wind addition, so leverage rises ahead of 2028-2029 capex. Returns depend on actual acquisition price and project-finance terms, both still undisclosed.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Board authorized preparation of a notes offering expanding the existing 5% unsecured Series G notes listed on TASE.",
+          "quote": "the Board of Directors of the Company has authorized management to prepare for, a notes offering in Israel, by way of an expansion of its existing 5% unsecured series G notes",
+          "verified": true
+        },
+        {
+          "claim": "Offering size under consideration is ~NIS 800m face value.",
+          "quote": "The scope of the Offering under consideration is approximately NIS 800 million face value of Notes",
+          "verified": true
+        },
+        {
+          "claim": "Notes mature September 1, 2033.",
+          "quote": "The Notes mature on September 1, 2033.",
+          "verified": true
+        },
+        {
+          "claim": "Proceeds go to growth plan, including new projects, refinancing and portfolio expansion.",
+          "quote": "investment in new projects, debt refinancing and portfolio expansion",
+          "verified": true
+        },
+        {
+          "claim": "Advanced negotiations to acquire a ~300 MW onshore wind project in Europe under development.",
+          "quote": "The Company is currently engaged in advanced negotiations for the acquisition of an onshore wind project in Europe, currently under development, with an expected installed capacity of approximately 300 MW",
+          "verified": true
+        },
+        {
+          "claim": "Total investment estimated at €540-580m, mostly capex in 2028-2029.",
+          "quote": "The estimated total investment in the Project (including purchase price) is expected to be in the range of approximately €540-580 million 1 , most of which in CAPEX which is expected to be deployed during the years 2028-2029.",
+          "verified": true
+        },
+        {
+          "claim": "Company expects to secure project-level financing for the wind project.",
+          "quote": "The Company believes it will be able to secure project level financing for the Project.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What purchase price, expected unlevered return and offtake/tariff structure underpin the ~300 MW European wind acquisition, and how much equity does Enlight expect to contribute after project-level debt?",
+        "How much of the ~NIS 800m Series G tap goes to refinancing versus new equity into projects, and what corporate leverage ceiling or rating constraint is the board managing to?"
+      ]
+    },
+    "triage_tier": "material",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "material",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
   }
 }
