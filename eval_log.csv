@@ -891,3 +891,4 @@ checked_at,company,source,title,tier_a,tier_b,issues,judge_called,final_tier,fai
 2026-12-21T19:45:58+00:00,Nova,SEC EDGAR,6-K,worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-21T19:46:03+00:00,Nova,Maya,"סיום כהונת יו""ר הדירקטוריון, מר איתן אופנהיים, ב-31.12.26 ומינוי של אבי כהן כיו""ר דירקטוריון החל מה1",worth_a_look,worth_a_look,0,False,worth_a_look,True
 2026-12-21T19:46:06+00:00,TSMC,Google News,What Stands Out in TSMC’s (TSM) 63.5% Sales Jump - Yahoo Finance,noise,noise,0,False,noise,True
+2026-12-22T04:49:32+00:00,Nova,Google News,"Nova Ltd. (NVMI) Names Avi Cohen Chairman Effective January 1, 2027 - TradingView",worth_a_look,worth_a_look,0,False,worth_a_look,True
