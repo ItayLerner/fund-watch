@@ -55368,5 +55368,653 @@
     "tier": "noise",
     "reason": "The headline is a Wall Street market wrap about Nvidia's 12% jump and the broader US market close, not about Enlight Renewable Energy or its Israel, Europe, or US renewable project pipeline, so it has no bearing on the thesis.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR2ZSM1dxcU9HX3BtbHJic2JUMzRYc2tqaEF3d2x3MmJqcmpaWS1IT3RkbnlnVkU1VU9RaDdOQ3libXpPVVpZMGpkLTRqaDRLaE9OOWpwb2l2VkRTN1BRSWdhc2o2LUNmcjViREx5TmYwYXd0U3dIOTFHMTBHbVI3dHc2VWo3YkI4dm5sR3pRemRhbWpEakNaQ1Y3dXZKaDF2S0Q2LS13elN3dW5ad3VLQmx0enEweHlPZ3h4b2xBc1JHdw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR2ZSM1dxcU9HX3BtbHJic2JUMzRYc2tqaEF3d2x3MmJqcmpaWS1IT3RkbnlnVkU1VU9RaDdOQ3libXpPVVpZMGpkLTRqaDRLaE9OOWpwb2l2VkRTN1BRSWdhc2o2LUNmcjViREx5TmYwYXd0U3dIOTFHMTBHbVI3dHc2VWo3YkI4dm5sR3pRemRhbWpEakNaQ1Y3dXZKaDF2S0Q2LS13elN3dW5ad3VLQmx0enEweHlPZ3h4b2xBc1JHdw?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "Navitas Petroleum stock faces appeal over South Africa permit - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR2ZSM1dxcU9HX3BtbHJic2JUMzRYc2tqaEF3d2x3MmJqcmpaWS1IT3RkbnlnVkU1VU9RaDdOQ3libXpPVVpZMGpkLTRqaDRLaE9OOWpwb2l2VkRTN1BRSWdhc2o2LUNmcjViREx5TmYwYXd0U3dIOTFHMTBHbVI3dHc2VWo3YkI4dm5sR3pRemRhbWpEakNaQ1Y3dXZKaDF2S0Q2LS13elN3dW5ad3VLQmx0enEweHlPZ3h4b2xBc1JHdw?oc=5",
+      "published": "Thu, 24 Dec 2026 15:53:20 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline reports an appeal over a South Africa permit for Navitas Petroleum, which could bear on the company's exploration pipeline, but it is only a headline from a low-tier source with no detail on the permit's scope or whether it touches Shenandoah or Sea Lion, so it is context rather than a clear change to the thesis.",
+    "headline_only": false,
+    "brief": {
+      "headline": "South African groups appeal Navitas' Orange Basin exploration rights, citing Israel ties; government reviewing",
+      "summary": "The South African BDS Coalition and partner groups have appealed the government decision granting Navitas offshore exploration rights in the Orange Basin and asked for it to be suspended, arguing it conflicts with South Africa's legal and diplomatic position on Israel and citing Navitas' support for the Givati Brigade Association. Government departments are examining the matter, which officials say remains under consideration. Minister Lamola said the executive will discuss relations with Israel in Q1 2027.",
+      "why_it_matters": "Orange Basin is early-stage exploration outside the Shenandoah/Sea Lion thesis, so a loss of the permit would not dent near-term earnings power, and the appeal has produced no ruling. The challenge targets Navitas' Israeli identity rather than technical or environmental issues, which creates political risk in host jurisdictions that is worth watching.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Civil-society groups appealed the decision granting Navitas offshore exploration rights and seek its suspension.",
+          "quote": "The appeal seeks to suspend the decision over exploration rights in the Orange Basin.",
+          "verified": true
+        },
+        {
+          "claim": "Grounds are a conflict with South Africa's legal and diplomatic stance on Israel.",
+          "quote": "The South African BDS Coalition and partner organisations argue that the authorisation conflicts with the country's legal and diplomatic position on Israel.",
+          "verified": true
+        },
+        {
+          "claim": "Government has not decided; the matter is under consideration.",
+          "quote": "a government communications official said the matter remained under consideration.",
+          "verified": true
+        },
+        {
+          "claim": "The executive will discuss Israel relations in Q1 2027, a possible timing marker for a decision.",
+          "quote": "International Relations Minister Ronald Lamola said the executive would discuss relations with Israel in the first quarter of 2027.",
+          "verified": true
+        },
+        {
+          "claim": "The challenge cites Navitas' support for the Givati Brigade Association.",
+          "quote": "The report also links the challenge to questions about Navitas' support for the Givati Brigade Association, as described by the advocacy groups.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What are Navitas' working interest and committed work-program spend in the Orange Basin block, and what would be the financial exposure if the authorisation were suspended?",
+        "Have you seen any similar politically driven challenges to your licences or financing elsewhere, particularly for Sea Lion lenders or partners?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "material",
+      "issues": [
+        "Tier disagreement: A said worth_a_look, B said material"
+      ],
+      "judge_called": true,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source reports an appeal by civil-society groups against Navitas' Orange Basin exploration authorisation and a pending government review. There is no ruling, suspension or revocation yet, so this is not a regulatory ruling or a regulation change that would make it material. The asset is exploration acreage outside the Shenandoah and Sea Lion thesis. The source does not quantify any financial exposure. The item flags political and regulatory risk in a host jurisdiction, which is relevant context worth monitoring but unlikely to change the investment case on its own. Agent A's brief accurately reflects the source: the appeal, the BDS Coalition's grounds, the government review, Lamola's Q1 2027 comment and the Givati Brigade link. Two points are reasonable interpretation rather than errors. Calling Orange Basin early-stage follows from the exploration-rights context. Calling Q1 2027 a 'possible timing marker' is hedged, though the source does not explicitly tie that date to a decision on the appeal."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR25IMGZwR1BiNzZxUmFsUXhDSlczdkR1QlhNOW5jb3hZSkZVZXkxTWRFOXJGYVdtOWdUYlpiTVBxZjB3cWV2bGNhTkpkVG5aZjVxV29qWXdGank3TXlVRmYxdUpFT1pYLV93d2Vfd09Dd0lKSHJqTENKcmQzOEs5ZnhCNV9obXVkYWRYVWZtSmZPTU0?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR25IMGZwR1BiNzZxUmFsUXhDSlczdkR1QlhNOW5jb3hZSkZVZXkxTWRFOXJGYVdtOWdUYlpiTVBxZjB3cWV2bGNhTkpkVG5aZjVxV29qWXdGank3TXlVRmYxdUpFT1pYLV93d2Vfd09Dd0lKSHJqTENKcmQzOEs5ZnhCNV9obXVkYWRYVWZtSmZPTU0?oc=5",
+      "company": "Navitas Petroleum",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "נאוויטס פטרו אגח ז - בעל העניין באג\"ח ומובילי החברה - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR25IMGZwR1BiNzZxUmFsUXhDSlczdkR1QlhNOW5jb3hZSkZVZXkxTWRFOXJGYVdtOWdUYlpiTVBxZjB3cWV2bGNhTkpkVG5aZjVxV29qWXdGank3TXlVRmYxdUpFT1pYLV93d2Vfd09Dd0lKSHJqTENKcmQzOEs5ZnhCNV9obXVkYWRYVWZtSmZPTU0?oc=5",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "The headline points to a bond-series disclosure about interested parties and major holders of Navitas's debt, which touches the debt and refinancing watch item, but the headline alone doesn't show a change in leverage, terms, or holdings.",
+    "headline_only": true
+  },
+  "maya-1791239": {
+    "item": {
+      "id": "maya-1791239",
+      "company": "Navitas Petroleum",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "זימון אסיפה מיוחדת ל-31.1.27- כתב הצבעה ועוד",
+      "url": "https://maya.tase.co.il/he/reports/1791239",
+      "published": "2026-12-24",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a routine notice of a special meeting with a voting ballot, and the headline gives no agenda or financing, Sea Lion, Shenandoah, or capital-decision content, so nothing in the thesis is affected on its face; it also appears to be a TASE filing that may not concern Navitas Petroleum at all.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnOWdhXzdRTUczX3B0SmVoclFGS1NpWjdDcHdwcWFhVUJHQW0wMU9Vb2tGQU1RYkFVZUNKZmNJbVQtLTJSNTBfVVZVbUVfZGd3ei1kTnRlMDJ2MmZpcG9hMlpDWHkwWFU?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnOWdhXzdRTUczX3B0SmVoclFGS1NpWjdDcHdwcWFhVUJHQW0wMU9Vb2tGQU1RYkFVZUNKZmNJbVQtLTJSNTBfVVZVbUVfZGd3ei1kTnRlMDJ2MmZpcG9hMlpDWHkwWFU?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "TradingKey",
+      "title": "Teleconferência de Resultados do 3T26 da Camtek (CAMT): Demanda por IA Impulsiona Receita Recorde - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnOWdhXzdRTUczX3B0SmVoclFGS1NpWjdDcHdwcWFhVUJHQW0wMU9Vb2tGQU1RYkFVZUNKZmNJbVQtLTJSNTBfVVZVbUVfZGd3ei1kTnRlMDJ2MmZpcG9hMlpDWHkwWFU?oc=5",
+      "published": "Thu, 24 Dec 2026 08:43:13 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a recap of Camtek's Q3 2026 earnings call (a quarter already reported) re-published by TradingKey; it adds no new guidance or order information beyond the original results, so it doesn't change the AI advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqaGZRVFg0Q29hR0JLWHc1OWdaZXIxdnh5RXlnLTZ4bnNHWVZxMzNCSTNHbVY4T1E3d20tdnAzdmotY0lzdU1iUEFsRUhKZjRJYTlpOXlDQ2dQRmdHQlpGRFE3M1ZhUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqaGZRVFg0Q29hR0JLWHc1OWdaZXIxdnh5RXlnLTZ4bnNHWVZxMzNCSTNHbVY4T1E3d20tdnAzdmotY0lzdU1iUEFsRUhKZjRJYTlpOXlDQ2dQRmdHQlpGRFE3M1ZhUQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT May 2027 50.000 put (CAMT270521P00050000) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqaGZRVFg0Q29hR0JLWHc1OWdaZXIxdnh5RXlnLTZ4bnNHWVZxMzNCSTNHbVY4T1E3d20tdnAzdmotY0lzdU1iUEFsRUhKZjRJYTlpOXlDQ2dQRmdHQlpGRFE3M1ZhUQ?oc=5",
+      "published": "Wed, 23 Dec 2026 19:01:53 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a Yahoo Finance quote page for a Camtek options contract (May 2027 $50 put), a price-quote listing with no news on guidance, orders, export rules, or competition relevant to the advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0VZMkRBSEdJa0x3S0lDMzUxWkpvMS1TRlNrRXEzbE1CNVpNZEJXUFlncmk1UnNmWmRkZjBwTVVqeVZVcUoxUUxaakt0c000Wkh6a0JhSWFpSDYzVm9EVEs0dXFSMjgtUTFNU2FrVjBjMkhEWlpOdGJrb3BCYVI0VFgtVl9YUXFoMnB3MElCQS1mLWktaUJ0S29IVDA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0VZMkRBSEdJa0x3S0lDMzUxWkpvMS1TRlNrRXEzbE1CNVpNZEJXUFlncmk1UnNmWmRkZjBwTVVqeVZVcUoxUUxaakt0c000Wkh6a0JhSWFpSDYzVm9EVEs0dXFSMjgtUTFNU2FrVjBjMkhEWlpOdGJrb3BCYVI0VFgtVl9YUXFoMnB3MElCQS1mLWktaUJ0S29IVDA?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "AZ Big Media",
+      "title": "At TSMC Arizona, military veterans help power jobs of the future - AZ Big Media",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0VZMkRBSEdJa0x3S0lDMzUxWkpvMS1TRlNrRXEzbE1CNVpNZEJXUFlncmk1UnNmWmRkZjBwTVVqeVZVcUoxUUxaakt0c000Wkh6a0JhSWFpSDYzVm9EVEs0dXFSMjgtUTFNU2FrVjBjMkhEWlpOdGJrb3BCYVI0VFgtVl9YUXFoMnB3MElCQS1mLWktaUJ0S29IVDA?oc=5",
+      "published": "Tue, 22 Dec 2026 13:56:31 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Human-interest/PR-style story about workforce at TSMC Arizona with no new capex, capacity, customer, or competitive information bearing on the AI advanced-chip thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaDdGdTdWaWp3bUN5N3F4VlhBLXB6eE11X3RzMFdselZUaDN3NHh6WXRIWC1XRUNDM25IZXZDRWFobjhWRDhRT0VlbDFjTHEwUFE3ZEw1a3JYLTcyN2Qyd1VwakFzTUUtSjFMeDZnajVvUDBPOFZwbGRhaDBNYnRZbmJnQWVoekx3bVllNkJmNF91WkR4V3k5aUlTdkc1dUFmWU84bndvSEN5dEx0UERnSjJmdlIyZTBxR3AyNDVaTHl0WlhSM0tNZnZxTlV6LV83Z1ZKWGtKd0VLU2d0c2tDSndPbmpvS3Z0Q3J4cw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaDdGdTdWaWp3bUN5N3F4VlhBLXB6eE11X3RzMFdselZUaDN3NHh6WXRIWC1XRUNDM25IZXZDRWFobjhWRDhRT0VlbDFjTHEwUFE3ZEw1a3JYLTcyN2Qyd1VwakFzTUUtSjFMeDZnajVvUDBPOFZwbGRhaDBNYnRZbmJnQWVoekx3bVllNkJmNF91WkR4V3k5aUlTdkc1dUFmWU84bndvSEN5dEx0UERnSjJmdlIyZTBxR3AyNDVaTHl0WlhSM0tNZnZxTlV6LV83Z1ZKWGtKd0VLU2d0c2tDSndPbmpvS3Z0Q3J4cw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "The Motley Fool",
+      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaDdGdTdWaWp3bUN5N3F4VlhBLXB6eE11X3RzMFdselZUaDN3NHh6WXRIWC1XRUNDM25IZXZDRWFobjhWRDhRT0VlbDFjTHEwUFE3ZEw1a3JYLTcyN2Qyd1VwakFzTUUtSjFMeDZnajVvUDBPOFZwbGRhaDBNYnRZbmJnQWVoekx3bVllNkJmNF91WkR4V3k5aUlTdkc1dUFmWU84bndvSEN5dEx0UERnSjJmdlIyZTBxR3AyNDVaTHl0WlhSM0tNZnZxTlV6LV83Z1ZKWGtKd0VLU2d0c2tDSndPbmpvS3Z0Q3J4cw?oc=5",
+      "published": "Thu, 24 Dec 2026 17:45:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Headline points to strong TSMC monthly revenue, a watched metric tied to AI advanced-node demand, but it is a Motley Fool commentary on already-reported sales and is unlikely to change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Motley Fool recap: TSMC November revenue $16.99B, up 63.5% YoY; $22.6B Texas 2nm fab restated",
+      "summary": "An opinion piece restates TSMC's already-reported November revenue of $16.99B, up 63.5% YoY, and the $22.6B Texas 2nm fab announced earlier in December. It cites consensus of 38% revenue growth in 2027 after nearly 47% in 2026, and EPS up nearly 34% to $23.42. It notes the stock is down 21% over six months and trades below 15x 2027 earnings.",
+      "why_it_matters": "No new data: November sales and the Texas fab were already public, and the rest is consensus and valuation commentary. The 63.5% November growth and added US 2nm capacity are consistent with the AI-foundry thesis, but this piece does not change it.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "November revenue was $16.99B, up 63.5% YoY.",
+          "quote": "The world's largest semiconductor foundry generated $16.99 billion in revenue in November, an increase of 63.5% from a year ago.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC announced a $22.6B Texas fab for 2nm chips in December, in addition to its Arizona investments.",
+          "quote": "The company announced plans in December to build a $22.6 billion manufacturing facility in Texas to produce advanced 2-nanometer chips, adding to its extensive manufacturing investments in Arizona.",
+          "verified": true
+        },
+        {
+          "claim": "Consensus expects 38% revenue growth in 2027 after nearly 47% in 2026.",
+          "quote": "Wall Street expects TSMC's revenue to increase by another 38% in 2027 after projected growth of nearly 47% this year.",
+          "verified": true
+        },
+        {
+          "claim": "Consensus 2027 EPS is $23.42, up nearly 34%.",
+          "quote": "Earnings are expected to increase by nearly 34% to $23.42 per share.",
+          "verified": true
+        },
+        {
+          "claim": "The stock is down 21% over six months and trades below 15x projected 2027 earnings.",
+          "quote": "TSMC stock is currently on sale, down 21% over the last six months as it's been caught up in the sector-wide downturn of AI stocks. It's currently trading at less than 15 times projected 2027 earnings.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source is a Motley Fool opinion piece. It restates November revenue that TSMC had already published ($16.99B, up 63.5%) and a Texas 2nm fab announced earlier in December. Everything else is consensus estimates, valuation commentary, an average price target and generic risk talk. Under the recap rule, already-reported results are noise unless the item adds something new, and this piece does not. Consensus figures and a price target are not a rating change, so the piece does not reach worth_a_look. Agent A's numbers all match the source: $16.99B, 63.5%, $22.6B, 38%, nearly 47%, nearly 34%, $23.42, down 21% and under 15x. Reading 'this year' as 2026 is correct given the December 24, 2026 dateline. Agent A's brief is faithful."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGgxWTc1eHF2Z1Jxa1JIOUhfT1BCMnY4YWNMT2VYUmpVY3pYNWdmNDhHZGNQMldiOXB6bV9DRWw3dUtvbmJ3QnFIR0pqVDdHc0Vya2VqWFFEcnNyeUMxdDh5N05KVzFwWi1xLUhTY0pfZTJkcEpYSEVJOEQzS252NW9qYUZzVkJLSEt1b3gxSjZsbEFETnJkdTBvby0zTmd4?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGgxWTc1eHF2Z1Jxa1JIOUhfT1BCMnY4YWNMT2VYUmpVY3pYNWdmNDhHZGNQMldiOXB6bV9DRWw3dUtvbmJ3QnFIR0pqVDdHc0Vya2VqWFFEcnNyeUMxdDh5N05KVzFwWi1xLUhTY0pfZTJkcEpYSEVJOEQzS252NW9qYUZzVkJLSEt1b3gxSjZsbEFETnJkdTBvby0zTmd4?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Nasdaq",
+      "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGgxWTc1eHF2Z1Jxa1JIOUhfT1BCMnY4YWNMT2VYUmpVY3pYNWdmNDhHZGNQMldiOXB6bV9DRWw3dUtvbmJ3QnFIR0pqVDdHc0Vya2VqWFFEcnNyeUMxdDh5N05KVzFwWi1xLUhTY0pfZTJkcEpYSEVJOEQzS252NW9qYUZzVkJLSEt1b3gxSjZsbEFETnJkdTBvby0zTmd4?oc=5",
+      "published": "Sat, 19 Dec 2026 20:33:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline references TSMC's Texas chip plant, which relates to its US capacity expansion and tariff/geopolitical diversification thesis, but as a stock-buy opinion piece it adds no new fact that would change the investment case by itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM19FcnJGWEM5TDNXaDZxOFJsQjh4aWJxeXFoRm9oNGdxSVNfanlJNTZqTUl4T21JV04yaGg1NjdXMmJOVVQzZFh6MHRPNG9zRi1ZQnVVTkwzcU1LWVFTNmRObjViZ212eVZxNWVVMnNwMlgwR3pTLTdXRkIxT2E5MkNkdWxPcFBmV1lGckhZSWxtZHJGVXQxZG1zYjVjTHF3dC1RdUo2UzZlZVR1YVE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM19FcnJGWEM5TDNXaDZxOFJsQjh4aWJxeXFoRm9oNGdxSVNfanlJNTZqTUl4T21JV04yaGg1NjdXMmJOVVQzZFh6MHRPNG9zRi1ZQnVVTkwzcU1LWVFTNmRObjViZ212eVZxNWVVMnNwMlgwR3pTLTdXRkIxT2E5MkNkdWxPcFBmV1lGckhZSWxtZHJGVXQxZG1zYjVjTHF3dC1RdUo2UzZlZVR1YVE?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM19FcnJGWEM5TDNXaDZxOFJsQjh4aWJxeXFoRm9oNGdxSVNfanlJNTZqTUl4T21JV04yaGg1NjdXMmJOVVQzZFh6MHRPNG9zRi1ZQnVVTkwzcU1LWVFTNmRObjViZ212eVZxNWVVMnNwMlgwR3pTLTdXRkIxT2E5MkNkdWxPcFBmV1lGckhZSWxtZHJGVXQxZG1zYjVjTHF3dC1RdUo2UzZlZVR1YVE?oc=5",
+      "published": "Thu, 24 Dec 2026 18:05:02 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "Headline points to strong monthly revenue, a watched metric for TSMC's AI demand thesis, but it is a commentary piece on previously reported sales and offers no new company-specific disclosure that would change the case by itself.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Motley Fool recap: TSMC November revenue $16.99B, +63.5% YoY; consensus sees 2027 revenue +38%",
+      "summary": "TSMC's already-reported November revenue was $16.99B, up 63.5% YoY. The piece restates the December announcement of a $22.6B Texas fab for 2nm and cites consensus of 2027 revenue growth of 38%, after nearly 47% in 2026, and EPS up nearly 34% to $23.42. It adds no new company disclosure.",
+      "why_it_matters": "This confirms the AI demand and US capacity build-out already in the thesis, with the Texas 2nm fab extending capex and US-footprint commitments. It contains nothing new on margins, pricing or the return on that capex.",
+      "tier": "noise",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "November revenue was $16.99B, up 63.5% YoY.",
+          "quote": "The world's largest semiconductor foundry generated $16.99 billion in revenue in November, an increase of 63.5% from a year ago.",
+          "verified": true
+        },
+        {
+          "claim": "In December TSMC announced a $22.6B Texas facility for 2nm, in addition to its Arizona investments.",
+          "quote": "The company announced plans in December to build a $22.6 billion manufacturing facility in Texas to produce advanced 2-nanometer chips, adding to its extensive manufacturing investments in Arizona.",
+          "verified": true
+        },
+        {
+          "claim": "Consensus expects 2027 revenue growth of 38% after nearly 47% in 2026, and EPS of $23.42.",
+          "quote": "Wall Street expects TSMC's revenue to increase by another 38% in 2027 after projected growth of nearly 47% this year. Earnings are expected to increase by nearly 34% to $23.42 per share.",
+          "verified": true
+        },
+        {
+          "claim": "TSMC holds an estimated 75% of the global foundry market.",
+          "quote": "TSMC, which has an estimated 75% of the global foundry market, can still get paid to manufacture those chips.",
+          "verified": true
+        },
+        {
+          "claim": "Customers have asked TSMC to expand US capacity.",
+          "quote": "CEO C.C. Wei said in October that TSMC's customers have been asking the company to expand its manufacturing capacity in the U.S.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "This is a Motley Fool opinion piece. It restates figures that were already public: TSMC's November monthly revenue release and the December announcement of the $22.6B Texas 2nm fab. It also cites existing sell-side consensus for 2027 and quotes the CEO's October comment. There is no new company disclosure, guidance change, rating action or capital decision. Under the rule that recaps of already-reported results are noise unless they add something new, this is noise. Agent B pointed to the article's remark about data-center financing concerns and chipmaker competition. That remark is generic commentary about TSMC's customers, not a sign of rising competition against TSMC, so it does not lift the item to worth_a_look. Agent A's numbers all match the source: $16.99B, +63.5%, $22.6B, 38%, nearly 47%, nearly 34%, $23.42 and 75%. Agent A rendered 'this year' as 2026, which is a reasonable inference given the article's 2027 framing. Its brief is faithful."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWVYQ1VxZDNkVnp0WkhDNWp3bG8yRXp4V0xBdUJDM3hzUkRBLTBUOUJYREIwS2lhSEFGNnE0enp6akx4WmFMc0x6QVYtQ2hlS0ZySFgyMjZmelBwMnNoQ0VRVVo0MGFUam42ekYxclNOeGExUEc5TzZNLXE0dHRaOEU5MGdOcXNfb0Rja3ZjdUtTSVg2enRR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWVYQ1VxZDNkVnp0WkhDNWp3bG8yRXp4V0xBdUJDM3hzUkRBLTBUOUJYREIwS2lhSEFGNnE0enp6akx4WmFMc0x6QVYtQ2hlS0ZySFgyMjZmelBwMnNoQ0VRVVo0MGFUam42ekYxclNOeGExUEc5TzZNLXE0dHRaOEU5MGdOcXNfb0Rja3ZjdUtTSVg2enRR?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "Globes - Israel Business News",
+      "title": "Thu: Renewable energy, bank sectors lift indices - Globes - Israel Business News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWVYQ1VxZDNkVnp0WkhDNWp3bG8yRXp4V0xBdUJDM3hzUkRBLTBUOUJYREIwS2lhSEFGNnE0enp6akx4WmFMc0x6QVYtQ2hlS0ZySFgyMjZmelBwMnNoQ0VRVVo0MGFUam42ekYxclNOeGExUEc5TzZNLXE0dHRaOEU5MGdOcXNfb0Rja3ZjdUtTSVg2enRR?oc=5",
+      "published": "Thu, 24 Dec 2026 16:47:47 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily market wrap noting that bank stocks lifted indices along with renewable energy; it is not specifically about Bank Leumi and offers no new information on its profitability, capital return, or credit quality.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BVi1DbnBmVU5KajR6aloyNlRXci1XTDkwa09CS2VSREVlQnVrS1pnaVFjemhCTElkQXV4bXExYzZRdkp4anlpbDBBcjZYNklieWhNQ1h5QjdybnNSTE10YUdXOG5kOThL?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BVi1DbnBmVU5KajR6aloyNlRXci1XTDkwa09CS2VSREVlQnVrS1pnaVFjemhCTElkQXV4bXExYzZRdkp4anlpbDBBcjZYNklieWhNQ1h5QjdybnNSTE10YUdXOG5kOThL?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "Business leaders take stand against anti-Arab incitement - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BVi1DbnBmVU5KajR6aloyNlRXci1XTDkwa09CS2VSREVlQnVrS1pnaVFjemhCTElkQXV4bXExYzZRdkp4anlpbDBBcjZYNklieWhNQ1h5QjdybnNSTE10YUdXOG5kOThL?oc=5",
+      "published": "Fri, 18 Dec 2026 11:15:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "The headline is about business leaders opposing anti-Arab incitement, a social and political statement with no direct link to Bank Leumi's profitability, capital returns, credit losses, regulation, or Israel's credit rating, so it does not bear on the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pdG5FRlZjcHppUFFjZDFzTGx6RlJHcmJTc3huNzhMYlIwZGhBNzN2azU4N0N4R2d6MEVXV2FZVm5INFFNazEtaTNMQVFwV3Q0Z3Z2NElSOTg1UWV0TE5CWm5Ydw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pdG5FRlZjcHppUFFjZDFzTGx6RlJHcmJTc3huNzhMYlIwZGhBNzN2azU4N0N4R2d6MEVXV2FZVm5INFFNazEtaTNMQVFwV3Q0Z3Z2NElSOTg1UWV0TE5CWm5Ydw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "תקלה תצוגה בלאומי טרייד: חלק מהחשבונות של הלקוחות \"התאפסו\" - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pdG5FRlZjcHppUFFjZDFzTGx6RlJHcmJTc3huNzhMYlIwZGhBNzN2azU4N0N4R2d6MEVXV2FZVm5INFFNazEtaTNMQVFwV3Q0Z3Z2NElSOTg1UWV0TE5CWm5Ydw?oc=5",
+      "published": "Thu, 24 Dec 2026 18:49:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline reports a display glitch at Leumi Trade where some client accounts showed as zeroed; this is an operational/customer-experience issue that could signal platform reliability problems but, unless it reflects actual lost balances or fund losses, is unlikely by itself to change the thesis of strong profitability and capital return.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi Trade outage wipes portfolio data from some client accounts; CEO Friedman says operational fault, not cyber",
+      "summary": "A fault in Leumi's trading system on Thursday evening made portfolio data vanish for some Leumi Trade users, with accounts showing as \"zeroed.\" CEO Hanan Friedman publicly apologised on X and stated it was an operational failure, not a cyber attack. Scope, number of affected clients, repair timeline, and whether trade execution was impaired are all unclear; the data loss from the display does not necessarily mean client assets were affected.",
+      "why_it_matters": "A one-off display outage is unlikely to dent earnings, but platform reliability is now a core battleground as investment houses take self-directed brokerage share from banks through lower fees and better tech, so repeated failures would erode Leumi's fee franchise. Watch for compensation claims if trading was blocked and for any Bank of Israel or ISA follow-up on operational resilience.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "Trading system fault caused portfolio data to disappear for some Leumi Trade clients; accounts showed as zeroed.",
+          "quote": "תקלה במערכת המסחר של בנק לאומי הביאה הערב (ה') להיעלמות נתונים הנוגעים לתיקי ההשקעות של חלק מלקוחות הבנק המשתמשים בפלטפורמת לאומי טרייד, והחשבונות \"התאפסו\".",
+          "verified": true
+        },
+        {
+          "claim": "CEO Friedman apologised and said it was not a cyber event.",
+          "quote": "\"מדובר בתקלה תפעולית שחווים חלק מהלקוחות. אנו מתנצלים. למען הסר ספק יובהר שאין מדובר באירוע סייבר\"",
+          "verified": true
+        },
+        {
+          "claim": "Scope, number of affected clients and repair timeline are unknown.",
+          "quote": "בשלב זה לא ברור מה היקף התקלה, כמה מלקוחות הבנק הושפעו ממנה ומהו הצפי לתיקונה",
+          "verified": true
+        },
+        {
+          "claim": "Unclear whether clients could execute trades.",
+          "quote": "לא ברור אם התקלה מוגבלת להצגת נתוני תיקי ההשקעות או שהיא משפיעה גם על יכולתם של הלקוחות לבצע פעולות מסחר בניירות ערך.",
+          "verified": true
+        },
+        {
+          "claim": "Display loss does not necessarily mean client assets were harmed.",
+          "quote": "היעלמות הנתונים מתצוגת המערכת אינה מעידה בהכרח על פגיעה בנכסים הפיננסיים של הלקוחות.",
+          "verified": true
+        },
+        {
+          "claim": "Banks are cutting fees and upgrading systems to counter fast-growing brokerage at investment houses.",
+          "quote": "בשנים האחרונות משקיעים הבנקים בשדרוג מערכות המסחר שלהם ובהוזלת עמלות, בניסיון להתמודד עם הצמיחה המהירה בפעילות הברוקראז' של בתי ההשקעות.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What was the root cause, how many clients were affected, and were any trades blocked or mis-executed, with what compensation exposure?",
+        "How is Leumi's self-directed brokerage share and fee yield trending versus investment houses, and what tech spend is planned to defend it?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10UkxtUHdUTWU2OHRUMldXSFFVcWcxU3MwWHJiYUNDd2xadDVjWVBtZGdONjlHSTRGMkFlMWFMZzNhQ1lMNTJTdmZaZUNZc2k0MnU5d3lpSnRjbXV5dFdLM2lrYw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10UkxtUHdUTWU2OHRUMldXSFFVcWcxU3MwWHJiYUNDd2xadDVjWVBtZGdONjlHSTRGMkFlMWFMZzNhQ1lMNTJTdmZaZUNZc2k0MnU5d3lpSnRjbXV5dFdLM2lrYw?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "תשואה של יותר מ-650%: מנכ\"ל לאומי קיבל מניות בשווי 5.5 מיליון שקל ממימוש אופציות - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10UkxtUHdUTWU2OHRUMldXSFFVcWcxU3MwWHJiYUNDd2xadDVjWVBtZGdONjlHSTRGMkFlMWFMZzNhQ1lMNTJTdmZaZUNZc2k0MnU5d3lpSnRjbXV5dFdLM2lrYw?oc=5",
+      "published": "Thu, 24 Dec 2026 18:29:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline reports Leumi's CEO realized large gains from exercising options (over 650% return, NIS 5.5M in shares), which touches management compensation and alignment with shareholders rather than the core earnings or capital case; it's a governance-related detail worth noting but unlikely to change the thesis of strong profitability and capital return on its own.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi CEO Friedman exercises remaining 2023 salary-swap options at ₪74.9 ahead of expiry; ~₪5.5m pre-tax value",
+      "summary": "CEO Hanan Friedman completed exercise of all options granted in August 2023, which he took in place of three months' salary, in tranches in November, yesterday and today for shares worth an estimated ₪5.5m pre-tax, all at ₪74.9 per share ahead of the options' month-end expiry. Deputy CEO and capital markets head Omer Ziv also exercised at ₪75 for an estimated ₪5.3m. The stock is up 174.5% since the June 2023 grant decision, and Friedman's options, valued at ₪736k in the 2023 reports, returned more than 650%.",
+      "why_it_matters": "This is a mechanical exercise at expiry of a 2023 pay-for-options swap that tied management pay to the share price. It is not open-market selling, and it says nothing new about earnings power, capital return or the balance sheet.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Friedman's total value from the exercises is estimated at ₪5.5m pre-tax.",
+          "quote": "שווי המניות הכולל שקיבל במסגרת המימושים מוערך ב-5.5 מיליון שקל לפני מס.",
+          "verified": true
+        },
+        {
+          "claim": "All three exercises were at ₪74.9 per share, ahead of option expiry at month-end.",
+          "quote": "שלושת המימושים בוצעו בשער זהה של 74.9 שקל למניה, לקראת פקיעת האופציות בסוף החודש.",
+          "verified": true
+        },
+        {
+          "claim": "Deputy CEO Omer Ziv's exercises were at ₪75 per share, worth an estimated ₪5.3m pre-tax.",
+          "quote": "שני המימושים בוצעו בשער של 75 שקל למניה, ושווי המניות שקיבל זיו במסגרתם מוערך ב-5.3 מיליון שקל לפני מס.",
+          "verified": true
+        },
+        {
+          "claim": "All management members converted three months' salary into options after the share fell from its highs.",
+          "quote": "על רקע ירידת מניית לאומי מרמות השיא שלה, החליטו כל חברי הנהלת הבנק ומנכ\"ל לאומי פרטנרס להמיר תגמול בגובה שלוש משכורות באופציות.",
+          "verified": true
+        },
+        {
+          "claim": "The stock has risen 174.5% since the June 2023 grant decision.",
+          "quote": "מאז זינקה המניה ב-174.5% לשער שבו מימשו פרידמן וזיו את האופציות.",
+          "verified": true
+        },
+        {
+          "claim": "The original exercise price was ₪27.59, reduced over time by dividends paid.",
+          "quote": "מחיר המימוש המקורי נקבע על 27.59 שקל למניה, ובהתאם לתנאי ההקצאה הוא הופחת לאורך התקופה בגובה הדיבידנדים שחילק הבנק.",
+          "verified": true
+        },
+        {
+          "claim": "Friedman's options were valued at ₪736k in the 2023 reports, an estimated return of more than 650%.",
+          "quote": "שוויין של האופציות שקיבל פרידמן באותה שנה בתמורה לוויתור על רכיבי שכר מובטחים מוערך ב-736 אלף שקל, כך שמימוש האופציות תמורת מניות בהיקף 5.5 מיליון שקל לפני מס הניב לו תשואה מוערכת של יותר מ-650%.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Have Friedman and Ziv retained the shares received on exercise, or sold them (including for tax)?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Agent B quote not found in source: שני המימושים בוצעו בשער של 75 שקל למניה, ושווי המניות שקיבל זיו במסגרת�ם מוערך ב",
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [],
+      "explanation": "The source describes the CEO and Deputy CEO exercising 2023 compensation options shortly before their month-end expiry. These options were taken in place of three months' salary. The amounts are small for a bank of Leumi's size: about ₪5.5m for Friedman and ₪5.3m for Ziv. The exercises are mechanical, and nothing in the source reports an open-market sale. The item says nothing new about earnings, capital return, leverage or competition, so it is noise. Agent A's numbers and claims all match the source: the ₪74.9 and ₪75 exercise prices, the 174.5% share rise, the ₪27.59 original exercise price, the ₪736k 2023 option valuation and the 650%+ return. Agent B's quote failed the check only because of a corrupted character in the word במסגרתם. The claim itself is correct and does not support a higher tier."
+    }
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uSTY3Zk1RbHlQd0NSSUw2R09sZ2NyQ1hYWFRMaXhCXzZKWE1iejhpckV1bG1NVG42R3NVVFJzNHBrVHRMbDVIRTk0S3luRmdRZEdtMk96emxfWFhVMkhDQ1VQR0xsbHln?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uSTY3Zk1RbHlQd0NSSUw2R09sZ2NyQ1hYWFRMaXhCXzZKWE1iejhpckV1bG1NVG42R3NVVFJzNHBrVHRMbDVIRTk0S3luRmdRZEdtMk96emxfWFhVMkhDQ1VQR0xsbHln?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "חשבונות \"התאפסו\" בטעות. תקלה בלאומי טרייד - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uSTY3Zk1RbHlQd0NSSUw2R09sZ2NyQ1hYWFRMaXhCXzZKWE1iejhpckV1bG1NVG42R3NVVFJzNHBrVHRMbDVIRTk0S3luRmdRZEdtMk96emxfWFhVMkhDQ1VQR0xsbHln?oc=5",
+      "published": "Thu, 24 Dec 2026 19:11:48 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "An operational glitch at Leumi Trade, Bank Leumi's brokerage arm, zeroed customer accounts; it is relevant to management quality and operational risk, but it is unlikely to change the case on its own unless it leads to material losses, compensation, or regulatory action.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi Trade outage shows some customers zero balances; CEO says not a cyberattack",
+      "summary": "A broad glitch hit Leumi's self-directed securities trading platform, Leumi Trade, on Thursday evening, and some customers logging in saw their balances shown as zero. CEO Hanan Friedman confirmed the glitch on X and said it was not a cyberattack. Other customers separately reported difficulty logging into their digital accounts.",
+      "why_it_matters": "This is an operational and reputational hit to Leumi's digital franchise, with possible Bank of Israel scrutiny if it recurs or customers suffer losses, but on current facts it does not dent earnings power or capital return. The CEO's quick public statement ruling out a cyberattack limits the security-risk read-across.",
+      "tier": "worth_a_look",
+      "verdict": "negative",
+      "key_facts": [
+        {
+          "claim": "A broad glitch hit the Leumi Trade self-directed trading system, and some customers saw their balance shown as zero.",
+          "quote": "תקלה נרחבת נרשמה הערב (ה') במערכת המסחר העצמאית בניירות ערך לאומי טרייד, במסגרתה חלק מהלקוחות שנכנסו לחשבונם נדהמו לגלות כי יתרתם \"התאפסה\".",
+          "verified": true
+        },
+        {
+          "claim": "CEO Hanan Friedman confirmed the glitch on X and said it was not a cyberattack.",
+          "quote": "מנכ\"ל בנק לאומי חנן פרידמן התייחס לנושא ברשת X שם אישר את התקלה והוסיף שלא מדובר במתקפת סייבר.",
+          "verified": true
+        },
+        {
+          "claim": "Other customers reported difficulty logging into their digital accounts.",
+          "quote": "במקביל, לקוחות אחרים דיווחו על קשיים להיכנס לחשבון בדיגיטל.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What was the root cause of the Leumi Trade outage, did any customer suffer trading losses or compensation claims, and has the Bank of Israel opened a review?",
+        "Are core banking and trading IT investments sufficient to prevent repeat outages, and will this change the tech capex budget?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [],
+      "judge_called": false,
+      "final_tier": "worth_a_look",
+      "faithful": true,
+      "problems": [],
+      "explanation": "A and B agree"
+    }
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkdTWUczblVkVG9scUJtNXRaOS1NSzVwUWJ2dWRzOHdQX2RnT1RfZU9STENuZG1qR0E0a0dGc29wWnNKSWQteUdLejdtQjVtMTdRSWE1RDVZNGlpanhkOW1jc2tyOFR1X0xmRE1LdnRFRHhzTTJ3d0hhQ0wwNWc5eFVtSmVQME5GQnhKNy1mQldvUkk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkdTWUczblVkVG9scUJtNXRaOS1NSzVwUWJ2dWRzOHdQX2RnT1RfZU9STENuZG1qR0E0a0dGc29wWnNKSWQteUdLejdtQjVtMTdRSWE1RDVZNGlpanhkOW1jc2tyOFR1X0xmRE1LdnRFRHhzTTJ3d0hhQ0wwNWc5eFVtSmVQME5GQnhKNy1mQldvUkk?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "תקלה באתר לאומי: לקוחות שניסו להיכנס לחשבון ני\"ע נתקלו ביתרת אפס - חדשות - TheMarker - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkdTWUczblVkVG9scUJtNXRaOS1NSzVwUWJ2dWRzOHdQX2RnT1RfZU9STENuZG1qR0E0a0dGc29wWnNKSWQteUdLejdtQjVtMTdRSWE1RDVZNGlpanhkOW1jc2tyOFR1X0xmRE1LdnRFRHhzTTJ3d0hhQ0wwNWc5eFVtSmVQME5GQnhKNy1mQldvUkk?oc=5",
+      "published": "Thu, 24 Dec 2026 19:12:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "A glitch on Leumi's website showed zero balances to securities-account customers; likely a short-lived operational/IT incident with no clear capital, credit, or earnings impact, but it touches operational reliability and customer trust, which matter to the bank's franchise quality, so it merits a check on whether it persists or draws regulatory attention.",
+    "headline_only": true
+  },
+  "maya-1791238": {
+    "item": {
+      "id": "maya-1791238",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "שינוי החזקות בעלי עניין/נושאי משרה",
+      "url": "https://maya.tase.co.il/he/reports/1791238",
+      "published": "2026-12-24",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is a generic TASE filing on changes in interested-party or office-holder holdings and doesn't name the holder or confirm it's Bank Leumi; if it involves a 5%+ holder or a major insider, it could matter for the capital-decisions part of the thesis, so it needs a check of the underlying filing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Leumi CEO Hanan Friedman and senior officer Omer Ziv convert employee options (Leumi Op Employees 1)",
+      "summary": "CEO Chanan Friedman reduced his holding of the 'לאומי אפ עובדים 1' employee options by 38,695 to zero at a reference price of 7,490 agorot. Senior officer Omer Ziv reduced his holding of the same series by 70,416 to 59,205 at 7,500 agorot. The filing classifies both decreases as conversion of convertible securities into shares or their redemption, and does not report any sale of ordinary shares.",
+      "why_it_matters": "These are routine option exercises under the employee plan, immaterial in size relative to Leumi's share count. They say nothing about management's view of the stock unless the underlying shares were subsequently sold.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "CEO/director Chanan Friedman's option holding fell by 38,695 units to zero.",
+          "quote": "יתרה (בכמות ניירות ערך) בדיווח האחרון: 38,695 שיעור החזקה מסך ניירות הערך מאותו הסוג בדיווח האחרון: % 1.70 שינוי בכמות ניירות הערך: 38,695 - יתרה נוכחית (בכמות ניירות ערך): 0",
+          "verified": true
+        },
+        {
+          "claim": "Friedman's transaction price was 7,490 agorot.",
+          "quote": "שער העסקה: 7,490 מטבע אג'",
+          "verified": true
+        },
+        {
+          "claim": "Senior officer Omer Ziv's option holding fell by 70,416 to 59,205.",
+          "quote": "יתרה (בכמות ניירות ערך) בדיווח האחרון: 129,621 שיעור החזקה מסך ניירות הערך מאותו הסוג בדיווח האחרון: % 5.69 שינוי בכמות ניירות הערך: 70,416 - יתרה נוכחית (בכמות ניירות ערך): 59,205",
+          "verified": true
+        },
+        {
+          "claim": "The security involved is the employee option series.",
+          "quote": "שם וסוג נייר הערך: לאומי אפ עובדים 1",
+          "verified": true
+        },
+        {
+          "claim": "The decrease is classified as conversion into shares or redemption.",
+          "quote": "בני\"ע המירים עקב המרתם למניות או פדיונם",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Did the CEO retain the shares received on exercise, or were they sold?"
+      ]
+    },
+    "triage_tier": "worth_a_look",
+    "check": {
+      "agent_b_tier": "worth_a_look",
+      "issues": [
+        "Tier disagreement: A said noise, B said worth_a_look"
+      ],
+      "judge_called": true,
+      "final_tier": "noise",
+      "faithful": true,
+      "problems": [
+        "Minor: the brief calls these definite option exercises/conversions. The filing classifies the decrease as 'conversion into shares or redemption' and does not say which.",
+        "Minor: the claim that the size is immaterial relative to Leumi's share count is inference; the source gives no total share count.",
+        "Omission (not material): the filing notes that consideration was not paid on the change date and will be transferred in the coming days."
+      ],
+      "explanation": "The filing is a routine Regulation 33(b) report on employee options (series 'Leumi Up Employees 1'). CEO Chanan Friedman's 38,695 options fell to zero at 7,490 agorot. Senior officer Omer Ziv's options fell by 70,416, from 129,621 to 59,205, at 7,500 agorot. Both decreases are classified as conversion into shares or redemption, and no sale of ordinary shares is reported. This is ordinary employee compensation mechanics, not an open-market insider sale or a 5%+ holder trade. It does not bear on capital return, profitability, leverage or competitive position, so it is noise. Agent A's numbers, names, prices and classification all match the source, and its framing is appropriately cautious. Agent B's facts are accurate, but its worth_a_look tier overweights a routine option conversion."
+    }
+  },
+  "maya-1791218": {
+    "item": {
+      "id": "maya-1791218",
+      "company": "Bank Leumi",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1791218",
+      "published": "2026-12-24",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a generic TASE notice about dormant shares with no indication it concerns Bank Leumi; a routine share-count filing is not a capital raise, buyback, or dividend change under the thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlc1VFpXVThTb2p1dE5pb2IwUUswdWdDdXhINDRXNXNQX0ttcnJwTUtWcFZ5SnFKazN2c0R5ekJMYUlOd0M4ajNOa3F3T1dPTUVDZkpxa2RDRGJfWloyYU1jc0FVSTR4aFB4TWNkSDc4cV9ZdXRjUVg5SEF0eDQ0UVhiMGdIZUpEaUx6ZE1qckpmN0M4VWg3UFVMOHlQdW5aQkRr?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlc1VFpXVThTb2p1dE5pb2IwUUswdWdDdXhINDRXNXNQX0ttcnJwTUtWcFZ5SnFKazN2c0R5ekJMYUlOd0M4ajNOa3F3T1dPTUVDZkpxa2RDRGJfWloyYU1jc0FVSTR4aFB4TWNkSDc4cV9ZdXRjUVg5SEF0eDQ0UVhiMGdIZUpEaUx6ZE1qckpmN0M4VWg3UFVMOHlQdW5aQkRr?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "בנק הפועלים יפטר 700 עובדים במסגרת תוכנית התייעלות - שוק ההון - TheMarker - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSlc1VFpXVThTb2p1dE5pb2IwUUswdWdDdXhINDRXNXNQX0ttcnJwTUtWcFZ5SnFKazN2c0R5ekJMYUlOd0M4ajNOa3F3T1dPTUVDZkpxa2RDRGJfWloyYU1jc0FVSTR4aFB4TWNkSDc4cV9ZdXRjUVg5SEF0eDQ0UVhiMGdIZUpEaUx6ZE1qckpmN0M4VWg3UFVMOHlQdW5aQkRr?oc=5",
+      "published": "Thu, 24 Dec 2026 19:14:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says Bank Hapoalim will cut 700 employees under an efficiency program; this bears on cost discipline and long-term earnings power, but a single headcount reduction is unlikely to change the capital-return thesis by itself, so it warrants a closer look at the program's size and savings targets.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGano3VE5qQWpSVUlLTkNxaEJNMVVsMERzaVByalpMaHpsOFFBeFRrNWRVNDMtRm8wbkZTeldFb1RVcFNWZU1jYU4waWtERUYzbEVWZWJxbmEzelZVVVBHdTFsWlBnQThBNTRPX2RlRzhjTXJ0OGc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGano3VE5qQWpSVUlLTkNxaEJNMVVsMERzaVByalpMaHpsOFFBeFRrNWRVNDMtRm8wbkZTeldFb1RVcFNWZU1jYU4waWtERUYzbEVWZWJxbmEzelZVVVBHdTFsWlBnQThBNTRPX2RlRzhjTXJ0OGc?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "מניית רפק אנרגי: שער, גרף, חדשות ודוחות - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGano3VE5qQWpSVUlLTkNxaEJNMVVsMERzaVByalpMaHpsOFFBeFRrNWRVNDMtRm8wbkZTeldFb1RVcFNWZU1jYU4waWtERUYzbEVWZWJxbmEzelZVVVBHdTFsWlBnQThBNTRPX2RlRzhjTXJ0OGc?oc=5",
+      "published": "Wed, 23 Dec 2026 17:16:11 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock quote and news-aggregator page for the stock (Hebrew title, price/chart/reports) with no new company-specific event, so it does not bear on the thesis of project pipeline, financing, or tax-credit policy.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOW40aGFkR19uOUgwNkxKUTZJUUhJQ2lEUThqeXBzV1lIOTdnTE5IclVOYzN5UTRmRXdQVEFNcGY3LUdXcnV3NzVCRHdCZ0h4WG4yQ29aenRNSzhYRkRyMQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOW40aGFkR19uOUgwNkxKUTZJUUhJQ2lEUThqeXBzV1lIOTdnTE5IclVOYzN5UTRmRXdQVEFNcGY3LUdXcnV3NzVCRHdCZ0h4WG4yQ29aenRNSzhYRkRyMQ?oc=5",
+      "company": "Enlight Renewable Energy",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "דוראל אנרגיה - כל הכתבות והמידע הקשורים לדוראל אנרגיה - עמוד 14 - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xOW40aGFkR19uOUgwNkxKUTZJUUhJQ2lEUThqeXBzV1lIOTdnTE5IclVOYzN5UTRmRXdQVEFNcGY3LUdXcnV3NzVCRHdCZ0h4WG4yQ29aenRNSzhYRkRyMQ?oc=5",
+      "published": "Sun, 20 Dec 2026 12:23:45 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "This is a generic index/listing page for Doral Energy (a different Israeli energy company) rather than a specific news item about Enlight Renewable Energy, so it carries no actionable information for the renewable project pipeline thesis.",
+    "headline_only": true
   }
 }
