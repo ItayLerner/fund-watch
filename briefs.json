@@ -56625,5 +56625,870 @@
     "tier": "noise",
     "reason": "This headline is a Yahoo Finance quote page for an ENLT May 2027 call option, a price-quote page with no company-specific news, so it does not bear on Enlight's renewable project pipeline, financing, or policy watch items.",
     "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEpqdzNXaEwzTlBnS3h3RWZTTlg2RzEyUHlHUTFKUDcxRFA0WW1hQ1FiWWt5dENEV0VUYU5QcmZ6S1psSkItWFg0MFVoOG9HUk9Qd2xsMXc1NXFrY3c0RkZST0xUcjBSZldSRXUxNlBqd2lSdFdhVno2bW1fQzNFYTJtX0RtZTVlUzV6Mm51YVA?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEpqdzNXaEwzTlBnS3h3RWZTTlg2RzEyUHlHUTFKUDcxRFA0WW1hQ1FiWWt5dENEV0VUYU5QcmZ6S1psSkItWFg0MFVoOG9HUk9Qd2xsMXc1NXFrY3c0RkZST0xUcjBSZldSRXUxNlBqd2lSdFdhVno2bW1fQzNFYTJtX0RtZTVlUzV6Mm51YVA?oc=5",
+      "company": "Shufersal",
+      "source": "Google News",
+      "publisher": "כיף",
+      "title": "נוטרילון מתייקרת ב-9% מ-1 בינואר: כמה תשלמו על קופסה ואיך חוסכים - כיף",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeEpqdzNXaEwzTlBnS3h3RWZTTlg2RzEyUHlHUTFKUDcxRFA0WW1hQ1FiWWt5dENEV0VUYU5QcmZ6S1psSkItWFg0MFVoOG9HUk9Qd2xsMXc1NXFrY3c0RkZST0xUcjBSZldSRXUxNlBqd2lSdFdhVno2bW1fQzNFYTJtX0RtZTVlUzV6Mm51YVA?oc=5",
+      "published": "Fri, 25 Dec 2026 07:23:21 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline is about a 9% price increase for Nutrilon infant formula from January 1, a product-level consumer story from a lifestyle outlet, not a Shufersal-specific event; it does not clearly signal a change in Shufersal's margins, pricing regulation, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTRkT3VwQUtxTDA1MWwzOW5Nc0VQOUxGeXpHYkM1eFBOWThvY3pDeXh5Z3Jic2FJVVhkcGxQQ2lHYVNwbnlMOUNwZDBGQzY3ajd4OVAyTXpDNmJkNF81OFFqQmJJUi1Qb0w2TlduaFVxZ1FEYW95UUtSZTl5Z1lQb29qQ3dLYzAtWGZzMFowM0hXZFFpOU9UVkQzTE1VWE02WDU5a2Vn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTRkT3VwQUtxTDA1MWwzOW5Nc0VQOUxGeXpHYkM1eFBOWThvY3pDeXh5Z3Jic2FJVVhkcGxQQ2lHYVNwbnlMOUNwZDBGQzY3ajd4OVAyTXpDNmJkNF81OFFqQmJJUi1Qb0w2TlduaFVxZ1FEYW95UUtSZTl5Z1lQb29qQ3dLYzAtWGZzMFowM0hXZFFpOU9UVkQzTE1VWE02WDU5a2Vn?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Nova Announces Board Leadership Transition - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTRkT3VwQUtxTDA1MWwzOW5Nc0VQOUxGeXpHYkM1eFBOWThvY3pDeXh5Z3Jic2FJVVhkcGxQQ2lHYVNwbnlMOUNwZDBGQzY3ajd4OVAyTXpDNmJkNF81OFFqQmJJUi1Qb0w2TlduaFVxZ1FEYW95UUtSZTl5Z1lQb29qQ3dLYzAtWGZzMFowM0hXZFFpOU9UVkQzTE1VWE02WDU5a2Vn?oc=5",
+      "published": "Mon, 21 Dec 2026 13:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A board leadership transition at Nova could signal changes in governance and management quality, which bears directly on the fund's long-term thesis in AI-driven process-control equipment demand; the headline alone does not reveal whether it is a CEO or CFO change, so the detail should be checked.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Nova chairman Eitan Oppenhaim steps down Dec 31; long-time director and ex-KLA executive Avi Cohen succeeds him",
+      "summary": "Eitan Oppenhaim, former CEO and chairman since March 2023, steps down as chairman effective December 31, 2026, and stays on the board to focus on long-term strategy. Avi Cohen, a director since 2008 who was interim chairman from December 2022 to March 2023 and a former KLA Group VP, takes over January 1, 2027. CEO Gaby Waisman and CFO Guy Kizner are unchanged.",
+      "why_it_matters": "This is an orderly internal handover with the executive team intact, so it points to no change in strategy, capital allocation or the AI process-control thesis. Cohen's KLA background brings competitor and industry knowledge to the chair, which matters only if the board becomes more active on M&A, as it did with the ReVera, ancosys and Sentronics deals.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Oppenhaim steps down as chairman at year-end 2026 but remains a director.",
+          "quote": "Eitan Oppenhaim will step down from his role as Chairman of the Board of Directors, effective as of December 31, 2026. Mr. Oppenhaim will continue to serve as a member of Nova's Board of Directors, where he will focus on the Company's long-term strategy and growth opportunities.",
+          "verified": true
+        },
+        {
+          "claim": "Avi Cohen, an existing director, becomes chairman from January 1, 2027.",
+          "quote": "The Board has appointed Avi Cohen, a current member of Nova's Board of Directors, to succeed Mr. Oppenhaim as Chairman, effective as of January 1, 2027.",
+          "verified": true
+        },
+        {
+          "claim": "Cohen previously held senior executive roles at KLA, a direct competitor.",
+          "quote": "having previously held senior executive positions at KLA Corporation, including Group Vice President, and served as CEO of Orbit Technologies, RR Media and MX1",
+          "verified": true
+        },
+        {
+          "claim": "Cohen has long board tenure and has served as interim chairman before.",
+          "quote": "Mr. Cohen has served on Nova's Board of Directors since 2008, including as interim Chairman from December 2022 to March 2023.",
+          "verified": true
+        },
+        {
+          "claim": "Oppenhaim was CEO for nearly a decade and chaired the board from March 2023.",
+          "quote": "Mr. Oppenhaim has served as Chairman of Nova's Board since March 31, 2023, following nearly a decade as the Company's President and Chief Executive Officer.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What prompted the timing of the chair change, and does Oppenhaim's new focus on 'long-term strategic priorities' mean the board is preparing for larger M&A?"
+      ]
+    },
+    "triage_tier": "material"
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEI5QXpIVEIyOFlrTlFDcjByNXZYbmJLMjdNRW1IaF95MVdCVG1DN3dJSm9fWVhqV3ZMMzB0ZGJyODhES1F0VjJKLW01ZTVtVjZCZkFXZTJKOHpKczVrT1JfQUxGR3BMLUZmbl9Vakd3WGhsUHVmTUNrb082Y3o1ZW1sSVBMOC1VYThOeThUZ3Yxam1udUtjY0VHRGlEcWJ6bGZxTEY3ZGpYeE1MWEZ4R2hnQUVDck13YkRjVThEVQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEI5QXpIVEIyOFlrTlFDcjByNXZYbmJLMjdNRW1IaF95MVdCVG1DN3dJSm9fWVhqV3ZMMzB0ZGJyODhES1F0VjJKLW01ZTVtVjZCZkFXZTJKOHpKczVrT1JfQUxGR3BMLUZmbl9Vakd3WGhsUHVmTUNrb082Y3o1ZW1sSVBMOC1VYThOeThUZ3Yxam1udUtjY0VHRGlEcWJ6bGZxTEY3ZGpYeE1MWEZ4R2hnQUVDck13YkRjVThEVQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Nova Stock Falls After Chairman Eitan Oppenhaim Sets Exit Date - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOEI5QXpIVEIyOFlrTlFDcjByNXZYbmJLMjdNRW1IaF95MVdCVG1DN3dJSm9fWVhqV3ZMMzB0ZGJyODhES1F0VjJKLW01ZTVtVjZCZkFXZTJKOHpKczVrT1JfQUxGR3BMLUZmbl9Vakd3WGhsUHVmTUNrb082Y3o1ZW1sSVBMOC1VYThOeThUZ3Yxam1udUtjY0VHRGlEcWJ6bGZxTEY3ZGpYeE1MWEZ4R2hnQUVDck13YkRjVThEVQ?oc=5",
+      "published": "Mon, 21 Dec 2026 17:50:57 GMT",
+      "language": "en"
+    },
+    "tier": "material",
+    "reason": "Chairman Eitan Oppenhaim setting an exit date is a board-level leadership change at Nova, which bears on management quality and continuity behind the AI process-control thesis, though the headline gives no successor or strategy details.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jaHlIaGF4T1dKSFpEN2xfQ0x6dENGOUU1V09HTlU5V0JZWkY1UTFjemM2cWkxaUlfRnNWano0S0xHM2M0X0NlS04xaXdNQko0b0NfT0ZxOXRVMkQ2SGZLUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jaHlIaGF4T1dKSFpEN2xfQ0x6dENGOUU1V09HTlU5V0JZWkY1UTFjemM2cWkxaUlfRnNWano0S0xHM2M0X0NlS04xaXdNQko0b0NfT0ZxOXRVMkQ2SGZLUQ?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "NVMI271217P00250000 Interactive Stock Chart | NVMI Dec 2027 250.000 put Stock - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jaHlIaGF4T1dKSFpEN2xfQ0x6dENGOUU1V09HTlU5V0JZWkY1UTFjemM2cWkxaUlfRnNWano0S0xHM2M0X0NlS04xaXdNQko0b0NfT0ZxOXRVMkQ2SGZLUQ?oc=5",
+      "published": "Mon, 21 Dec 2026 20:33:17 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options contract price chart page for a Nova put option, a short-term trading instrument with no new information on Nova's AI process-control demand, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VY3V4NmYzeW1KTzRIbEdZVWh3ZEU2TTlZZl9yMldxckpOREp4blpKOWpGeEoyUlpCWUlic1NESW53OUVnSGhiU1J3YzFIVjR5YnBmaTNBbHp5dWxERkk2UTdvemw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VY3V4NmYzeW1KTzRIbEdZVWh3ZEU2TTlZZl9yMldxckpOREp4blpKOWpGeEoyUlpCWUlic1NESW53OUVnSGhiU1J3YzFIVjR5YnBmaTNBbHp5dWxERkk2UTdvemw?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "NVMI270115C00490000 Interactive Stock Chart | NVMI Jan 2027 490.000 call Stock - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VY3V4NmYzeW1KTzRIbEdZVWh3ZEU2TTlZZl9yMldxckpOREp4blpKOWpGeEoyUlpCWUlic1NESW53OUVnSGhiU1J3YzFIVjR5YnBmaTNBbHp5dWxERkk2UTdvemw?oc=5",
+      "published": "Fri, 18 Dec 2026 23:00:19 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is a Yahoo Finance options price chart page for an NVMI Jan 2027 490 call, which is a derivatives quote with no new company information affecting Nova's AI-driven process-control thesis, guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQkdUVVNiSHpUMnIzdHVYZXgtZUhoUUE2MDdEeGJmT3JmUnFEUDM4RzFKYmoteGFZQ1p0dzBzMlRaVnNQXzZjVi10M1JYQ1RkZWpYWDBYdXNRVWhKMW5DQXNORVlfeGVyaWhia1RkQUxTUE81NjRScTNySV9YNDdUaUhTbjBibkZXUFQyZGlralVzRERLUTlFdWRrcjFqaDF0YzhfYkZzbW1aOVdTc0J2d3M1MWVJc0p3Z3BuR2tMUkk?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQkdUVVNiSHpUMnIzdHVYZXgtZUhoUUE2MDdEeGJmT3JmUnFEUDM4RzFKYmoteGFZQ1p0dzBzMlRaVnNQXzZjVi10M1JYQ1RkZWpYWDBYdXNRVWhKMW5DQXNORVlfeGVyaWhia1RkQUxTUE81NjRScTNySV9YNDdUaUhTbjBibkZXUFQyZGlralVzRERLUTlFdWRrcjFqaDF0YzhfYkZzbW1aOVdTc0J2d3M1MWVJc0p3Z3BuR2tMUkk?oc=5",
+      "company": "Nova",
+      "source": "Google News",
+      "publisher": "kalkine.ca",
+      "title": "Why Is Nova (NASDAQ:NVMI) Sliding About 7% as an Export Bill Pressures Chip Equipment Makers? - kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQkdUVVNiSHpUMnIzdHVYZXgtZUhoUUE2MDdEeGJmT3JmUnFEUDM4RzFKYmoteGFZQ1p0dzBzMlRaVnNQXzZjVi10M1JYQ1RkZWpYWDBYdXNRVWhKMW5DQXNORVlfeGVyaWhia1RkQUxTUE81NjRScTNySV9YNDdUaUhTbjBibkZXUFQyZGlralVzRERLUTlFdWRrcjFqaDF0YzhfYkZzbW1aOVdTc0J2d3M1MWVJc0p3Z3BuR2tMUkk?oc=5",
+      "published": "Tue, 22 Dec 2026 17:45:00 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A 7% share-price slide on a headline about an export bill pressuring chip equipment makers is sector-wide export-restriction context relevant to Nova's China exposure, but the headline describes a price move and a pending bill rather than a confirmed rule that names or directly hits Nova, so it is unlikely to change the thesis by itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzJKSVFlTVhpTDRLQmJxdkVtV084eTBURkRDblZDY3NWbWFicjJST1EtTWJqM1g0TUYxRHprZVFQeHNIQkZkNkQwR3VKYXFzQUwteU5veHRLd295cVlXdWtwSXg5QTJxbkp3LVBSZmx4Uy1tNTZMT1JkVnNnbUZqVFhBalNEclJzcWVxeHB0dzdJMVpwejNEbGprVU1FSXhUaTlDY3BFNGZpQ1Y5VFBudXVJUno5Mk9MUnc?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzJKSVFlTVhpTDRLQmJxdkVtV084eTBURkRDblZDY3NWbWFicjJST1EtTWJqM1g0TUYxRHprZVFQeHNIQkZkNkQwR3VKYXFzQUwteU5veHRLd295cVlXdWtwSXg5QTJxbkp3LVBSZmx4Uy1tNTZMT1JkVnNnbUZqVFhBalNEclJzcWVxeHB0dzdJMVpwejNEbGprVU1FSXhUaTlDY3BFNGZpQ1Y5VFBudXVJUno5Mk9MUnc?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Kalkine",
+      "title": "How Did Camtek (NASDAQ:CAMT) End Up Lower at USD 82.51 During the Equipment Selloff? - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTzJKSVFlTVhpTDRLQmJxdkVtV084eTBURkRDblZDY3NWbWFicjJST1EtTWJqM1g0TUYxRHprZVFQeHNIQkZkNkQwR3VKYXFzQUwteU5veHRLd295cVlXdWtwSXg5QTJxbkp3LVBSZmx4Uy1tNTZMT1JkVnNnbUZqVFhBalNEclJzcWVxeHB0dzdJMVpwejNEbGprVU1FSXhUaTlDY3BFNGZpQ1Y5VFBudXVJUno5Mk9MUnc?oc=5",
+      "published": "Tue, 22 Dec 2026 17:42:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily price-move story about Camtek shares falling during a sector selloff, with no new company-specific fundamental, guidance, customer, export, or competitive development relevant to the AI advanced-packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Jdm5TbkZMMjBkMk43WjJfY1NoM2xZQmdoUUF0RHN1RjZrX2VZUzlMb19EQzdfVDhFN2NrakRFUGhhQ1Z6eUs4QVZZS1RUeC02a08wZm14NXRYQVZQalFXN1lUV2lGUQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Jdm5TbkZMMjBkMk43WjJfY1NoM2xZQmdoUUF0RHN1RjZrX2VZUzlMb19EQzdfVDhFN2NrakRFUGhhQ1Z6eUs4QVZZS1RUeC02a08wZm14NXRYQVZQalFXN1lUV2lGUQ?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT May 2027 190.000 call (CAMT270521C00190000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Jdm5TbkZMMjBkMk43WjJfY1NoM2xZQmdoUUF0RHN1RjZrX2VZUzlMb19EQzdfVDhFN2NrakRFUGhhQ1Z6eUs4QVZZS1RUeC02a08wZm14NXRYQVZQalFXN1lUV2lGUQ?oc=5",
+      "published": "Sun, 20 Dec 2026 17:37:44 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic Yahoo Finance quote page for a Camtek options contract with no company news, so it carries no information about the advanced-packaging inspection thesis or its guidance, customers, export exposure, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBVC1TTXgtU1UtaXVsbXBVR1dhcUc1Yms4YTUzYWRIZWNPRFhyNDRIdWc3c2RRTmZBZ1ZfTkVRZUVYSTZtLW1MTjhZWlJGX2RoZWpvU0RBc1UxejBlM2YyMUo1MU1aaWltMnRnc3NR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBVC1TTXgtU1UtaXVsbXBVR1dhcUc1Yms4YTUzYWRIZWNPRFhyNDRIdWc3c2RRTmZBZ1ZfTkVRZUVYSTZtLW1MTjhZWlJGX2RoZWpvU0RBc1UxejBlM2YyMUo1MU1aaWltMnRnc3NR?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo Finance UK",
+      "title": "CAMT Feb 2027 65.000 put (CAMT270219P00065000) interactive stock chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBVC1TTXgtU1UtaXVsbXBVR1dhcUc1Yms4YTUzYWRIZWNPRFhyNDRIdWc3c2RRTmZBZ1ZfTkVRZUVYSTZtLW1MTjhZWlJGX2RoZWpvU0RBc1UxejBlM2YyMUo1MU1aaWltMnRnc3NR?oc=5",
+      "published": "Thu, 24 Dec 2026 09:28:16 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This headline is just a Yahoo Finance options price chart page for a Camtek Feb 2027 put contract, with no new information about Camtek's advanced packaging inspection demand, guidance, customers, export controls, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaWdoMHl4RUY0ZkIxZ0FrMzVZTzRvZEh4bi1WSnl6SVpmOE16cXZpc1RxMEI1S0QwZFJyVTFjdVBuVmpJY25KX1NGdmRYeGJxN3VDRUNGdHdoOEo4WTRodGxIUGV6NU9hUjdPZGxR?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaWdoMHl4RUY0ZkIxZ0FrMzVZTzRvZEh4bi1WSnl6SVpmOE16cXZpc1RxMEI1S0QwZFJyVTFjdVBuVmpJY25KX1NGdmRYeGJxN3VDRUNGdHdoOEo4WTRodGxIUGV6NU9hUjdPZGxR?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "title": "CAMT May 2027 60.000 put (CAMT270521P00060000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NaWdoMHl4RUY0ZkIxZ0FrMzVZTzRvZEh4bi1WSnl6SVpmOE16cXZpc1RxMEI1S0QwZFJyVTFjdVBuVmpJY25KX1NGdmRYeGJxN3VDRUNGdHdoOEo4WTRodGxIUGV6NU9hUjdPZGxR?oc=5",
+      "published": "Thu, 24 Dec 2026 08:58:26 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is an options quote page for a Camtek May 2027 put, a trading instrument with no new company fundamentals, guidance, orders, export or competition news bearing on the advanced packaging inspection thesis.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSHV5RVBjX1RpVlUzQWZ4LXozWGdtZXhYOU0ybkMzcWJTQ093cjlrMlhiY1lGLTJhZGI0V1NoaGRxeXRTT2VlSEU2OVQwcWFJaWsxbU5oWWNtOHh4eWlWRWhWamZuWEZXdlJVWHNVYTY?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSHV5RVBjX1RpVlUzQWZ4LXozWGdtZXhYOU0ybkMzcWJTQ093cjlrMlhiY1lGLTJhZGI0V1NoaGRxeXRTT2VlSEU2OVQwcWFJaWsxbU5oWWNtOHh4eWlWRWhWamZuWEZXdlJVWHNVYTY?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ביזפורטל",
+      "title": "צפי לירידות בטנק: קמטק 4.5%, טאואר 2% ונובה 1% - ביזפורטל",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSHV5RVBjX1RpVlUzQWZ4LXozWGdtZXhYOU0ybkMzcWJTQ093cjlrMlhiY1lGLTJhZGI0V1NoaGRxeXRTT2VlSEU2OVQwcWFJaWsxbU5oWWNtOHh4eWlWRWhWamZuWEZXdlJVWHNVYTY?oc=5",
+      "published": "Fri, 25 Dec 2026 05:18:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Headline is a Hebrew-language forecast of a daily share-price drop for Camtek (4.5%) alongside Tower and Nova, a short-term price move that says nothing about the company's AI advanced-packaging inspection thesis, guidance, orders, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JaWZ3cDVod2ZlbEZKTktvcmZDOXktSmtUMGFFakFPVHdycHc5MWxNV2VCbFp4VnlFeS1UZGdrX0FnaGdOZzlPeF8yYm5ZRmdDZUQ1OHdydW5zc19Manlv?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JaWZ3cDVod2ZlbEZKTktvcmZDOXktSmtUMGFFakFPVHdycHc5MWxNV2VCbFp4VnlFeS1UZGdrX0FnaGdOZzlPeF8yYm5ZRmdDZUQ1OHdydW5zc19Manlv?oc=5",
+      "company": "Camtek",
+      "source": "Google News",
+      "publisher": "ice (אייס)",
+      "title": "מניות השבבים מושכות את הבורסה בת\"א לירידות; קמטק נופלת 3.4% - ice (אייס)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JaWZ3cDVod2ZlbEZKTktvcmZDOXktSmtUMGFFakFPVHdycHc5MWxNV2VCbFp4VnlFeS1UZGdrX0FnaGdOZzlPeF8yYm5ZRmdDZUQ1OHdydW5zc19Manlv?oc=5",
+      "published": "Fri, 25 Dec 2026 08:41:00 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "Daily price-move story: Camtek falls 3.4% in a Tel Aviv market wrap driven by chip stocks broadly, with no new company-specific information on AI inspection demand, advanced packaging, guidance, customers, export controls, or competition.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Yahoo Finance",
+      "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcUt0OWFCWXZaTU8wQ1NfM25PWklWVVgtYWNyQXRZRTRBVXhlbFVlU2RKd0JDN3ZzMlNaRG52WURCN1ZOU2NvdHd6Qm9QbVJXaElyRW1rckRhb3cxZlNFelFSVlZWV1dlakdWbmxDMEVtbTBQLWxYQm9jT0NheDFJWnJpYnVhYnFfU05tNlhqdmhUNF9CWDFiRw?oc=5",
+      "published": "Thu, 24 Dec 2026 22:10:06 GMT",
+      "language": "en"
+    },
+    "tier": "worth_a_look",
+    "reason": "A prominent investor's position change in TSMC is sentiment context rather than a company fundamental, so it does not alter the AI-leading-foundry thesis by itself; the Anthropic stake cut concerns a different holding and is not a TSMC event.",
+    "headline_only": false,
+    "brief": {
+      "headline": "ARK adds ~$9M of TSM; source also flags a semiconductor export-control bill that passed Congress 331-0 and unanimously, which Trump has criticized",
+      "summary": "ARKK and ARKW bought a combined 25,733 TSM shares (~$9M at $349.85) on Dec 23, following a 33,515-share (~$10.6M) purchase on Dec 15. The more relevant detail is that legislation tightening semiconductor export controls passed the Senate unanimously and the House 331-0. Trump has voiced reservations, warning the curbs could hurt chip stocks \"very substantially,\" but had not announced a veto.",
+      "why_it_matters": "ARK's buying is immaterial flow. The export-control bill, which passed with veto-proof margins, could restrict TSMC's China-linked customer revenue, though the source gives no detail on the bill's scope or whether it names TSMC.",
+      "tier": "worth_a_look",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "ARK bought 25,733 TSM shares worth about $9M across ARKK and ARKW.",
+          "quote": "The combined purchase totaled 25,733 shares, worth approximately $9 million based on the closing price of $349.85 on December 23.",
+          "verified": true
+        },
+        {
+          "claim": "The trade follows an earlier ARK purchase on Dec 15.",
+          "quote": "The latest addition follows another purchase of 33,515 TSMC shares on December 15, valued at about $10.6 million.",
+          "verified": true
+        },
+        {
+          "claim": "Trump expressed reservations about the export-control legislation.",
+          "quote": "President Donald Trump recently expressed reservations about legislation that would tighten semiconductor export controls, warning that the curbs could hurt chip stocks \"very substantially.\"",
+          "verified": true
+        },
+        {
+          "claim": "The export-control bill passed both chambers with no opposition, and no veto has been announced.",
+          "quote": "The legislation passed the Senate unanimously and cleared the House by a 331-0 vote. Trump had not announced a veto as of now, according to market reports.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What share of revenue would be affected if the newly passed export-control bill becomes law, and does it reach advanced-node or packaging capacity serving Chinese customers?"
+      ]
+    },
+    "triage_tier": "worth_a_look"
+  },
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YN1A5X3pZOVBCelJ5LVFmTkgwQ3J3Y0dnZ2ZTNFZWcFZ1XzN3eEYtdUxuVlhIREU3c2YwZjRfeWdaRFlLSFI3SXJSSXptTzhKd28ycXVOUmo2bzdz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YN1A5X3pZOVBCelJ5LVFmTkgwQ3J3Y0dnZ2ZTNFZWcFZ1XzN3eEYtdUxuVlhIREU3c2YwZjRfeWdaRFlLSFI3SXJSSXptTzhKd28ycXVOUmo2bzdz?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "GuruFocus",
+      "title": "FRA:KI0 Dividend: Does Taiwan Semiconductor Manufacturing Co Ltd Pay a Dividend? - GuruFocus",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YN1A5X3pZOVBCelJ5LVFmTkgwQ3J3Y0dnZ2ZTNFZWcFZ1XzN3eEYtdUxuVlhIREU3c2YwZjRfeWdaRFlLSFI3SXJSSXptTzhKd28ycXVOUmo2bzdz?oc=5",
+      "published": "Fri, 25 Dec 2026 01:54:43 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic dividend explainer for a Frankfurt listing with no change in TSMC's dividend amount or policy, so it does not affect the AI-chip leadership thesis or capital decisions.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMipgJBVV95cUxONkpla3dsYWpJNGpNa2RHRkw1ZlEtNUxhTENDTk9pcmc0UDN4UGVIMEZxQ256SW9tbHZTME5ReEUyOVZUOVdkZlV1eEtWZzJDbEIxaGhpeUUxX05maHR4ZW42X2wxNHVBbi1Tb0xzX2luNDFwTU1hWThXNi14M3d3dkdXNWJEano4bFNTWklzQ0pEM1l2NHFjZjFVamNWZ2JtTlF0Vl9yN1JqblBXQm1xQjZrOV9rR3daczJiZ3N6ZVpEZlRZdlFGekJ4R3hHekZ6Zjk0YnF5QzBHNnFfeEtvR3FSRUNpQjBqWVd2bDYxWjJ6Mjc3OW5WOTFqT0VhZ1FHcjVPQUxtU1FIQ1o0dV9XU1N4OGNtUUgwaTBuQXNpNWo2S0RUN0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMipgJBVV95cUxONkpla3dsYWpJNGpNa2RHRkw1ZlEtNUxhTENDTk9pcmc0UDN4UGVIMEZxQ256SW9tbHZTME5ReEUyOVZUOVdkZlV1eEtWZzJDbEIxaGhpeUUxX05maHR4ZW42X2wxNHVBbi1Tb0xzX2luNDFwTU1hWThXNi14M3d3dkdXNWJEano4bFNTWklzQ0pEM1l2NHFjZjFVamNWZ2JtTlF0Vl9yN1JqblBXQm1xQjZrOV9rR3daczJiZ3N6ZVpEZlRZdlFGekJ4R3hHekZ6Zjk0YnF5QzBHNnFfeEtvR3FSRUNpQjBqWVd2bDYxWjJ6Mjc3OW5WOTFqT0VhZ1FHcjVPQUxtU1FIQ1o0dV9XU1N4OGNtUUgwaTBuQXNpNWo2S0RUN0E?oc=5",
+      "company": "TSMC",
+      "source": "Google News",
+      "publisher": "Moomoo",
+      "title": "Taiwan Semiconductor (TSM) Stock Price Quote & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxONkpla3dsYWpJNGpNa2RHRkw1ZlEtNUxhTENDTk9pcmc0UDN4UGVIMEZxQ256SW9tbHZTME5ReEUyOVZUOVdkZlV1eEtWZzJDbEIxaGhpeUUxX05maHR4ZW42X2wxNHVBbi1Tb0xzX2luNDFwTU1hWThXNi14M3d3dkdXNWJEano4bFNTWklzQ0pEM1l2NHFjZjFVamNWZ2JtTlF0Vl9yN1JqblBXQm1xQjZrOV9rR3daczJiZ3N6ZVpEZlRZdlFGekJ4R3hHekZ6Zjk0YnF5QzBHNnFfeEtvR3FSRUNpQjBqWVd2bDYxWjJ6Mjc3OW5WOTFqT0VhZ1FHcjVPQUxtU1FIQ1o0dV9XU1N4OGNtUUgwaTBuQXNpNWo2S0RUN0E?oc=5",
+      "published": "Thu, 24 Dec 2026 18:00:00 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic stock quote and news aggregator landing page with no specific new information about TSMC's advanced-node demand, capex, geopolitics, or any other thesis item, so it does not affect the AI chip leadership case.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaNGtVTkx4UjlpMWJmaEhxOERDUGZuWG1neU5sWmVEUDg4WE56bDlWWmtoMkJ0YXBGZ1ZpeUt2WXFwZjFyczdqTjhZaXBiWDRxN2tsUnpVUk5DUTlRNmJ4c3gwa00ycXo0YVRWSEVjcTVqcWNEbHhz?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaNGtVTkx4UjlpMWJmaEhxOERDUGZuWG1neU5sWmVEUDg4WE56bDlWWmtoMkJ0YXBGZ1ZpeUt2WXFwZjFyczdqTjhZaXBiWDRxN2tsUnpVUk5DUTlRNmJ4c3gwa00ycXo0YVRWSEVjcTVqcWNEbHhz?oc=5",
+      "company": "Menif Financial Services",
+      "source": "Google News",
+      "publisher": "TradingView",
+      "title": "Menif - Financial Services Ltd. Market Cap – TASE:MNIF - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaNGtVTkx4UjlpMWJmaEhxOERDUGZuWG1neU5sWmVEUDg4WE56bDlWWmtoMkJ0YXBGZ1ZpeUt2WXFwZjFyczdqTjhZaXBiWDRxN2tsUnpVUk5DUTlRNmJ4c3gwa00ycXo0YVRWSEVjcTVqcWNEbHhz?oc=5",
+      "published": "Fri, 25 Dec 2026 06:06:31 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a generic market-cap data page headline with no new information about Menif's loan book, credit losses, funding costs, capital raises, or Israel's credit rating and security situation, so it does not bear on the growth-lender thesis.",
+    "headline_only": true
+  },
+  "maya-1791268": {
+    "item": {
+      "id": "maya-1791268",
+      "company": "Menif Financial Services",
+      "source": "Maya",
+      "publisher": "TASE",
+      "title": "מניות רדומות-שינוי במספר המניות",
+      "url": "https://maya.tase.co.il/he/reports/1791268",
+      "published": "2026-12-25",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline doesn't name Menif, so it may not be about the company; if it is, a change in share count could signal dilution or a capital action affecting the thesis, so it needs checking against the filing.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Menif buys back 8,700 shares at ILS 20.612 under existing program; treasury stake now 1.19%",
+      "summary": "On 24/12/2026 Menif bought 8,700 of its own shares on the TASE at ILS 20.612, about ILS 179k in total. Dormant (treasury) shares rose from 723,819 to 732,519, or 1.19% of issued capital. The purchase falls under the buyback program reported on 17/11/2026, which is now 40.08% executed.",
+      "why_it_matters": "This is a small routine purchase under an already-disclosed program and does not change capital allocation or the capital available for loan book growth.",
+      "tier": "noise",
+      "verdict": "neutral",
+      "key_facts": [
+        {
+          "claim": "Shares bought back at ILS 20.612 per share",
+          "quote": "שער העסקה ב שקל חדש : 20.612",
+          "verified": true
+        },
+        {
+          "claim": "Total consideration about ILS 179k",
+          "quote": "הסכום הכולל של התמורה המחושבת ב שקל חדש : 179,324.40",
+          "verified": true
+        },
+        {
+          "claim": "8,700 shares were added to treasury, bringing the total to 732,519",
+          "quote": "כמות המניות נשוא השינוי: + 8,700 מספר המניות הרדומות שמוחזקות על ידי המחזיק לאחר השינוי הוא: 732,519",
+          "verified": true
+        },
+        {
+          "claim": "Treasury shares are 1.19% of issued capital",
+          "quote": "שיעור הון המניות המונפק בתאגיד, המוחזק לאחר השינוי בידי המחזיק במניות הרדומות הינו: % 1.19",
+          "verified": true
+        },
+        {
+          "claim": "The buyback program is 40.08% executed; it was reported on 17/11/2026",
+          "quote": "שיעור הביצוע המצטבר של התכנית לאחר השינוי : % 40.08 תאריך הדיווח על תכנית הרכישה: 17/11/2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": []
+    },
+    "triage_tier": "worth_a_look"
+  },
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWlmR2hCV3dPRmxTenQwUHIyWGtCeVVqclFKRTViOUpQV0g2VVFjQnNEYnJ4eUJpZTJ6d1hxc29HaTR6YXJ4V1h6OEl5U3liRFVoWnM4Nkxpcy1lWjhlLWlhQ0p5ckhZWTFDS0hCS1hpN0Qyc3dpVzRZdmhsc2NkTVVCOWVieVdBXzhUelJoUWEta0NWX2xGOUprSjAxOVRqbkk4Y3RFb1AtOVozakl2VGMyVllkVGVUb2lPVg?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWlmR2hCV3dPRmxTenQwUHIyWGtCeVVqclFKRTViOUpQV0g2VVFjQnNEYnJ4eUJpZTJ6d1hxc29HaTR6YXJ4V1h6OEl5U3liRFVoWnM4Nkxpcy1lWjhlLWlhQ0p5ckhZWTFDS0hCS1hpN0Qyc3dpVzRZdmhsc2NkTVVCOWVieVdBXzhUelJoUWEta0NWX2xGOUprSjAxOVRqbkk4Y3RFb1AtOVozakl2VGMyVllkVGVUb2lPVg?oc=5",
+      "company": "Bank Leumi",
+      "source": "Google News",
+      "publisher": "AD HOC NEWS",
+      "title": "TA-35 Closes 0.93% Higher at 4,267.71 on Bank Gains - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWlmR2hCV3dPRmxTenQwUHIyWGtCeVVqclFKRTViOUpQV0g2VVFjQnNEYnJ4eUJpZTJ6d1hxc29HaTR6YXJ4V1h6OEl5U3liRFVoWnM4Nkxpcy1lWjhlLWlhQ0p5ckhZWTFDS0hCS1hpN0Qyc3dpVzRZdmhsc2NkTVVCOWVieVdBXzhUelJoUWEta0NWX2xGOUprSjAxOVRqbkk4Y3RFb1AtOVozakl2VGMyVllkVGVUb2lPVg?oc=5",
+      "published": "Thu, 24 Dec 2026 21:48:08 GMT",
+      "language": "en"
+    },
+    "tier": "noise",
+    "reason": "This is a daily market wrap on the TA-35 index move with banks rising; it is a short-term price move and not a Bank Leumi-specific event affecting its profitability, capital return, or the other thesis points.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Db0xhWENQanUySkZBdGpkUTZBakJtcHhPZWcyVkNocEMtWkRWWG5mc2dBbFRMRzRVLTVsbmpSZDVkRG9IQS1uVGE1eWNpZFZLV3dSR0VoMTJYeGw0eHVMMTVjMGRBSHNx?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Db0xhWENQanUySkZBdGpkUTZBakJtcHhPZWcyVkNocEMtWkRWWG5mc2dBbFRMRzRVLTVsbmpSZDVkRG9IQS1uVGE1eWNpZFZLV3dSR0VoMTJYeGw0eHVMMTVjMGRBSHNx?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "גלובס",
+      "title": "בנק הפועלים מודיע: קיצוץ עוד 600 עובדים בגלל ה-AI, וצופה חיסכון של עוד 300 מיליון שקל - גלובס",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Db0xhWENQanUySkZBdGpkUTZBakJtcHhPZWcyVkNocEMtWkRWWG5mc2dBbFRMRzRVLTVsbmpSZDVkRG9IQS1uVGE1eWNpZFZLV3dSR0VoMTJYeGw0eHVMMTVjMGRBSHNx?oc=5",
+      "published": "Fri, 25 Dec 2026 08:19:28 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Bank Hapoalim announcing a further 600 job cuts from AI adoption with about NIS 300 million expected savings bears directly on the thesis's long-term earnings power and cost efficiency, though the amount is modest relative to the bank's size and it is a headline only.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim launches second AI-driven voluntary retirement plan: 600 more exits in 2027-28, ~NIS 300m extra annual savings, NIS 550m pre-tax Q4-26 charge",
+      "summary": "Hapoalim will retire 600 more employees voluntarily in 2027-2028, on top of 850 who leave by end-2026. That brings total exits to 1,450, about 17% of staff, and the first round already beat its original 770 target. The bank expects about NIS 400m pre-tax savings from the first plan and another NIS 300m from the second, against a one-off NIS 550m pre-tax (NIS 360m after-tax) actuarial charge in Q4 2026, while the workers' union threatens a full strike.",
+      "why_it_matters": "About NIS 700m of combined pre-tax cost savings structurally lowers the cost base and supports long-term ROE and capital return, at the cost of a one-off Q4-26 hit to earnings and capital. The union's strike threat is the main execution risk to timing and the cost of severance.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "600 additional voluntary retirements planned for 2027-2028, on top of 850 by end-2026, totaling 1,450 employees or ~17% of staff.",
+          "quote": "בבנק צפויים להפריש מרצון 600 עובדים בשנתיים הקרובות (2027-2028) שיצטרפו ל-850 עובדים שסיימו את עבודתם בבנק עד סוף שנת 2026. כך שבסך הכל יעזבו את הבנק 1,450 עובדים, כ-17% מעובדי הבנק.",
+          "verified": true
+        },
+        {
+          "claim": "Exits under the first plan exceeded the original target of 770 employees.",
+          "quote": "היקף העובדים שעזבו את הבנק בשנתיים האחרונות גבוה מהתוכנית המקורית לעזיבתם של 770 עובדים.",
+          "verified": true
+        },
+        {
+          "claim": "Expected cost savings are ~NIS 400m pre-tax from the first plan plus an additional NIS 300m from the second.",
+          "quote": "בעקבות התוכנית הראשונה צפוי חיסכון בעלויות לבנק של כ-400 מיליון שקל לפני מס ובעקבות התוכנית השנייה צפוי לבנק חיסכון בעלויות נוסף של עוד 300 מיליון שקל.",
+          "verified": true
+        },
+        {
+          "claim": "A one-off actuarial liability increase of NIS 550m pre-tax (NIS 360m after-tax) will be booked in Q4 2026.",
+          "quote": "גידול חד פעמי בהתחייבויות האקטואריות בהיקף של 550 מיליון שקל לפני מס (360 מיליון שקל לאחר מס) שיבוא לידי ביטוי ברבעון הרביעי של 2026",
+          "verified": true
+        },
+        {
+          "claim": "The bank attributes the plan to AI tools and technological transformation.",
+          "quote": "הקדמת תוכנית ההתייעלות מתבססת על קידום יוזמות לשיפור היעילות התפעולית, המשך טרנספורמציה טכנולוגית והטמעת כלים מבוססי AI",
+          "verified": true
+        },
+        {
+          "claim": "The workers' union chair threatens measures including a full strike.",
+          "quote": "לא ניתן יד לפיטורי עובדים. נפעל בכל האמצעים העומדים לרשותנו לרבות השבתה מלאה של פעילות הבנק",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Over what timeline will the NIS 700m in pre-tax savings reach the run-rate, and how much is offset by higher technology and AI spending?",
+        "How will you negotiate with the union to avoid a strike, and could that process raise severance costs above the NIS 550m charge or delay the exits?"
+      ]
+    },
+    "triage_tier": "material"
+  },
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SWENrMnBHRVJCNXZCclZqV29IYXFDNjZWMEl1ZEZBVjhrMHczV1B0TUZIbUlzX3A4R1pqLV9LOVVkZngydWZpSHBEam1mV1cxcHV6LUFjMVktbTBpY0E?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SWENrMnBHRVJCNXZCclZqV29IYXFDNjZWMEl1ZEZBVjhrMHczV1B0TUZIbUlzX3A4R1pqLV9LOVVkZngydWZpSHBEam1mV1cxcHV6LUFjMVktbTBpY0E?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "YNET",
+      "title": "850 עובדים כבר עזבו, 600 נוספים בדרך: שינויי כוח אדם דרמטיים בבנק הפועלים - YNET",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SWENrMnBHRVJCNXZCclZqV29IYXFDNjZWMEl1ZEZBVjhrMHczV1B0TUZIbUlzX3A4R1pqLV9LOVVkZngydWZpSHBEam1mV1cxcHV6LUFjMVktbTBpY0E?oc=5",
+      "published": "Fri, 25 Dec 2026 08:41:01 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "A reported exodus of 850 employees with 600 more expected at Bank Hapoalim is operational context that could affect cost efficiency and execution, which bears on the profitability thesis, but it is unlikely to change the case by itself without details on cost savings or management impact.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim completes 850-person voluntary retirement early, books ~NIS 550m Q4 charge for ~NIS 400m annual pre-tax savings; launches a second plan for up to 600 more as the union threatens a full strike",
+      "summary": "Hapoalim will complete voluntary retirement of 850 employees, about 10% of headcount, by end-2026, beating the original target of 770 net by 2028. The completed plan should save about NIS 400m pre-tax at full-year run-rate, roughly two-thirds visible from 2027, against a Q4 2026 charge of about NIS 550m pre-tax (NIS 360m after tax). The bank says it still meets its 2026 ROE target range, has launched a new plan for up to 600 more retirements in 2027-2028, and faces a union pledge to use all means, including a full shutdown of the bank.",
+      "why_it_matters": "A roughly 1.4-year payback on a structural cost cut, plus a second program, lifts long-term earnings power and the efficiency gap behind the profitability and capital-return thesis without derailing 2026 ROE guidance. The offset is renewed labor conflict: the last round brought employee sanctions, and a full strike would hit franchise and near-term results.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "The original target of 770 net retirements by 2028 is reached at end-2026, with 850 employees (about 10% of staff) retiring.",
+          "quote": "יושגו כבר בסוף שנת 2026, בשבוע הקרוב, שבסופה תושלם פרישה מרצון של 850 עובדים – המהווים כ-10% מהיקף העובדים בבנק",
+          "verified": true
+        },
+        {
+          "claim": "The existing plan should save about NIS 400m pre-tax at full-year run-rate.",
+          "quote": "התרומה המצטברת של תכנית הפרישה הקיימת צפויה להסתכם בחיסכון מצטבר לאחד משני הבנקים הגדולים בישראל של כ-400 מיליון שקל לפני מס במונחי השפעת שנה מלאה.",
+          "verified": true
+        },
+        {
+          "claim": "About two-thirds of the savings shows up in results from 2027 onward.",
+          "quote": "כשני שליש מההשפעה האמורה יבוא לידי ביטוי בתוצאות הכספיות של הבנק משנת 2027 ואילך.",
+          "verified": true
+        },
+        {
+          "claim": "The Q4 2026 charge is about NIS 550m pre-tax.",
+          "quote": "בהוצאה בהיקף של כ-550 מיליון שקל לפני מס",
+          "verified": true
+        },
+        {
+          "claim": "The bank still expects to meet its published 2026 ROE target range despite the charge.",
+          "quote": "גם בהינתן תוספת הפרשה זו, יעמוד הבנק ביעדי טווח התשואה להון שפרסם לשנת 2026",
+          "verified": true
+        },
+        {
+          "claim": "A new plan covers up to 600 additional voluntary retirements in 2027-2028.",
+          "quote": "התוכנית החדשה תכלול פרישה מרצון של עד 600 עובדים נוספים במהלך השנים 2027-2028",
+          "verified": true
+        },
+        {
+          "claim": "The employee union threatens to use all means, including a full shutdown of the bank.",
+          "quote": "נפעל בכל האמצעים העומדים לרשותנו לרבות השבתה מלאה של פעילות הבנק",
+          "verified": true
+        },
+        {
+          "claim": "Discount is also cutting staff alongside its merger with Mercantile, with 500-600 layoffs.",
+          "quote": "גם בנק דיסקונט הודיע בשבועות האחרונים על צמצום במצבת העובדים במקביל לאיחוד עם בנק מרכנתיל, שיביא לפיטורי 500-600 עובדים",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What run-rate savings and one-off cost do you expect from the new 600-person plan, and what cost-income ratio does the combined program target for 2028?",
+        "How do you plan to handle the union's strike threat, and does the new plan require a collective agreement to proceed?"
+      ]
+    },
+    "triage_tier": "worth_a_look"
+  },
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmhRdUhNZTBkZk9yMjRvZ2FFOGNqSFRhRXRQYW4wZldKYmdpSHFVWXM4U1hUWUJCY2lzQkN2Wjk5a2tMUjRfMk1QZnNOc1dnY3ZyeUZ0VHFuUl82SXJtY01URW9FV2pUci01a19TYUZLQkpabGhzZXJGTmk2Qk9maGZTZGhHdjVsRS1LVw?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmhRdUhNZTBkZk9yMjRvZ2FFOGNqSFRhRXRQYW4wZldKYmdpSHFVWXM4U1hUWUJCY2lzQkN2Wjk5a2tMUjRfMk1QZnNOc1dnY3ZyeUZ0VHFuUl82SXJtY01URW9FV2pUci01a19TYUZLQkpabGhzZXJGTmk2Qk9maGZTZGhHdjVsRS1LVw?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "i24NEWS",
+      "title": "תוכנית ההתייעלות של בנק הפועלים מתרחבת: 1450 עובדים יפרשו מרצון עד סוף 2028 - i24NEWS",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmhRdUhNZTBkZk9yMjRvZ2FFOGNqSFRhRXRQYW4wZldKYmdpSHFVWXM4U1hUWUJCY2lzQkN2Wjk5a2tMUjRfMk1QZnNOc1dnY3ZyeUZ0VHFuUl82SXJtY01URW9FV2pUci01a19TYUZLQkpabGhzZXJGTmk2Qk9maGZTZGhHdjVsRS1LVw?oc=5",
+      "published": "Fri, 25 Dec 2026 08:43:37 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Expanding Bank Hapoalim's efficiency program to 1,450 voluntary retirements by end-2028 is a meaningful cost-base change that bears directly on the long-term earnings power the thesis depends on.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim widens voluntary-retirement program to 1,450 staff and adds ~ILS 300m in run-rate savings; ILS 550m pre-tax Q4-26 charge, 2026 ROE target reaffirmed",
+      "summary": "The current program now covers 850 employees (~10% of staff) retiring by year-end, versus a 770 target, and is expected to save ~ILS 400m pre-tax at full run-rate, with about two-thirds showing up from 2027. The board approved a second program of 600 voluntary retirements through end-2028, adding ~ILS 300m pre-tax in annual payroll savings, which takes the combined total to ~ILS 700m, partly attributed to AI adoption. The new program brings a ~ILS 550m pre-tax (~ILS 360m after-tax) charge in Q4 2026, and the bank says it will still meet its published 2026 ROE target range.",
+      "why_it_matters": "Payroll savings of this size structurally lower the cost base and lift through-cycle ROE, which supports the profitability and capital-return case even if rate cuts compress NII. The charge is one-off, recovered in under two years of savings, and absorbed within 2026 guidance.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "850 employees (~10% of staff) retire voluntarily by year-end, up from an original target of 770.",
+          "quote": "עד סוף השנה יפרשו מרצון 850 עובדים - המווים 10% מעובדיה בנק - במקום 770 ביעד המקורי של התוכנית",
+          "verified": true
+        },
+        {
+          "claim": "The existing program is expected to save ~ILS 400m pre-tax at full-year run-rate.",
+          "quote": "התרומה המצטברת של תוכנית הפרישה הקיימת צפויה להסתכם בחיסכון מצטבר של כ-400 מיליון ש\"ח לפני מס במונחי השפעת שנה מלאה",
+          "verified": true
+        },
+        {
+          "claim": "About two-thirds of those savings show up in 2027 results and later.",
+          "quote": "כשני שליש מההשפעה האמורה יבוא לידי ביטוי בתוצאות 2027 ואילך.",
+          "verified": true
+        },
+        {
+          "claim": "The board approved a new program of 600 voluntary retirements through end-2028.",
+          "quote": "דירקטוריון הבנק אישר תוכנית התייעלות נוספת, המבוססת על פרישה מרצון של עובדים בהיקף של 600 משרות, עד סוף שנת 2028.",
+          "verified": true
+        },
+        {
+          "claim": "The new program is expected to save ~ILS 300m pre-tax annually in payroll.",
+          "quote": "התוכנית החדשה צפויה להביא לחיסכון בהוצאות השכר בהיקף של כ-300 מיליון שקל לפני מס, במונחי שנה מלאה.",
+          "verified": true
+        },
+        {
+          "claim": "The bank will book a ~ILS 550m pre-tax (~ILS 360m after-tax) charge in Q4 2026.",
+          "quote": "בהוצאה בהיקף של כ-550 מיליון שקל לפני מס (כ-360 מיליון שקל לאחר מס)",
+          "verified": true
+        },
+        {
+          "claim": "The bank expects to still meet its published 2026 ROE target range.",
+          "quote": "יעמוד הבנק ביעדי טווח התשואה להון שפרסם לשנת 2026",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much of the ~ILS 700m gross savings will drop to the bottom line versus being reinvested in technology and AI or offset by wage pressure?",
+        "Does the Q4-26 charge change the size or timing of the Q4 dividend and buyback distribution?"
+      ]
+    },
+    "triage_tier": "material"
+  },
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BeGVZUWxTZHpmS2dwWnhJUTVWY2RJeThidXBQZjJhSnlLTEppbnJvUTJVY2U3RTllSVFMZ2NxYW02SnYtMzFBYVQzUzAzSEl1WVFrMjlhRmdhM2t1ZnkwaVM3RUVjQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BeGVZUWxTZHpmS2dwWnhJUTVWY2RJeThidXBQZjJhSnlLTEppbnJvUTJVY2U3RTllSVFMZ2NxYW02SnYtMzFBYVQzUzAzSEl1WVFrMjlhRmdhM2t1ZnkwaVM3RUVjQQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "היום",
+      "title": "מאות עובדים בדרך הביתה, ועד עובדי בנק הפועלים מאיים: ״לא ניתן לזה יד״ - היום",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BeGVZUWxTZHpmS2dwWnhJUTVWY2RJeThidXBQZjJhSnlLTEppbnJvUTJVY2U3RTllSVFMZ2NxYW02SnYtMzFBYVQzUzAzSEl1WVFrMjlhRmdhM2t1ZnkwaVM3RUVjQQ?oc=5",
+      "published": "Fri, 25 Dec 2026 08:37:05 GMT",
+      "language": "he"
+    },
+    "tier": "noise",
+    "reason": "The headline concerns Bank Hapoalim's competitor Bank Hapoalim-rival Bank Hapoalim... actually Bank Leumi-style labor news about Bank Hapoalim's rival Bank HaPoalim (Hapoalim Workers' committee) is not clearly about Bank Hapoalim itself; it reports a workers' committee threat at Bank Hapoalim's competitor, Bank Hapoalim-branded wording aside, with no bearing on the thesis of profitability, capital return, or credit losses.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0dQaGpHSHdEMlk0S1BWNHhVOGVfenhLRDFPNEJBSlk1VFBnS0ZES2pTbnlsWl9RRUx6NzNFa0tIb004eDZPM1pseDhHSkxJNzZkVXc1S0RkSEtwazhpWXRsa1hfTFU5azVqdW5jUV9Dd1hLWEJ1aC05dVZ4UUpXcTdTWEp0bUtaVnRrbjlmRF9NemU3bVhQcVZuclhfbDVTSmJn?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0dQaGpHSHdEMlk0S1BWNHhVOGVfenhLRDFPNEJBSlk1VFBnS0ZES2pTbnlsWl9RRUx6NzNFa0tIb004eDZPM1pseDhHSkxJNzZkVXc1S0RkSEtwazhpWXRsa1hfTFU5azVqdW5jUV9Dd1hLWEJ1aC05dVZ4UUpXcTdTWEp0bUtaVnRrbjlmRF9NemU3bVhQcVZuclhfbDVTSmJn?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "TheMarker",
+      "title": "הפועלים: עד 2028 מספר העובדים יקטן ב-1,450; חיסכון של מאות מיליונים - TheMarker",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0dQaGpHSHdEMlk0S1BWNHhVOGVfenhLRDFPNEJBSlk1VFBnS0ZES2pTbnlsWl9RRUx6NzNFa0tIb004eDZPM1pseDhHSkxJNzZkVXc1S0RkSEtwazhpWXRsa1hfTFU5azVqdW5jUV9Dd1hLWEJ1aC05dVZ4UUpXcTdTWEp0bUtaVnRrbjlmRF9NemU3bVhQcVZuclhfbDVTSmJn?oc=5",
+      "published": "Fri, 25 Dec 2026 08:23:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Hapoalim plans to cut about 1,450 staff by 2028 for savings of hundreds of millions, a cost and efficiency decision that bears directly on the thesis of strong profitability and long-term earnings power.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim finishes 2025–28 efficiency plan two years early and targets a 1,450 headcount cut by 2028; union threatens a full strike",
+      "summary": "Hapoalim told the exchange it has brought forward completion of its 2025–2028 efficiency plan to end-2026. About 850 net employees will have left by then, against an original target of 770 by end-2028. The headline now cites a 1,450 headcount reduction by 2028, with cumulative savings of about NIS 400m pre-tax on a full-year basis; the workers' union chairman has threatened action up to a full shutdown of the bank.",
+      "why_it_matters": "Running ahead of plan on costs supports the profitability leg of the thesis, and a further reduction toward 1,450 would lift efficiency again. However, a confrontational union and a credible strike threat add execution risk, and settling it could raise retirement costs.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "Headcount to fall by 1,450 by 2028; workers threaten to strike",
+          "quote": "הפועלים: עד 2028 מספר העובדים יקטן ב-1,450; העובדים מאיימים בשביתה",
+          "verified": true
+        },
+        {
+          "claim": "About 850 net departures by end-2026, versus a plan of 770 by end-2028",
+          "quote": "עד תום 2026 פרשו וצפויים לפרוש כ-850 עובדים נטו, לעומת תכנון של 770 עד סוף 2028",
+          "verified": true
+        },
+        {
+          "claim": "Cumulative savings of about NIS 400m pre-tax, full-year run-rate",
+          "quote": "החיסכון המצטבר צפוי להסתכם בכ-400 מיליון שקל לפני מס במונחי שנה מלאה",
+          "verified": true
+        },
+        {
+          "claim": "The 2025–2028 efficiency plan was brought forward to finish at end-2026",
+          "quote": "הקדים את השלמת תוכנית ההתייעלות לשנים 2025–2028, כך שתושלם בסוף 2026",
+          "verified": true
+        },
+        {
+          "claim": "The union chairman threatens all measures, including a full shutdown of the bank",
+          "quote": "נפעל בכל האמצעים העומדים לרשותנו לרבות השבתה מלאה של פעילות הבנק",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What are the expected one-off retirement charges and the timing of the next phase toward 1,450, and how much of the NIS 400m run-rate is already in the 2026 cost base?",
+        "Is the next phase contingent on a new collective agreement with the union, and how much operational disruption or cost escalation is built into your planning?"
+      ]
+    },
+    "triage_tier": "material"
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pSURxSVNnaW50U3FoRGYtejAwMTB0UVpDOUw0RlBvOVZQb1cwbGlaM01CaXBBdFFzQXdmc19GdDZfSHBVaksxd2Q4b2tMdk1Ba3pxQVd5bGp4ZmljejVCMC0xQQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pSURxSVNnaW50U3FoRGYtejAwMTB0UVpDOUw0RlBvOVZQb1cwbGlaM01CaXBBdFFzQXdmc19GdDZfSHBVaksxd2Q4b2tMdk1Ba3pxQVd5bGp4ZmljejVCMC0xQQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "בנק הפועלים מרחיב את תוכנית ההתייעלות: 1,450 עובדים יעזבו עד סוף 2028 - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pSURxSVNnaW50U3FoRGYtejAwMTB0UVpDOUw0RlBvOVZQb1cwbGlaM01CaXBBdFFzQXdmc19GdDZfSHBVaksxd2Q4b2tMdk1Ba3pxQVd5bGp4ZmljejVCMC0xQQ?oc=5",
+      "published": "Fri, 25 Dec 2026 08:22:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Bank Hapoalim is expanding its efficiency program so 1,450 employees leave by end-2028; this supports the cost-efficiency and long-term earnings power thesis but is an operational update unlikely to change the case alone, and details on cost savings and any restructuring charges are unknown.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim launches second efficiency plan: up to 600 more job cuts, NIS 550m pre-tax Q4-26 charge, prior plan's savings raised to NIS 400m",
+      "summary": "The board approved a new voluntary-retirement plan to cut up to 600 more positions over two years, adding NIS 300m a year in pre-tax wage savings. It follows the December 2024 plan (770 jobs by 2028), which will finish two years early with 850 net departures (10% of staff), and whose expected savings rise to NIS 400m pre-tax from NIS 300m. Q4-26 takes a NIS 550m pre-tax charge (NIS 360m net), yet management still expects to hit its 13%-14% 2026 ROE target.",
+      "why_it_matters": "Combined run-rate savings of about NIS 700m pre-tax, mostly landing from 2027, structurally lift earnings power and narrow the efficiency gap to Leumi (32.2% vs. 26% in Q3), whose ratio is better despite Hapoalim's deterioration from 30.6% a year earlier. The one-off charge is absorbed within the ROE target, though the union dispute over the original plan is unresolved and could slow execution or raise severance costs.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Board approved new plan cutting up to 600 additional jobs over two years via voluntary retirement.",
+          "quote": "יקצץ עד 600 משרות נוספות בשנתיים הקרובות באמצעות פרישה מרצון",
+          "verified": true
+        },
+        {
+          "claim": "Prior plan completes by end-2026 with 850 net departures, 10% of headcount.",
+          "quote": "כבר עד סוף השנה הנוכחית תושלם פרישתם מרצון של 850 עובדים נטו, המהווים 10% מכוח האדם בבנק",
+          "verified": true
+        },
+        {
+          "claim": "Existing plan's savings raised to NIS 400m pre-tax annually, NIS 100m above the original estimate.",
+          "quote": "התוכנית הקיימת צפויה לחסוך 400 מיליון שקל לפני מס במונחי שנה מלאה - 100 מיליון שקל יותר מכפי שהעריך לפני שנתיים",
+          "verified": true
+        },
+        {
+          "claim": "Two-thirds of the savings show up in results from 2027 onward.",
+          "quote": "שני שלישים מהחיסכון יבואו לידי ביטוי בתוצאות הבנק מ-2027 ואילך.",
+          "verified": true
+        },
+        {
+          "claim": "New plan adds NIS 300m a year in pre-tax wage savings.",
+          "quote": "התוכנית החדשה צפויה לחסוך לפועלים עוד 300 מיליון שקל בשנה בהוצאות השכר, לפני מס",
+          "verified": true
+        },
+        {
+          "claim": "Q4-26 charge of NIS 550m pre-tax, reducing net profit by NIS 360m.",
+          "quote": "ירשום הפועלים בדוחות הרבעון הרביעי של 2026 הוצאה של 550 מיליון שקל לפני מס, שתגרע 360 מיליון שקל מהרווח הנקי שלו",
+          "verified": true
+        },
+        {
+          "claim": "Management still expects to meet its 13%-14% 2026 ROE target after the charge.",
+          "quote": "בבנק מעריכים כי גם לאחר ההפרשה יעמדו ביעד התשואה להון שקבעו לשנה הנוכחית, שעומדת על 13%-14%",
+          "verified": true
+        },
+        {
+          "claim": "Q3 efficiency ratio was 32.2%, up from 30.6% a year earlier and down from 36.6% in Q3-24; Leumi stood at 26%.",
+          "quote": "ברבעון השלישי של השנה עמד יחס היעילות של הפועלים, שמבטא את שיעור ההוצאות התפעוליות מסך ההכנסות וככל שהוא נמוך יותר הבנק יעיל יותר, על 32.2%, לעומת 30.6% ברבעון המקביל ו-36.6% ברבעון השלישי של 2024",
+          "verified": true
+        },
+        {
+          "claim": "The union has taken sanctions and strikes since declaring the labor dispute.",
+          "quote": "מאז הכרזת הסכסוך נקט הוועד שורת עיצומים ושביתות.",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "Does the new plan have union agreement, and what is the risk that the ongoing labor dispute delays it or raises severance costs above NIS 550m?",
+        "Will the roughly NIS 700m of run-rate savings flow into higher distributions, or be reinvested, given the efficiency ratio worsened year on year to 32.2%?"
+      ]
+    },
+    "triage_tier": "worth_a_look"
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jUVk0MThJa21LR0M3b0pPQkVUX1psQWQ3RXpTcUtOVElMZWQwblpNN0xFTnhPaGE2czdteTc1OFc3ZWowNGdyXzhUTUNyZVJL?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jUVk0MThJa21LR0M3b0pPQkVUX1psQWQ3RXpTcUtOVElMZWQwblpNN0xFTnhPaGE2czdteTc1OFc3ZWowNGdyXzhUTUNyZVJL?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "פאנדר",
+      "title": "בנק הפועלים מקדים את ההתייעלות בשנתיים וצופה צמצום של עוד כ-600 משרות - פאנדר",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jUVk0MThJa21LR0M3b0pPQkVUX1psQWQ3RXpTcUtOVElMZWQwblpNN0xFTnhPaGE2czdteTc1OFc3ZWowNGdyXzhUTUNyZVJL?oc=5",
+      "published": "Fri, 25 Dec 2026 08:01:00 GMT",
+      "language": "he"
+    },
+    "tier": "worth_a_look",
+    "reason": "Headline says Bank Hapoalim is accelerating efficiency and planning about 600 more job cuts, which could support long-term earnings power and cost discipline, but it is an operational plan from a secondary source with no disclosed savings or charge figures, so it is unlikely to change the capital-return case by itself.",
+    "headline_only": true
+  },
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hVDZMVlM5NVdVTHZNRF8zeGJhR0ZYNmlYRlBDb2VVUURGSE9VbTdWbXVlNkRZWXlzNzloaTlXSUdobkNTczFoUHkzRVpReTZKOUk0b0N5NGZWamFwSUY2US1ZTQ?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hVDZMVlM5NVdVTHZNRF8zeGJhR0ZYNmlYRlBDb2VVUURGSE9VbTdWbXVlNkRZWXlzNzloaTlXSUdobkNTczFoUHkzRVpReTZKOUk0b0N5NGZWamFwSUY2US1ZTQ?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "כלכליסט",
+      "title": "בעקבות הרחבת תוכנית ההתייעלות: ועד עובדי הפועלים מאיים ב\"השבתה מלאה ללא הגבלת זמן\" של הבנק - כלכליסט",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hVDZMVlM5NVdVTHZNRF8zeGJhR0ZYNmlYRlBDb2VVUURGSE9VbTdWbXVlNkRZWXlzNzloaTlXSUdobkNTczFoUHkzRVpReTZKOUk0b0N5NGZWamFwSUY2US1ZTQ?oc=5",
+      "published": "Fri, 25 Dec 2026 09:01:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Headline says Hapoalim's expanded efficiency program has prompted the bank's workers' committee to threaten an indefinite full strike, a labor disruption and cost-program escalation that bears on the thesis of strong profitability and operational execution.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim adds up to 600 more job cuts over two years; union chief threatens open-ended full strike",
+      "summary": "Hapoalim announced a new efficiency plan to cut up to 600 more positions over the next two years. It will finish voluntary retirement of 850 net employees by year-end, two years early and 80 above the original target, taking total headcount reduction to 1,450 within four years, nearly double the original plan. The new union chair, Nimrod Cohen, replied that the union will not allow layoffs and threatened a full, open-ended shutdown of the bank, although the bank says the plan relies on voluntary retirement and a labor dispute over the prior plan has run since September 2025.",
+      "why_it_matters": "Pulling the first plan forward and nearly doubling total cuts is a structural cost lever that supports long-term efficiency and profitability, and it shows management delivering on cost targets. The offset is the risk of a disruptive strike and a costlier settlement with a newly elected union chair under pressure to show results, which could raise one-off retirement costs or water down the savings.",
+      "tier": "material",
+      "verdict": "mixed",
+      "key_facts": [
+        {
+          "claim": "New efficiency plan cuts up to 600 additional positions over the next two years.",
+          "quote": "זמן קצר לאחר שהבנק הודיע על תוכנית התייעלות חדשה שבמסגרתה יקצץ עד 600 משרות נוספות בשנתיים הקרובות",
+          "verified": true
+        },
+        {
+          "claim": "The prior plan's voluntary retirement of 850 net employees completes by year-end, two years early and 80 above the original target.",
+          "quote": "הפועלים הודיע הבוקר כי עד סוף השנה ישלים את פרישתם מרצון של 850 עובדים נטו, שנתיים לפני המועד שתכנן ובתוספת של 80 עובדים לעומת היעד המקורי",
+          "verified": true
+        },
+        {
+          "claim": "Total headcount reduction is expected to reach 1,450 positions within four years, nearly double the original plan.",
+          "quote": "יחד עם התוכנית החדשה צפוי היקף הקיצוץ בכוח האדם בבנק להגיע ל-1,450 משרות בתוך ארבע שנים, כמעט כפול מהתכנון המקורי",
+          "verified": true
+        },
+        {
+          "claim": "The bank says the plan is based on voluntary retirement.",
+          "quote": "אף שבהודעת הבנק צוין כי תוכנית ההתייעלות מבוססת על פרישה מרצון",
+          "verified": true
+        },
+        {
+          "claim": "The union threatens a full, open-ended shutdown of the bank if management pursues layoffs.",
+          "quote": "ארגון העובדים יפעל בכל האמצעים העומדים לרשותו, לרבות השבתה מלאה של פעילות הבנק וסגירתו ללא הגבלת זמן, עד להסרת איום הפיטורים",
+          "verified": true
+        },
+        {
+          "claim": "A labor dispute over the original plan has been in place since September 2025.",
+          "quote": "תוכנית ההתייעלות המקורית עומדת במוקד סכסוך העבודה שעליו הכריז ועד עובדי הפועלים בספטמבר 2025",
+          "verified": true
+        },
+        {
+          "claim": "Cohen was elected union chair only last month, replacing a predecessor ousted for failing to win gains with his hard line.",
+          "quote": "רק בחודש שעבר נבחר כהן ליו\"ר ארגון העובדים, במקומו של רוני גרפונקל שפרש בעקבות מאבק פנימי בוועד",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "What one-off retirement charge and what run-rate annual cost savings do you expect from the 600 additional cuts, and how do they change your efficiency ratio target?",
+        "What is the status of negotiations to end the labor dispute, and what wage or job-security concessions are you prepared to make to avoid a strike?"
+      ]
+    },
+    "triage_tier": "material"
+  },
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNFZneEdZU2ZqbmRqUkhHbUpQd1lJN25uY255dDc3YXhlRnR4YjlXcXN2ZG1ZTWNNYVM5NVhkbm1HQWtjUHhJM2F0dFh6N2phSXotOFJyZ0Q5YlQycHlQdTNLRzBOdTdTRXdnRUlETC1tODA1bUE?oc=5": {
+    "item": {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNFZneEdZU2ZqbmRqUkhHbUpQd1lJN25uY255dDc3YXhlRnR4YjlXcXN2ZG1ZTWNNYVM5NVhkbm1HQWtjUHhJM2F0dFh6N2phSXotOFJyZ0Q5YlQycHlQdTNLRzBOdTdTRXdnRUlETC1tODA1bUE?oc=5",
+      "company": "Bank Hapoalim",
+      "source": "Google News",
+      "publisher": "mako",
+      "title": "בגלל ה-AI: בנק הפועלים מפטר יותר אנשים ממה שתכנן - mako",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWNFZneEdZU2ZqbmRqUkhHbUpQd1lJN25uY255dDc3YXhlRnR4YjlXcXN2ZG1ZTWNNYVM5NVhkbm1HQWtjUHhJM2F0dFh6N2phSXotOFJyZ0Q5YlQycHlQdTNLRzBOdTdTRXdnRUlETC1tODA1bUE?oc=5",
+      "published": "Fri, 25 Dec 2026 08:39:00 GMT",
+      "language": "he"
+    },
+    "tier": "material",
+    "reason": "Hapoalim cutting more jobs than planned because of AI is an efficiency and cost-base story relevant to long-term earnings power, but on its own it is unlikely to change the case without figures on savings or one-off charges.",
+    "headline_only": false,
+    "brief": {
+      "headline": "Hapoalim expands voluntary retirement plan by up to 600 more jobs (1,450 total for 2025–28); Q4-26 charge NIS 550m pre-tax, combined annual savings target NIS 700m",
+      "summary": "The board approved a new efficiency plan cutting up to 600 more positions over two years through voluntary retirement, after the prior 770-job plan ran ahead of schedule with 850 net departures by end-2026. Savings from the first plan are now NIS 400m pre-tax a year, NIS 100m above the original estimate. The new plan adds NIS 300m a year, for NIS 700m combined, against a Q4-26 charge of NIS 550m pre-tax (NIS 360m net); management says it will still meet its 2026 ROE target.",
+      "why_it_matters": "A one-off charge with a sub-two-year payback lowers the cost base and supports earnings power from 2027 on. It also narrows the 32.2% vs 26.0% cost-income gap to Leumi, the sector's efficiency benchmark, though Discount and others are cutting too, so the advantage will not be exclusive.",
+      "tier": "material",
+      "verdict": "positive",
+      "key_facts": [
+        {
+          "claim": "Board approved a new plan to cut up to 600 additional positions over the next two years via voluntary retirement.",
+          "quote": "הדירקטוריון אישר תוכנית התייעלות חדשה, שבמסגרתה יקוצצו עד 600 משרות נוספות בשנתיים הקרובות באמצעות פרישה מרצון",
+          "verified": true
+        },
+        {
+          "claim": "Total 2025–2028 headcount reduction would reach 1,450, almost double the original plan.",
+          "quote": "יגיע היקף הקיצוץ בבנק בשנים 2025–2028 ל-1,450 משרות, כמעט כפול מהתכנון המקורי",
+          "verified": true
+        },
+        {
+          "claim": "850 net employees, about 10% of staff, will have retired by end-2026 under the prior plan.",
+          "quote": "עד סוף השנה הנוכחית (2026) תושלם פרישתם מרצון של 850 עובדים נטו, המהווים כ-10% ממצבת כוח האדם בבנק",
+          "verified": true
+        },
+        {
+          "claim": "Prior plan's savings are now NIS 400m pre-tax annualized, NIS 100m above the original estimate.",
+          "quote": "ועומד כעת על 400 מיליון שקל לפני מס במונחי שנה מלאה – 100 מיליון שקל יותר מכפי שהוערך לפני שנתיים",
+          "verified": true
+        },
+        {
+          "claim": "Two-thirds of those savings show up in results from 2027 onward.",
+          "quote": "שני שלישים מהחיסכון הזה צפויים לבוא לידי ביטוי בתוצאות הבנק מ-2027 ואילך",
+          "verified": true
+        },
+        {
+          "claim": "New plan adds NIS 300m a year in pre-tax wage savings, for NIS 700m combined annual savings.",
+          "quote": "התוכנית החדשה צפויה לחסוך עוד 300 מיליון שקל בשנה בהוצאות השכר לפני מס, כך ששתי התוכניות יחד עתידות להביא לחיסכון שנתי של 700 מיליון שקל",
+          "verified": true
+        },
+        {
+          "claim": "Q4-26 charge of NIS 550m pre-tax, reducing net profit by NIS 360m.",
+          "quote": "ירשום הבנק בדוחות הרבעון הרביעי של 2026 הוצאה של 550 מיליון שקל לפני מס, שתגרע 360 מיליון שקל מהרווח הנקי",
+          "verified": true
+        },
+        {
+          "claim": "Management expects to meet the 2026 ROE target even after the charge.",
+          "quote": "בבנק מעריכים כי גם לאחר ההפרשה הזו יעמדו ביעד התשואה להון שקבעו לשנה הנוכחית",
+          "verified": true
+        },
+        {
+          "claim": "Q3-26 cost-income ratio was 32.2% at Hapoalim vs 26.0% at sector leader Leumi.",
+          "quote": "בעוד בנק לאומי הוביל את הענף עם יחס יעילות של 26.0%, בפועלים עמד היחס על 32.2%",
+          "verified": true
+        }
+      ],
+      "questions_for_management": [
+        "How much of the NIS 700m gross savings will reach the bottom line, versus being reinvested in AI and technology spend or offset by wage drift, and what cost-income ratio are you targeting for 2028?",
+        "Does the lower cost base change the medium-term ROE target or the capital-return payout policy?"
+      ]
+    },
+    "triage_tier": "worth_a_look"
   }
 }
